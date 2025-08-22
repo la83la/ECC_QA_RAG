@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"So I wanted to ask you about Friction here. At this stage, what is the auto production that you're assuming for the year? I think previously, you had said kind of 10% globally was the number you were working with. But given some of the supply chain issues and other developments we've seen, just wondering if you could share what your thoughts are on that and, I guess, your expectation for share gains for the full year.",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Sure. Thanks, Damian. When we look at the auto production, when we enter into 2021, the expert in IHS were talking about a growth of roughly 14%. And as we moved into Q1, what we saw on one side, positive side, a demand which was higher than expected. And on the other side, the negative, was really the supply chain disruption, the chip shortages that you're talking about as well as the COVID third wave in Europe.\nSo today, what you see is IHS projecting roughly a growth of 12%, 83.5 million vehicles produced for the year. We are a little bit more conservative than that, around 10% or a little bit lower than 10%. And please always remember that we are projecting to outperform the market this year as well. We have done so for the last 9 years as an average 880 basis points per year, and we expect to continue to outperform in the next few years as well.",
+        "Answer(len)":162,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo I wanted to ask you about Friction here. At this stage, what is the auto production that you're assuming for the year? I think previously, you had said kind of 10% globally was the number you were working with. But given some of the supply chain issues and other developments we've seen, just wondering if you could share what your thoughts are on that and, I guess, your expectation for share gains for the full year.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question.\n\nRegarding the auto production assumption for the year, we recognize that the supply chain issues and other developments have created some uncertainty. However, at this stage, we are maintaining our previous assumption of a 10% global auto production. This assumption is based on insights from our market research, discussions with industry analysts, and ongoing monitoring of the supply chain situation. We believe that this assumption remains reasonable and allows us to plan effectively for the year ahead.\n\nAs for our expectation for share gains, we remain confident in our ability to continue gaining market share. Our strong product lineup, investments in innovation, and commitment to customer satisfaction position us well to capitalize on opportunities in the market. We are also focused on executing our growth strategies and leveraging our competitive advantages to drive share gains throughout the year.\n\nOf course, we will continue to monitor the supply chain situation and other market dynamics closely. If we see significant changes that warrant a revision to our assumptions, we will promptly update our guidance. However, for now, we believe that our current assumptions are appropriate and allow us to maintain a positive outlook for the year.",
+        "Response Without KG(len)":199,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo I wanted to ask you about Friction here. At this stage, what is the auto production that you're assuming for the year? I think previously, you had said kind of 10% globally was the number you were working with. But given some of the supply chain issues and other developments we've seen, just wondering if you could share what your thoughts are on that and, I guess, your expectation for share gains for the full year.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding auto production, our previous assumption was a global 10% growth. However, due to supply chain challenges and recent developments, we are reevaluating this number. As for share gains, we remain optimistic about maintaining or even expanding our market position. We believe our ongoing efforts in innovation and customer satisfaction will continue to drive growth.",
+        "Response With KG(len)":55,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,45 @@
+{
+  "AAT_q1_2021.txt": {
+    "0": {
+      "question": "Hi, good morning. Just first question on the multifamily segment. You saw a nice increase in occupancy in Portland. Has that continued into April? And can you comment on the decrease in rents and the use of concessions to drive traffic there?",
+      "answer": [
+        "That's been very tough, frankly, in Portland. And we had a management issue, which we solved immediately when it came to our attention. We are now having to give concessions, which are painful. But the biggest cost of operating real estate is vacancy and we'd sooner have somebody in there, then have it vacant. But we hope that Portland will return to normal, but if you read the newspapers, you'll see turbulence Portland has been subject to and we have not been an exception."
+      ],
+      "KG_terms": [
+        "credit facility",
+        "interest expense"
+      ],
+      "question_terms": [
+        "increase in"
+      ],
+      "answer_terms": [
+        "real estate",
+        "cost of"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "real estate",
+        "cost of"
+      ]
+    },
+    "1": {
+      "question": "That's right. Just -- the first question was just going to the office portfolio. Maybe could you touch on the same store NOI this quarter. I saw it was down maybe what happened there? And actually just a bigger picture question, which is, just what are you hearing from sort of the office tenants and return to the office?",
+      "answer": [
+        "Well, to answer your first question, that negative was due to one deal, and it was a business decision to keep us a law firm in 17,000 feet. There are 24,000 foot full floor law firm, they had subleased about 7000 feet of their space to somebody else, and that's subtenant have moved out, so there lease was coming up and they went to the market and found a competing space about the same size for $3.10 a foot. We looked at the price -- comments was false. We looked at the prospect of losing a 17,000 foot law firm and we decided to keep them where they are, not put in the corridor, no TIs and the competing space was a $3.10 a foot, they agreed to stay at $5 a square foot. So that was a victory for us. We had to take a hit on square footage. That's what happened.\nNow just to add to that, they're paying 35.6% more in rental rate than they were at lease expiration. So we think it's a good business decision for full building to keep 17,000 foot law firm."
+      ],
+      "KG_terms": [
+        "interest expense"
+      ],
+      "question_terms": [
+        "which is"
+      ],
+      "answer_terms": [
+        "was due"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "was due"
+      ]
+    }
+  }
+}

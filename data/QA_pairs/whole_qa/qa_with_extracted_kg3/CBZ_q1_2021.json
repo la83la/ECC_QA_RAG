@@ -1,0 +1,51 @@
+{
+  "CBZ_q1_2021.txt": {
+    "0": {
+      "question": "Right. Good morning. Just a few here. One follow-up on the gross margin. So obviously, where -- you did a good job going through where some of that excess margin is coming from. On the discretionary side, travel expense, does it impact the segments the same or differently?",
+      "answer": [
+        "Yes, probably the bad debt expense delta would be clearly more oriented toward the financial services side, where we've got kind of the traditional billing and trade receivables with our clients. The carrier contingents would be impactful on the benefits and insurance side. And then I think on the travel and entertainment side, which I called out, it's probably proportionately equal to kind of the sales mix or the revenue mix between the two. Without getting too -- I just don't have the details, but I think that is safe."
+      ],
+      "KG_terms": [
+        "gross profit",
+        "operating income",
+        "operating margin",
+        "profit margin",
+        "net sales",
+        "operating profit",
+        "adjusted ebitda",
+        "gross profit margin",
+        "operating earnings",
+        "ebitda margin",
+        "unearned income",
+        "pro forma",
+        "accelerated depreciation",
+        "income tax",
+        "cost of revenue",
+        "adjusted ebitda margin",
+        "income margin",
+        "our net",
+        "operating profit margin",
+        "our lifo",
+        "real estate",
+        "operating activities",
+        "financial statements",
+        "discontinued operations",
+        "tax expense",
+        "net cash",
+        "annual report",
+        "foreign exchange",
+        "goodwill impairment"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "bad debt expense"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "bad debt expense"
+      ]
+    }
+  }
+}

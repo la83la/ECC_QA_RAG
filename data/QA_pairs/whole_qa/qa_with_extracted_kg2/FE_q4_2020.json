@@ -1,0 +1,26 @@
+{
+  "FE_q4_2020.txt": {
+    "0": {
+      "question": "Hi. So maybe just firstly clarifying something more specific. On Page 11, you have regulatory charges for the fourth quarter in the distribution business, which is being adding -- which is adding back about $0.15 of earnings to get to more operating earnings. What specifically does that $0.15 relate to?",
+      "answer": [
+        "Yeah. Praful, this is Jason Lisowski, Chief Accounting Officer. That is related to a FERC order that reallocated some transmission expenses across our utilities. And as you may recall, in Ohio, we at the time in the past did not have the ability to pass those on to customers. So it ends up being actually a refund and a credit back to our companies. And since in the past, we were excluding that from our non-GAAP operating earnings, when you receive that credit, we consistently also excluded from our non-GAAP operating earnings."
+      ],
+      "KG_terms": [
+        "book value",
+        "operating margin",
+        "net interest income",
+        "cash flow"
+      ],
+      "question_terms": [
+        "operating earnings"
+      ],
+      "answer_terms": [
+        "operating earnings"
+      ],
+      "in_A_in_Q": [
+        "operating earnings"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

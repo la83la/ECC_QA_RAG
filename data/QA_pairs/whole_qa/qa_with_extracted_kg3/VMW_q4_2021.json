@@ -1,0 +1,50 @@
+{
+  "VMW_q4_2021.txt": {
+    "0": {
+      "question": "Hey, thanks for taking my question and congrats on a great finish to the year and I do miss Pat as well. Quick -- my question was on vSAN and NSX. Those were obviously growth areas for you in the past. They're now suffering from the pandemic, but it looks like it's getting a little bit better. Can you just talk a little bit what you're seeing there in terms of how this gets impacted and how this acts when we're coming out of the pandemic? Thank you.",
+      "answer": [
+        "Sure, Raimo. Yeah, happy to talk about that and maybe ask Raghu to add in a few comments afterwards. As anticipated, we did see continued COVID impact, most particularly on the transformational deals in Q4. Even as you pointed out, we had a great quarter, and the performance suggests that there is some recovery in this area. I will point out, we had, as I mentioned on the prepared remarks, 35 deals with $10 million and over versus 28 a year ago. And within those deals last year, we're fortunate to have what we'd call sort of our Uber deals, which are extra-large deals that clearly had an impact on both NSX and vSAN. We also had some tough compares. So, NSX was up 21% last year. Year-over-year, vSAN was up 15%. So, when you think about those transactions, if you exclude the really large transactions, NSX was actually up incrementally on a year-over-year basis. So overall, we're pleased with both where we are in the incremental basis as well as year-over-year for both those products.\nAnd then, Raghu, maybe an opportunity to talk a little bit more about NSX in particular?",
+        "Absolutely. Raimo, as you know, we greatly expanded our NSX portfolio that offers a complete set of Layer 2 to Layer 7 services and software, notable among them where are our load balancing capability, our advanced threat protection suite that we introduced for IDS, IPS, and East West security, in general, and, of course, our VeloCloud. All of those businesses did really well and we are pleased with the growth of those businesses. And so that's the one aspect of the NSX growth. The other aspect of NSX growth is NSX is also becoming the underlying network for modern applications and container workloads and those used cases did really well for NSX. And then last but not the least, increasingly, NSX is part of our cloud solutions, and we had some benefit there as well."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [
+        "as well"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Thank you for taking the question. This is Sanjit Singh in for Keith. My question is really around the composition of growth. And the last time when VMware was going through some of a market transition, you really had NSX, EUC, vSAN and VCPP really power and anchor a pretty impressive acceleration from 2016 to 2018 and 2019.\nAnd as we come out of COVID, I wanted to get the key view on what the anchor products are going to be, including NSX, like who's going to sort of lead the charge? And are those products of material scale today to drive that dollar growth in terms of driving that overall [Indecipherable]? So If you can sort of take the picture of how you expect to trend over the next two years from a product portfolio perspective?",
+      "answer": [
+        "Sure. Yeah, I'm happy to start and then have Raghu maybe dig into some of the opportunities within those products. I mean, obviously, we feel very good around our sub and SaaS portfolio and Raghu went through sort of all the components of that, that we believe will drive growth for many years to come and are quite pleased with the 31% growth that we're expecting in FY 2022, and obviously, sizable growth beyond that.\nWe are focused on app and cloud modernization. And you've heard us talk about Tanzu and we believe that and how that integrates with our cloud portfolio is going to drive significant upside for us and significant growth for us. We also talk more about stack. So you're going to hear us talk more about whether it's VMC on AWS or just the VMware Cloud and that's probably the area that I would identify as the integrated nature of this in our five franchises that we've been talking about over the last number of quarters now, all as being key drivers to growth as well as the work we've been doing with intrinsic security to form a wrapper around all that. So we're pleased with the portfolio now more than ever before and how it's integrated and how it's working together.\nBut I'll have Raghu maybe give a couple of highlights as he sees the product set as well.",
+        "Absolutely. So I would talk about our portfolio in two halves, if you will. One is addressing customers' drive toward application modernization. A big part of application modernization, of course, one is modernizing the application estate, the other is moving to a cloud. And our VMware Cloud offerings, which are now present across all the hyperscalers and other cloud providers, as well as on-premise and the Tanzu offerings, both of them are maturing and we are bringing them together, along with our management portfolio into something that we are calling as VMware Cloud. And this combination of Tanzu plus the core VMware Cloud Foundation delivered as a service plus management addresses a secular need from the customer base in terms of their application modernization and migration journey and to be able to manage all of that together. So that's going to be one driver of our growth.\nLooking at the other side of the puzzle is our customers increasingly coming to the conclusion that most of their employees, even post-COVID, a significant portion are going to continue working from home. And if you look at the work-from-home environments for most of our enterprises today, it's fairly ad hoc. It has not been architected taking into consideration the needs for security, performance, end-user experience, IT manageability, etc. So what we have done is we have bought all the components necessary for a great work from anywhere experience for both IP and end users by bringing together Carbon Black, our end-user computing portfolio, and our SD-WAN Velo portfolio along with VMware SASE announcements, put them together as a solution and we think that is going to drive significant customer interest and growth as well. So these would be the two pillars that our sales force will be taking to market in a big way this year."
+      ],
+      "KG_terms": [
+        "net sales",
+        "obsolete inventory",
+        "gross margin",
+        "promissory note",
+        "purchase price",
+        "administrative expenses"
+      ],
+      "question_terms": [
+        "product portfolio"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    }
+  }
+}

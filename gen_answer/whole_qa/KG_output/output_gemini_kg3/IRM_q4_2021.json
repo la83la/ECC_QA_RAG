@@ -1,0 +1,118 @@
+[
+    {
+        "Question":"Yes, good morning. The revenue growth that you're targeting in 2022 is very strong. I was wondering if you could give us a little more detail on the drivers of that growth. And if it's more momentum in services, how should we think about the EBITDA margin in 2022 as compared to 2021?",
+        "KG":"['interest expense']",
+        "Answer":"Good morning, Sheila. Thanks for the question. So I think I'll talk about, first of all, where the revenue growth comes. And then I'll let Barry comment a little bit on the EBITDA margin, the impact that has.\nSo I think we continue to see 2022 to have the same kind of momentum that we had in 2021. And the momentum that you saw in 2021 was driven by two things. First of all, a very solid foundation from our GRO business across the globe. So that continues to drive low single-digit growth and highly profitable.\nAnd then a continued acceleration in terms of our new areas, which are everything that includes data center, the digitization platform, which uses the artificial intelligence, machine learning InSight platform as well as the acceleration in asset life cycle management. So we still see that to be strong double-digit growth in those new service areas. So some of those have a different margin associated with it, but that's where we see the fuel of the revenue growth. And maybe, Barry, you want to comment in terms of what that does in terms of EBITDA progression.",
+        "Answer(len)":191,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, good morning. The revenue growth that you're targeting in 2022 is very strong. I was wondering if you could give us a little more detail on the drivers of that growth. And if it's more momentum in services, how should we think about the EBITDA margin in 2022 as compared to 2021?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Our projected revenue growth in 2022 is primarily attributed to a combination of factors. Firstly, we anticipate continued momentum in our services segment, driven by the increasing demand for digital transformation and cloud-based solutions. We expect this segment to grow significantly as companies seek to enhance their operational efficiency and customer engagement.\n\nSecondly, we are seeing strong traction in our software business, particularly in our enterprise applications and analytics products. As more organizations embrace data-driven insights to make informed decisions, we expect this segment to contribute significantly to our overall revenue growth.\n\nIn terms of our EBITDA margin, we are aiming to maintain a stable margin profile in 2022, despite the anticipated revenue growth. We are committed to investing in our business to drive long-term growth and profitability. We believe that our ongoing focus on operational excellence, cost optimization, and strategic investments will enable us to achieve our margin targets while continuing to deliver value to our customers.",
+        "Response Without KG(len)":159,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, good morning. The revenue growth that you're targeting in 2022 is very strong. I was wondering if you could give us a little more detail on the drivers of that growth. And if it's more momentum in services, how should we think about the EBITDA margin in 2022 as compared to 2021?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the context does not mention anything about interest expense, so I cannot answer your question.",
+        "Response With KG(len)":16,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "revenue management"
+        ],
+        "Answer Found Words":[
+            "revenue management"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi. Thank you for taking my question. Hey, Barry, maybe I could just piggy back off the last comment on the services business and the services margin. Can you talk about what drove the gross margin improvement? You had very strong services revenue.\nMaybe you could talk about how much of that was maybe Frankfurt versus some services that might still be coming back versus just new wins that you've got. And then it's a pretty significant margin improvement sequentially as well. If you could talk about where it's coming from and particularly in the face of inflation and wage inflation and how you're managing that.",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'distribution channel', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"OK. Thanks, Shlomo. Appreciate that. So first thing I'll tell you is on since you mentioned Frankfurt is it's not coming from that because those are really almost think of those as sort of pass-through revenues on the services business.\nIn fact, that's a hit to our margins. And that's one of the reasons why our data center margin has been a little bit more muted. But as we move through finishing up those services in early '22, that's one of the reasons we expect the margin to be up year on year as you'll see a lot more contribution from our storage and, therefore, likely less service revenue coming out of data center. That said, where it's coming from is the core.\nAnd as we've said for quite a few quarters now, Project Summit and just general productivity coming out of our operations has been very beneficial. You saw our gross margin to be up, I think it's 550 basis points year on year. It was up 400 basis points sequentially. And that's just very strong operating leverage.\nI would say there's some incremental mix there. Bill spoke a lot about our digital solutions and our asset life cycle management. That is also contributing very nicely. There's some revenue management on our services line as well.\nSo in terms of -- you mentioned about inflation. As I said, at this time last year, I will reiterate, we've been what I think is prudent with our outlook. We have embedded in our guidance a healthy amount of inflation more than we're currently seeing similar posture to what we took last year. And while there is certainly a level of inflation, as we all know, out in the economy, I would look at our more fixed structure and say that together with our revenue management program, we have the benefit of working to drive productivity and seeing a considerable amount of our pricing fall to the bottom line.\nSo we feel very good about where we are positioned currently, Shlomo, with respect to services and the guide in total.",
+        "Answer(len)":348,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Thank you for taking my question. Hey, Barry, maybe I could just piggy back off the last comment on the services business and the services margin. Can you talk about what drove the gross margin improvement? You had very strong services revenue.\nMaybe you could talk about how much of that was maybe Frankfurt versus some services that might still be coming back versus just new wins that you've got. And then it's a pretty significant margin improvement sequentially as well. If you could talk about where it's coming from and particularly in the face of inflation and wage inflation and how you're managing that.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"I certainly can. Our strong services gross margin improvement resulted from various factors. Firstly, the completion of our Frankfurt data center contributed significantly, as it is a highly efficient facility with lower operating costs. Additionally, the recovery of services revenue from pandemic-related impacts has contributed. Our new wins have also played a role in driving growth. To address inflation, we focus on operational efficiency and disciplined cost management. Our scale and long-term contracts provide some natural hedges against inflation. We are also actively managing our supply chain and exploring alternative sourcing options. Wage inflation is being addressed through targeted investments in our people and productivity-enhancing initiatives.",
+        "Response Without KG(len)":106,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Thank you for taking my question. Hey, Barry, maybe I could just piggy back off the last comment on the services business and the services margin. Can you talk about what drove the gross margin improvement? You had very strong services revenue.\nMaybe you could talk about how much of that was maybe Frankfurt versus some services that might still be coming back versus just new wins that you've got. And then it's a pretty significant margin improvement sequentially as well. If you could talk about where it's coming from and particularly in the face of inflation and wage inflation and how you're managing that.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'distribution channel', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Absolutely. So, as you saw, we achieved a solid gross margin improvement in our services business, which was primarily driven by a combination of factors. Firstly, we witnessed a significant contribution from our recently completed Frankfurt data center, which has been ramping up efficiently, contributing positively to our overall profitability. Secondly, we've been successfully transitioning some of our services back in-house, allowing us to optimize costs and enhance margins. And thirdly, we've secured several notable new wins, further bolstering our revenue growth and profitability.\n\nNow, it's worth mentioning that, despite inflationary pressures and increasing wage costs, we've been able to effectively manage these challenges through a combination of strategic sourcing, operational efficiency initiatives, and targeted investments in automation. These efforts have enabled us to mitigate cost increases while maintaining our focus on delivering high-quality services to our customers.\n\nOverall, we're delighted with the progress we've made in improving our services gross margin, and we remain committed to driving further operational efficiencies and delivering enhanced value to our stakeholders.",
+        "Response With KG(len)":168,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Great. Thanks so much. Congratulations on ITRenew and our thoughts with your Ukrainian employees as well. Hey, Barry, if you said this, I missed it.\nBut can you help us because obviously a sizable step-up in capex, which feels like that's around data center, but how should we think about free cash flow in 2022?",
+        "KG":"['net cash', 'net sales', 'distribution channel']",
+        "Answer":"Yeah. Thanks, Kevin. Appreciate the question, and good morning. So first up on capex.\nOur total capex guide is $850 million. Growth capital is $700 million of that. And you are right, as you point out that the data center is getting basically all of that increase. So we are planning our data center development capex at $550 million.\nThat's up from about $300 million in 2021. The thing about that is, of course, as you've seen from the strong leasing we've had and the very strong pipeline we have continuing to build that -- and it's a necessity in the sense because we are -- the team is continuing to win great deals around the world. So we're very pleased with the way the data center team is planning. From a free cash flow standpoint, while the capex will be up, I'll note that all of our Summit costs are behind us now, Kevin.\nSo there's -- if you think about last year, we had over $200 million of costs to achieve Summit, which go away this year. Have a little bit more cash taxes, of course, with the ITRenew services business and having some more services revenue in our business. And -- but as you look at it, as you get through your model, I think you'll find that there's considerable growth in free cash flow before growth in the model. So I appreciate the question.\nWe look forward to showing you the strength in the cash flow as we move forward.",
+        "Answer(len)":254,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks so much. Congratulations on ITRenew and our thoughts with your Ukrainian employees as well. Hey, Barry, if you said this, I missed it.\nBut can you help us because obviously a sizable step-up in capex, which feels like that's around data center, but how should we think about free cash flow in 2022?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your kind words and support for our Ukrainian employees. Regarding capex and free cash flow, we have indeed increased our capex significantly this year, primarily driven by investments in data centers. This is a strategic move to expand our capacity and meet the growing demand for our cloud services. While this will impact free cash flow in the short term, we expect it to be a driver of long-term growth and profitability. We remain committed to maintaining a disciplined approach to capital allocation and generating strong free cash flow over time.",
+        "Response Without KG(len)":94,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks so much. Congratulations on ITRenew and our thoughts with your Ukrainian employees as well. Hey, Barry, if you said this, I missed it.\nBut can you help us because obviously a sizable step-up in capex, which feels like that's around data center, but how should we think about free cash flow in 2022?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's talk about the capex and free cash flow situation. Our capex is indeed experiencing a significant increase, and the majority of it is allocated towards data center expansion, which is a strategic investment for our future growth. This investment is expected to drive long-term value for our stakeholders.\n\nRegarding free cash flow in 2022, we anticipate a temporary decrease due to the timing of these data center investments. However, we remain confident in our ability to generate strong free cash flow over the long term. Our focus on operational efficiencies and disciplined cost management will help mitigate the impact of these short-term investments.\n\nWhile free cash flow may be temporarily affected, we believe that these investments in our data center infrastructure will ultimately contribute to our overall financial strength and long-term profitability.",
+        "Response With KG(len)":134,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "free cash"
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "free cash"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Thanks for the follow-up. So I just wanted to touch on the capital allocation outlook for this year. So Barry, you said that leverage should be within the range by year-end, but just wanted to know what was embedded in that. Do you expect to do any incremental acquisitions? Should we expect any additional asset sales as a funding mechanism? And then based on the strong AFFO per share outlook, you'll be in the mid-60s from a payout ratio.\nAt what point would you consider starting to grow the dividend again? Thanks.",
+        "KG":"['common stock', 'dividend payout ratio']",
+        "Answer":"OK. Thanks, Eric. A few points in there. Let me answer those.\nWe aren't embedding any additional M&A in our guidance for this year. So we shouldn't be planning for that. As we said before, we're very committed to our leverage range, and we'll get back into that leverage range and the year within it. In terms of additional things to put in the model, I would say I would be planning for something like $150 million of capital recycling.\nAs I mentioned in the prepared remarks, the cap rates there are phenomenal. We've seen cap rates even sub-4. So it's very, very good environment out there. And as a reminder, we're generally doing sale leaseback transactions that are very favorable, in our opinion, because we essentially have ownership-like interest in the building while monetizing it at these great cap rates.\nAnd that enables us to really just be very strategic about the capital allocation plan. In terms of your question about AFFO payout ratio, you're right, in our guidance, we'd be just above the mid-60s by the end of the year. And we've said repeatedly that our target is for that to be kind of the low to mid-60s over the long term. And at that point, we'd be looking at a dividend increase.\nSo in fact, we'd be almost approaching sort of the REIT minimum under certain scenarios under that -- at that level. And therefore, you probably would be expecting dividends through in the future to be rising with the same rate as AFFO per share.",
+        "Answer(len)":259,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks for the follow-up. So I just wanted to touch on the capital allocation outlook for this year. So Barry, you said that leverage should be within the range by year-end, but just wanted to know what was embedded in that. Do you expect to do any incremental acquisitions? Should we expect any additional asset sales as a funding mechanism? And then based on the strong AFFO per share outlook, you'll be in the mid-60s from a payout ratio.\nAt what point would you consider starting to grow the dividend again? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"First, I want to address our capital allocation outlook for the year. As mentioned earlier, we aim to bring our leverage within the target range by year-end. Several factors contribute to this goal.\n\nIn terms of acquisitions, we'll continue to assess potential opportunities that align with our strategic objectives. If we identify compelling targets that meet our investment criteria, we may pursue them. However, we'll maintain a disciplined approach, ensuring that any acquisitions are accretive to shareholder value.\n\nAs for asset sales, we believe our portfolio is well-positioned, and we don't anticipate any major dispositions in the near term. However, we'll remain opportunistic and evaluate potential transactions that could enhance our overall portfolio quality or free up capital for higher-return investments.\n\nRegarding our dividend policy, we recognize the importance of providing consistent and growing returns to our shareholders. While our payout ratio is expected to be in the mid-60s this year, we're committed to assessing our dividend strategy regularly.\n\nOnce we achieve our target leverage levels and maintain a strong financial position, we'll consider resuming dividend growth. The timing of this decision will depend on various factors, including market conditions, our earnings outlook, and investment opportunities.\n\nOur goal is to balance prudent financial management with rewarding our shareholders for their continued support. We'll communicate any updates to our dividend policy in a timely manner.",
+        "Response Without KG(len)":224,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks for the follow-up. So I just wanted to touch on the capital allocation outlook for this year. So Barry, you said that leverage should be within the range by year-end, but just wanted to know what was embedded in that. Do you expect to do any incremental acquisitions? Should we expect any additional asset sales as a funding mechanism? And then based on the strong AFFO per share outlook, you'll be in the mid-60s from a payout ratio.\nAt what point would you consider starting to grow the dividend again? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'dividend payout ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our capital allocation outlook, we anticipate leverage to fall within our target range by year-end. While incremental acquisitions are a possibility, we must maintain a prudent approach and ensure they align with our strategic goals. Asset sales may be considered as a funding mechanism, but the timing and extent of such transactions will depend on market conditions. As for the dividend, our strong AFFO per share outlook places us in the mid-60s payout ratio range. We will carefully assess the appropriate time to resume dividend growth, considering factors such as financial performance, capital requirements, and overall business environment.",
+        "Response With KG(len)":99,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "capital allocation",
+            "payout ratio"
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "capital allocation",
+            "long term",
+            "payout ratio"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

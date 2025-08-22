@@ -1,0 +1,57 @@
+{
+  "HIG_q3_2021.txt": {
+    "0": {
+      "question": "Yes. I can't give you all of our secret sauce away. That would be a good day for other people listening. But I will share this with you, right? We have a very sophisticated series of pricing modules across our markets. I think we work workers' compensation and think about strategy and think about segmentation in deep geographic cells, industry cells, etc. So what we do down in the valves of our business, really strong fundamentals relative to workers' compensation. I will share with you, and you know this well, that the trends have been rather moderate over the past five to six years, right? So understanding that, as we talked before, medical severity has been pretty moderate these last three to five years. Generally, the long-term frequency numbers are in good shape. But our performance has, I would say, exceeded those tailwinds. And when I think about our execution on the front lines and the combination of data science, data analytics inside this company, the use of third-party data, there's just a lot of competitive strengths that we think drive our success in workers' comp, and I think those are here for the long term and getting better every quarter.",
+      "answer": [
+        "Doug, again, I know we talk about it internally. I would just add, Mike, our ability to interface with our agents and brokers in just a more efficient way these days given our digital capabilities that we've built, I think, does provide a competitive advantage for agents or other forms of distributions to interact with us on an easier basis with great data, fast turnaround time. So the competitive advantage that Doug talked about from the analytical side, I think, is equally matched with our go-to-market digital capabilities."
+      ],
+      "KG_terms": [
+        "operating income",
+        "operating profit",
+        "short-term investments",
+        "adjusted ebitda",
+        "capital expenditure",
+        "capital investment",
+        "pro forma",
+        "net interest income",
+        "non-interest income",
+        "organic growth",
+        "interest expense",
+        "cash flow",
+        "dividend yield",
+        "deferred balance"
+      ],
+      "question_terms": [
+        "long term",
+        "workers' compensation"
+      ],
+      "answer_terms": [
+        "competitive advantage"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "competitive advantage"
+      ]
+    },
+    "1": {
+      "question": "Thanks. And then just moving over to the Group Benefits business. It looks like you had a real solid ongoing premiums growth of 4% in the third quarter. It seems to be steadily moving up. What products are driving that? Are you seeing movement in voluntary products? And can you sustain that growth rate? Because it's very compelling if we could just kind of get out of the COVID and just continue to see these really nice underlying benefits ratios.",
+      "answer": [
+        "Yes, I believe we can, Andrew. We've, I think, demonstrated that consistently during the year as we have been recovering from COVID. So I think the opportunity, particularly as more people come back into full-time employment or part-time employment with a little wage inflation that's occurring in most industries, I think that sets up well. And that's what I was trying to say in my commentary, that the environment for Group Benefits broadly defined is very healthy. Our highest-growing product line is our voluntary product set that we've built over the last five years. So really pleased with all the critical illness, hospital sub products that we have at our disposal now. So that is a deep growth area. And then I would just give you one last point, Andrew. I think people's attitude, meaning employees' attitudes, to benefits has changed. I think they're more focused on it given what we're living through. I think they're more thoughtful about thinking about risk and protection they need for themselves or their families. So I think there's a broad awakening of benefit-type products and voluntary products that is occurring across America."
+      ],
+      "KG_terms": [
+        "operating earnings",
+        "gross profit"
+      ],
+      "question_terms": [
+        "growth rate"
+      ],
+      "answer_terms": [
+        "product line"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "product line"
+      ]
+    }
+  }
+}

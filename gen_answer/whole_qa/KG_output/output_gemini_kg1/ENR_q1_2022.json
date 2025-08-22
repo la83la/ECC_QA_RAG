@@ -1,0 +1,89 @@
+[
+    {
+        "Question":"Yeah. Thank you. Good morning, everyone. So John, maybe you could just talk about the top line.\nI mean, obviously, very good results but you're holding your guide for the full year. So I just wanted to understand the puts and takes on that standpoint. And then, just more broadly, if you could just share what you're seeing from a competitive standpoint in terms of pricing, has everyone pretty much taken price in the category to the same degree? Thanks.",
+        "KG":"['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"I could start with the second one, Nik. I think from a competitive activity, I mean, as we look at the retail landscape, we are seeing category movement across all of our categories, where you're seeing not just Energizer products but competitive products, private label, generally move up as everyone is experiencing the inflation that we've talked about. So I think that as long as those price gaps stay roughly consistent with historical norms, then that won't introduce a different dynamic other than just higher pricing across the category. In terms of the top line, we obviously had a great Q1.\nIn terms of the outlook for the balance of the year, we're one quarter in, in a fairly dynamic environment right now. It didn't feel prudent to try and try and change our outlook for the overall year. And so, we're just going to continue to execute the price increases that we've talked about, continue to execute supply chain excellence throughout the organization and really drive to deliver the outlook we provided in November.",
+        "Answer(len)":175,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah. Thank you. Good morning, everyone. So John, maybe you could just talk about the top line.\nI mean, obviously, very good results but you're holding your guide for the full year. So I just wanted to understand the puts and takes on that standpoint. And then, just more broadly, if you could just share what you're seeing from a competitive standpoint in terms of pricing, has everyone pretty much taken price in the category to the same degree? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the questions. Our top-line growth reflects the strength of our brand and the continued demand for our products. While we are maintaining our full-year guidance, we are closely monitoring market dynamics and adjusting our strategies as needed to ensure we achieve our objectives.\n\nRegarding competition, we have seen some price adjustments in the category, but we believe that our differentiation and value proposition continue to resonate with consumers. Our focus remains on delivering innovative products and enhancing the customer experience, which we believe will allow us to maintain our competitive position and drive long-term growth.\n\nOne specific area where we have seen increased competition is in the e-commerce space. Digital players have been expanding their offerings, and we are taking steps to adapt to this changing landscape. We are investing in our e-commerce capabilities, expanding our distribution channels, and enhancing our digital marketing efforts.\n\nWe are also closely monitoring consumer trends and preferences. Changing consumer behaviors and evolving tastes can impact demand for our products. We have a dedicated team that continuously analyzes market data, conducts consumer research, and tracks industry trends. This helps us stay informed about changing consumer preferences and adapt our offerings accordingly.\n\nOverall, we are confident in our ability to navigate the competitive landscape and maintain our growth trajectory. We have a strong brand, a talented team, and a clear strategy. We are committed to delivering innovative products, enhancing the customer experience, and adapting to changing market dynamics.",
+        "Response Without KG(len)":245,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah. Thank you. Good morning, everyone. So John, maybe you could just talk about the top line.\nI mean, obviously, very good results but you're holding your guide for the full year. So I just wanted to understand the puts and takes on that standpoint. And then, just more broadly, if you could just share what you're seeing from a competitive standpoint in terms of pricing, has everyone pretty much taken price in the category to the same degree? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our top-line performance was driven by strong organic sales growth, reflecting the continued strength of our brands and the resilience of our business model. However, we are maintaining our full-year guidance due to some puts and takes in the competitive landscape. Regarding pricing, we have seen varying degrees of price increases across the category, with some competitors being more aggressive than others. We are closely monitoring the competitive dynamics and remain confident in our ability to maintain our market position.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "top line"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain",
+            "private label"
+        ],
+        "Answer Found Words":[
+            "top line",
+            "supply chain",
+            "private label"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Hi. I wanted to focus more on the capital allocation side. I know you said that you're largely finished with the integration of the acquisition. So does that sort of make you feel maybe more confident as you look ahead about looking for other acquisitions? I know M&A has kind of taken a back seat for a lot of companies during COVID, does that become more of a priority for you? And now that you've exhausted the share repurchase program, what's the plan going forward? Do you expect to reup that and open up a new one? Any color on that would be great.",
+        "KG":"['price target', 'operating profit', 'equity market', 'gross margin', 'cash flow', 'forward contract']",
+        "Answer":"I would say, Wendy, initially, our focus is on gross margin recovery, and I think that's the focus of the organization primarily. When it comes to capital allocation, what I would say is, M&A is of a reduced interest at the moment just because of our leverage levels, and there is an enhanced interest on our part to delever a little bit before engaging in any meaningful M&A activity.",
+        "Answer(len)":69,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. I wanted to focus more on the capital allocation side. I know you said that you're largely finished with the integration of the acquisition. So does that sort of make you feel maybe more confident as you look ahead about looking for other acquisitions? I know M&A has kind of taken a back seat for a lot of companies during COVID, does that become more of a priority for you? And now that you've exhausted the share repurchase program, what's the plan going forward? Do you expect to reup that and open up a new one? Any color on that would be great.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Regarding capital allocation, we're feeling more confident post-acquisition integration. M&A could be a priority, although many companies have been hesitant during COVID. Share repurchases may be re-evaluated once the current program is exhausted. We'll consider all options to maximize shareholder value.",
+        "Response Without KG(len)":42,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. I wanted to focus more on the capital allocation side. I know you said that you're largely finished with the integration of the acquisition. So does that sort of make you feel maybe more confident as you look ahead about looking for other acquisitions? I know M&A has kind of taken a back seat for a lot of companies during COVID, does that become more of a priority for you? And now that you've exhausted the share repurchase program, what's the plan going forward? Do you expect to reup that and open up a new one? Any color on that would be great.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'operating profit', 'equity market', 'gross margin', 'cash flow', 'forward contract']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The integration of our acquisition is substantially complete, allowing us to reassess our capital allocation strategy. While M&A took a backseat during COVID, we are now reevaluating potential acquisitions as a means to drive growth. Additionally, we are considering replenishing our share repurchase program, given its completion.",
+        "Response With KG(len)":47,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Sure. 100 to 200 bps would be certainly better than what we're expecting. Last question. The cost pressures you highlighted like the incremental cost just to get things across the pond here, I've got to believe that this is creating a substantial amount more stress and turbulence in a private label model, particularly given so many of the private label products sold in the U.S.\nin the battery category are brought from overseas. Why are we not seeing more pricing momentum building on private label? Do you think it's just a matter of time? What is your market intel telling you on that front?",
+        "KG":"['price target', 'earnings estimates', 'gross margin']",
+        "Answer":"We've started to see price -- private label pricing move. I mean, because private label is going to be at the discretion as all pricing is with the retailers, I think it's up to them to set their pricing parameters. I would expect them, as you said, they're experiencing the same inflationary pressures that we are. And as a result, I would expect that pricing to move in tandem with branded competition at some point over the next quarter or two.",
+        "Answer(len)":81,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSure. 100 to 200 bps would be certainly better than what we're expecting. Last question. The cost pressures you highlighted like the incremental cost just to get things across the pond here, I've got to believe that this is creating a substantial amount more stress and turbulence in a private label model, particularly given so many of the private label products sold in the U.S.\nin the battery category are brought from overseas. Why are we not seeing more pricing momentum building on private label? Do you think it's just a matter of time? What is your market intel telling you on that front?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding private label pricing momentum, it's important to acknowledge the competitive landscape within the battery category. Private label brands face competition from both national brands and other private label offerings. To gain market share, private label products are often priced competitively, resulting in lower margins than national brands.\n\nAdditionally, the substantial cost pressures, such as increased freight costs and supply chain disruptions, have made it challenging for private label brands to raise prices without alienating cost-sensitive consumers. Private label brands may prioritize maintaining their current pricing strategy to protect their market share.\n\nWhile there may be some lag, it's possible that private label brands may eventually increase prices to offset cost pressures. As national brands continue to raise prices, private label brands may have more room to adjust their own pricing without losing significant market share.\n\nOur market intelligence suggests that private label brands are closely monitoring market conditions and consumer sentiment. They may be waiting for the right opportunity to raise prices without causing a significant loss in sales. We anticipate that private label brands may implement pricing adjustments in the future as they assess the competitive landscape and consumer demand.",
+        "Response Without KG(len)":192,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSure. 100 to 200 bps would be certainly better than what we're expecting. Last question. The cost pressures you highlighted like the incremental cost just to get things across the pond here, I've got to believe that this is creating a substantial amount more stress and turbulence in a private label model, particularly given so many of the private label products sold in the U.S.\nin the battery category are brought from overseas. Why are we not seeing more pricing momentum building on private label? Do you think it's just a matter of time? What is your market intel telling you on that front?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'earnings estimates', 'gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to real-time information or the knowledge graph regarding the earnings call, so I cannot provide an answer to the questions pertaining to the earnings call.",
+        "Response With KG(len)":29,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "private label"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "private label"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

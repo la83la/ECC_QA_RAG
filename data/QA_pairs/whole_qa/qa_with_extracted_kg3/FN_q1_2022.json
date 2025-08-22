@@ -1,0 +1,70 @@
+{
+  "FN_q1_2022.txt": {
+    "0": {
+      "question": "Okay. And then I wanted to talk a little bit about the BOT. I'm looking at a chart of it that is at almost five-year lows. I think the last time it was at this level was back in July of 2017, which is a long time ago. Obviously, it's come off very hard since February, almost in a straight line. So how does that impact your numbers? Obviously, in the current quarter, it's a benefit. But I would think that given your costs are entire BOT, that should help your competitive position considerably or help your margins. How are you planning on benefiting from that?",
+      "answer": [
+        "So yes. So as I mentioned on the prepared remarks, we had a $0.05 per share gain in the current quarter. That's the sheer fact of the revaluation of the balance sheet items. So as you know, we are continuing with our FX and currency hedging programs. So we usually hedged out three quarters ahead. So we are entering the quarter with 100% hedge position and then next quarter with 50% and 25% ahead. So obviously, if BOT stays in the current levels, we will see the benefits in our Q3 and Q4 and definitely a tailwind and makes our position more competitive as most of our cost base is in Thailand and Thai -- BOT. We do anticipate a tailwind from this assuming the curve stays in the same way."
+      ],
+      "KG_terms": [
+        "interest expense"
+      ],
+      "question_terms": [
+        "which is"
+      ],
+      "answer_terms": [
+        "balance sheet"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet"
+      ]
+    },
+    "1": {
+      "question": "So I have first question more on the supply chain. So we would really appreciate any details you could provide about where the exact bottleneck might be? I know you mentioned the component costs were rising, but could you drill down a little bit more into that? I would appreciate any color. Thanks.",
+      "answer": [
+        "So the component constraints are pretty pervasive. It's not any one commodity in particular, it's pretty pervasive across the supply base. From our perspective, costs go up as we pass those costs on to our customers. Unfortunately, our customers have to bear the cost of the unfavorable variances. And we are seeing some sizable variances coming through from the supply base. But again, we have to pass those costs on to our customers. But it's not only one commodity, Angela, it's spread across several commodities, and it's also across all industries. If anything, I think maybe optical is a little bit less prone to it than automotive. We have a small amount of automotive business, let's call it traditional automotive business. That supply chain tends to run quite lean anyway. So maybe here's a little bit worse on the automotive side with maybe a little bit more bigger room in the optical space. But it's still -- it's affecting every customer, every product. And I'm afraid I don't have any great wisdom, or any great insight as to when it's going to improve. We see it continuing for the foreseeable future. And it's certainly, from our perspective, we have not seen it improve. It's continuing, there about 25, I think, we sized it last quarter, about $25 million to $30 million in potential headwind for the quarter. It came in at the low end of that range. And I think we've baked in about the same headwind, $25 million to $30 million headwind into this quarter. So it's continuing, and it's maybe stabilized a little bit, but it certainly has not improved."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "gross profit",
+        "net cash",
+        "net sales",
+        "operating margin",
+        "gross profit margin",
+        "profit margin",
+        "operating income",
+        "purchase price",
+        "operating activities",
+        "adjusted ebitda",
+        "operating profit",
+        "cash flow",
+        "advance payment",
+        "capital expenditure",
+        "holding costs",
+        "non-cash charge",
+        "interest expense",
+        "tax benefit",
+        "days sales outstanding",
+        "capital benefit",
+        "intangible asset",
+        "long-term debt",
+        "capitalized interest",
+        "net of tax",
+        "unit sales"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain",
+        "cost of"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": [
+        "cost of"
+      ]
+    }
+  }
+}

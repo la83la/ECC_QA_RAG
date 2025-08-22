@@ -1,0 +1,68 @@
+{
+  "TXT_q4_2021.txt": {
+    "0": {
+      "question": "OK. Thanks. And Frank, can you -- obviously, you highlighted the R&D impact. What is your working capital assumption kind of underlying that $700 million to $800 million free cash flow forecast? And then I guess it looks like capital deployment, you're talking about maybe buying back $500 million, $600 million in stock.\nBut based on that, you're going to be kind of half the time, levered by the end of the year. So how are you thinking about kind of longer-term capital deployment and where you want the balance sheet to be? Thanks.",
+      "answer": [
+        "Yeah. Sure. So from a working capital standpoint, we're looking at kind of flattish working capital ex the tax number, which does impact working capital. But kind of as you look at the other elements from an inventory payable, receivables, things like that, we think we will likely see a little bit of inventory growth associated with ramp in the commercial businesses, but we think we can offset that in other places.\nAnd so, kind of continued good working capital performance. In terms of cash flow, cash deployment remains the same. Certainly, kind of we look at, obviously, R&D and investment back into the business. We outlined that.\nSo we've modeled in kind of some number for acquisition activity that we always do. But the rest of the free cash flow would go toward share repurchase activity. Kind of the number in our model in terms of share count actually has our share repurchase a little bit back-end loaded. So kind of we're roughly thinking about share repurchase that is in line with the -- from a dollar standpoint with the amount of repurchase activity that we undertook this past year."
+      ],
+      "KG_terms": [
+        "price target",
+        "unit cost",
+        "net debt",
+        "inflection point",
+        "net interest income",
+        "equity market",
+        "gross margin",
+        "market value",
+        "payout ratio",
+        "pro forma",
+        "deficit spending",
+        "dry powder",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "deferred revenue",
+        "dividend yield"
+      ],
+      "question_terms": [
+        "cash flow",
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "cash flow",
+        "share repurchase"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": [
+        "share repurchase"
+      ]
+    },
+    "1": {
+      "question": "OK. And then, just quickly on the specialty vehicle side, I wanted to ask how the inventories are. I think you touched on it. But with the supply chain issues, it gets a little obscured.\nIs the takedown or the sell-through of snow mobiles has been good this season? And what's the outlook for the dirt market?",
+      "answer": [
+        "Yeah, it is. Look, the demand environment is very strong, guys. The only challenge we have is just supply chain. If I can get more parts and build more machines, the stuff sells through the market.\nIt's our only frustration right now is being able to get more stuff out there to dealers. I'd say, look, on a year-over-year basis, we actually saw improved volumes through the TRACKER channel, which is terrific, but it could have been even better if we can get more machines out there. So this is most certainly not a demand problem. It's a supply chain problem."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "price target",
+        "market share",
+        "operating margin",
+        "public sector"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

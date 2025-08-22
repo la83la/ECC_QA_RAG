@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Antonella, good luck and sorry to see you go. So it looks like there seems to be more supply chain-related pressure in the field, particularly in North America versus your global products business, which is performing well. So could you talk about what you're seeing in the field? And then it seems like you're assuming incremental margin actually get slightly better in fiscal Q2 versus Q1. Is that a reflection that field conditions are at least not getting worse in Q2 and maybe getting a little better?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Andy, thank you for your question. So you're right. The environment is still challenging. And this challenge is impacting availability of parts, availability of labor.\nAnd obviously, we are facing a high level of inflation. And the impact on our field business is in two aspects. One, first of all, our operation is impacted, but also the one of our customers. And as a result, we mentioned that in our prepared remarks, we had price\/cost negative about 15 million in Q1 and a headwind also due to the disruption of our field business of about $18 million.\nSo the sum of the two is a margin headwind of about 100 basis points. Now something I want to say is that despite this environment, we have been able to deliver the profit dollar we had committed to you. And actually, from an EPS standpoint, we are at the top end of our range. A few reasons for that: one, pricing, as we mentioned in our prepared remarks, we have included four and a half points of price in Q1; second, we are facing strong demand and the value proposition of Johnson Control is really resonating with our customers; third, we have also been very disciplined regarding the management of our P&L from a COGS and SG&A standpoint.\nAs a result, you saw the bottom line we have mentioned. So we believe that the headwinds are going to start to be better as we go through the year. We're going to have a headwind in Q2 about 80 basis points. And for the rest of the year, as the revenue orders which were booked at a much higher margin and we have strong visibility of this in the second half we will expect to have a tailwind regarding the margin performance of our business.",
+        "Answer(len)":302,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAntonella, good luck and sorry to see you go. So it looks like there seems to be more supply chain-related pressure in the field, particularly in North America versus your global products business, which is performing well. So could you talk about what you're seeing in the field? And then it seems like you're assuming incremental margin actually get slightly better in fiscal Q2 versus Q1. Is that a reflection that field conditions are at least not getting worse in Q2 and maybe getting a little better?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you, and thank you for the well wishes. Regarding the supply chain, we have indeed seen more pressure in North America, which has impacted our field-related products. The global products business, being less reliant on specific regional supply chains, has performed well. We attribute the incremental margin improvement in fiscal Q2 versus Q1 to several factors. First, our ongoing efforts to optimize our supply chain are beginning to yield results. We have been working closely with our suppliers to secure the necessary components and mitigate the impact of shortages. Additionally, we have adjusted our pricing strategy to reflect the increased costs associated with raw materials and logistics. By taking these actions, we are confident that we can navigate the current supply chain challenges and continue to deliver value to our customers.",
+        "Response Without KG(len)":132,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAntonella, good luck and sorry to see you go. So it looks like there seems to be more supply chain-related pressure in the field, particularly in North America versus your global products business, which is performing well. So could you talk about what you're seeing in the field? And then it seems like you're assuming incremental margin actually get slightly better in fiscal Q2 versus Q1. Is that a reflection that field conditions are at least not getting worse in Q2 and maybe getting a little better?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In North America, we're indeed experiencing supply chain challenges, leading to strained field conditions. Conversely, our global products business is performing well. As for our margins, the expected slight improvement in Q2 compared to Q1 suggests that field conditions are not worsening and may even be improving gradually.",
+        "Response With KG(len)":48,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "value proposition",
+            "bottom line"
+        ],
+        "Answer Found Words":[
+            "value proposition",
+            "bottom line"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hi. Good morning. I'll echo the thanks Antonella, and wish you all the best. Maybe just starting with the topline outlook.\nJust wanted to understand on fire & security. You had mid-single-digit growth, I think, sort of all-in consolidated in the quarter organically. Maybe help us understand sort of within that, how much less than the firmwide average was the pricing tailwind? And also, as you think about the balance of the year, do you see that mid-single-digit fire & security growth rate accelerating?",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"So let me speak about the guide in aggregate. If you look at -- I'm going to talk about Q2 quickly and then talk about the full year. For Q2, we expect revenue to be high single digits. If I give it to you by the key operations as just on Control, we expect services to grow mid- to high single digits install, we expect install to grow at mid- to high single digits.\nAnd we expect also our global product franchise to grow low double digits, so continued strong performance. And we expect those trends to keep going for the full year. Fire & security is doing very well, but you see that the full portfolio is doing very well as well. We are very pleased with the commercial HVAC also applied shares we have had, our new product portfolio driving sustainability for our customers is resonating.\nSo fire & security is doing well, but the full portfolio is doing well as well, Julian.",
+        "Answer(len)":165,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning. I'll echo the thanks Antonella, and wish you all the best. Maybe just starting with the topline outlook.\nJust wanted to understand on fire & security. You had mid-single-digit growth, I think, sort of all-in consolidated in the quarter organically. Maybe help us understand sort of within that, how much less than the firmwide average was the pricing tailwind? And also, as you think about the balance of the year, do you see that mid-single-digit fire & security growth rate accelerating?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. In the fire & security business, we experienced mid-single-digit growth in the quarter, driven by strong demand across all regions. The pricing tailwind contributed less than the firmwide average, reflecting our commitment to providing value to our customers. Looking ahead, we expect the fire & security growth rate to accelerate in the balance of the year, supported by continued strong demand and our ongoing investments in innovation and customer service.",
+        "Response Without KG(len)":76,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning. I'll echo the thanks Antonella, and wish you all the best. Maybe just starting with the topline outlook.\nJust wanted to understand on fire & security. You had mid-single-digit growth, I think, sort of all-in consolidated in the quarter organically. Maybe help us understand sort of within that, how much less than the firmwide average was the pricing tailwind? And also, as you think about the balance of the year, do you see that mid-single-digit fire & security growth rate accelerating?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot find information about operating earnings or gross profit in the context, I can extrapolate that fire & security experienced mid-single-digit organic growth during the quarter, with pricing tailwinds falling below the firmwide average. As for the rest of the year, it's uncertain whether the mid-single-digit growth rate will accelerate.",
+        "Response With KG(len)":52,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "product portfolio"
+        ],
+        "Answer Found Words":[
+            "product portfolio"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

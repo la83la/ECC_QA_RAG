@@ -1,0 +1,83 @@
+{
+  "FR_q1_2020.txt": {
+    "0": {
+      "question": "Okay. And then, how do you anticipate handling some of that. I think -- did I hear you say that you haven't done any of those to date? but I guess, as you roll to May, what is your confidence in terms of -- and maybe roll into a bigger question. You've got Pier 1 as part of the same-store pool. You're rolling that on July 1. But then, you haven't really given any deferrals yet. So how does that all roll in as you kind of look at the end of the year between Pier 1, the remaining bad debt? And then, how you think about what deferrals you'd be willing to give? Sorry, there was a lot of it.",
+      "answer": [
+        "Sure. So, as you point out, Pier 1 is in the math. With respect to the rents that we have not yet received, some will undoubtedly be granted some kind of relief. Some may end up in bad debt. And right now, we -- it's interesting, Dave. Every day, we get a red check from somebody who either asks for relief or who flat out tells us they're not paying rent. So this is a really fluid situation. In terms of any relief that we may provide, we're going to try to recover that rent in 2020. So, that shouldn't have any impact on same store either."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating expense",
+        "cost of revenue",
+        "operating margin",
+        "profit margin",
+        "cash flow"
+      ],
+      "question_terms": [
+        "bad debt"
+      ],
+      "answer_terms": [
+        "bad debt"
+      ],
+      "in_A_in_Q": [
+        "bad debt"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Thanks. Good morning, everyone. Hope everyone is well. So, just a question on the April rent again, if I may, and this is just perhaps educational. But do you book all of it -- let's think of April as the full quarter, second quarter, just to make it easy. When you come around in your report second quarter results, would you have booked 100% of the rent, even though a small portion of it was not paid? Or would that be adjusted somehow because of the rent deferrals? And when -- at what point do you engage a bad debt contra account in all this? Like what's the mechanism from which you start to report bad debt in that metric as well? So three pieces: cash rent, rent deferred and bad debt. How does that [Speech Overlap]?",
+      "answer": [
+        "Got it. So, let's just assume that April is end of June and we're at 93% and it doesn't grow. We think it's going to, though. What we would do is, we would evaluate that 7%. We're either going to work with the tenants to assume deferral on it. And if the tenants are credit-worthy and we think we're going to get paid back over the payment period, there would be no establishment of bad debt expense. And there might be other tenants that we don't establish bad debt expense. They might pay us, as example, sometime in July. So, for bad debt expense to be triggered, we have to make the evaluation that there really isn't any chance based upon the company's business, their liquidity, based upon discussions that we're not going to get anything from them for their outstanding receivables. And at that point of time, we would then take the bad debt expense reserve."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating expense",
+        "cost of revenue",
+        "operating margin",
+        "profit margin",
+        "cash flow"
+      ],
+      "question_terms": [
+        "bad debt"
+      ],
+      "answer_terms": [
+        "bad debt expense"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "bad debt expense"
+      ]
+    },
+    "2": {
+      "question": "Yeah, thanks. I just wanted to follow up on the bad debt assumption. Scott, when you went through it, it sounded more like that you are just performing a model exercise. Have you -- are you tracking any specific tenants that would be a concern? Or you're just kind of thinking, OK, this is what happened historically and we're going to increase that because the current environment looks a little bit more disruptive in the near term?",
+      "answer": [
+        "Yeah. What I would say when you -- again, when you look at where we're at on April, I think there was a question about any Pier 1s out there. We're not aware of that. And Mike, frankly, we don't have enough payment history pre-COVID or post COVID-19 to come up with a run rate on it. So, we basically look back to the worst period that in the Company's history. For many companies during the Great Recession, we started -- we use that as a starting point. And then, again, based upon the improvement of the portfolio and tenant quality, we thought that that bad debt allowance was adequate. But again, as we stand here today, we don't really see any big problems on the horizon. But again, we're only one month really through this COVID-19 experience."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating margin",
+        "operating expense",
+        "cost of revenue",
+        "profit margin",
+        "cash flow",
+        "market value",
+        "gross margin",
+        "bridge loan"
+      ],
+      "question_terms": [
+        "bad debt",
+        "near term"
+      ],
+      "answer_terms": [
+        "bad debt",
+        "run rate"
+      ],
+      "in_A_in_Q": [
+        "bad debt"
+      ],
+      "in_A_not_in_Q": [
+        "run rate"
+      ]
+    }
+  }
+}

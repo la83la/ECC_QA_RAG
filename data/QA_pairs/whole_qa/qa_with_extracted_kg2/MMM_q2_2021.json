@@ -1,0 +1,103 @@
+{
+  "MMM_q2_2021.txt": {
+    "0": {
+      "question": "OK. And then, was there a supply chain impact on sales, an explicit supply chain impact on sales that held back sales? Or was it more just a cost logistics issue?",
+      "answer": [
+        "I would say, Scott, it's really hard to figure out exactly what the impact was. There definitely was an impact, I would say, in general, in the larger market, and 3M was no different where supply constraints were there. The team has done a marvelous job of trying to keep the factories running the best they can and making sure we are taking care of our customers as quickly as we can. So I would say there were more inefficiencies that we have had to deal with just as raw material was not as fluid as we would have thought through this process.\nBut overall, we have done our best to keep our customers whole through this process. But this is an ongoing piece, Scott, that we'll have to watch how the second half plays itself out. You're seeing not only us but end markets also getting impacted by some of the raw material shortages. And we're just going to keep working this as we go through the second half."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "cash flow",
+        "organic sales",
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "gross profit",
+        "operating expense",
+        "deferred revenue",
+        "pro forma",
+        "organic growth",
+        "profit margin",
+        "production costs",
+        "operating activities",
+        "foreign exchange",
+        "bottom line",
+        "long term",
+        "unit sales",
+        "net sales",
+        "net cash",
+        "run rate",
+        "capital improvement",
+        "aggregate demand"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "raw material"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "raw material"
+      ]
+    },
+    "1": {
+      "question": "Thank you. Good morning, everyone. Just want to say that Slide 9 is especially helpful with all the moving parts, your assumptions for the year and assumptions for the third quarter. So I appreciate all those specifics.\nAnd my first question is on capital allocation. You got the balance sheet in good shape, 1.3 times net leverage. You did restart buybacks, but still share count look -- creep looks like it increased. Why would you not be doing more buybacks here? And can we start there, please?",
+      "answer": [
+        "Yeah, sure, Deane. As I told you, from our priority of capital allocation, our first priority is always investing organically between R&D and capex, because we think that's the biggest return for our money. The second is dividend. You've seen we have increased dividend.\nIt's 63rd year in a row that dividends' up. It matters to our shareholders. That's our second priority. Our third priority is M&A, and we will normally do M&A in the area where we believe that the target that we're gonna to acquire can benefit from being a part of 3M.\nRight now we are busy integrating Acelity, and the team is doing a nice job integrating that. So we don't see any acquisitions of the size of Acelity in the near future, but we have an active pipeline of a number of things. And then, our last discretionary use of capital allocation is share buyback. So for the year, year to date, we have done $700 million, give or take.\nAnd I would say share buyback and continued share back depends on what the volume is gonna be, depends on the needs of future capital in uses that we have, as well as what the cash flow that we generate will depend on that. So I would say we'll keep you posted during these quarterly calls as we continue this program and decide how much we do."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "marketable securities",
+        "net interest income",
+        "net debt",
+        "book value",
+        "cash equivalents",
+        "short-term investments",
+        "operating activities",
+        "capital markets",
+        "credit facility",
+        "net cash",
+        "interest expense",
+        "share repurchase",
+        "deferred revenue",
+        "pro forma",
+        "debt-to-capital ratio",
+        "net interest margin",
+        "unrestricted cash",
+        "net debt-to-ebitda ratio",
+        "adjusted ebitda",
+        "foreign exchange",
+        "tax credit",
+        "credit rating",
+        "first mortgage",
+        "long-term debt",
+        "corporate finance",
+        "top line",
+        "unsecured debt",
+        "efficiency ratio",
+        "run rate",
+        "interest rate",
+        "tier 1 capital",
+        "funded debt",
+        "liquidity ratio",
+        "purchase price",
+        "level 3 assets",
+        "net premiums written",
+        "level 3",
+        "revolving credit",
+        "net interest revenue"
+      ],
+      "question_terms": [
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow"
+      ]
+    }
+  }
+}

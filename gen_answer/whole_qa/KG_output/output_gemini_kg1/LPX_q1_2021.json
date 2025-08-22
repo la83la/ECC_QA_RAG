@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Got it. And then just final question around capital allocation. Balance sheet is in a very strong position. Q2 cash will be kind of really robust as well, and you -- Alan just mentioned that with the $1 billion authorization announced your plan to launch this week. What is the right way of sort of thinking about the cadence around share repurchases? I'm not asking about sort of specific quarterly guidance. But given the strong balance sheet, sort of what is the right way to think about kind of leverage for LP and the way you think about deploying cash for repurchases?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"So Ketan, the -- our balance sheet, as you mentioned, is very strong our balance sheet will be strong after we execute this share repurchase authorization. So there's -- in our view, in my view, specifically, we're not risking the company at all about this $1 billion certainly doable from a cash generation standpoint. We'll remind you this is an authorization not a plan to spend it. So we've got some flexibility if things were to slow down later in the year or next year. But obviously, our plan is to deploy that authorization promptly to begin the deployment promptly.\nThe rationale behind the share repurchase as a capital allocation tool, is it even at $70 share price? Which I don't know if we're there at that moment. I don't have it in front of me, but we were at the beginning of the call. I still think, and Alan, I think, shares this and certainly our Board, we still believe we're significantly undervalued. And so we feel that there's a good justification.\nJust on that note to buy back shares, not only just because we have the money. And so, our rationale behind and as that remains a good investment for our shareholders to be in an aggressive share repurchase mindset at LP, and then I will reassure our shareholders that we will be prudent about that and deploy it in a way that makes sense given the economic reality at the time. But then again, I'm very I feel I'm very bullish about the next four quarters for the housing, repair and remodel and LP. So we anticipate spending that money over the next -- I don't want to set a time frame, but we plan to begin using that authorization immediately, and we'll probably buy back shares from a dollar standpoint about on the pace that we've been doing it over the past year or so.",
+        "Answer(len)":319,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then just final question around capital allocation. Balance sheet is in a very strong position. Q2 cash will be kind of really robust as well, and you -- Alan just mentioned that with the $1 billion authorization announced your plan to launch this week. What is the right way of sort of thinking about the cadence around share repurchases? I'm not asking about sort of specific quarterly guidance. But given the strong balance sheet, sort of what is the right way to think about kind of leverage for LP and the way you think about deploying cash for repurchases?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our balance sheet is in a strong position, and we expect Q2 cash to be robust. We recently announced a $1 billion share repurchase authorization, which demonstrates our commitment to returning capital to shareholders. We consider several factors when making share repurchase decisions, including our financial performance, cash flow generation, and overall capital allocation strategy. Our goal is to maintain a strong balance sheet while returning capital to shareholders through share repurchases and other means. We believe this approach will create long-term value for our shareholders.",
+        "Response Without KG(len)":86,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then just final question around capital allocation. Balance sheet is in a very strong position. Q2 cash will be kind of really robust as well, and you -- Alan just mentioned that with the $1 billion authorization announced your plan to launch this week. What is the right way of sort of thinking about the cadence around share repurchases? I'm not asking about sort of specific quarterly guidance. But given the strong balance sheet, sort of what is the right way to think about kind of leverage for LP and the way you think about deploying cash for repurchases?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding share repurchases, given our robust balance sheet and anticipated Q2 cash position, we're committed to maintaining an appropriate leverage level for the business while utilizing excess cash for share repurchases. This approach aligns with our long-term goals and enables us to return value to our shareholders while preserving financial flexibility. We'll continue to evaluate market conditions and adjust our capital allocation strategy as necessary.",
+        "Response With KG(len)":65,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hi. Just wow, what a quarter, but looks even more robust in Q2. Just maybe start on the SmartSide business. Just wondering what your -- that order file, is it that strong that you would have a potential for a second price increase in '21? Or is that something you don't want to do and you really want to gain market share?",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Well, there's pricing strength in the product offering right now. And so I mean, the price increase is something that's always on our mind. We'll be clear about that. There's various ways of getting that, and one of them has kind of hinted to earlier on the question about the price realization is working on the back end rebate part of it.\nAnd so we're -- I'm going to say we're taking advantage of the strength -- the demand strength right now to manage prices, I think, appropriately. But we have to be competitive. And while there can be short-term opportunities for pricing at the end of the day, in most all cases, we're eventually going to bid against a competitive substrate. And so we're maintaining a competitive position, even in the time of tight demand is something that we're mindful of, especially with the builder, these agreements are at least multiquarter, if not multiyear. And so we're we are focused on maintaining a competitive price situation because we are focused on gaining market share.\nI know I'm being a little bit two-faced on that answer because we also take advantage of whenever we can get price, we can get it, but we don't do that foolishly, and we want to make sure that we maintain a competitive position and that our distributors and dealer partners could be competitive as well. So it's a balancing act, I guess, is the right way to answer it, and it's something that we're really managing daily.",
+        "Answer(len)":253,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Just wow, what a quarter, but looks even more robust in Q2. Just maybe start on the SmartSide business. Just wondering what your -- that order file, is it that strong that you would have a potential for a second price increase in '21? Or is that something you don't want to do and you really want to gain market share?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We are thrilled with the performance of our SmartSide business and are grateful for the continued support of our customers. The strength of our order file is a testament to the quality and value of our products.\n\nWhile we are always looking for opportunities to improve our margins, we are also committed to providing our customers with the best possible value. We believe that the current pricing structure is competitive and allows us to continue to gain market share.\n\nThat said, we will continue to monitor the market and make adjustments as needed. We are confident that we have the right team and the right products to continue to grow our SmartSide business and deliver strong results for our shareholders.",
+        "Response Without KG(len)":125,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Just wow, what a quarter, but looks even more robust in Q2. Just maybe start on the SmartSide business. Just wondering what your -- that order file, is it that strong that you would have a potential for a second price increase in '21? Or is that something you don't want to do and you really want to gain market share?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for the question. We are thrilled with the performance of our SmartSide business and the strong order file bodes well for Q2 and beyond. Regarding a potential second price increase in 2021, we are carefully considering all factors, including the market conditions, competitive landscape, and impact on our customers. While we are committed to maintaining our strong financial performance and bottom line, we also recognize the importance of gaining and retaining market share. We will make a decision that we believe is in the best long-term interests of our company and our shareholders.",
+        "Response With KG(len)":95,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

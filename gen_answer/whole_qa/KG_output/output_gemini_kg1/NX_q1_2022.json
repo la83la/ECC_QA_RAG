@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Perfect. And one more, and I'll jump back in the queue. But obviously, seasonally, this is typically a little bit of a use of cash, and yet the balance sheet remains extremely strong. You -- it implies you'll generate $80 million-plus potentially in the next three quarters.\nJust talk about capital allocation, the -- when you might be willing to be a little bit more aggressive or sort of retrigger the buybacks given the authorization and what the M&A pipeline looks like if anything? Thanks again.",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"So as we look forward, and I think your cadence on the cash flow is correct. I think we'll stay focused on payment -- repayment of debt. We've made it public that our target is to approach net debt-free by the end of the year. We have some pretty large capex projects that we're going to be focused on throughout those years.\nSo those two will remain the priority. We'll opportunistically balance our cash flow incoming and where the stock price is, and we'll be active as we told you, the board authorized a $75 million repurchase plan. So as our projects align, we will repurchase stock. And then finally, the M&A pipeline, there are things that we'll continue to look at and be interested in.\nI would say that the amount of deals crossing our desk seems to have slowed. And I think that that's been reinforced by some of the feedback that we get from the banks that the deal pipeline, in general, slowed down a little. But we're going to continue to remain diligent on our checklist of things that meet our requirements for an M&A. And if something is there, we're in a great position to capitalize on it.\nBut at this point, nothing imminent.",
+        "Answer(len)":209,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nPerfect. And one more, and I'll jump back in the queue. But obviously, seasonally, this is typically a little bit of a use of cash, and yet the balance sheet remains extremely strong. You -- it implies you'll generate $80 million-plus potentially in the next three quarters.\nJust talk about capital allocation, the -- when you might be willing to be a little bit more aggressive or sort of retrigger the buybacks given the authorization and what the M&A pipeline looks like if anything? Thanks again.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"As we enter the seasonal period where cash is typically used, our balance sheet remains strong, showing a potential generation of $80 million or more in the next three quarters. Regarding capital allocation, we will assess the timing and conditions for being more aggressive with our buyback program, considering the available authorization. Furthermore, we continue to evaluate potential M&A opportunities, seeking to enhance our business and drive long-term growth. Our M&A pipeline remains active, and we will make strategic decisions based on opportunities that align with our goals.",
+        "Response Without KG(len)":88,
+        "Prompt With KG":"Below are the questions during the earnings call:\nPerfect. And one more, and I'll jump back in the queue. But obviously, seasonally, this is typically a little bit of a use of cash, and yet the balance sheet remains extremely strong. You -- it implies you'll generate $80 million-plus potentially in the next three quarters.\nJust talk about capital allocation, the -- when you might be willing to be a little bit more aggressive or sort of retrigger the buybacks given the authorization and what the M&A pipeline looks like if anything? Thanks again.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding capital allocation, our focus remains on maintaining a strong balance sheet and pursuing growth opportunities. As for share buybacks, we will consider resuming them when the market conditions align with our long-term objectives.\n\nAs far as the M&A pipeline goes, we are continually evaluating potential targets that align with our strategic priorities. However, we are selective and will only pursue opportunities that meet our strict criteria and drive value for our shareholders.",
+        "Response With KG(len)":73,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow",
+            "net debt"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "net debt"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

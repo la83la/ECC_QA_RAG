@@ -1,0 +1,45 @@
+{
+  "ABG_q4_2021.txt": {
+    "0": {
+      "question": "OK. And finally, the special item in the quarter on the bridge commitment fee. Was that for GAAP booked in interest expense?",
+      "answer": [
+        "Yeah. So that was -- I think I may have misspoke when I read it. I think I said $289 million. It's $28.9 million if I misspoke that one.\nSo yes, that is an interest expense for GAAP."
+      ],
+      "KG_terms": [
+        "operating income",
+        "tax rate",
+        "non-operating income",
+        "net investment",
+        "investment income",
+        "operating profit",
+        "accounting standard",
+        "non-cash charge",
+        "adjusted ebitda",
+        "operating margin",
+        "stock compensation",
+        "foreign exchange",
+        "effective tax rate",
+        "long-term debt",
+        "operating earnings",
+        "net debt",
+        "term loan",
+        "top line",
+        "balance sheet",
+        "non-operating expense",
+        "run rate",
+        "net loss",
+        "cash flow"
+      ],
+      "question_terms": [
+        "interest expense"
+      ],
+      "answer_terms": [
+        "interest expense"
+      ],
+      "in_A_in_Q": [
+        "interest expense"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "ARW_q2_2021.txt": {
+    "0": {
+      "question": "And then just as a follow-up for Chris. Just kind of curious on the gross -- kind of implied gross margin for the September quarter. How should we think about the mix and the pricing? It seems like that can be pretty strong going into the September quarter?",
+      "answer": [
+        "Yes. I mean I think, again, we got to be careful about looking at points in time. The way we're looking at it, if we look at our Q2 performance, we're basically back to the gross margin levels in the components business that we were at before we went into the cyclical downturn in late 2019. So Q2 '19 to Q2 '21, gross margins are pretty flat. So I think what you're really seeing in the business is a return to those historical levels, but at much higher sales and gross profit dollar levels, which is driving operating leverage down through OI margin. So as you go to Q3, to specifically answer your question, we just really see that trend continuing given the current environment, and we'll continue to drive strong leverage -- operating leverage as we go forward."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "top line",
+        "net sales",
+        "organic sales"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "operating leverage",
+        "gross profit"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": [
+        "gross profit",
+        "operating leverage"
+      ]
+    },
+    "1": {
+      "question": "Yes, thank you. Good afternoon. I just wanted to follow up on the previous question, that's regarding the gross margin and also just the pricing environment. And you looks like the mix certainly helped geographically with Europe growing year-over-year and really strong sequential growth in North America. But I would imagine that you're in a pretty beneficial position in terms of pricing, where you're not battling your competitors for orders. So how much of that is helping? And how sustainable do you see that?",
+      "answer": [
+        "Thanks, Matt. I think if you remember the last couple of quarters we had talked about, the design win business being off some, the engineering business being off some. And the ancillary business is in here where customers were focused on just getting product, not really driving more designs. We've had record design wins for the quarter. It's hard to find a business in-house that is not producing these days. So that helps a lot. The mix is sort of coming back, as Chris said, to pre decline levels. And I think that's really what you're seeing, Matt, other than something special because of demand. These contracts sort of roll off and roll on over the course of the year, so there's not a lot of room for a huge uptick in pricing.\nWe do have suppliers that raise their prices. That gives us more gross profit dollars, which is a benefit. And we've seen that from a few of our suppliers, but it has not been widely done at this point, although we do expect price increases over the balance of the next year. And I don't think there's any way to stop that given the raw materials that are coming in. So price increases are real, they're for a real reason more than just the demand piece. But on the second side of this, Matt, customers are being held more accountable for their forecast than ever. And I think that's going to be good for the industry going forward -- in the supply chain going forward. So I would say expect most of it to stick. And I'll leave it at that for right now."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "top line",
+        "net sales",
+        "organic sales"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "gross profit",
+        "raw materials",
+        "supply chain"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "gross profit",
+        "raw materials",
+        "supply chain"
+      ]
+    },
+    "2": {
+      "question": "Okay. I appreciate that. And then maybe just on the margins on the component side. You had a strong 50 basis points operating margin improvement, and you're above 5% now. I guess, on the guide for the September quarter, you're guiding for $100 million or so lower revenue at the midpoint. But do you think you can maintain the higher margins? I mean what -- is there a way to quantify how much of that 50 bps mix versus FX versus higher volumes? And how should we think about margins going forward? Any thoughts would be appreciated.",
+      "answer": [
+        "I think you'll see like margins going forward. That's what we were sort of have in our model. And by the way, I had a bet with the guy that no one would notice we were over 5% on the bottom line. So thank you for that. It's -- as I said, we're getting back to sort of the pre-pandemic levels, in the pre-downturn levels, where we did have the company leverage both from a scale point of view to produce right around that 5% range. And it's good to see even after going through a downturn and coming back up out of the downturn that we could get there. But we are expecting to stay right there for now."
+      ],
+      "KG_terms": [
+        "operating income",
+        "tax rate",
+        "operating profit"
+      ],
+      "question_terms": [
+        "operating margin"
+      ],
+      "answer_terms": [
+        "bottom line"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "bottom line"
+      ]
+    },
+    "3": {
+      "question": "Yes. If we see the growth -- as we see growth, yes, I think you'll see some. The business operates to a certain level of the business, where all of your costs get based upon your mix. And if you're down in one area, your costs are a little higher, you feel that. Once the corporation gets to a certain breakeven size, everything becomes kind of a fixed cost after that. And I can have Chris detail that for you a little more when I finish. But when you have that fixed cost coupled with a little bit of margin improvement, that's exactly what you're seeing in the leverage, and we expect that to continue. Chris, do you want to add to that?",
+      "answer": [
+        "Yes. Nick, just to put it in perspective, going back to the comment I made earlier on where we were pre the cyclical downturn in '19 and pre-COVID and where we are today. So ROI margin has grown by 120 basis points. That's entirely opex as a percentage of sales. It's entirely operating leverage. The gross margin is effectively flat. And so back to Mike's point, there's a lot of puts and takes that go on in the mix of the business, but this is an operating leverage model. And the more that we can drive in terms of sales on GP on opex efficiently, that's what really drives the OI margin where it is. So that's the big picture."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "operating margin",
+        "operating expense"
+      ],
+      "question_terms": [
+        "fixed cost"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "operating leverage"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "gross margin",
+        "operating leverage"
+      ]
+    }
+  }
+}

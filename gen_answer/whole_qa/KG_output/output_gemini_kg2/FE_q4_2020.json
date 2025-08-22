@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hi. So maybe just firstly clarifying something more specific. On Page 11, you have regulatory charges for the fourth quarter in the distribution business, which is being adding -- which is adding back about $0.15 of earnings to get to more operating earnings. What specifically does that $0.15 relate to?",
+        "KG":"['book value', 'operating margin', 'net interest income', 'cash flow']",
+        "Answer":"Yeah. Praful, this is Jason Lisowski, Chief Accounting Officer. That is related to a FERC order that reallocated some transmission expenses across our utilities. And as you may recall, in Ohio, we at the time in the past did not have the ability to pass those on to customers. So it ends up being actually a refund and a credit back to our companies. And since in the past, we were excluding that from our non-GAAP operating earnings, when you receive that credit, we consistently also excluded from our non-GAAP operating earnings.",
+        "Answer(len)":92,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. So maybe just firstly clarifying something more specific. On Page 11, you have regulatory charges for the fourth quarter in the distribution business, which is being adding -- which is adding back about $0.15 of earnings to get to more operating earnings. What specifically does that $0.15 relate to?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can help you with that.\n\nThe $0.15 of regulatory charges in the fourth quarter of our distribution business primarily relates to adjustments made to reflect the change in FERC accounting rules for certain transmission costs. Specifically, this adjustment is associated with the implementation of a new methodology for allocating transmission costs among customers, which resulted in a one-time charge being recorded in the quarter. This charge is non-cash in nature and does not impact our underlying business operations or our ability to generate cash flow.\n\nIt's important to note that while this charge has reduced our reported earnings in the fourth quarter, it does not have any impact on the overall financial health or long-term prospects of our distribution business. We remain committed to providing reliable and affordable electricity to our customers, and we are confident that we will continue to deliver strong financial results in the future.\n\nIn addition to the FERC accounting rule change, there were also some other minor regulatory charges in the fourth quarter, such as fees and assessments associated with our operations. However, these charges were relatively small and did not have a significant impact on our overall financial results.",
+        "Response Without KG(len)":197,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. So maybe just firstly clarifying something more specific. On Page 11, you have regulatory charges for the fourth quarter in the distribution business, which is being adding -- which is adding back about $0.15 of earnings to get to more operating earnings. What specifically does that $0.15 relate to?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['book value', 'operating margin', 'net interest income', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to specific details on regulatory charges or other financial information that is being requested. Therefore, I am unable to answer your question on this topic.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating earnings"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating earnings"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

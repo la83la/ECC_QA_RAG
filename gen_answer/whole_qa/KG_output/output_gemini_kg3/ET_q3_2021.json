@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"I wanted to ask about Rover. You highlighted a $13 million increase in revenue. Just wanted to hear what the dynamics are on Rover right now. How much of that is contracted? And I guess given that the basin is pretty tight on takeaway, is there an ability to sign up more producers at higher rates?",
+        "KG":"['credit facility', 'interest expense']",
+        "Answer":"Yeah. Michael, this is Mackie. What a great project. That's really turned out well for us.\nWe saw -- for example, we saw a hiccup on Petco's pipeline here a couple of months ago, and we saw the value of that pipeline increased even more so with the difficulty that we see in the -- at least the near term, over the next two, three, four, five years, how difficult it will be to get another interstate pipeline approved out of that area. So we're so well-positioned. We do have probably approximately over 90% of it under long-term contracts on a month-to-month basis. Many times, we're selling capacity at tariff rates depending on the month, depending on whether they're going to down or going south to Zone 1a.\nSo it's such an excellently strategically located asset. As we see volumes grow at the Marcellus Utica, it's kind of unique in the sense that it can move barrels up to the north into Canada. And as you know, it can move barrels all the way down to Gulf Coast to provide supplies for LNG facilities as well other markets on the Gulf Coast. So we're -- we consistently move about 3.2 to 3.4.\nWe can move as much as 3.55, I believe it is. And so we'll continue to see that kind of grow both in filling up to the max and also at max tariff rates as the future -- as we go into the future.",
+        "Answer(len)":246,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI wanted to ask about Rover. You highlighted a $13 million increase in revenue. Just wanted to hear what the dynamics are on Rover right now. How much of that is contracted? And I guess given that the basin is pretty tight on takeaway, is there an ability to sign up more producers at higher rates?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions about Rover. The $13 million increase in revenue is primarily driven by increased throughput on the pipeline. We have seen a significant increase in demand for takeaway capacity from producers in the basin, and we have been able to capitalize on this by signing new contracts and increasing the volume of gas transported on the pipeline.\n\nCurrently, about 70% of our capacity is contracted, and we are actively working to fill the remaining capacity. We believe that there is a significant opportunity to sign up more producers at higher rates, given the tight takeaway capacity in the basin.\n\nWe are also exploring opportunities to expand the capacity of the pipeline. We recently completed an open season to gauge interest in a potential expansion project, and we received strong interest from producers. We are currently evaluating the results of the open season and will make a decision on whether to proceed with the expansion project in the coming months.\n\nWe are confident that Rover is well-positioned to continue to grow and generate value for our stakeholders. We have a strong track record of execution, and we are committed to providing our customers with safe, reliable, and efficient transportation services.",
+        "Response Without KG(len)":203,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI wanted to ask about Rover. You highlighted a $13 million increase in revenue. Just wanted to hear what the dynamics are on Rover right now. How much of that is contracted? And I guess given that the basin is pretty tight on takeaway, is there an ability to sign up more producers at higher rates?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer your question about Rover since the information you are looking for is not available in the context you provided.",
+        "Response With KG(len)":23,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "near term",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "near term",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

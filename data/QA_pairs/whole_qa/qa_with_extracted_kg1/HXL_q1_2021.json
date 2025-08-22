@@ -1,0 +1,27 @@
+{
+  "HXL_q1_2021.txt": {
+    "0": {
+      "question": "Thank you. Good morning, Nick, Patrick, and Kurt. Just a quick one on your 737 MAX sales. Did you see any sequential improvement in the MAX sales in Q1? And, I guess, any other color you could provide on inventories at different points in the supply chain with regard to the MAX?",
+      "answer": [
+        "Yes. I mean, net sales, big step up as did A320. We saw narrow-body rates and sales increases, Q1 over Q4, on that sequential basis. Whereas we saw wide-body decreases, Q1 over Q4 was pretty much as you would expect, and what we expected is particularly with the 797 build rate reduction being one of the sort of the later programs to come down. So, and to simple answer your question, yes, the MAX sales stepped up, Q1 over Q4."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "price target",
+        "market share",
+        "operating margin",
+        "public sector"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "net sales"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "net sales"
+      ]
+    }
+  }
+}

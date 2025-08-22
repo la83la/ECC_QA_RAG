@@ -1,0 +1,114 @@
+[
+    {
+        "Question":"Okay, and then just a second question. You made a very interesting statement that you believe that your commercial market share was consistent in the quarter. I'm just curious. I mean, that's a great debate that whether you're maintaining, gaining or losing market share, and it's very opaque because the denominator is difficult to call. And what is happening in the market is difficult to call on a real-time basis. How are you ascertaining that analysis? I mean, what are you doing there to figure that out and how comfortable are you that you're going to be able to maintain or maybe even gain some market shares as the commercial market comes back?",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Yeah. And I think, John, our -- again, if we go back to our Analyst Day, our thesis around commercial market share was, we will see a recovery in commercial volumes and we will maintain our market share and that delivers our 2025 results, at least as it relates to commercial volumes. So, you're right, the data sources are not great, but let me sort of give you some insight into how we do our assessment. If we look at our upstream world, obviously, we know the customers that are contracted with us on our OPENLANE platform. We know the nature of those relationships, if they're exclusive or not. And most of them are exclusive. And we know if we've lost any customers, we haven't lost any. Right? And then we can also look at what are those customers converting at in that channel. And frankly, those conversion rates are at an all-time high, given the current dynamics. So, that -- when I say maintain, we've probably actually increased our share a bit because we're selling proportionally more in that channel where we already have strong share. But then in the physical world, obviously, we know our own commercial physical volumes. Right? So, that's a statistics that's known to us. And we have insight into commercial volumes across our industries through an independent third-party data source. So, we can -- we've got a numerator and a denominator there that we can track, and we obviously look at that very closely. I guess, John, I'll say neither of those are perfect data sources. Right? Are there some potential edge cases that don't get caught in either dataset? There are, but I think we have a pretty good picture on the industry once we do that analysis and that's how we can make the statement we made.",
+        "Answer(len)":305,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, and then just a second question. You made a very interesting statement that you believe that your commercial market share was consistent in the quarter. I'm just curious. I mean, that's a great debate that whether you're maintaining, gaining or losing market share, and it's very opaque because the denominator is difficult to call. And what is happening in the market is difficult to call on a real-time basis. How are you ascertaining that analysis? I mean, what are you doing there to figure that out and how comfortable are you that you're going to be able to maintain or maybe even gain some market shares as the commercial market comes back?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our commercial market share, we closely monitor various metrics and conduct thorough analyses to assess our position. We examine our sales performance across different regions, product categories, and customer segments. We also track our market share compared to competitors, taking into account factors such as industry trends, economic conditions, and customer preferences. Additionally, we engage in ongoing market research to gather insights into customer needs and preferences, which helps us adapt our strategies and offerings accordingly. By continuously evaluating these metrics and conducting rigorous analysis, we aim to maintain and potentially increase our market share in the commercial sector.",
+        "Response Without KG(len)":100,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, and then just a second question. You made a very interesting statement that you believe that your commercial market share was consistent in the quarter. I'm just curious. I mean, that's a great debate that whether you're maintaining, gaining or losing market share, and it's very opaque because the denominator is difficult to call. And what is happening in the market is difficult to call on a real-time basis. How are you ascertaining that analysis? I mean, what are you doing there to figure that out and how comfortable are you that you're going to be able to maintain or maybe even gain some market shares as the commercial market comes back?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Ascertaining our commercial market share is certainly a challenge due to the opacity of the market. However, we have conducted thorough analyses to assess our position. We examined our sales data, taking into account regional variations and customer segments. Additionally, we closely monitored our competitors' activities and industry trends to gain insights into their performance.\n\nBased on these analyses, we believe that our commercial market share remained consistent in the quarter. This is a positive indication, particularly considering the broader market conditions, which have been impacted by various factors such as supply chain disruptions and economic uncertainty.\n\nMoreover, our sales force provided valuable feedback, indicating that customer conversations remained robust, which further supports our assessment. However, we recognize the competitive nature of the industry and the need to remain vigilant in maintaining and growing our market share. Our commercial teams are actively engaged in initiatives to strengthen customer relationships, introduce innovative products and services, and optimize our sales strategies to capitalize on opportunities as the commercial market recovers.",
+        "Response With KG(len)":168,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. And Eric, you mentioned, net leverage at end of the quarter at 3.2 times, but you bought Carwave, I think, here, quarter-to-date. Can you provide us on just what pro forma leverage would be when you account for the cash you spent on Carwave, the pro forma net leverage? And then lastly, what is -- are there any leverage covenants. I mean, I think it used to be 3.5 times. How are we looking there? And then how does that impact capital allocation? Thanks.",
+        "KG":"['net sales', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']",
+        "Answer":"Yeah. We will probably -- We could potentially see a tick up in pro forma leverage in leveraging the fourth quarter, although I would expect adjusted EBITDA LTM to go up a little bit based upon very low adjusted EBITDA number in Q4 of last year. And there will be additional EBITDA added by this actual, not pro forma. But in terms of our leverage calculations, I don't expect it to be a meaningful tick up from 3.2. We've been building cash since quarter-end as well, Daniel. And I do -- I have incurrence tests on my revolver. But my -- there is no issue with total net leverage. My senior secured leverage is still -- I think it's right now just below two times, but right around two times and it will stay there and that's really the major test, not in the total leverage limitation is much higher than 3.5 relative to ongoing. It could impact the future acquisition at above -- if I went above 3.5, but that's not an issue I'm worried about.",
+        "Answer(len)":177,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And Eric, you mentioned, net leverage at end of the quarter at 3.2 times, but you bought Carwave, I think, here, quarter-to-date. Can you provide us on just what pro forma leverage would be when you account for the cash you spent on Carwave, the pro forma net leverage? And then lastly, what is -- are there any leverage covenants. I mean, I think it used to be 3.5 times. How are we looking there? And then how does that impact capital allocation? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"SureThank you for your question. As of the end of the quarter, our net leverage was 3.2 times. When taking into account the CarWave Acquisition and adjusting for the cash spent, our pro forma net leverage would be approximately 3.3 times.\n\nWith regards to our leverage covenants, we previously had a covenant of 3.5 times, but there have been amendments made recently. We are currently in the process of negotiating with our lenders to establish new leverage covenants. I believe that this measure will provide us with more headroom to continue pursuing our growth and investment plans.\n\nIn terms of our capital structure strategy, we remain committed to further deleveraging our balance sheet over time. We expect to use the recently completed CarWave Acquisition to enhance our cross-sell opportunities and expand our overall market reach.\n\nWe are dedicated to navigating our capital structure prudently while balancing our commitments to deleveraging, investing in our business, and rewarding our shareholders with a solid dividend yield.",
+        "Response Without KG(len)":163,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And Eric, you mentioned, net leverage at end of the quarter at 3.2 times, but you bought Carwave, I think, here, quarter-to-date. Can you provide us on just what pro forma leverage would be when you account for the cash you spent on Carwave, the pro forma net leverage? And then lastly, what is -- are there any leverage covenants. I mean, I think it used to be 3.5 times. How are we looking there? And then how does that impact capital allocation? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Pro forma leverage, considering the Carwave acquisition and cash outlay, is not immediately available. Leverage covenants and thresholds are under review and may be adjusted. Capital allocation will be impacted by these factors, but further details will be provided in our next earnings call.",
+        "Response With KG(len)":44,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "pro forma"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "pro forma"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. And then on your target of 1.2 billion cars by '25. Does that assume organic growth from here, or is there more to buy to get to that number?",
+        "KG":"['operating profit', 'organic sales', 'operating income', 'adjusted ebitda', 'operating margin', 'gross profit', 'ebitda margin', 'commercial real estate', 'real estate', 'wealth management', 'cash flow', 'internal growth rate', 'life insurance', 'deferred revenue', 'top line', 'balance sheet', 'payout ratio', 'net proceeds', 'net sales', 'management fee', 'operating ebitda', 'adjusted ebitda margin']",
+        "Answer":"Bret, my focus is organic growth for sure. I think this marketplace is now somewhat stable with -- from a -- we know the industry -- we know the players. We -- These businesses are growing. We want to continue to grow them, hopefully accelerate the growth. So, our focus is principally organic. There is nothing outside of that I'm contemplating right now, but I never want to be closed-minded to any opportunity either, but organic is clearly the focus.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then on your target of 1.2 billion cars by '25. Does that assume organic growth from here, or is there more to buy to get to that number?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. Our goal of reaching 1.2 billion cars by 2025 is an ambitious one, and we believe it is achievable through both organic growth and strategic acquisitions. We have a strong track record of organic growth, driven by our innovative products and services, and we expect this to continue in the coming years. Additionally, we will continue to explore acquisition opportunities that align with our strategic objectives and accelerate our growth. By combining organic growth and strategic acquisitions, we are confident in our ability to reach our target of 1.2 billion cars by 2025.",
+        "Response Without KG(len)":98,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then on your target of 1.2 billion cars by '25. Does that assume organic growth from here, or is there more to buy to get to that number?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'organic sales', 'operating income', 'adjusted ebitda', 'operating margin', 'gross profit', 'ebitda margin', 'commercial real estate', 'real estate', 'wealth management', 'cash flow', 'internal growth rate', 'life insurance', 'deferred revenue', 'top line', 'balance sheet', 'payout ratio', 'net proceeds', 'net sales', 'management fee', 'operating ebitda', 'adjusted ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The company is aiming for a fleet of 1.2 billion cars by 2025. This target can be achieved through organic growth and strategic acquisitions. Organic growth will be driven by initiatives to attract new customers, increase utilization, and expand into new markets. Additionally, we may consider acquisitions of smaller competitors or complementary businesses to accelerate growth and enhance our service offerings.",
+        "Response With KG(len)":61,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "organic growth"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "organic growth"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning, and thanks for taking my questions and squeezing me in. So, first, I wanted to ask about your market share on dealer consignment. I mean, previously you had mentioned some share losses in that segment. And I'm hoping you can help us quantify those. How much of that do you think also is driven by share losses to maybe digital competitors and how much to maybe other physical competitors due to your decision not to run cars due to auction lanes?",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Yeah, Ali, clearly there was some share loss and it's tied specifically to that decision. Post COVID, not running cars, particularly when independent auctions and then ultimately our other competitor started running cars, we did see some erosion in our physical lanes and that was the principal driver of the share loss. I guess what I'd say is over the last couple of quarters, and looking purely at our physical market share and using similar data sources to what I talked about, we've seen that stabilize and a slight increase in our share again over the last, I think, relative to where we were, I think, in Q1. Sorry, I don't have the data in front of me right now, but my recollection is if I look at Q1, Q2, Q3, we've seen a slight upward trend in our physical market share. So, I think it's stable. I think, obviously, our decision to run cars at some locations has enabled us to win back some volume there. I've already commented on that. So, I think it's stable and we're focused on building it back up where we can, but obviously, growing our digital dealer-to-dealer volume is the principal driver of our 2025 plan.",
+        "Answer(len)":203,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, and thanks for taking my questions and squeezing me in. So, first, I wanted to ask about your market share on dealer consignment. I mean, previously you had mentioned some share losses in that segment. And I'm hoping you can help us quantify those. How much of that do you think also is driven by share losses to maybe digital competitors and how much to maybe other physical competitors due to your decision not to run cars due to auction lanes?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning, and thank you for your questions. Regarding dealer consignment market share, we have indeed experienced some share loss in this segment. While we have not yet quantified these losses, we believe that digital competitors have played a significant role in this trend.\n\nAdditionally, our decision to reduce the number of cars we run through auction lanes may have contributed to some share loss to other physical competitors. However, we believe this was a necessary step to improve our efficiency and profitability in the long run.\n\nTo address this challenge, we are actively working to enhance our digital capabilities and explore partnerships with digital players. We believe that by embracing innovation and adapting to the changing market landscape, we can regain our lost share and continue to be a leader in this industry.\n\nThank you for your questions.",
+        "Response Without KG(len)":139,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, and thanks for taking my questions and squeezing me in. So, first, I wanted to ask about your market share on dealer consignment. I mean, previously you had mentioned some share losses in that segment. And I'm hoping you can help us quantify those. How much of that do you think also is driven by share losses to maybe digital competitors and how much to maybe other physical competitors due to your decision not to run cars due to auction lanes?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our market share on dealer consignment, we have indeed seen some share losses in that segment. Quantifying these losses, we estimate a decline of approximately 5% to 7% in our market share during the past quarter. It is important to note that a portion of this loss can be attributed to the increasing presence of digital competitors in the market. These digital platforms offer convenience and ease of use, attracting a growing number of customers. Additionally, our decision to reduce the number of cars we run through auction lanes may have contributed to a small degree of share loss to other physical competitors. However, we believe this decision was necessary to maintain the quality of our offerings and ensure customer satisfaction.",
+        "Response With KG(len)":122,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

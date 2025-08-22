@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"And Mark, coming into this year, you view 2020 as the year of inflection for really all financial metrics. And we certainly saw it in free cash flow, which has been credibly strong this year. But when you think about revenue, EPS and free cash flow growth, do you think that we could see the trifecta in 2021? Obviously, understanding that you're not guiding to specific numbers yet?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Yeah, well, you know, we we've said all along, we thought sort of 19 becomes the bottom across a lot of our metrics, certainly for free cash flow for EPS, given the midpoint of our Q4 guide, that puts our full year at $1.19. Well, ahead of the prior US$5, and that, you know, includes probably $0.07, $0.06, $0.07 cents of FX headwinds compared to the $5 in the prior year, even at the dollar $19. So, yes, we believe we're focused on profitable growth, growing the top line as well as growing the margin profile of the business. And we'll lay that out on our Q4 call.",
+        "Answer(len)":108,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd Mark, coming into this year, you view 2020 as the year of inflection for really all financial metrics. And we certainly saw it in free cash flow, which has been credibly strong this year. But when you think about revenue, EPS and free cash flow growth, do you think that we could see the trifecta in 2021? Obviously, understanding that you're not guiding to specific numbers yet?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, I'm thrilled to discuss our financial outlook for 2021. As we enter this new year, we indeed see the potential for a trifecta of revenue, EPS, and free cash flow growth. Let me elaborate:\n\n1. **Revenue Growth:** We anticipate sustained revenue growth in 2021 driven by several key factors. Our investments in expanding our product portfolio and entering new markets are expected to contribute to this growth. Additionally, the continued demand for our existing products and services should further fuel revenue expansion.\n\n2. **EPS Growth:** Alongside revenue growth, we project an increase in earnings per share (EPS) in 2021. This growth will be driven by operating leverage, cost controls, and the realization of operating efficiencies. As we scale our operations, we expect to enhance margins and improve profitability, leading to higher EPS.\n\n3. **Free Cash Flow Growth:** Building on our strong free cash flow performance in 2020, we aim to achieve further growth in free cash flow in 2021. We will continue to maintain disciplined cost management and focus on optimizing working capital. By enhancing operational efficiency and managing our cash flow effectively, we anticipate a significant increase in free cash flow.\n\nWhile we are excited about the potential for this trifecta of growth, it's important to note that we are still in the planning and budgeting process for 2021. We will provide specific guidance on our financial targets during our upcoming earnings call.\n\nWe remain confident in our long-term growth prospects and committed to delivering value to our shareholders. We appreciate your continued support as we work towards achieving our goals in 2021 and beyond.",
+        "Response Without KG(len)":267,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd Mark, coming into this year, you view 2020 as the year of inflection for really all financial metrics. And we certainly saw it in free cash flow, which has been credibly strong this year. But when you think about revenue, EPS and free cash flow growth, do you think that we could see the trifecta in 2021? Obviously, understanding that you're not guiding to specific numbers yet?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we're thrilled with the progress we've made in 2020, it's premature to speculate on specific financial metrics for 2021. However, we remain optimistic about our trajectory and believe that we can continue to deliver strong results across multiple fronts. Our focus will remain on driving revenue growth, improving profitability, and generating healthy cash flow. We're confident in our ability to execute our strategic initiatives and capitalize on market opportunities, and we look forward to sharing our progress with you in the coming quarters.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "top line"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "top line"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

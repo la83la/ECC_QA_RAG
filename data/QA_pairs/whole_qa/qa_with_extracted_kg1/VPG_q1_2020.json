@@ -1,0 +1,28 @@
+{
+  "VPG_q1_2020.txt": {
+    "0": {
+      "question": "OK. And that's -- the same goes for the $3.5 million of operating profit, correct?",
+      "answer": [
+        "The 3.5% operating profit pretty much consists of the majority of the shortfall of contribution margin we would not be able to get due to the fact that we have not -- we will not be able to ship the product and the fact that we will have to also continue to pay the employees during the shutdown time and smaller additional logistics costs."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "profit margin",
+        "net sales",
+        "incremental cost",
+        "operating margin",
+        "operating profit margin"
+      ],
+      "question_terms": [
+        "operating profit"
+      ],
+      "answer_terms": [
+        "operating profit"
+      ],
+      "in_A_in_Q": [
+        "operating profit"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

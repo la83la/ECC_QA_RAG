@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay, got it. That's helpful. And then, just around your capex program, you reiterated for 2020, but you had some commentary that the economic activity can potentially impact this. I'm just curious how you're thinking about the puts and takes there of that spending profile? And is that wildfire resiliency spending that you mentioned earlier included in this program? Or is that not yet baked into your $405 million per year?",
+        "KG":"['foreign exchange']",
+        "Answer":"So, a couple of questions there, Richie. On the -- with respect to -- we continue to monitor supply chain and those impacts, but we -- as we mentioned, we have seen some disruption, but not enough to make us believe that we won't be able to achieve our capital spending for 2020. And then, as we look at the wildfire resiliency plan, we are looking at it currently as if we will fit that into our $405 million of expected capital spend over the next years and we'll constantly reevaluate that. But at this point, we expect it to be part of that $405 million of spend.",
+        "Answer(len)":108,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, got it. That's helpful. And then, just around your capex program, you reiterated for 2020, but you had some commentary that the economic activity can potentially impact this. I'm just curious how you're thinking about the puts and takes there of that spending profile? And is that wildfire resiliency spending that you mentioned earlier included in this program? Or is that not yet baked into your $405 million per year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our 2020 capex program remains intact at $405 million per year. However, we acknowledge that the economic activity can indeed impact this expenditure profile. We have considered various puts and takes into account when determining this spending plan.\n\nOne factor we are closely monitoring is the potential impact of wildfires on our infrastructure. We have taken steps to enhance our wildfire resiliency, including investing in fire-resistant materials and vegetation management. These costs are included in our $405 million capex program.\n\nWe are also evaluating the potential impact of the current economic uncertainty on our capital spending plans. While we remain committed to our long-term investment program, we may need to adjust our spending levels in the short term if the economic conditions warrant it.\n\nWe will continue to monitor the situation closely and make adjustments to our capex program as needed. Our goal is to ensure we are making the necessary investments to maintain and improve our infrastructure while also being mindful of the current economic environment.",
+        "Response Without KG(len)":167,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, got it. That's helpful. And then, just around your capex program, you reiterated for 2020, but you had some commentary that the economic activity can potentially impact this. I'm just curious how you're thinking about the puts and takes there of that spending profile? And is that wildfire resiliency spending that you mentioned earlier included in this program? Or is that not yet baked into your $405 million per year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['foreign exchange']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our capital expenditure program, we are mindful of the potential impact of economic activity on our spending profile. The wildfire resiliency spending that I mentioned earlier is included in our annual capex program of $405 million. The puts and takes that we are considering in our spending plan include potential disruptions in our supply chain, labor availability, and the overall economic environment.",
+        "Response With KG(len)":63,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

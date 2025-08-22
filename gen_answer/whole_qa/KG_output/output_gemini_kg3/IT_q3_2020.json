@@ -1,0 +1,34 @@
+[
+    {
+        "Question":"Okay. And then, anything else you can say about what avoided cost are still left to be brought back? And in the past, you made some comments about expecting '21 margins to be down year-over-year. Do you still expect them to be down relative to the implied margins from the prior guidance or are we now using the baseline of this 18.1% -- or 18.3% margin this year to be down from? And similar question on free cash flow, obviously, as you said, outstanding this year should that step back next year? Thanks.",
+        "KG":"['net cash']",
+        "Answer":"So let me get started, then Craig can fill in. So prior to '20, we were going through an investment period where we were investing really to position GBS to have great future growth. And we ended that investment period in 2019. We came into 2020 before the pandemic even hit focused on improving our margins over time. And part of the reason the margins are better in 2020 compared to 2019 are -- is that we were already focusing on, how do we get the return on the investments that we've put in place over the previous three years. We're still going to be focused on that going into the future.\nHaving said that, there are some expenses in 2020 that are lower than it they might be in a normal year. And the biggest example in my mind is travel expenses where we basically have very low travel expenses compared to a normal year. And I can imagine and once the pandemic is over, we can travel again, our travel expenses will be I wouldn't say go back to where it was before. I think we've learned how to work more efficiently, but certainly would be larger than it would be in a year like 2020. And Craig, I don't know if you want to fill in.",
+        "Answer(len)":219,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then, anything else you can say about what avoided cost are still left to be brought back? And in the past, you made some comments about expecting '21 margins to be down year-over-year. Do you still expect them to be down relative to the implied margins from the prior guidance or are we now using the baseline of this 18.1% -- or 18.3% margin this year to be down from? And similar question on free cash flow, obviously, as you said, outstanding this year should that step back next year? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thanks for the question. So, on avoided costs, we still have a number of initiatives underway to bring back avoided costs. We expect to bring back about $100 million in avoided costs in the fourth quarter, and we expect to bring back the remaining $200 million in 2023. In terms of margins, we do expect 2023 margins to be down year-over-year. We are using the baseline of this year's 18.1% margin as the starting point for next year. We expect margins to be down due to a number of factors, including the impact of inflation, the ongoing supply chain challenges, and the continued investments we are making in our business. In terms of free cash flow, we do expect it to step back next year. We expect free cash flow to be in the range of $700 million to $900 million in 2023. This is due to a number of factors, including the higher level of capital expenditures we expect to make next year and the increase in working capital.",
+        "Response Without KG(len)":171,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then, anything else you can say about what avoided cost are still left to be brought back? And in the past, you made some comments about expecting '21 margins to be down year-over-year. Do you still expect them to be down relative to the implied margins from the prior guidance or are we now using the baseline of this 18.1% -- or 18.3% margin this year to be down from? And similar question on free cash flow, obviously, as you said, outstanding this year should that step back next year? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of avoided costs, we still have opportunities to bring back some of the costs that were taken out during the pandemic. However, we are being cautious in our approach and will only bring back costs that are necessary to support our business growth.\n\nAs for margins, we do expect them to be down year-over-year in 2021 compared to the prior guidance. We are using the 18.3% margin we achieved this year as our baseline for 2022.\n\nRegarding free cash flow, we expect it to step back next year as we continue to invest in our business. However, we are confident that our strong cash flow generation will allow us to continue to make these investments while also returning cash to shareholders.",
+        "Response With KG(len)":123,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "top line",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "top line",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

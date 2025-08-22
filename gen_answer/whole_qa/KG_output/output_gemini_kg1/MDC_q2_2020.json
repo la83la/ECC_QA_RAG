@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Hey guys, good afternoon. Congrats on the strong quarter, and glad to hear you guys are doing well. Obviously a very strong order performance toward the end of the quarter and into July. Great to hear. You're not a big spec builder, but we're seeing some really robust growth rates across the industry now, which obviously led leads to the question, what's going to happen when all these homes need to be built?\nAnd I think the reality is as that starts probably need to pick up quite a bit from where they are right now in the industry. And I'm curious what you're seeing on the ground from a labor perspective, from a material perspective. Do you think the industry has the supply chain to satisfy this incredibly strong demand we've been seeing of late? And how are you managing the pace versus price equation right now?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector', 'organic growth']",
+        "Answer":"I think our strategy has been, as you know, consistent for decades. And being a builder that only builds to order, we've been able to manage our construction pacing. We see no reason to build spec homes and take the risk of cancellations, and to have our subcontractors working on product that isn't what we believe is as profitable as the homes that we built to order. And we've proven that by the gross profit margin.\nYou might also look at the information, you'll see that out of the thousands of homes we're building, we only have, I think, a little over 100 homes that are finished that are unsold. And as you know, we manage our balance sheet very carefully. And what we're doing is making sure that we have the trades to service us, and we do it in a very measured manner, and we expect to continue to do so.",
+        "Answer(len)":153,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey guys, good afternoon. Congrats on the strong quarter, and glad to hear you guys are doing well. Obviously a very strong order performance toward the end of the quarter and into July. Great to hear. You're not a big spec builder, but we're seeing some really robust growth rates across the industry now, which obviously led leads to the question, what's going to happen when all these homes need to be built?\nAnd I think the reality is as that starts probably need to pick up quite a bit from where they are right now in the industry. And I'm curious what you're seeing on the ground from a labor perspective, from a material perspective. Do you think the industry has the supply chain to satisfy this incredibly strong demand we've been seeing of late? And how are you managing the pace versus price equation right now?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. We're indeed proud of our strong quarter and are encouraged by the robust order performance. While we're not a large spec builder, we're aware of the industry's remarkable growth rates. This raises the question of whether the supply chain can handle the demand for new homes.\n\nRegarding the labor perspective, we're facing challenges in finding skilled workers. The industry needs to ramp up hiring and training to meet the increasing demand. On the materials side, prices for lumber and other key components have risen sharply, impacting our costs.\n\nWe're managing the pace versus price equation by carefully evaluating each project and prioritizing those with the best margins. We're also working closely with our suppliers to secure materials at competitive prices and exploring alternative materials to mitigate cost increases.\n\nWhile there are constraints, we believe the industry can adapt and overcome these challenges. We're committed to working with our partners to deliver high-quality homes while maintaining profitability.",
+        "Response Without KG(len)":161,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey guys, good afternoon. Congrats on the strong quarter, and glad to hear you guys are doing well. Obviously a very strong order performance toward the end of the quarter and into July. Great to hear. You're not a big spec builder, but we're seeing some really robust growth rates across the industry now, which obviously led leads to the question, what's going to happen when all these homes need to be built?\nAnd I think the reality is as that starts probably need to pick up quite a bit from where they are right now in the industry. And I'm curious what you're seeing on the ground from a labor perspective, from a material perspective. Do you think the industry has the supply chain to satisfy this incredibly strong demand we've been seeing of late? And how are you managing the pace versus price equation right now?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector', 'organic growth']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the industry's ability to meet the strong demand, we're seeing some challenges, particularly in the labor market. Finding skilled workers remains a hurdle, and the supply chain for materials has been strained. We're working closely with our suppliers to mitigate these issues, but it's certainly a concern.\n\nAs for managing pace versus price, we're being mindful of not overextending ourselves. We're focused on maintaining our margins and profitability, while also meeting the needs of our customers. We're confident that we can navigate this environment and continue to deliver strong results.",
+        "Response With KG(len)":91,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross profit",
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "gross profit",
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. You've got three quarters now of gross margins at or near 20%. Have you made any changes in your underwriting criteria? And could you remind us what your expected gross margin and return hurdles are?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"We've not made any changes to our hurdles. The old adage says kind of a 20-20. 20% gross profit margin and a 20% IRR is the rule of thumb. We do move up and down, above and below that, depending upon the risk that we're taking. Is it finished lots? Or does it require development? Is it a new area that we're building in? Or are we building in the same subdivision that we've built before? So I wouldn't say that there's a lot of difference in the way we're buying lots at this point. Certainly, we're being very cognizant of the increased volume that we are getting.\nAnd we are evaluating pricing, as always, on a weekly basis to make sure that we do increase price to try to offset cost increases that we know could be coming at any moment, depending upon where the relationships with our subcontractors go. I would also say, we did spend some time during the couple of months' worth of downturn as we dived into the pandemic environment, getting some concessions from our subcontractors. And that's proven to be successful and additive to margin in the short term, whether or not it's fixed longer-term remains to be seen as more and more starts get recorded.",
+        "Answer(len)":212,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. You've got three quarters now of gross margins at or near 20%. Have you made any changes in your underwriting criteria? And could you remind us what your expected gross margin and return hurdles are?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Throughout the past three quarters, we've been able to maintain gross margins close to 20%. We've achieved this by carefully managing our underwriting criteria, which has enabled us to select risks that align with our risk appetite and pricing strategy. We've also implemented initiatives to enhance our claims management process, leading to improved loss ratios and overall profitability.\n\nRegarding our expected gross margin and return hurdles, we continue to target a gross margin in the range of 18-22%. We believe this is achievable through disciplined underwriting and prudent risk selection. As for our return hurdles, we aim to generate a return on equity that exceeds our cost of capital. We believe this is a reasonable target considering the inherent risks associated with our business.\n\nMoving forward, we remain committed to maintaining underwriting discipline and optimizing our claims process to deliver sustainable profitability. At the same time, we will continue to monitor market conditions and adjust our strategy as needed to navigate the dynamic insurance landscape.",
+        "Response Without KG(len)":165,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. You've got three quarters now of gross margins at or near 20%. Have you made any changes in your underwriting criteria? And could you remind us what your expected gross margin and return hurdles are?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm not able to answer your question regarding gross margins, underwriting criteria, expected gross margin, or return hurdles, as information about those topics is not available from the context provided.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross profit"
+        ],
+        "Answer Found Words":[
+            "gross profit"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

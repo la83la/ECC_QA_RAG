@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Interesting. And then the other question was just on the -- I think you alluded to it earlier in terms of what the industry is going to look like and capacity going forward. So I'm just wondering, as you think about the independents and the crisis they're all going through, what are you seeing thus far in terms of, I guess you call it permanent closures or the impact you see for the industry going forward, maybe the supply demand imbalance or whether it's real estate availability or market share opportunity? Just trying to get a bigger picture thought on what you're seeing thus far for the outlook for primarily the independents?",
+        "KG":"['purchase price', 'gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Well, I think the independents have a real -- obviously have a tough time, right? And as we think about it, we think somewhere between 5% and 15% of capacity will come out of the system during this. Maybe a little bit more, but a lot of people get recapitalized quickly and get some of these boxes back open. Obviously, that's going to benefit us in the short-term and the long-term.\nAs far as real estate so far, it's been one of the things that my hypothesis has been, I've been a little bit off-on. We've yet to see a meaningful change in what we can acquire real estate at. I thought that being one of the only bidders out there that we would see cost come down. I think we're still going through the price discovery process on that and we'll see how that plays out long-term. I got to believe that we will benefit from availability and hopefully price. Availability is already there. It's just trying to get to what we think the property is worth versus what the read or the landlord thinks the property is worth. And so that's going to -- that will have some impact and help us grow -- get to our 2% to 3% new unit growth over time.",
+        "Answer(len)":217,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nInteresting. And then the other question was just on the -- I think you alluded to it earlier in terms of what the industry is going to look like and capacity going forward. So I'm just wondering, as you think about the independents and the crisis they're all going through, what are you seeing thus far in terms of, I guess you call it permanent closures or the impact you see for the industry going forward, maybe the supply demand imbalance or whether it's real estate availability or market share opportunity? Just trying to get a bigger picture thought on what you're seeing thus far for the outlook for primarily the independents?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In light of the ongoing crisis profoundly impacting independent businesses, we have been closely monitoring the evolving industry landscape and its potential long-term implications. As these businesses navigate these challenging times, we have witnessed varying degrees of impact across the sector. Some establishments are facing prolonged closures due to limited resources, lost patronage, or compliance with health and safety regulations, leading to potential permanent shutdowns. This, in turn, could trigger shifts in market share dynamics and real estate availability, offering opportunities for remaining operators to expand their presence or adapt their business models to capture evolving consumer preferences. The industry's capacity may also be affected, resulting in potential supply-demand imbalances. However, it's crucial to acknowledge that these developments are still unfolding, and the ultimate trajectory of the industry will depend on various factors, including government support, consumer behavior, and industry-wide collaboration. We will continue to monitor these trends and strive to adapt our strategies accordingly.",
+        "Response Without KG(len)":155,
+        "Prompt With KG":"Below are the questions during the earnings call:\nInteresting. And then the other question was just on the -- I think you alluded to it earlier in terms of what the industry is going to look like and capacity going forward. So I'm just wondering, as you think about the independents and the crisis they're all going through, what are you seeing thus far in terms of, I guess you call it permanent closures or the impact you see for the industry going forward, maybe the supply demand imbalance or whether it's real estate availability or market share opportunity? Just trying to get a bigger picture thought on what you're seeing thus far for the outlook for primarily the independents?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['purchase price', 'gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the provided context pertains to the impact of the ongoing crisis on independent businesses, it does not contain information regarding the terms you mentioned, including purchase price, gross margin, bottom line, net cash, pro forma, and operating margin. Therefore, I cannot generate a response concerning these financial terms based on the provided information.",
+        "Response With KG(len)":54,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "real estate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

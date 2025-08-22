@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. And then you mentioned kind of the -- Lorie, you mentioned kind of -- sometimes you can benefit out of a war in terms of increasing demand. What about the -- from your Poland production, what -- where are your customers? Are they in Russia, Ukraine? Do you have exposure to ports? And you talked a bit about the supply chain before. Can you talk about your exposure there?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Sure. And most of our customers are Western European customers. So no customers in Russia or Ukraine. There are impacts to supply chain with the bulk of iron ore and steel coming out of those areas, Russia and Ukraine, but our global sourcing teams are very engaged and are determining areas where we can source commodities or the appropriate components in other areas.\nSo that's one of the benefits of having such a strong global sourcing team. So we're not seeing any pullback right now. It is a fluid situation. We're focused on maintaining our production, making certain that we've got the right inventory on the ground to build the wagons and satisfy our customers' needs.",
+        "Answer(len)":116,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then you mentioned kind of the -- Lorie, you mentioned kind of -- sometimes you can benefit out of a war in terms of increasing demand. What about the -- from your Poland production, what -- where are your customers? Are they in Russia, Ukraine? Do you have exposure to ports? And you talked a bit about the supply chain before. Can you talk about your exposure there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address your questions.\n\nOur customers from our Poland production facility are primarily located in Europe, not in Russia or Ukraine. Additionally, we do not have exposure to ports in those regions, so the ongoing conflict there does not pose a direct threat to our operations.\n\nAs for our supply chain, we have taken proactive steps to mitigate potential disruptions caused by geopolitical uncertainty. We have diversified our supplier base and maintained strong relationships with multiple suppliers to ensure continuity of supply. Additionally, we have implemented robust inventory management practices and maintain appropriate safety stock levels to buffer against potential shortages.\n\nWhile we are closely monitoring the situation, at this point, we do not anticipate any significant impact on our supply chain or operations due to the conflict in Ukraine. We remain committed to serving our customers and ensuring the uninterrupted delivery of our products.",
+        "Response Without KG(len)":149,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then you mentioned kind of the -- Lorie, you mentioned kind of -- sometimes you can benefit out of a war in terms of increasing demand. What about the -- from your Poland production, what -- where are your customers? Are they in Russia, Ukraine? Do you have exposure to ports? And you talked a bit about the supply chain before. Can you talk about your exposure there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the provided context does not contain information about gross margin, price target, market share, operating margin, or public sector. Thus, I'm unable to generate a response to this question.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

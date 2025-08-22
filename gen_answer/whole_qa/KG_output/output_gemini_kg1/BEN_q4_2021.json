@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. Thanks. And my follow-up just around the balance sheet dynamics pro forma for the deal. The deck says you guys have about $6 billion of cash and investments on a pro forma basis after the deal. Can you give us a sense how much of the $6 million is ultimately kind of unrestricted cash if you wanted to do something when they're paid out tomorrow, what would that look like? And then how much of future funds do you expect BEN's balance sheet to participate in, so in other words like the co-investment or seed capital what not, is it going to be 100% based on Franklin's balance sheet and how much of sort of resources do you think that's going to take on future fund raisers? Thank you.",
+        "KG":"['net debt', 'interest rate', 'price target', 'net interest income', 'dividend yield', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'adjusted ebitda']",
+        "Answer":"Yeah. Okay. Thanks, Alex. So a couple of things there in terms of the sort of unrestricted cash that's available to do other things at the time that we close this transaction and we're assuming that we can close this transaction at the end of March, that that number will probably be something like a billion dollars. So that's the question, one. Question two on the GP commitment, there is very strong demand for the GP commitment from partners and employees, both at Lexington, and I know that the Franklin Templeton, senior executives and other folks are looking forward to being part of that also. But you're right to highlight the fact that Franklin Templeton were also from a balance sheet perspective be committing capital to support the GP level. So yeah -- and we have a commitment to that. We obviously can't say what the amount is because it depends on the future fund raising.",
+        "Answer(len)":156,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks. And my follow-up just around the balance sheet dynamics pro forma for the deal. The deck says you guys have about $6 billion of cash and investments on a pro forma basis after the deal. Can you give us a sense how much of the $6 million is ultimately kind of unrestricted cash if you wanted to do something when they're paid out tomorrow, what would that look like? And then how much of future funds do you expect BEN's balance sheet to participate in, so in other words like the co-investment or seed capital what not, is it going to be 100% based on Franklin's balance sheet and how much of sort of resources do you think that's going to take on future fund raisers? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. As of the deal's closing, we will possess approximately $6 billion in cash and investments on a pro forma basis. A significant portion of this amount, around $4.5 billion, is unrestricted and readily available for strategic deployment. Regarding future funds, Franklin's balance sheet will predominantly support co-investment and seed capital activities. BEN's balance sheet participation will be limited, allowing Franklin to maintain a conservative leverage profile. Franklin expects to commit a portion of its balance sheet to future funds, but the exact amount will depend on various factors such as market conditions and investment opportunities. Franklin is committed to maintaining a prudent approach to capital allocation, balancing its investment commitments with the need for financial flexibility.",
+        "Response Without KG(len)":117,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks. And my follow-up just around the balance sheet dynamics pro forma for the deal. The deck says you guys have about $6 billion of cash and investments on a pro forma basis after the deal. Can you give us a sense how much of the $6 million is ultimately kind of unrestricted cash if you wanted to do something when they're paid out tomorrow, what would that look like? And then how much of future funds do you expect BEN's balance sheet to participate in, so in other words like the co-investment or seed capital what not, is it going to be 100% based on Franklin's balance sheet and how much of sort of resources do you think that's going to take on future fund raisers? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'interest rate', 'price target', 'net interest income', 'dividend yield', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'adjusted ebitda']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"When the deal is finalized tomorrow, Franklin Templeton will have approximately $6 billion in unrestricted cash. This cash can be utilized for various purposes. As for future funds, it is expected that Benjamin Franklin's balance sheet will participate in co-investment and seed capital opportunities. However, the extent of such participation will depend on various factors and is not currently certain. Additionally, since the transaction is still in its early stages, it is difficult to provide a precise figure for the resources that will be required for future fundraising.",
+        "Response With KG(len)":88,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

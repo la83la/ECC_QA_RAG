@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Last question really revolves around cost of capital. You know, people like PFSI and COOP are financing at around 4.5% without warrants. We're taking 12.5% money and giving warrants. Are we cost competitive vis-a-vis our competition, given our cost of capital?",
+        "KG":"['discount rate']",
+        "Answer":"You know, Lee, look, based on where return -- leverage returns are in the MSR environment today and the fact that we're not growing solely through on book capital. We're using MAV, for example, to create additional fee income which enhances our base level of return on equity, I think we are. You know, one of the things that we've done in the business to drive our improved competitiveness is we just relentlessly focused on cost and operational execution and they go hand-in-hand. So just cutting costs without improving operational execution just creates cost in a different way.\nSo, you know, look, we will continue to be passionate and resolute in driving an industry best practice cost structure in the business which helps offset our cost of capital as it exists today. But look, Lee, as the business improves and as profit improves, we expect it'll produce -- it'll help us lower our cost of capital over time.",
+        "Answer(len)":158,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nLast question really revolves around cost of capital. You know, people like PFSI and COOP are financing at around 4.5% without warrants. We're taking 12.5% money and giving warrants. Are we cost competitive vis-a-vis our competition, given our cost of capital?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, here is an oral response in English narrative format, without paragraphs, to the question about cost of capital and competitiveness:\n\n\"Thank you for your question. Yes, your question revolves around cost of capital in relation to our competitiveness. We are aware that some of our competitors, such as PFSI and COOP, have been able to secure financing at a lower rate of around 4.5%, and without the requirement of warrants. In contrast, our current financing agreement carries a higher interest rate of 12.5% and includes warrants.\n\nWe understand that this difference in cost of capital may raise concerns about our competitiveness, and we take this matter very seriously. We are actively working on strategies to mitigate the impact of higher financing costs, and we believe that our strong market position and commitment to operational efficiency will enable us to remain competitive in the long term.\n\nAdditionally, we believe that the warrants included in our financing agreement provide a potential upside for investors, and we are confident in our ability to deliver value to our shareholders over time. We appreciate your question and remain committed to maintaining a strong financial position that supports our growth and competitiveness.\"",
+        "Response Without KG(len)":197,
+        "Prompt With KG":"Below are the questions during the earnings call:\nLast question really revolves around cost of capital. You know, people like PFSI and COOP are financing at around 4.5% without warrants. We're taking 12.5% money and giving warrants. Are we cost competitive vis-a-vis our competition, given our cost of capital?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['discount rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the cost of capital, we acknowledge that some competitors, such as PFSI and COOP, have access to lower financing costs around 4.5%, without the issuance of warrants. In comparison, our current cost of capital stands at 12.5%, which includes the issuance of warrants. We recognize the potential impact this may have on our cost competitiveness. However, it's important to consider the broader context and evaluate the trade-offs involved. While lower financing costs may seem attractive initially, the inclusion of warrants can provide additional benefits and strategic value to the company. Warrants can potentially lead to equity upside and alignment of interests with our investors. We believe this balance allows us to maintain a competitive position in the market. Additionally, we continuously explore opportunities to optimize our capital structure and seek financing options that align with our long-term objectives and growth strategy.",
+        "Response With KG(len)":142,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cost of capital"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cost of capital"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Right. And just as an observation, it's far off into the future, it's not now. But given where the stock trades and your pro forma book value and the anticipated $10 to $12 of incremental earnings, are we going to generate the free cash flow to take advantage or miss the Market where we could shrink equity to offset some of this dilution that we're creating through the warrants?",
+        "KG":"['price target', 'net debt', 'interest rate', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'adjusted ebitda', 'dividend yield']",
+        "Answer":"Yeah, Lee, one of the benefits of having this incremental capital come in to support on-book MSR investments is on-book MSR has generated great cash flow. They have very strong cash flow dynamics. So, you know, as we continue to invest and scale up our operation and take advantage of our scalable and efficient platform, we expect cash flow will improve along with the earnings of the company and EBITDA, so to speak, will improve with earnings of the company. And under the current Holdco note structures, as I mentioned earlier, we -- you know, assuming the refinancing gets done, we'll have structurally increased flexibility to execute share repurchases as long as we're on target with our growth expectations and profit expectations.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nRight. And just as an observation, it's far off into the future, it's not now. But given where the stock trades and your pro forma book value and the anticipated $10 to $12 of incremental earnings, are we going to generate the free cash flow to take advantage or miss the Market where we could shrink equity to offset some of this dilution that we're creating through the warrants?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the company's ability to generate free cash flow to offset dilution from warrants, we recognize the current stock price and our projected book value and incremental earnings. However, it's important to note that this is a long-term consideration, and our focus is on executing our strategies and driving sustainable growth. We remain committed to creating value for our shareholders and are confident in our ability to generate strong cash flows in the future.\n\nWhile it may be tempting to use free cash flow to reduce dilution, we must carefully weigh this option against other strategic priorities and investment opportunities. We believe that investing in our business and pursuing growth initiatives will ultimately create long-term value for our shareholders.\n\nIn the meantime, we will continue to monitor the stock market and assess opportunities to potentially reduce dilution if it aligns with our overall strategic objectives. However, our primary focus remains on executing our plans and delivering sustainable growth for the company.",
+        "Response Without KG(len)":161,
+        "Prompt With KG":"Below are the questions during the earnings call:\nRight. And just as an observation, it's far off into the future, it's not now. But given where the stock trades and your pro forma book value and the anticipated $10 to $12 of incremental earnings, are we going to generate the free cash flow to take advantage or miss the Market where we could shrink equity to offset some of this dilution that we're creating through the warrants?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'net debt', 'interest rate', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'adjusted ebitda', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While it's still too early to make definitive statements about our future financial position, we are optimistic about our ability to generate significant free cash flow in the coming years. With our strong pro forma book value and anticipated incremental earnings, we believe we will be well-positioned to take advantage of opportunities in the equity market and potentially reduce dilution caused by warrants.\n\nHowever, it's important to note that our ability to achieve these goals will depend on various factors, including the overall economic environment, industry trends, and our execution of strategic initiatives. We will continue to monitor market conditions closely and make adjustments as needed to ensure we maintain a healthy financial profile and create long-term value for our shareholders.",
+        "Response With KG(len)":121,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

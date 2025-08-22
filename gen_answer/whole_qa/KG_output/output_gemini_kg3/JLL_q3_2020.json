@@ -1,0 +1,142 @@
+[
+    {
+        "Question":"Okay. And then I think, you talked about fourth quarter top line looking pretty comparable to the third quarter, but your fourth quarter typically is going to seasonally have more volume and you would see margins go up. Should we think about margin sequentially improving this year?",
+        "KG":"['loss ratio']",
+        "Answer":"Yes. So, thinking through the revenue story, yeah, so definitely seasonal impact to our revenues, and so, we remain cautiously optimistic. We the pipelines increasing from the end of the second quarter to end of the third quarter. In the current environment, everyday we're hearing some additional bad news out there as it relates to different government lockdowns and actions taken to control the virus. So definitely an area to watch on our top line.\nAs it relates to the expenses, we're going to continue to carefully manage those within that $120 million of non-permanent savings. There are different levers we can pull and flex in response to what's going on in business environment and so we'll continue to do that and being mindful of the fact that we have the government relief going away, some of our permanent savings coming through; and then that remaining bucket, we will manage quite carefully.",
+        "Answer(len)":152,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then I think, you talked about fourth quarter top line looking pretty comparable to the third quarter, but your fourth quarter typically is going to seasonally have more volume and you would see margins go up. Should we think about margin sequentially improving this year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While we anticipate a comparable top line in Q4 to Q3, we do expect margins to improve sequentially. Usually, Q4 is our seasonally strongest quarter, resulting in higher volume and improved margins. However, this year, we believe certain factors will drive margin expansion despite comparable revenue. We're implementing cost-saving initiatives and optimizing our operations, which should enhance efficiency and profitability. Additionally, we expect a favorable product mix, with higher sales of higher-margin products, contributing to improved overall margins in Q4.",
+        "Response Without KG(len)":80,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then I think, you talked about fourth quarter top line looking pretty comparable to the third quarter, but your fourth quarter typically is going to seasonally have more volume and you would see margins go up. Should we think about margin sequentially improving this year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot provide a specific answer to your question regarding margin improvement in the fourth quarter, I can shed some light on our company's overall financial performance and strategy. In general, the fourth quarter is typically a strong period for us due to seasonal factors that drive higher sales volume. This often leads to an improvement in profit margins compared to other quarters. However, it is important to consider that various factors can impact our margins, including the cost of goods sold, operating expenses, and competitive dynamics. We are continuously monitoring these factors and implementing strategies to optimize our margins and drive profitable growth.",
+        "Response With KG(len)":105,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "top line"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay, got it. And then, really the pipeline detail on leasing capital markets, really appreciate that. Wanted to ask about the factors behind the improvement. Is it more driven by the areas that have held up well so far this year, like industrial and multifamily or is it been driven more by potential stabilization in the weaker areas like the office sector?",
+        "KG":"['common stock', 'offering price', 'revolving credit', 'credit facility', 'par value', 'preferred stock', 'term loan', 'net proceeds', 'adjusted ebitda', 'investment securities', 'gross sales', 'investment banking', 'rate of return', 'real estate', 'interest rate', 'weighted average', 'accounts receivable financing', 'non-interest income', 'fair value', 'investment management', 'green bond', 'private placement', 'net investment', 'tier 2 capital', 'unrestricted cash', 'net loss', 'book value', 'private equity']",
+        "Answer":"I think it's both. I mean, obviously we have some asset classes which are holding up really well, mostly coming from what we would call the alternative asset classes, but also obviously on the logistics side. But we have seen also some strong deals on the offices side, mostly when we talk about super core buildings where there is appetite.\nI mean, as we have stated in our previous calls, there is a real strong overhang of capital, which is waiting to be invested, and so when you have stable assets which are very -- with a very strong covenant, those assets are actually trading.",
+        "Answer(len)":105,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, got it. And then, really the pipeline detail on leasing capital markets, really appreciate that. Wanted to ask about the factors behind the improvement. Is it more driven by the areas that have held up well so far this year, like industrial and multifamily or is it been driven more by potential stabilization in the weaker areas like the office sector?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, I can provide insights into the factors behind the improvement in our leasing capital markets. Our success can be attributed to a combination of strong performance in resilient sectors and encouraging signs of stabilization in weaker areas. Industrial and multifamily properties have indeed been key contributors to our growth, demonstrating continued demand and resilience amidst economic challenges. However, it's important to highlight that we're also witnessing positive developments in the office sector. While the office market has faced headwinds due to hybrid work trends, we're seeing a gradual return to the office and increased interest in flexible workspace solutions. This indicates a potential stabilization in the office sector, which is encouraging news for our leasing capital markets. Our focus on understanding market dynamics, adapting to changing tenant needs, and maintaining strong relationships with our partners has been instrumental in driving this improvement. We remain committed to supporting our clients and facilitating successful leasing transactions across all sectors.",
+        "Response Without KG(len)":158,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, got it. And then, really the pipeline detail on leasing capital markets, really appreciate that. Wanted to ask about the factors behind the improvement. Is it more driven by the areas that have held up well so far this year, like industrial and multifamily or is it been driven more by potential stabilization in the weaker areas like the office sector?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'offering price', 'revolving credit', 'credit facility', 'par value', 'preferred stock', 'term loan', 'net proceeds', 'adjusted ebitda', 'investment securities', 'gross sales', 'investment banking', 'rate of return', 'real estate', 'interest rate', 'weighted average', 'accounts receivable financing', 'non-interest income', 'fair value', 'investment management', 'green bond', 'private placement', 'net investment', 'tier 2 capital', 'unrestricted cash', 'net loss', 'book value', 'private equity']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We've seen improvement in our leasing capital markets across the board, not just in areas like industrial and multifamily that have held up well this year. We've also seen stabilization in weaker areas like the office sector. This improvement is due to several factors, including increased demand for space, a decline in new construction, and a more optimistic outlook for the economy. As a result, we're seeing more leasing activity and higher rents, which is leading to improved returns for our investors.",
+        "Response With KG(len)":82,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yeah, if you could just provide some color as to specifically on the Capital Markets side, what you're seeing in terms of private equity and large real estate asset managers and their appetite, you know, I think that various market participants have noted some increase in transaction pipelines on the very small deal front, got curious if there is any update that you can provide there?",
+        "KG":"['net cash', 'purchase price', 'commercial real estate', 'investment income', 'fair value', 'net investment', 'gross income', 'operating activities', 'interest rate', 'operating expense', 'net loss', 'financial statements', 'operating lease', 'income tax', 'real property', 'interest expense', 'cash flow', 'net proceeds', 'estate tax', 'gross profit', 'net sales', 'past due', 'term loan', 'credit facility', 'gross income test', 'gross sales', 'common stock', 'net gain', 'gross profit margin', 'operating income', 'profit margin', 'adjusted ebitda', 'noninterest expense', 'carried interest', 'gross margin', 'interest rate risk', 'transaction costs', 'transaction fees', 'non-owner occupied', 'administrative expenses', 'lease payments', 'risk management', 'wealth management', 'net interest income', 'tax expense', 'realized gain', 'borrowing base', 'credit risk', 'revolving credit', 'investment securities', 'debt instrument', 'retained earnings', 'tax rate', 'net of tax', 'pro rata', 'personal property', 'liquidation preference', 'balance sheet', 'discontinued operations', 'property tax', 'current assets', 'interest rate swap', 'commercial banking', 'other long term obligations', 'investment management', 'property insurance', 'effective tax rate', 'net interest margin', 'income statement', 'debt service', 'restricted stock', 'operating earnings', 'board of governors', 'cost basis', 'contingent liability', 'asset management', 'investment company', 'accumulated depreciation', 'deferred tax asset', 'goodwill impairment', 'exchange rate', 'qualified dividend', 'gross lease', 'credit risk management', 'revolver loan', 'real estate', 'invested capital', 'promissory note', 'long-term investments', 'original cost', 'freddie mac', 'ground lease', 'net lease', 'commercial loan', 'accelerated depreciation', 'convertible preferred stock', 'pro forma', 'realized loss', 'preferred stock', 'present value', 'maintenance expenses', 'accrued interest', 'total liabilities', 'construction loan', 'federal income', 'tax benefit', 'secondary market', 'debt financing', 'income tax benefit', 'retail banking', 'gross investment', 'cash purchase', 'trading account', 'commercial real estate related', 'comprehensive income', 'unrealized loss', 'private placement', 'unearned income', 'market capitalization', 'corporate governance', 'excise tax', 'tier 1 capital', 'board of trustees', 'loan commitment', 'whole loan', 'fiscal year-end', 'liquidated damages', 'level 3', 'long term', 'fixed interest rate', 'unconsolidated subsidiaries', 'foreign exchange', 'efficiency ratio', 'restructuring charge', 'brokerage company', 'effective yield', 'property management', 'non-cash charge', 'capital stock', 'chapter 11 bankruptcy', 'home equity', 'third party', 'holding period', 'investment grade', 'licensing fee', 'private equity', 'non-interest income', 'maturity date', 'general partner', 'asset class', 'investment vehicle']",
+        "Answer":"Well, on the Capital Market side, as I noted earlier, we have a very large sum of capital waiting to be invested. For the time being, that capital is focused on the super core deals and some of the more specific asset classes and the transactions are happening mostly either domestically or by institutions who have people on the ground in a foreign market, because there is still a strong desire to have personal inspections before they sign up for those deals.\nThis will continue as long this pandemic is kind of impacting travel, but we see -- we expect, and that may be a bit counterintuitive, but we expect the Capital Markets business to actually come back earlier and stronger than the leasing business because of that massive capital overhang which is waiting to be invested.\nOn the corporate side, you know big organizations are, at the moment, relatively cautious to make decisions on outsourcing and that is not because they don't believe in it, they very much believe in it that it just takes a lot of physical interaction, people looking into space and taking a lot of granular analysis before those contracts are being signed. Interestingly enough, our own pipeline is significantly stronger at the moment than it was 12 months ago, which is supporting that underlying strong trend toward that outsourcing where we are incredibly well positioned for.",
+        "Answer(len)":232,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, if you could just provide some color as to specifically on the Capital Markets side, what you're seeing in terms of private equity and large real estate asset managers and their appetite, you know, I think that various market participants have noted some increase in transaction pipelines on the very small deal front, got curious if there is any update that you can provide there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In terms of our capital markets division, we have observed varying dynamics across different segments. While there has been some increase in transaction pipelines for smaller deals, it's important to note that the overall appetite among private equity and large real estate asset managers remains cautiously optimistic. Market participants are closely monitoring the evolving market conditions, including economic uncertainties and interest rate fluctuations, which may impact their investment decisions. \n\nOur team continues to engage in active dialogues with clients, providing strategic advice and tailored solutions to meet their evolving needs effectively. We remain committed to delivering innovative financial products and services while closely monitoring market trends to adapt to the changing landscape.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, if you could just provide some color as to specifically on the Capital Markets side, what you're seeing in terms of private equity and large real estate asset managers and their appetite, you know, I think that various market participants have noted some increase in transaction pipelines on the very small deal front, got curious if there is any update that you can provide there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'purchase price', 'commercial real estate', 'investment income', 'fair value', 'net investment', 'gross income', 'operating activities', 'interest rate', 'operating expense', 'net loss', 'financial statements', 'operating lease', 'income tax', 'real property', 'interest expense', 'cash flow', 'net proceeds', 'estate tax', 'gross profit', 'net sales', 'past due', 'term loan', 'credit facility', 'gross income test', 'gross sales', 'common stock', 'net gain', 'gross profit margin', 'operating income', 'profit margin', 'adjusted ebitda', 'noninterest expense', 'carried interest', 'gross margin', 'interest rate risk', 'transaction costs', 'transaction fees', 'non-owner occupied', 'administrative expenses', 'lease payments', 'risk management', 'wealth management', 'net interest income', 'tax expense', 'realized gain', 'borrowing base', 'credit risk', 'revolving credit', 'investment securities', 'debt instrument', 'retained earnings', 'tax rate', 'net of tax', 'pro rata', 'personal property', 'liquidation preference', 'balance sheet', 'discontinued operations', 'property tax', 'current assets', 'interest rate swap', 'commercial banking', 'other long term obligations', 'investment management', 'property insurance', 'effective tax rate', 'net interest margin', 'income statement', 'debt service', 'restricted stock', 'operating earnings', 'board of governors', 'cost basis', 'contingent liability', 'asset management', 'investment company', 'accumulated depreciation', 'deferred tax asset', 'goodwill impairment', 'exchange rate', 'qualified dividend', 'gross lease', 'credit risk management', 'revolver loan', 'real estate', 'invested capital', 'promissory note', 'long-term investments', 'original cost', 'freddie mac', 'ground lease', 'net lease', 'commercial loan', 'accelerated depreciation', 'convertible preferred stock', 'pro forma', 'realized loss', 'preferred stock', 'present value', 'maintenance expenses', 'accrued interest', 'total liabilities', 'construction loan', 'federal income', 'tax benefit', 'secondary market', 'debt financing', 'income tax benefit', 'retail banking', 'gross investment', 'cash purchase', 'trading account', 'commercial real estate related', 'comprehensive income', 'unrealized loss', 'private placement', 'unearned income', 'market capitalization', 'corporate governance', 'excise tax', 'tier 1 capital', 'board of trustees', 'loan commitment', 'whole loan', 'fiscal year-end', 'liquidated damages', 'level 3', 'long term', 'fixed interest rate', 'unconsolidated subsidiaries', 'foreign exchange', 'efficiency ratio', 'restructuring charge', 'brokerage company', 'effective yield', 'property management', 'non-cash charge', 'capital stock', 'chapter 11 bankruptcy', 'home equity', 'third party', 'holding period', 'investment grade', 'licensing fee', 'private equity', 'non-interest income', 'maturity date', 'general partner', 'asset class', 'investment vehicle']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, regarding the appetite of private equity and real estate asset managers on the Capital Markets side, we have observed some changes. Firstly, we have seen an uptick in transaction pipelines, specifically for smaller deals. This suggests that investors are cautiously returning to the market, albeit with a focus on smaller transactions.\n\nSecondly, there is a growing interest in private equity and real estate as an asset class. Investors see these asset classes as a hedge against inflation and a potential source of higher returns in the current economic environment. This trend is expected to continue in the coming months.\n\nAdditionally, we have seen some pullback from certain types of real estate, such as office and retail properties. However, other sectors, such as industrial and multi-family housing, remain resilient and continue to attract investor interest.\n\nOverall, while there is still some uncertainty in the market, we are encouraged by the increased activity and interest from investors in private equity and real estate. We believe this trend will positively impact our business in the upcoming quarters.",
+        "Response With KG(len)":175,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Thank you. And then a question about the LaSalle business, AUM was down about $2 billion year-over-year. I think your commentary was, that was attributable to valuations and FX. But underlying that, how are flows looking in your LaSalle business and how competitively do you think that business is faring relative to other major commercial real estate asset managers?",
+        "KG":"['purchase price', 'net interest income']",
+        "Answer":"You know we've actually experienced continued capital flows into the LaSalle business. Within our release, we identified the $2 billion in the third quarter, $2 billion that was raised. And so, it's certainly a slower pace than we'd experienced in the last couple of years where we had really strong momentum within the LaSalle business, but it's continuing nonetheless.\nAnd as Christian mentioned earlier, there is still very strong interest in capital flows to real estate overall and significant dry powder available to deploy and there are certain segments that are remaining quite active in the current environment.",
+        "Answer(len)":98,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then a question about the LaSalle business, AUM was down about $2 billion year-over-year. I think your commentary was, that was attributable to valuations and FX. But underlying that, how are flows looking in your LaSalle business and how competitively do you think that business is faring relative to other major commercial real estate asset managers?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding LaSalle's business, our $2 billion AUM decline was driven by valuation adjustments and foreign exchange fluctuations. However, underlying flows are holding steady. Our competitive position remains strong, as we continue to attract clients who value our expertise in commercial real estate. We are confident in our ability to navigate market challenges and deliver solid performance for our investors.",
+        "Response Without KG(len)":59,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then a question about the LaSalle business, AUM was down about $2 billion year-over-year. I think your commentary was, that was attributable to valuations and FX. But underlying that, how are flows looking in your LaSalle business and how competitively do you think that business is faring relative to other major commercial real estate asset managers?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['purchase price', 'net interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I am unable to provide an answer to your questions as the context does not contain information about purchase price or net interest income. Moreover, I lack the ability to access external websites or specific files over the internet or any specific file systems.",
+        "Response With KG(len)":45,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks. Just had a couple of follow-ons. One is, with regards to market share. It seems like you and some of your peers have talked about picking up some share here. Where do you think that's coming out of? Was it smaller regional names or other folks -- like where's market share coming from?",
+        "KG":"['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']",
+        "Answer":"Well, one of the reasons for picking up market share is that the most active companies still doing deals are coming from the big tech sector and those companies tend to be advised by the likes of us, and so that helps. The other reason for that is that we and some of our competitors have invested very heavily in technology, which allows us to serve our clients even in a work-from-home environment seamlessly and that obviously helps us now to win disproportionate market share in this current environment.",
+        "Answer(len)":89,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Just had a couple of follow-ons. One is, with regards to market share. It seems like you and some of your peers have talked about picking up some share here. Where do you think that's coming out of? Was it smaller regional names or other folks -- like where's market share coming from?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In terms of market share gains, we've seen a combination of factors contributing to our positive performance. Firstly, our strategic focus on customer satisfaction and delivering exceptional service has resonated well with our customers, leading to increased loyalty and retention. We've invested heavily in enhancing our product offerings, implementing cutting-edge technologies, and providing personalized experiences, which have been well-received by the market. Additionally, the hard work and dedication of our sales and marketing teams have been instrumental in driving growth and expanding our customer base. It's important to note that we're constantly monitoring industry trends and adapting our strategies to stay ahead of the competition. We believe that our commitment to innovation, customer-centricity, and operational excellence will continue to fuel our market share gains in the future.",
+        "Response Without KG(len)":127,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Just had a couple of follow-ons. One is, with regards to market share. It seems like you and some of your peers have talked about picking up some share here. Where do you think that's coming out of? Was it smaller regional names or other folks -- like where's market share coming from?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I do not have access to the earnings call knowledge graph or the context required to answer the question about market share gains and their sources. Therefore, I'm unable to provide an oral response to this query.",
+        "Response With KG(len)":40,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

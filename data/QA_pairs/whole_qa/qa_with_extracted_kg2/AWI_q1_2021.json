@@ -1,0 +1,29 @@
+{
+  "AWI_q1_2021.txt": {
+    "0": {
+      "question": "Okay, that's helpful. Then there is a wide variety of different bottlenecks and the value chain, but also shortages of certain supplies and materials including aluminum and others. Are there any type of raw material shortages that you're seeing and are having to bark around?",
+      "answer": [
+        "Across our business, we haven't seen or felt that impact. We're monitoring the steel for our grid business very closely, and we're managing that very well. So we don't believe that's a risk into the business, but we're watching it very carefully. Again, across our business we have not seen supply chain issues impact on service levels. Again, very proud of the fact that we're able to maintain our lead times and deliver on time, and not be part of the issue that I think a lot of our customers are experiencing at the moment."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "operating profit",
+        "operating margin",
+        "gross margin",
+        "organic growth",
+        "gross profit"
+      ],
+      "question_terms": [
+        "value chain",
+        "raw material"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "supply chain"
+      ]
+    }
+  }
+}

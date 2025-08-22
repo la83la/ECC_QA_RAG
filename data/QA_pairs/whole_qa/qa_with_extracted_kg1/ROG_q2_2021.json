@@ -1,0 +1,33 @@
+{
+  "ROG_q2_2021.txt": {
+    "0": {
+      "question": "I'll start with beyond the $4.6 million impact on gross margin that you called out, do you have any estimate or sense how much higher revenue would have been, were it not for general global supply chain challenges in semiconductor shortages. Just trying to get a sense, if that was a meaningful impact and is there any continued impacts embedded in the Q3 guide?",
+      "answer": [
+        "Hi Dan. We would have exceeded the top end of our guidance range without supply chain constraints. We probably would have gotten more than $6 million to $7 million at least in the topline."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "operating margin",
+        "operating profit",
+        "operating income",
+        "top line",
+        "net sales",
+        "organic sales",
+        "price target",
+        "market share",
+        "public sector"
+      ],
+      "question_terms": [
+        "gross margin",
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

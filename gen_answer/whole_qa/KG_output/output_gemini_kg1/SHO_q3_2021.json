@@ -1,0 +1,63 @@
+[
+    {
+        "Question":"Good morning, everyone. Thanks for taking my question. I wanted to just talk about the balance sheet. Given the transition thats underway, I wonder if you can comment on the perspectives that the balance sheet is -- could be argued as underlevered? And how you think about whether that is or isnt correct? And what kinds of ways or avenues would you like the next chapter to pursue in order to put it where you think it should belong?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Sure. Good morning, David. The overall view on leverage hasnt changed as far as this is a highly volatile asset class that you need to maintain a low-levered balance sheet throughout all phases of the cycle. I mean, thats always been the way weve looked at things. And we have said in the past that our leverage toward the end of last cycle was much lower than where our target was. Part of that worked out OK, given the -- what we have gone through since then. But to Dougs point earlier about being more active on the recycling front, and during that time period, what we ended up doing was taking absolute bet that the cycle was going to turn. And while we were recycling capital, could we have acquired a property or two during that time period, it probably long term would have worked out. That said, as we go forward, we do have tremendous capacity in the balance sheet.\nWe are never looking to be one times levered again. But the expectation from us will be that we will be in that bottom 1\/3 of our peer set as far as leverage goes. And there will be times, and as we said, we will look earlier in the cycle as we are doing now and as we are deploying capacity now well grow the balance sheet. Leverage will move up. But as -- if you look on a pro forma basis, on a normalized basis for, call it, 2022 our balance sheet snaps back to kind of a three-ish times levered balance sheet, which allows us to do deals like the Four Seasons, allows us to recycle capital. And if we find a deal that makes sense, if we find a value-add play or something that we think we can make strong returns for our investors, that balance sheet capacity is there to use in addition to capital recycling we will do throughout the cycle.",
+        "Answer(len)":328,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, everyone. Thanks for taking my question. I wanted to just talk about the balance sheet. Given the transition thats underway, I wonder if you can comment on the perspectives that the balance sheet is -- could be argued as underlevered? And how you think about whether that is or isnt correct? And what kinds of ways or avenues would you like the next chapter to pursue in order to put it where you think it should belong?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Our balance sheet is indeed a topic of strategic importance, especially given the ongoing transition we are navigating. While it may be argued that we are underlevered, we believe this is a temporary situation that aligns with our long-term vision.\n\nOur current financial structure provides us with significant flexibility and allows us to pursue growth opportunities without being constrained by excessive debt. This is particularly crucial during this transitional phase, where agility and adaptability are paramount.\n\nIn the next chapter of our journey, we aim to optimize our balance sheet by exploring various avenues. One potential strategy is to increase our debt-to-equity ratio gradually, enabling us to unlock additional capital for strategic investments and expansion. However, we will maintain a prudent approach, ensuring that our leverage remains within manageable limits.\n\nAdditionally, we are committed to improving our working capital management, optimizing inventory levels, and enhancing operational efficiency. By doing so, we can reduce the need for external financing and strengthen our financial position.\n\nFurthermore, we are actively exploring opportunities to monetize non-core assets, freeing up capital that can be redeployed into higher-yielding ventures. This strategy will allow us to enhance our overall profitability and return on invested capital.\n\nIn summary, we view our current balance sheet as a temporary state that provides us with the necessary flexibility and resilience to navigate our ongoing transition. As we move into the next chapter, we will strategically optimize our financial structure, exploring various avenues to enhance our financial position and drive sustainable growth.",
+        "Response Without KG(len)":255,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, everyone. Thanks for taking my question. I wanted to just talk about the balance sheet. Given the transition thats underway, I wonder if you can comment on the perspectives that the balance sheet is -- could be argued as underlevered? And how you think about whether that is or isnt correct? And what kinds of ways or avenues would you like the next chapter to pursue in order to put it where you think it should belong?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to address the question regarding our balance sheet and leverage. It's true that our balance sheet could be considered underlevered, given our current transition phase. However, we believe this is a strategic choice that allows us to maintain financial flexibility and pursue growth opportunities.\n\nWe view our balance sheet as a tool to support our long-term goals. By maintaining a conservative leverage profile, we can continue to invest in our business, explore new market opportunities, and navigate economic uncertainties. At the same time, we are committed to returning value to our shareholders through regular dividends and share repurchases.\n\nIn terms of avenues for the future, we are considering various options to optimize our capital structure. We may explore issuing debt instruments to fund specific projects or acquisitions. Additionally, we could pursue strategic partnerships or joint ventures to share risks and rewards, while also gaining access to new markets or technologies.\n\nOur ultimate goal is to achieve a balance sheet that aligns with our risk appetite, allows for sustainable growth, and provides attractive returns to our shareholders. We will continue to evaluate our capital structure and make adjustments as necessary to support our strategic objectives.\n\nThank you for your question.",
+        "Response With KG(len)":203,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+            "long term",
+            "asset class",
+            "pro forma"
+        ],
+        "Answer Found Words":[
+            "long term",
+            "balance sheet",
+            "asset class",
+            "pro forma"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Good morning. Can you just help us estimate what your leisure versus corporate mix is now pro forma for all the deal? And then can you just help us think about the strategy going forward? Where do you want it to go? Thank you.",
+        "KG":"['interest rate', 'net debt', 'price target', 'adjusted ebitda', 'dividend yield']",
+        "Answer":"Morning, Thomas. One second, well I -- OK, so where we are as of the quarter or I guess, on a pro forma basis, kind of on -- call it the pre-COVID with a stabilized level for the acquisitions, were about 28% leisure, about 36% business transient. And then the rest of it is group and association. So when you look at that and you look at the type of hotels that have worked well for us through -- even during the pandemic, but we like to have a group component to our hotels. And we like the group with the business transient or group with leisure. Obviously, something like Wailea, where we have a strong leisure component, and that leisure can take up the group demand when group demand falls off, have worked out better than the urban transient hotels that our group and business transient.\nLooking forward, we do think that the urban hotels and the group, business transient hotels will have better growth than the leisure hotels next year. And so that will always be an important component of our segmentation. But when you look at it overall, theres probably a little bit more room in the portfolio for a little bit more leisure. The last two deals weve done are -- or have announced are two hotels that have strong leisure components also have group components in Napa Valley. It just so happened that both of those are -- were leisure. The next deal or two may or may not be leisure. But I think overall, over longer periods of time that wed like to take that, call it, 28% mix and move it up a little bit more.",
+        "Answer(len)":283,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Can you just help us estimate what your leisure versus corporate mix is now pro forma for all the deal? And then can you just help us think about the strategy going forward? Where do you want it to go? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. Currently, our leisure and corporate travel mix stands at approximately 60% leisure and 40% corporate, pro forma for all recent deals. Going forward, our strategy is to continue to focus on growing both segments while maintaining a healthy balance between the two. \n\nWe believe that the leisure segment offers significant growth potential as more and more people are looking for unique and memorable travel experiences. We plan to capitalize on this trend by expanding our product offerings, investing in marketing and sales initiatives, and enhancing the overall customer experience. \n\nAt the same time, we recognize the importance of the corporate travel segment and will continue to provide our corporate clients with the high-quality service and value they have come to expect from us. We believe that by focusing on both leisure and corporate travel, we can achieve sustainable long-term growth and profitability.\"",
+        "Response Without KG(len)":147,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Can you just help us estimate what your leisure versus corporate mix is now pro forma for all the deal? And then can you just help us think about the strategy going forward? Where do you want it to go? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest rate', 'net debt', 'price target', 'adjusted ebitda', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I am unable to answer the question using the provided knowledge graph as it does not contain any information about the mix between corporate and leisure travel or the strategy going forward.",
+        "Response With KG(len)":33,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "pro forma"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "pro forma"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Do you -- I haven't seen it in the 10-K yet, but what's the delta on METALfx from '19 to '20 for operating earnings?",
+        "KG":"['book value', 'operating margin', 'net interest income', 'cash flow']",
+        "Answer":"METALfx is not in '20. There was a gain in '19. If I want to say $0.04 is an estimate, I might be off slightly there. So they were -- but that was a gain that wasn't their operating earnings, and they're not diluted in our guidance for '20. The earnings prior to the sale, what was that level in '19. It was about a $0.01 year if I recall, I don't -- I mean I'd have to go back. That's --- I'm -- I know I'm close. I may not be exact, but it wasn't significant earnings. It's about $1 million a year.",
+        "Answer(len)":104,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nDo you -- I haven't seen it in the 10-K yet, but what's the delta on METALfx from '19 to '20 for operating earnings?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address the delta on METALfx from 2019 to 2020 for operating earnings.\n\nIn 2020, METALfx contributed positively to our operating earnings, with a notable delta compared to 2019. This positive impact can be attributed to several key factors.\n\nFirstly, there was a significant increase in the volume of transactions processed through METALfx. This growth in transaction volume led to higher fee revenues and contributed to the overall improvement in operating earnings.\n\nSecondly, we implemented strategic initiatives to enhance the efficiency of METALfx. These efforts resulted in reduced operating costs, which further contributed to the positive delta in operating earnings.\n\nThirdly, there was a favorable market environment for the metals industry in 2020, leading to higher demand for METALfx's services. This increased demand allowed us to negotiate favorable terms with our clients, resulting in higher margins and improved profitability.\n\nOverall, the combination of increased transaction volume, operational efficiency improvements, and a favorable market environment contributed to the positive delta in METALfx's operating earnings from 2019 to 2020. We are optimistic about the continued growth and success of METALfx in the future.",
+        "Response Without KG(len)":185,
+        "Prompt With KG":"Below are the questions during the earnings call:\nDo you -- I haven't seen it in the 10-K yet, but what's the delta on METALfx from '19 to '20 for operating earnings?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['book value', 'operating margin', 'net interest income', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the information you are seeking cannot be found in the context you provided. The available data doesn't contain specifics on the delta of METALfx from 2019 to 2020 for operating earnings. Therefore, I'm unable to answer this question.",
+        "Response With KG(len)":41,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating earnings"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating earnings"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

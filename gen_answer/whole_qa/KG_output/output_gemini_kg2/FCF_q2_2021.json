@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"I wanted to follow back to the discussion around the equipment finance lift-out and maybe just the volume and rate impact. So on the volume side, you guys have been targeting a mid-single-digit rate, successfully executing there. As this matures, is this a business line that you see as accretive to that growth rate or more of a mix shift and recommitting to a mid-single-digit growth? And then on the rate side, does this represent upside going forward to a 3.20%, 3.30% near-term core NIM guide?",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"Yes. I think yes and yes. We do see it as accretive to our net interest margin, and we do see it as an opportunity to boost growth. And the guidance we've given is mid-single digits. And notwithstanding the pandemic, we really felt we would be at the high end of the range. And we feel that this could provide another boost, and really complement a very capable commercial banking franchise.",
+        "Answer(len)":71,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI wanted to follow back to the discussion around the equipment finance lift-out and maybe just the volume and rate impact. So on the volume side, you guys have been targeting a mid-single-digit rate, successfully executing there. As this matures, is this a business line that you see as accretive to that growth rate or more of a mix shift and recommitting to a mid-single-digit growth? And then on the rate side, does this represent upside going forward to a 3.20%, 3.30% near-term core NIM guide?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address the questions about the equipment finance lift-out and its impact on our business.\n\nRegarding the volume, we have been targeting a mid-single-digit growth rate and have been successful in achieving that. As this business line matures, we do see it as accretive to our overall growth rate. We believe that the equipment finance business has a lot of potential for growth, and we are committed to continuing to invest in it. We believe we can still maintain a mid-single-digit growth rate, even as this business line continues to grow.\n\nOn the rate side, we do believe that this represents some upside to our near-term core NIM guidance of 3.20% to 3.30%. The equipment finance business typically has higher margins than some of our other business lines, so as this business grows, we expect to see some improvement in our overall NIM.\n\nOverall, we are very excited about the potential of the equipment finance business. We believe it will be a major contributor to our future growth and help us to achieve our long-term goals.",
+        "Response Without KG(len)":180,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI wanted to follow back to the discussion around the equipment finance lift-out and maybe just the volume and rate impact. So on the volume side, you guys have been targeting a mid-single-digit rate, successfully executing there. As this matures, is this a business line that you see as accretive to that growth rate or more of a mix shift and recommitting to a mid-single-digit growth? And then on the rate side, does this represent upside going forward to a 3.20%, 3.30% near-term core NIM guide?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The provided information does not include data about \"operating earnings\" or \"gross profit\". Therefore, I am unable to answer your question.",
+        "Response With KG(len)":21,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "commercial banking",
+            "net interest"
+        ],
+        "Answer Found Words":[
+            "commercial banking",
+            "net interest"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

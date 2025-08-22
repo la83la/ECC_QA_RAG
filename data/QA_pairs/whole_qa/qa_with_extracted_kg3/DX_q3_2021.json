@@ -1,0 +1,26 @@
+{
+  "DX_q3_2021.txt": {
+    "0": {
+      "question": "And then a follow-up question. The $27.9 million equity raise, is that net or gross of underwriting fees?",
+      "answer": [
+        "That's going to be net of all costs related to that issue."
+      ],
+      "KG_terms": [
+        "net proceeds",
+        "investment banking",
+        "interest expense",
+        "non-interest income"
+      ],
+      "question_terms": [
+        "underwriting fees"
+      ],
+      "answer_terms": [
+        "net of"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "net of"
+      ]
+    }
+  }
+}

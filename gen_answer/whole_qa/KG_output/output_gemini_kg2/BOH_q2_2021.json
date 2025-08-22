@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"I guess, maybe the first question just on capital, Dean mentioned plans to resume share buybacks. Give us a sense of, one, as you think about going through that authorization, how -- is there a certain level in terms of overall capital payout that you are targeting and what's the binding constraint when you think about the Tier 1 leverage ratio? What's -- where are you trying to maintain those ratios, as you think about capital return, also just a possibility of a dividend hike in the back half of the year?",
+        "KG":"['interest expense', 'balance sheet', 'debt service', 'cash flow']",
+        "Answer":"Yeah. So the cut of the measurements that we look at are the -- is the Tier 1 leverage ratio. We've stated in the past that we'd like to stay above 7%. So we'll probably keep a little bit of a room above that, but that would be one measurement that would be kind of in consideration for how much we do in buybacks. In terms of the dividends, we have stated in the past that we like to be roughly 50% of our net income and dividends over the long term. So that's kind of a target that we would head toward.",
+        "Answer(len)":103,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI guess, maybe the first question just on capital, Dean mentioned plans to resume share buybacks. Give us a sense of, one, as you think about going through that authorization, how -- is there a certain level in terms of overall capital payout that you are targeting and what's the binding constraint when you think about the Tier 1 leverage ratio? What's -- where are you trying to maintain those ratios, as you think about capital return, also just a possibility of a dividend hike in the back half of the year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. We are pleased to announce our plans to resume share buybacks, reflecting our confidence in the strength of our business and our commitment to returning capital to shareholders. We aim to maintain a balance between capital returns and maintaining a strong capital position.\n\nAs we execute the share buyback authorization, we will consider various factors, including our overall capital position, earnings, and economic outlook. We do not have a specific target for the overall capital payout ratio, as we believe that flexibility is important in managing our capital allocation strategy.\n\nRegarding the Tier 1 leverage ratio, we are targeting a range of 9.0% to 9.5%. We believe this range provides an appropriate balance between supporting our growth initiatives and maintaining a strong capital position.\n\nWe will consider the possibility of a dividend hike in the back half of the year. However, our primary focus at this time is on executing our share buyback program and maintaining a strong capital position. We will communicate any updates to our dividend policy in due course.\n\nOverall, we believe that our capital allocation strategy strikes the right balance between returning capital to shareholders and supporting the long-term growth of our business.",
+        "Response Without KG(len)":202,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI guess, maybe the first question just on capital, Dean mentioned plans to resume share buybacks. Give us a sense of, one, as you think about going through that authorization, how -- is there a certain level in terms of overall capital payout that you are targeting and what's the binding constraint when you think about the Tier 1 leverage ratio? What's -- where are you trying to maintain those ratios, as you think about capital return, also just a possibility of a dividend hike in the back half of the year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'balance sheet', 'debt service', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the terms you provided are relevant to financial analysis, they are not present in the context you provided. Therefore, I cannot extract the requested information from the provided context.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "leverage ratio"
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "leverage ratio",
+            "long term"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

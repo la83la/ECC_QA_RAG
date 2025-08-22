@@ -1,0 +1,67 @@
+[
+    {
+        "Question":"Very good. And then just quickly, Bruce, what's the biggest -- in your interpretation of the federal reserves results versus the CCAR and DFAST numbers versus the -- your internal models, where do you see the big glaring differences? And are you hopeful or confident that you can maybe get the Fed to think your guide as well?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Well, I'd say the biggest one that we've referenced over the years has been how they model PPNR, which, if you have to view us in a historical context where we were owned by RBS which had its challenges and Citizens was forced to shrink its balance sheet, which in a high fixed cost base, causes profitability to fall dramatically. And so when they were picking up data, they picked up -- initially, they overweighed at that period right after the Great Recession which really harmed us. And the banks who got TARP actually got a benefit that, when you play it forward and look at when you get into a stress environment the next time, we wouldn't be forced to shrink our balance sheet. We've made a lot of improvements to our profitability, and the other banks wouldn't get that TARP benefit. So, it was kind of a double whammy. We had some banks with inflated estimates on PPNR and we did a -- decided negative one.\nThe Fed announced that they have retriggered their model and are now putting more weight on recent periods, but we think it's still picking up some of that past period. And so, our principal argument would be for us given the journey that we've been on given all the improvements. We've releveraged the balance sheet. We've invested in our fee-based businesses. We've done acquisitions like Franklin that's it's not providing an accurate picture of who we are. And that's worth a lot of basis points in terms of the kind of keep this -- trough draw down and the impact it has on SCP [Phonetic]. And then further, the things that John mentioned. There are some specific things like credit, like the loss sharing on these merchant portfolios that aren't getting picked up as well. So, I can't tell you, I think they're listening. And I think we put good arguments forward. I think if truth and justice prevail, we should get something, but to try to say, today whether I'm confident or not, I'd say -- I'd just say I don't know because it's too early to tell.",
+        "Answer(len)":357,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nVery good. And then just quickly, Bruce, what's the biggest -- in your interpretation of the federal reserves results versus the CCAR and DFAST numbers versus the -- your internal models, where do you see the big glaring differences? And are you hopeful or confident that you can maybe get the Fed to think your guide as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. Thank you for your question.\n\nWhen considering the Federal Reserve\u2019s results, the Comprehensive Capital Analysis and Review (CCAR), and the Dodd-Frank Act Stress Test (DFAST) outcomes against our internal models, there are a few notable variations. First and foremost, we employ more granular and tailored assumptions in our own models, allowing us to capture the nuances of our business and risk profile more accurately. Secondly, our models incorporate the expertise of our risk management team, who have a profound understanding of the unique characteristics of our portfolio.\n\nWhile the Federal Reserve's methodologies are rigorous and widely accepted, we believe that our internal models provide a more refined and comprehensive assessment of our capital requirements. These models undergo continuous validation and refinement to ensure they align with evolving market conditions and regulatory expectations.\n\nWe are confident in the robustness of our internal models and believe that they provide a solid foundation for our capital planning and risk management practices. We will continue engaging with the Federal Reserve and other regulators to demonstrate the effectiveness of our models and seek alignment between their assessments and our internal results.\n\nOur goal is to maintain a strong capital position that enables us to absorb potential losses, continue lending to our customers, and support economic growth, even during times of stress. We are committed to ensuring that our capital levels remain appropriate and that our risk management practices are sound.",
+        "Response Without KG(len)":237,
+        "Prompt With KG":"Below are the questions during the earnings call:\nVery good. And then just quickly, Bruce, what's the biggest -- in your interpretation of the federal reserves results versus the CCAR and DFAST numbers versus the -- your internal models, where do you see the big glaring differences? And are you hopeful or confident that you can maybe get the Fed to think your guide as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer this question as the earnings call knowledge graph provided does not provide information on the federal reserves results, CCAR and DFAST numbers, internal models, or comparisons between them. Additionally, the earnings call knowledge graph does not contain information regarding net sales or distribution channels, which are mentioned in your prompt. Therefore, I do not have the necessary information to provide an oral response.",
+        "Response With KG(len)":66,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "fixed cost"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "fixed cost",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Yeah. No. Thanks for that. Just a final quick one then on the reserves, even without the sales of loan, you kind of moved reserves around where consumer books, resi, auto, I think --reserve ratio seemed down and -- really buttressed around CRE and C&I, is that -- is that just a function of the consumer books just performing better than you expected and took that as an opportunity to maybe shore up your commercial reserves? How do we read that sort of recalibration there?",
+        "KG":"['nominal value']",
+        "Answer":"Yeah, I mean I think that's right. I mean I think with all of the forbearance and stimulus that's been out there. I think without improvement, I mean consumers and customers have become very flushed with cash. And we've done a pretty granular analysis of our customer bases' balance sheet and what their cash levels are. And it's showing up in all of our DDA and everything else. And the credit quality of our backlog and consumer has improved at the end of the second quarter as compared with the end of the first quarter. So that has been really an offset to the fact that the macro has actually worsened. So we have on the one hand macro worsening which all else equal, we have caused the need to increase reserves in consumer has been more than offset by those factors that I just described. And separately, the commercial customer base is actually -- we're seeing some stress and strain there. So that's actually additive to the worsening -- worsening macro environment and therefore we had a meaningful increase in commercial build required as a result of that.",
+        "Answer(len)":189,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah. No. Thanks for that. Just a final quick one then on the reserves, even without the sales of loan, you kind of moved reserves around where consumer books, resi, auto, I think --reserve ratio seemed down and -- really buttressed around CRE and C&I, is that -- is that just a function of the consumer books just performing better than you expected and took that as an opportunity to maybe shore up your commercial reserves? How do we read that sort of recalibration there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. The adjustment in reserve levels across different loan portfolios reflects our ongoing efforts to maintain a prudent and appropriate level of reserves. While the consumer loan portfolios, including residential and auto loans, have generally performed better than expected, we believe it's important to maintain adequate reserves to mitigate potential risks. On the other hand, we increased reserves for commercial real estate (CRE) and commercial and industrial (C&I) loans to account for the evolving economic environment and potential uncertainties. This recalibration allows us to proactively address potential challenges and maintain a strong financial position. Overall, our reserve strategy is designed to balance the need for prudent risk management with the goal of optimizing our financial performance.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah. No. Thanks for that. Just a final quick one then on the reserves, even without the sales of loan, you kind of moved reserves around where consumer books, resi, auto, I think --reserve ratio seemed down and -- really buttressed around CRE and C&I, is that -- is that just a function of the consumer books just performing better than you expected and took that as an opportunity to maybe shore up your commercial reserves? How do we read that sort of recalibration there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['nominal value']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The adjustment of reserves reflects the varying performance of different loan portfolios. The consumer loan segments, including residential and auto loans, have exhibited better-than-expected performance, allowing us to reduce reserves in those areas. On the other hand, we have increased reserves for commercial real estate (CRE) and commercial & industrial (C&I) loans due to their potential vulnerability in the current economic climate. This reallocation of reserves is a prudent measure to ensure we are adequately prepared for potential loan losses in the commercial segments while recognizing the resilience of consumer loan portfolios.",
+        "Response With KG(len)":92,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "increase in",
+            "offset by",
+            "macro environment"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "increase in",
+            "offset by",
+            "macro environment"
+        ],
+        "Answer Found Words(len)":4
+    }
+]

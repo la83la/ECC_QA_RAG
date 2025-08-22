@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Yes, nice quarter. Thanks for taking the question. Maybe I can start some P&L question. Scott, gross margin was a touch light in the quarter. Just maybe walk us through how you get back up to the 76%, 77% guidance through the back part of the year. What gives you the confidence?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Well, it was a touch light, but keep in mind there are a couple of moving pieces. One was, we had about 180 basis point hit from foreign exchange, primarily due to these hedge contracts where they are downsides and it works opposite of the benefit that we get with the translation of sales from outside of the U.S. But that was more than slumped by 230 basis points from manufacturing efficiencies and lower special COVID expenses than what we had in the second quarter. So, you got FX and manufacturing efficiencies at play and we came in 10 basis points short at the bottom end of our range for the full year gross margin guidance. As we are probably, right now, looking at something that is closer to the lower end of the 76% to 77% range. But it's probably too early to get more granular than that Robby.",
+        "Answer(len)":150,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, nice quarter. Thanks for taking the question. Maybe I can start some P&L question. Scott, gross margin was a touch light in the quarter. Just maybe walk us through how you get back up to the 76%, 77% guidance through the back part of the year. What gives you the confidence?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. Our gross margin was slightly below our expectations in this quarter due to a number of factors, including higher component costs and some inefficiencies in our production process. However, we are confident that we will be able to improve our gross margin in the coming quarters and reach our guidance of 76% to 77%.\n\nWe believe that we can achieve this improvement through a number of initiatives. First, we are working with our suppliers to reduce the cost of our components. Second, we are implementing a number of process improvements in our factories to reduce waste and improve efficiency. And third, we are raising our prices to offset the impact of higher costs.\n\nWe are confident that these initiatives will be successful and that we will be able to achieve our gross margin target. We are also confident that we will continue to grow our revenue and market share, and that we will continue to be a profitable and successful company.",
+        "Response Without KG(len)":167,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, nice quarter. Thanks for taking the question. Maybe I can start some P&L question. Scott, gross margin was a touch light in the quarter. Just maybe walk us through how you get back up to the 76%, 77% guidance through the back part of the year. What gives you the confidence?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for the question. While our gross margin was slightly below expectations this quarter, we remain confident in our ability to achieve our guidance of 76% to 77% by the end of the year. Several factors contribute to this confidence.\n\nFirstly, we have already identified areas where we can improve our cost structure and are actively implementing measures to address them. These measures include optimizing our supply chain, improving operational efficiency, and renegotiating contracts with suppliers.\n\nSecondly, we are seeing strong demand for our products and services, which is expected to continue throughout the year. This will allow us to spread our fixed costs over a larger volume of sales, resulting in improved gross margins.\n\nLastly, we have a strong track record of consistently delivering on our commitments, and we are confident that we will execute our plans and achieve our margin targets.",
+        "Response With KG(len)":144,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "foreign exchange"
+        ],
+        "Answer Found Words":[
+            "foreign exchange",
+            "gross margin"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

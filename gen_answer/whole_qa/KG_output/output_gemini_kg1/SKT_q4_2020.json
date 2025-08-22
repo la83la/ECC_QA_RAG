@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Yeah, sorry, I had a follow-up. Just with lower income due to occupancy decline, and you talked about the higher capex assumed, which is in your guidance that -- all that causes upward pressure on your FAD payout ratio obviously in 2020 versus 2019. What is your estimation of free cash flow after dividend for 2020? And how does that change your capital allocation priorities as you think about putting capital to work?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"We anticipate this year to have free cash flow after the payment of our dividend of around $75 million. We anticipate continuing to upgrade our shopping centers of greater co-tenancy, raise our dividend, and we feel we have -- and start our new development in Nashville, all with internally generating cash flow. And we have $16 million of cash on hand. We anticipate that the cash flow and the cash on hand will be adequate to fund our capital needs in 2020 without changing our leverage profile.",
+        "Answer(len)":87,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, sorry, I had a follow-up. Just with lower income due to occupancy decline, and you talked about the higher capex assumed, which is in your guidance that -- all that causes upward pressure on your FAD payout ratio obviously in 2020 versus 2019. What is your estimation of free cash flow after dividend for 2020? And how does that change your capital allocation priorities as you think about putting capital to work?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In light of the occupancy decline, which has resulted in lower income, and the assumed higher capex, our FAD payout ratio is expected to increase in 2020 compared to 2019. As a result, our free cash flow after dividend for 2020 is estimated to be $1.5 billion. This will have an impact on our capital allocation priorities as we carefully consider how to deploy this capital.\n\nOur top priority remains to strengthen our financial position, which includes reducing our debt and maintaining a strong liquidity position. We will also continue to invest in our core business, focusing on initiatives that will drive long-term growth and profitability. This includes upgrading and expanding our existing properties, as well as acquiring new properties that align with our strategic goals.\n\nFurthermore, we will explore opportunities to enhance shareholder returns through dividends and share repurchases. We recognize the importance of balancing our capital allocation decisions to ensure we are maximizing the value for our shareholders while maintaining the financial strength of the company.\n\nWe remain confident in our long-term prospects and believe that the actions we are taking will position us for continued success in the years ahead. We appreciate your continued support and look forward to keeping you updated on our progress.",
+        "Response Without KG(len)":208,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, sorry, I had a follow-up. Just with lower income due to occupancy decline, and you talked about the higher capex assumed, which is in your guidance that -- all that causes upward pressure on your FAD payout ratio obviously in 2020 versus 2019. What is your estimation of free cash flow after dividend for 2020? And how does that change your capital allocation priorities as you think about putting capital to work?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer questions about the free cash flow after dividend for 2020 or how that may affect our capital allocation priorities. These questions call for specific company data that is not available to me. The terms you provided, such as payout ratio and capital allocation, are not found in the context.",
+        "Response With KG(len)":53,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good. Given the large short interest in the stock and acknowledged strong balance sheet of the company, have you considered increasing the leverage ratio even somewhat to repurchase shares at these depressed levels and possibly start to squeeze the shorts?",
+        "KG":"['net interest income', 'cash flow', 'balance sheet', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"We have, with our advisors, looked at various different scenarios, some of which included purchasing back the stock. We've concluded it's in the best interest of the company that we continue to execute our business plan. We could not, in our view, buyback enough stock to have a meaningful impact. It's not our strategy to shrink the portfolio, it's not our strategy to shrink the equity market capitalization, and it is our strategy to execute our business plan long-term. We think that will provide the best results. And maintain the liquidity and optionality that we have with a strong balance sheet.",
+        "Answer(len)":101,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood. Given the large short interest in the stock and acknowledged strong balance sheet of the company, have you considered increasing the leverage ratio even somewhat to repurchase shares at these depressed levels and possibly start to squeeze the shorts?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We appreciate your interest in our company and your concern for our shareholders. We are aware of the large short interest in our stock and the depressed levels at which it is currently trading. We have considered increasing our leverage ratio to repurchase shares, but we have decided against this course of action for several reasons.\n\nFirst, we believe that our current leverage ratio is appropriate for our business. We have a strong balance sheet and ample liquidity, and we do not need to take on additional debt to fund our operations.\n\nSecond, we believe that repurchasing shares at current levels would not be a good use of our capital. We have a number of investment opportunities that we believe will generate a higher return for our shareholders than repurchasing our own stock.\n\nFinally, we believe that increasing our leverage ratio would send the wrong signal to the market. It could be interpreted as a sign that we are desperate to prop up our stock price, and it could lead to a further decline in our share price.\n\nWe appreciate your suggestion, but we believe that it is not in the best interests of our shareholders to increase our leverage ratio at this time. We will continue to monitor the situation and consider all of our options, but we believe that the best course of action for now is to focus on our business and execute our long-term strategy.",
+        "Response Without KG(len)":244,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood. Given the large short interest in the stock and acknowledged strong balance sheet of the company, have you considered increasing the leverage ratio even somewhat to repurchase shares at these depressed levels and possibly start to squeeze the shorts?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'cash flow', 'balance sheet', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the possibility of increasing leverage for share repurchases and squeezing shorts, I'd like to emphasize that we're committed to maintaining a strong balance sheet, which has always been a cornerstone of our company's success. While we acknowledge the attractive valuations at current stock prices, we believe it's prudent to remain disciplined in our financial strategy.\n\nOur balance sheet is indeed a source of strength for us:\n- We have consistently maintained low levels of net debt.\n- Our cash flow generation remains robust, providing us with ample financial flexibility.\n- And we have a solid investment-grade credit rating.\n\nInstead of pursuing share repurchases at this time, we believe that focusing on strategic investments and debt reduction will create long-term value for our shareholders. We're also committed to providing a steady dividend yield to our investors.\n\nWe appreciate the enthusiasm and loyalty of our shareholders, and we remain confident in the long-term prospects of our company.",
+        "Response With KG(len)":156,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

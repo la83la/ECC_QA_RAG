@@ -1,0 +1,27 @@
+{
+  "SUN_q2_2021.txt": {
+    "0": {
+      "question": "Thats really helpful. Thank you and then the rest of mine were answered. So I just had one thats more housekeeping. So just to clarify the four times leverage target, does that include the effect of the acquisitions? Is that pro forma for the pre-synergies EBITDA and the cash out for the acquisition?",
+      "answer": [
+        "Yes. Good question. I think as we look out and we look at the funding for this acquisition here, clearly we have ability to put it on our revolver, use revolver and operating cash flow. But we are evaluating some other alternatives as well, not being too specific to make this acquisition kind of leverage neutral on its own. I will say though, there are no plans to issue common equity to fund any of this acquisition."
+      ],
+      "KG_terms": [
+        "interest rate",
+        "net debt",
+        "price target",
+        "adjusted ebitda",
+        "dividend yield"
+      ],
+      "question_terms": [
+        "pro forma"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow"
+      ]
+    }
+  }
+}

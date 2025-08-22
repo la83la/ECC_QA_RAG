@@ -1,0 +1,115 @@
+[
+    {
+        "Question":"Okay. That's helpful. And then lastly, a gross margin question for Mike and then I'll hop back in the queue. Mike, I thought I heard you say that the PES gross margin improvement sequentially was 600 basis points in the quarter one. Did I hear you correctly? And two, if so, what comprised that 600 basis points? And can you help us to see the shape of the things that are driving the improvement as we look ahead through calendar 2020? Thank you.",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Sure. Yes, Craig, you did hear that correctly. So we did see a 600 basis point improvement in the gross margin, which also helps their profitability in the quarter and help the company's profitability. So yes -- and what really drove that there were -- there were two pieces of that. So we've been taking cost out of that structure and become much more efficient over the last two quarters. So we certainly saw -- a good chunk of that was cost reduction, but we also had saw some benefits from the yield programs that that we put in place. And the new -- I'd call the new operations management both at the corporate level as well as at the PES level have certainly, I think, helped to put a better approach to some of the challenges that we have there.\nSo, we certainly have seen some benefits from the yield as well. I would say probably -- on that I'd probably say it was probably more toward the cost structure benefits than yield, but certainly we are seeing improvements in yield. And so when we look out into 2020, as we said, we're still looking for an incremental 600 basis points improvement in the gross margin for PES as we moved through the year here. And I think the majority of that now is going to come from, I'd say, the harder work of characterizing processes and again improving yield. So I think that's going to -- it's going to come slower than the first 600 basis points, but I think we're on a path to get that in. And I would expect we'll see a small improvement in Q1 and we should see incremental, more incremental improvement in Q2.",
+        "Answer(len)":291,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. That's helpful. And then lastly, a gross margin question for Mike and then I'll hop back in the queue. Mike, I thought I heard you say that the PES gross margin improvement sequentially was 600 basis points in the quarter one. Did I hear you correctly? And two, if so, what comprised that 600 basis points? And can you help us to see the shape of the things that are driving the improvement as we look ahead through calendar 2020? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. So, yes, you did hear me correctly. The PES gross margin improvement sequentially was 600 basis points in Q1. This was driven by a number of factors, including:\n\n- Improved product mix, with a higher proportion of higher-margin products being sold.\n- Lower input costs, due to favorable commodity prices and improved sourcing.\n- Manufacturing efficiencies, as we continue to optimize our production processes.\n\nLooking ahead, we expect to see continued improvement in PES gross margins over the course of calendar 2020. This is due to a number of factors, including:\n\n- Continued focus on improving product mix.\n- Ongoing efforts to reduce input costs.\n- Further manufacturing efficiencies.\n\nWe are confident that these efforts will continue to drive improved profitability for our PES business.",
+        "Response Without KG(len)":126,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. That's helpful. And then lastly, a gross margin question for Mike and then I'll hop back in the queue. Mike, I thought I heard you say that the PES gross margin improvement sequentially was 600 basis points in the quarter one. Did I hear you correctly? And two, if so, what comprised that 600 basis points? And can you help us to see the shape of the things that are driving the improvement as we look ahead through calendar 2020? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"\"Thank you for your question. Yes, you heard me correctly. Our PES gross margin improved sequentially by 600 basis points in Q1. This significant improvement was primarily driven by three factors: favorable product mix, improved manufacturing efficiencies, and cost reduction initiatives.\n\nFirstly, we saw a shift in our product mix towards higher-margin products, such as our new line of energy-efficient appliances. These products have been well-received by our customers and have contributed to the overall margin improvement.\n\nSecondly, we've been working hard to improve our manufacturing processes and reduce costs. We've been able to streamline our operations and reduce waste, leading to improved efficiency and cost savings.\n\nAnd finally, we've also implemented several cost reduction initiatives, such as renegotiating contracts with suppliers and optimizing our logistics network. This contributed to lower expenses and higher margins.\n\nLooking ahead, we expect to see a continuation of these positive trends in our PES gross margin. We have a strong pipeline of new products that will further enhance our product mix, and we're continuously working on improving our manufacturing processes and reducing costs. We're confident that we can sustain and improve our gross margin in the coming quarters.\"",
+        "Response With KG(len)":194,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And can you just refresh us on what the other programs are for gross margin enhancement and how they could play out through the year? Thanks for indulging the follow-up.",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Well, so on all of our businesses and PES is part of this. We have some fairly aggressive cost reduction programs that we have in place that center around those supply chain as well as yields. So while the yield challenges are probably more pronounced in PES, we believe we have yield opportunities both in ACS and the EMS business as well. And again, I think from a supply chain standpoint and procurement standpoint, we believe those are big opportunities for us. So when we think about -- as we progress into 2020, right, we're expecting to see some nice fall through on incremental revenues, right. I would expect that going forward we should be seeing fall throughs in the 60% above adjusted gross margin. So I think we're pretty encouraged by the programs that we have in place to really kind of fuel our gross margin improvements.",
+        "Answer(len)":148,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd can you just refresh us on what the other programs are for gross margin enhancement and how they could play out through the year? Thanks for indulging the follow-up.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Absolutely. To enhance our gross margin, we have a multi-faceted approach. Firstly, we are continuously optimizing our cost structure through strategic sourcing, operational efficiencies, and disciplined cost management. Secondly, we are focused on driving volume growth through product innovation, market penetration, and geographic expansion. Thirdly, we are leveraging technology to improve productivity, enhance operational efficiency, and drive down costs. Lastly, we are actively managing our pricing strategy to capture value for our products and services while remaining competitive in the market. These initiatives will collectively contribute to margin expansion throughout the year.\"",
+        "Response Without KG(len)":92,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd can you just refresh us on what the other programs are for gross margin enhancement and how they could play out through the year? Thanks for indulging the follow-up.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. In terms of other programs for gross margin enhancement, we are focused on driving top-line growth through organic sales, optimizing our product mix, and improving our supply chain efficiency. We expect these initiatives to contribute to a gradual improvement in our gross margin throughout the year. By enhancing our product portfolio and catering to customer preferences, we aim to increase our average selling prices and capture market share. Additionally, we are exploring opportunities to optimize our supply chain, reduce costs, and enhance productivity, which will further contribute to margin expansion. We believe these ongoing efforts will positively impact our overall profitability and position us for long-term success.",
+        "Response With KG(len)":108,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Great. That's helpful. And maybe Mike, in terms of mitigating the supply chain issues that all technology companies are going through right now as it relates to the coronavirus. One, what are some of the things you can do in the supply chain? And maybe the kind of question I'm looking at is, are you building inventory in certain areas from other suppliers? And then how does that impact the gross margin line at least in the near term in terms of mitigating some of these supply issues?",
+        "KG":"['gross margin', 'operating margin', 'price target', 'operating profit', 'operating income', 'top line', 'net sales', 'organic sales', 'net debt', 'market share', 'public sector']",
+        "Answer":"I would actually say that the one thing that we're trying to do, Patrick, is to leverage our global footprint with respect to where we would be producing some of these materials. So, again, if we struggle or the challenges in terms of getting product or getting product into or out of our China factories means that we'll look to move production to other areas that we have qualified for similar materials. So that probably puts a little bit of a strain on the gross margin in terms of looking at maybe incremental freight costs and whatnot. I don't think it will have a material impact on gross margins in the quarter, certainly not nearly as much as what we're seeing from reduced volumes. But that's -- that I think is how we're more or less managing through that is through our global footprint.",
+        "Answer(len)":144,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. That's helpful. And maybe Mike, in terms of mitigating the supply chain issues that all technology companies are going through right now as it relates to the coronavirus. One, what are some of the things you can do in the supply chain? And maybe the kind of question I'm looking at is, are you building inventory in certain areas from other suppliers? And then how does that impact the gross margin line at least in the near term in terms of mitigating some of these supply issues?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The supply chain issues are indeed a major concern, and we are taking several steps to mitigate their impact. Firstly, we are working closely with our suppliers to ensure timely deliveries. We have also diversified our supplier base and increased our inventory levels in certain areas. While this may have a short-term impact on our gross margin, we believe it's a necessary step to ensure continuity of operations and meet customer demand. Additionally, we are actively exploring alternative sourcing options and leveraging technology to improve supply chain efficiency. Our goal is to minimize disruptions and continue delivering our products and services to our customers without compromising on quality.",
+        "Response Without KG(len)":109,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. That's helpful. And maybe Mike, in terms of mitigating the supply chain issues that all technology companies are going through right now as it relates to the coronavirus. One, what are some of the things you can do in the supply chain? And maybe the kind of question I'm looking at is, are you building inventory in certain areas from other suppliers? And then how does that impact the gross margin line at least in the near term in terms of mitigating some of these supply issues?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'operating margin', 'price target', 'operating profit', 'operating income', 'top line', 'net sales', 'organic sales', 'net debt', 'market share', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the supply chain issues, we're taking several steps to mitigate their impact. Firstly, we're working closely with our suppliers to secure components and materials and exploring alternative sources to diversify our supply chain. We're also building inventory in certain areas from other suppliers to ensure we meet customer demand. While these measures may temporarily impact our gross margin in the near term, they're crucial for maintaining our operations and customer satisfaction. We're confident that these proactive actions will enable us to navigate the current challenges and emerge stronger in the long run.",
+        "Response With KG(len)":93,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay, great. And final question from me, you mentioned that, it could take another quarter or two for markets like industrial and automotive to filing turnaround. On the industrial segment side, where do you believe you'll see the initial turn in kind of what marketplaces? And I guess how fast could you ramp up to meet demand because when you talk to some of the semiconductor company, it looks like a lot of those markets are at a bottom, some are beginning to turn, how do you look at it from your business perspective?",
+        "KG":"['operating profit']",
+        "Answer":"So from the industrial side, we would see -- we think the turnaround coming in more on the industrial equipment, which would be in our PES business, specifically in the variable frequency drives. And as business starts picking up capital spending those equipment spending increases. And so, we think that's where we would see it. And certainly that's an area in the past where we've seen it recovered very, very quickly. It goes down quickly, comes back quickly. We know that the inventory in the system -- in the supply chain system is now down to reasonable level. So if there's any uptake in industrial activity, we'll see it come through quickly.",
+        "Answer(len)":112,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, great. And final question from me, you mentioned that, it could take another quarter or two for markets like industrial and automotive to filing turnaround. On the industrial segment side, where do you believe you'll see the initial turn in kind of what marketplaces? And I guess how fast could you ramp up to meet demand because when you talk to some of the semiconductor company, it looks like a lot of those markets are at a bottom, some are beginning to turn, how do you look at it from your business perspective?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In the industrial segment, we anticipate the initial turnaround to occur in the automation and robotics markets. These sectors are showing signs of recovery as companies look to automate their operations to improve efficiency and reduce costs. We also expect to see growth in the energy and infrastructure markets as government spending on these sectors increases. To meet the rising demand, we are ramping up our production capacity and investing in new technologies to ensure we can deliver high-quality products to our customers in a timely manner. We believe that by adapting to the changing market dynamics and focusing on key growth areas, we can accelerate the turnaround in the industrial segment and capitalize on the opportunities that lie ahead.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, great. And final question from me, you mentioned that, it could take another quarter or two for markets like industrial and automotive to filing turnaround. On the industrial segment side, where do you believe you'll see the initial turn in kind of what marketplaces? And I guess how fast could you ramp up to meet demand because when you talk to some of the semiconductor company, it looks like a lot of those markets are at a bottom, some are beginning to turn, how do you look at it from your business perspective?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In the industrial segment, we anticipate the initial turn to occur in markets related to factory automation, robotics, and renewable energy. These sectors have shown signs of recovery and are expected to drive demand for our products. We are closely monitoring market trends and customer feedback to ensure we can ramp up production quickly to meet this demand. We are confident in our ability to capture growth opportunities and improve our operating profit as these markets continue to improve.",
+        "Response With KG(len)":79,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

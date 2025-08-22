@@ -1,0 +1,74 @@
+{
+  "WSO_q1_2021.txt": {
+    "0": {
+      "question": "Yes. We're starting to see a definite uptick in the commercial rooftop units. So will it be at the same magnitude we saw at the rush back on residential? We're not sure yet. The federal government is pushing for retrofits in schools and things like that, that would impact the demand as well. They are creating or have created incentives to change HVAC systems to be reinstalled in schools and I think eventually to even larger buildings and schools.",
+      "answer": [
+        "Right. That's all part of the -- Biden's big plan for the infrastructure. We're seeing there's a big block of money in there for school rehabilitation. And also, we're seeing other legislations, right, the move to Congress where energy credits will go to commercial buildings for improving their energy efficiency also."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "energy efficiency"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "energy efficiency"
+      ]
+    },
+    "1": {
+      "question": "Got it. And I would assume you still have some kind of -- I guess we're just trying to still parse out the strong selling margin. I mean was any of that due to kind of -- I mean price cost is the wrong way to put it for you guys because you basically pay for the units. That is your cost. But was any of that due to kind of inventory dynamics, stuff you had on hand before all these price increases are going through? Like should we assume the gross margin stays this way? Or is it going to kind of narrow over the course of the year?",
+      "answer": [
+        "It's -- one of our major focuses, again, is being able to maintain and grow our gross profit. So we've got a lot of initiatives in place to make sure that we can continue our growth in gross margin. That's our plan."
+      ],
+      "KG_terms": [
+        "gross profit",
+        "operating income",
+        "operating margin",
+        "profit margin",
+        "net sales",
+        "operating profit",
+        "adjusted ebitda",
+        "gross profit margin",
+        "operating earnings",
+        "ebitda margin",
+        "unearned income",
+        "pro forma",
+        "accelerated depreciation",
+        "income tax",
+        "cost of revenue",
+        "adjusted ebitda margin",
+        "income margin",
+        "our net",
+        "operating profit margin",
+        "our lifo",
+        "real estate",
+        "operating activities",
+        "financial statements",
+        "discontinued operations",
+        "tax expense",
+        "net cash",
+        "annual report",
+        "foreign exchange",
+        "goodwill impairment"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "gross profit"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": [
+        "gross profit"
+      ]
+    }
+  }
+}

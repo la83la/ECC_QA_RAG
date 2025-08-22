@@ -1,0 +1,64 @@
+[
+    {
+        "Question":"Got it. I appreciate that. And it definitely feels like the need is there and the budget authority is there, too. And then maybe on margins, just kind of continuing to outperform there.\nObviously, the longer-term investor day target is 10.5%. I think you've got tailwinds from mix shift in cost containment that you outlined at the investor day, partially offset by investment growth. Are you managing to a 10.5% number? Or is there upside to that if you can kind of continue to outperform on mix shift and cost containment?",
+        "KG":"['net cash']",
+        "Answer":"Yes. We're not managing to mid-10s. In fact, we're very pleased with 10.9% for this quarter. I mean because really, it speaks to our operational performance, our discipline around cost control and solid fundamentals.\nAnd we have an expectation of ourselves to continue that going forward. The raise to approximately 11% is a reality of that, that we're seeing really good mix shift in terms of our contract types, the discipline that we've had. We're going to stay focused on that as well as the core business fundamentals that we've talked about and given the volatility that we're experiencing. So that's what we're moving to.\nThat's why we're confident about around 11% for the full year, but it's really the fundamentals that we've been focused on that's gotten us to 10.9% at this point.",
+        "Answer(len)":134,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. I appreciate that. And it definitely feels like the need is there and the budget authority is there, too. And then maybe on margins, just kind of continuing to outperform there.\nObviously, the longer-term investor day target is 10.5%. I think you've got tailwinds from mix shift in cost containment that you outlined at the investor day, partially offset by investment growth. Are you managing to a 10.5% number? Or is there upside to that if you can kind of continue to outperform on mix shift and cost containment?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, while we are enthused about the demand and budget availability, we must remember that delivering on promises is crucial. Our long-term investor day objective is to achieve a 10.5% margin, driven by favorable mix shifts and cost containment efforts, although somewhat countered by investment growth. Currently, we are not managing towards a specific margin number. Our focus remains on executing our strategic initiatives and delivering value to our customers. If we can continue to overperform in mix shift and cost containment, there may be upside potential beyond the 10.5% target. However, it's important to note that we will continue to invest in our business to drive long-term growth and maintain our leadership position. Thank you.",
+        "Response Without KG(len)":116,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. I appreciate that. And it definitely feels like the need is there and the budget authority is there, too. And then maybe on margins, just kind of continuing to outperform there.\nObviously, the longer-term investor day target is 10.5%. I think you've got tailwinds from mix shift in cost containment that you outlined at the investor day, partially offset by investment growth. Are you managing to a 10.5% number? Or is there upside to that if you can kind of continue to outperform on mix shift and cost containment?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the 10.5% long-term investor day target for margins, we are actively managing towards that goal. However, it's important to consider both the tailwinds and headwinds that could impact our performance. On the positive side, we anticipate continued benefits from mix shift and cost containment initiatives. These factors have been instrumental in our recent margin outperformance. On the other hand, we recognize that ongoing investments in growth areas may exert some pressure on our margins. As such, while we are committed to reaching the 10.5% target, we will also remain vigilant in monitoring and managing our expenses to ensure we strike the right balance between growth and profitability.",
+        "Response With KG(len)":108,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cost control",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "cost control",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"That's great. Thanks. And then I guess maybe one for Lloyd. Just on the free cash flow guidance change.\nAnd I know you mentioned kind of the lower top line, but I think the EBITDA kind of dollars guidance is not that different. Is it more just a collection timing kind of thing? Or any more kind of detail you could give there?",
+        "KG":"['net cash', 'loss ratio']",
+        "Answer":"Yes. Matt, cash definitely was lighter due to some of the headwinds we talked about in revenue. But specifically around cash. We had lower collections, some of that was just due to revenue being a little bit lower funding delays, the New Year celebration following Q3.\nAt the same time, we had higher disbursements and payroll expense. So the incremental impact is about $35 million of collection slipped, increase in payroll expense. That being said, we're still focused on 100% cash flow conversion for the year. And I'd also sort of offer the following context.\nThis year, we had the Liberty acquisition as well as added interest from the June bond issuance, and that's kind of offset some of the operational improvements that we've made. And that being said, as you heard in my prepared remarks, we're laser-focused on this. We expect it to improve going forward. as we sort of work through these near-term headwinds, if you will.",
+        "Answer(len)":159,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's great. Thanks. And then I guess maybe one for Lloyd. Just on the free cash flow guidance change.\nAnd I know you mentioned kind of the lower top line, but I think the EBITDA kind of dollars guidance is not that different. Is it more just a collection timing kind of thing? Or any more kind of detail you could give there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The change in our free cash flow guidance is primarily due to timing differences, particularly in the collection of customer receivables. While our EBITDA guidance has remained relatively stable, we anticipate a slower pace of collections in the coming quarters. This will temporarily impact our cash flow, but we expect it to normalize over time. We are actively working on optimizing our working capital management and implementing strategies to improve our collection efficiency. We remain confident in our long-term cash flow generation potential and our ability to deliver sustainable shareholder returns.",
+        "Response Without KG(len)":92,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's great. Thanks. And then I guess maybe one for Lloyd. Just on the free cash flow guidance change.\nAnd I know you mentioned kind of the lower top line, but I think the EBITDA kind of dollars guidance is not that different. Is it more just a collection timing kind of thing? Or any more kind of detail you could give there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our revised free cash flow guidance, it's not solely attributable to lower top-line expectations. While our EBITDA guidance in dollar terms hasn't changed significantly, we do anticipate a shift in collection timing. This means that while our profitability may not be materially impacted, there may be some temporary fluctuations in our cash flow patterns. We're actively monitoring the situation and taking steps to optimize our collections process to minimize any potential impact on our overall financial performance.",
+        "Response With KG(len)":78,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in",
+            "cash flow",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "increase in",
+            "cash flow",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

@@ -1,0 +1,23 @@
+{
+  "MO_q4_2021.txt": {
+    "0": {
+      "question": "You only have a minority stake in JUUL, so do you -- I mean, what's your strategy there for this 2030 vision in the e-vapor category? It's just you'll only be able to participate in the e-vapor category through your minority stake in JUUL. Or do you have some other strategy there?",
+      "answer": [
+        "There -- our only participation in the e-vapor category would be through our minority investment in JUUL. And I think if you step back and see the success JUUL had in the marketplace with converting adult smokers to the e-vapor category, you'll see that it still has the lead in market share in the U.S. with adult tobacco consumers."
+      ],
+      "KG_terms": [
+        "operating profit"
+      ],
+      "question_terms": [
+        "minority stake"
+      ],
+      "answer_terms": [
+        "market share"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "market share"
+      ]
+    }
+  }
+}

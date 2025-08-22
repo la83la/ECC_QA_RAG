@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thank you. First question, could you maybe give a little bit of an update on your thoughts on the telecom petition docket and couple of the proposal that were made? And just your thoughts on the feasibility of that and what potential impact that could have on the system and on APS as well?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yeah. Insoo, it's Jeff. The process, there has been some draft rule proposals that were put out. And if we want to go into any more detail, let Barbara talk about it. But one of the major challenges we have here in Arizona is that we're not in an organized market. And to make the retail competition effective, I think, you've really got to be in an RTO and have that underlying framework, and you've also got to have a fair amount of infrastructure around resource adequacy.\nWe're in a time, if you go back to the original competition discussion back in the early 2000s, there was a lot more capacity, there was an overbuild of capacity. And so, capacity was not as tight. We're in a much tighter capacity markets, so it would be really risky to move forward without strong resource adequacy frameworks. And this is a pretty lean commission. And so how you would put in place the infrastructure that would ensure resource adequacy, how would you deal with the market structure that moves beyond scheduling -- independent scheduling administrator, which is what we had in the last go around, into an actual RTO type of Independent system operator. And then how would you actually address the arbitrage, the gaming that could happen around the trading and prices and customer-facing situation.\nSo it's just really difficult for me to see how you put all those in place to make this effective. But obviously, this is early in the discussion on where those rules are. And so we'll engage and share that perspective with the commission.",
+        "Answer(len)":268,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. First question, could you maybe give a little bit of an update on your thoughts on the telecom petition docket and couple of the proposal that were made? And just your thoughts on the feasibility of that and what potential impact that could have on the system and on APS as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We're closely monitoring the ongoing proceedings surrounding the telecom petition docket. The proposals presented have the potential to reshape the industry landscape and impact our company, APS, in various ways. Here are some key points to consider:\n\nFeasibility: The proposals, if implemented, could introduce significant changes to the telecommunications sector. However, the feasibility of these changes depends on several factors, including regulatory approvals, industry consensus, and technological advancements. The complexities involved may require a phased approach and careful consideration of potential unintended consequences.\n\nImpact on the System: The proposals aim to address issues related to network congestion, net neutrality, and spectrum allocation. If implemented effectively, they could enhance the overall efficiency and fairness of the telecommunications system. However, the changes may also introduce new challenges, such as increased complexity in network management and potential disputes over spectrum rights.\n\nImpact on APS: As a company operating in the telecommunications sector, APS may be directly affected by the outcome of the telecom petition docket. The proposals could impact our network infrastructure, service offerings, and regulatory compliance requirements. We are actively evaluating the potential implications and assessing the necessary adjustments to our strategies and operations.\n\nOverall, we believe that the proposals presented in the telecom petition docket warrant thoughtful consideration and engagement from all stakeholders. The industry must work collaboratively to find solutions that balance innovation, competition, and the interests of consumers, while ensuring the long-term sustainability and growth of the telecommunications sector.",
+        "Response Without KG(len)":240,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. First question, could you maybe give a little bit of an update on your thoughts on the telecom petition docket and couple of the proposal that were made? And just your thoughts on the feasibility of that and what potential impact that could have on the system and on APS as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to real-time information or the specific earnings call knowledge graph you mentioned. Therefore, I cannot provide an oral response to the question about the telecom petition docket and its potential impact on the system and APS.",
+        "Response With KG(len)":40,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

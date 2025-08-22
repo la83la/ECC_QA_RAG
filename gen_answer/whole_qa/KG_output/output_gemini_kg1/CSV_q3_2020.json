@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. I just wanted to start off by saying congratulations on just an outstanding quarter, another beat and raise. And in fact, the raise suggests that this momentum is gonna continue into the fourth quarter. I also appreciate the three year milestone outlook. I know Mel has never looked at this company on a quarter-by-quarter basis. It's really the long-term story. And I think, from everything that I see this year, you're really setting up for a good next several years. I've been covering the company for eight years now.\nI just looked at it, 32 quarters, and I've never seen such a strong and broadly based outperformance for Carried Services. So again, congratulations. I just thought, at this point, a lot of information was covered. I might just dive a little deeper into a couple of the things mentioned on the call. I think Peggy touched on a few of these. Starting off with funeral services, obviously, contracts were up sharply. And you attribute that to taking market share. My question is, where is that market share coming from? How are you picking up this market share? And are these market share gains sustainable beyond COVID?",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"So Alex, the market share, we are -- like I said, we rebooted our standards at the end of 2018, where we put an extreme focus on net revenue growth. And so our managing partners, where before we had an average standard, where we -- there were some cremation calls that maybe weren't being served, now we take every call. And we've been working hard on, with our cremations, converting those into some type of service. But we -- I spoke about some of the unique things we're doing out there.\nEven during COVID, when other funeral homes may have been turning families away out of fear, our people just stepped up and continued to serve those families. And we see broad growth past COVID cases. And it's not just in the areas, you talk about New York, which is a heavy -- was heavy in the second quarter. That's not even the businesses that we're talking about. It's not just the hotspots, it's everywhere that we've just continued to take market share from our competition. And being unique, we talked about the outdoor services.\nWe had a managing partner share that people were driving from 40 miles away because they heard about the outdoor services that we were providing. It's just the unique touches that our people are putting on services out in the field. And the people in attendance then know who they can turn to, to have a personalized service of their own.",
+        "Answer(len)":246,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. I just wanted to start off by saying congratulations on just an outstanding quarter, another beat and raise. And in fact, the raise suggests that this momentum is gonna continue into the fourth quarter. I also appreciate the three year milestone outlook. I know Mel has never looked at this company on a quarter-by-quarter basis. It's really the long-term story. And I think, from everything that I see this year, you're really setting up for a good next several years. I've been covering the company for eight years now.\nI just looked at it, 32 quarters, and I've never seen such a strong and broadly based outperformance for Carried Services. So again, congratulations. I just thought, at this point, a lot of information was covered. I might just dive a little deeper into a couple of the things mentioned on the call. I think Peggy touched on a few of these. Starting off with funeral services, obviously, contracts were up sharply. And you attribute that to taking market share. My question is, where is that market share coming from? How are you picking up this market share? And are these market share gains sustainable beyond COVID?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"empty",
+        "Response Without KG(len)":1,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. I just wanted to start off by saying congratulations on just an outstanding quarter, another beat and raise. And in fact, the raise suggests that this momentum is gonna continue into the fourth quarter. I also appreciate the three year milestone outlook. I know Mel has never looked at this company on a quarter-by-quarter basis. It's really the long-term story. And I think, from everything that I see this year, you're really setting up for a good next several years. I've been covering the company for eight years now.\nI just looked at it, 32 quarters, and I've never seen such a strong and broadly based outperformance for Carried Services. So again, congratulations. I just thought, at this point, a lot of information was covered. I might just dive a little deeper into a couple of the things mentioned on the call. I think Peggy touched on a few of these. Starting off with funeral services, obviously, contracts were up sharply. And you attribute that to taking market share. My question is, where is that market share coming from? How are you picking up this market share? And are these market share gains sustainable beyond COVID?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"empyt",
+        "Response With KG(len)":1,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

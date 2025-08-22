@@ -1,0 +1,89 @@
+[
+    {
+        "Question":"OK. Now, I mean, the industry landscape looks really different from a couple of years ago. It's a lot more consolidated. You guys and Trinity have maybe about 75% or 80% of the manufacturing landscape.\nSo, should, if you do have a robust up cycle in the next couple of years, could we see materially better pricing? And if so, what do you guys think the kind of peak margin at the peak of a cycle could look like in a couple of years? I know your gross margin peak in 2016 was 22%, but that was a highly anomalous time, deliveries from the crude by rail will probably not be repeated. But any color on what margins could look like at the top of the cycle? Was it deliberated the highest number of cars?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Matt, it's a great question. And I think that's one of the things that keep many of us in this industry for a long time, because you never know what's going to happen. So, we certainly think that there is a lot of opportunities over the coming years. And our manufacturing team continues to impress us with what they are able to achieve and you are spot on with as we get to higher production rates.\nAnd you get to see the benefit of that overhead being absorbed across a broader group of cars. So, a lot of it depends on mix, we have had a really disciplined approach to how we're taking orders and thinking about things. So I could see margin getting into the upper teens, be excited if they were in the mid-20s, but a lot of that does come down to mix. And while our competitive landscape here in North America has changed a bit, we also have some very strong customers that pay attention to what they're investing and these are long lived assets.\nSo you can only have that balance. I think the other thing is we have the benefit of having our leasing platform. So, we also look at how many cars we want to build and sell versus we're building cars, and we can put them into a fleet, where we will see that repeatable revenue and cash flow over the coming year. So, it's a nice layering effect, and it's a good blend of different activities that we have here at Greenbrier.",
+        "Answer(len)":261,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. Now, I mean, the industry landscape looks really different from a couple of years ago. It's a lot more consolidated. You guys and Trinity have maybe about 75% or 80% of the manufacturing landscape.\nSo, should, if you do have a robust up cycle in the next couple of years, could we see materially better pricing? And if so, what do you guys think the kind of peak margin at the peak of a cycle could look like in a couple of years? I know your gross margin peak in 2016 was 22%, but that was a highly anomalous time, deliveries from the crude by rail will probably not be repeated. But any color on what margins could look like at the top of the cycle? Was it deliberated the highest number of cars?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's discuss the industry landscape and potential margin improvements.\n\nThe industry consolidation you mentioned has indeed been significant. Trinity and our company now hold a substantial portion of the manufacturing market. This dynamic could potentially lead to improved pricing conditions during a robust up cycle.\n\nIn terms of peak margins, it's difficult to pinpoint a specific target, as market dynamics and economic factors can be unpredictable. However, our previous gross margin peak of 22% in 2016 serves as a benchmark. While the crude-by-rail deliveries from that time may not recur, we can strive for margin improvements by optimizing operations, controlling costs, and leveraging our increased market share.\n\nRegarding the highest number of cars, we aim to balance production levels with market demand to ensure sustainable growth and profitability. We'll continue monitoring industry trends, customer needs, and economic indicators to make informed decisions about production levels.\n\nWe're confident that our focus on operational efficiency, customer satisfaction, and strategic partnerships will position us well to capture opportunities during the next up cycle. We remain committed to delivering enhanced value to our stakeholders.",
+        "Response Without KG(len)":181,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. Now, I mean, the industry landscape looks really different from a couple of years ago. It's a lot more consolidated. You guys and Trinity have maybe about 75% or 80% of the manufacturing landscape.\nSo, should, if you do have a robust up cycle in the next couple of years, could we see materially better pricing? And if so, what do you guys think the kind of peak margin at the peak of a cycle could look like in a couple of years? I know your gross margin peak in 2016 was 22%, but that was a highly anomalous time, deliveries from the crude by rail will probably not be repeated. But any color on what margins could look like at the top of the cycle? Was it deliberated the highest number of cars?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We are indeed seeing a more consolidated manufacturing landscape, with Trinity and us comprising about 75% to 80% of the market share. In the event of a robust up cycle in the coming years, there is potential for materially better pricing. Historically, our gross margin peak was around 22% in 2016. However, that was an unusual period influenced by deliveries from crude by rail.\n\nPredicting the exact margin outlook at the peak of the next cycle is challenging. Nonetheless, we are optimistic about achieving improved margins. Factors such as operational efficiency gains, cost control initiatives, and the current industry consolidation could contribute to potentially higher margins.\n\nOur focus remains on optimizing our operations, driving revenue growth, and delivering value to our customers. By doing so, we aim to enhance profitability and position ourselves for sustainable success over the long term.",
+        "Response With KG(len)":140,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you and not to leave anyone out here. Adrian, you talked about the tax receivable the last couple of quarters. And helping cash flow obviously consumes cash as you ramp up production and invest in the lease fleet. But can you help us think about full year cash flow and some of these things even out.\nI don't know if it's an operating cash basis or free cash flow before some of the lease investment. But how do you think about the cash assumption, the business on kind of a sustainable more run rate basis versus some of the quarter-to-quarter volatility?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'operating profit', 'operating income', 'adjusted ebitda', 'leverage ratio', 'invested capital', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'operating margin', 'gross margin', 'interest expense', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'operating expense', 'foreign exchange', 'tax credit', 'pro forma', 'noninterest expense', 'ebitda margin', 'cash dividend', 'unrestricted cash', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"We'd expect quite, quite positive cash flows in the back half of the year. We're, as you say, your supporting ramp up and our business and our working capital at the moment. We're being cautious there with the supply chain issues. So, that's not maybe as efficient as it would be in normal times, where we're protecting ourselves by having extra inventory on hand.\nBut I'd expect to see that normalized out as our production stabilizes at these higher levels and back half of the year and our cash flow to be positive.",
+        "Answer(len)":93,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you and not to leave anyone out here. Adrian, you talked about the tax receivable the last couple of quarters. And helping cash flow obviously consumes cash as you ramp up production and invest in the lease fleet. But can you help us think about full year cash flow and some of these things even out.\nI don't know if it's an operating cash basis or free cash flow before some of the lease investment. But how do you think about the cash assumption, the business on kind of a sustainable more run rate basis versus some of the quarter-to-quarter volatility?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's talk about cash flow. Our tax receivable helped our cash flow in the past few quarters. However, it does consume cash as we expand production and invest in the lease fleet.\n\nFor the full year, we expect cash flow to even out. Our operating cash flow and free cash flow before lease investment should improve. We're working to achieve a sustainable run rate basis, reducing quarter-to-quarter volatility. We'll continue to focus on optimizing working capital, improving margins and ramping up production. By doing so, we expect to generate strong cash flow in the long term.",
+        "Response Without KG(len)":97,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you and not to leave anyone out here. Adrian, you talked about the tax receivable the last couple of quarters. And helping cash flow obviously consumes cash as you ramp up production and invest in the lease fleet. But can you help us think about full year cash flow and some of these things even out.\nI don't know if it's an operating cash basis or free cash flow before some of the lease investment. But how do you think about the cash assumption, the business on kind of a sustainable more run rate basis versus some of the quarter-to-quarter volatility?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'operating profit', 'operating income', 'adjusted ebitda', 'leverage ratio', 'invested capital', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'operating margin', 'gross margin', 'interest expense', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'operating expense', 'foreign exchange', 'tax credit', 'pro forma', 'noninterest expense', 'ebitda margin', 'cash dividend', 'unrestricted cash', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding cash flow, we recognize the impact of ramping up production and investing in our lease fleet on cash consumption. However, we expect the cash assumptions for the business to eventually stabilize and reach a sustainable run rate. While there might be quarter-to-quarter variations, we are working towards a more predictable and consistent cash flow pattern. We'll continue to monitor and manage these factors to ensure long-term financial health.",
+        "Response With KG(len)":69,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "ramp up",
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "ramp up",
+            "cash flow",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"And when you say a quite as in the back half a year, just to clarify, are you talking free cash flow or operating cash flow?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Operating cash flow.",
+        "Answer(len)":3,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd when you say a quite as in the back half a year, just to clarify, are you talking free cash flow or operating cash flow?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. When I mentioned \"quite a bit\" in the back half of the year, I was referring to free cash flow. We expect to generate significant free cash flow in the second half of the year, driven by strong operating performance and continued cost discipline. This will allow us to further strengthen our balance sheet, invest in growth initiatives, and return cash to shareholders. We remain committed to delivering long-term value for our investors.",
+        "Response Without KG(len)":78,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd when you say a quite as in the back half a year, just to clarify, are you talking free cash flow or operating cash flow?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can answer that. When we refer to \"quite a bit\" in the back half of the year, we specifically mean operating cash flow. We expect to generate a significant amount of operating cash flow in the second half of the year, which will allow us to continue to invest in our business and pursue strategic opportunities. Thank you for the clarification.",
+        "Response With KG(len)":63,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

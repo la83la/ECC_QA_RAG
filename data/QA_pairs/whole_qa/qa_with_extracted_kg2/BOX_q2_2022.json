@@ -1,0 +1,31 @@
+{
+  "BOX_q2_2022.txt": {
+    "0": {
+      "question": "Okay. And then just in terms of when you speak of acceleration in the business and in particular revenue growth, obviously, we want to be conservative in guide and expectations going forward. But, I mean, the secondary metrics have looked really good relative to real time revenue growth, let's just say the last two quarters. And the guide forecast, kind of roughly the same type of growth rate you've seen this quarter and last quarter in the second half, is there anything that I know last year, I think this time we're talking about maybe professional services being a headwind and SMB being a headwind, is there anything in your guide that that's a headwind to the revenue growth rate that we might not be seeing? Thanks.",
+      "answer": [
+        "Yeah, so your point as revenue growth, this now reflects the prior 12 months of business performance. As the momentum we're not seeing on our business flows through to revenue, we do expect to see a continued upward trends over time. So ending the year as implied in our guidance for Q3 and the full year at a higher growth rate than either our Q1 or Q2 actuals or Q3 guidance and that's really what gives us the confidence in improving our growth rate over time.\nOn the headwinds, we are continuing to see both from a revenue point of view because it's trailing 12 months, some of the impacts of the middle of the year in COVID at least from a near term point of view going forward. And then we do even now continue to see some pressure on our professional services business. So that continues to be a slight headwind to the overall revenue growth."
+      ],
+      "KG_terms": [
+        "operating earnings",
+        "gross profit",
+        "bad debt"
+      ],
+      "question_terms": [
+        "growth rate",
+        "real time"
+      ],
+      "answer_terms": [
+        "near term",
+        "growth rate",
+        "trailing 12 months"
+      ],
+      "in_A_in_Q": [
+        "growth rate"
+      ],
+      "in_A_not_in_Q": [
+        "near term",
+        "trailing 12 months"
+      ]
+    }
+  }
+}

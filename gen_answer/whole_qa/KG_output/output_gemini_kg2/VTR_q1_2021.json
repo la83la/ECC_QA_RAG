@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Good morning. Thanks for taking the questions. And thanks for all the data on the -- on, I think, slide 8, 9 and 10, a lot of useful information. Maybe just first one on the -- just going back to the margin and the expense side, maybe Justin, if you can walk us through how operators are prepping for this potential increase over 2Q and potentially 3Q from a labor perspective and all the other sort of bigger line items in terms of food and maybe even PPE. Just, like how have the operators already staffed up? Do we anticipate margins inflecting in near term, at least? And then, if you could just extend that to talk about labor?",
+        "KG":"['operating margin', 'market value', 'gross margin', 'bridge loan']",
+        "Answer":"Sure. Yes. So, in the near term, margins, we expect to be relatively flat because in total expenses, we have COVID coming down, we have other operating expenses coming up. If you look ahead at our quarter, we're projecting around $7.5 million of expense growth. Half of that's just an extra day in the quarter. The rest is a mix of just labor costs and other expenses. So it's not really a big mover in the near term. And then, after -- as we get into more occupancy recovery, of course, we would expect expenses to lift a bit, but we would expect a very high margin on that incremental revenue.",
+        "Answer(len)":111,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Thanks for taking the questions. And thanks for all the data on the -- on, I think, slide 8, 9 and 10, a lot of useful information. Maybe just first one on the -- just going back to the margin and the expense side, maybe Justin, if you can walk us through how operators are prepping for this potential increase over 2Q and potentially 3Q from a labor perspective and all the other sort of bigger line items in terms of food and maybe even PPE. Just, like how have the operators already staffed up? Do we anticipate margins inflecting in near term, at least? And then, if you could just extend that to talk about labor?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Regarding margin and expenses, operators are taking proactive measures to prepare for potential increases in the second and third quarters. In terms of labor, they're optimizing staffing levels, leveraging technology for scheduling and training, and implementing retention strategies to minimize turnover. On the food side, operators are working with suppliers to secure favorable pricing and exploring alternative sourcing options to manage costs. Additionally, they're implementing cost-saving initiatives such as menu engineering and reducing food waste. As for PPE expenses, operators are exploring reusable and sustainable options to minimize ongoing costs. While some operators may experience margin pressures in the near term, we anticipate these measures will help mitigate the impact and support overall profitability. Regarding labor, we're seeing operators investing in training and development programs to enhance employee skills and foster a positive work environment. They're also exploring innovative approaches to attract and retain talent, such as flexible work arrangements and competitive compensation packages. These efforts are aimed at creating a motivated and engaged workforce that contributes to operational efficiency and customer satisfaction. We believe these strategies position operators well to navigate the current challenges and position themselves for long-term success.",
+        "Response Without KG(len)":192,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Thanks for taking the questions. And thanks for all the data on the -- on, I think, slide 8, 9 and 10, a lot of useful information. Maybe just first one on the -- just going back to the margin and the expense side, maybe Justin, if you can walk us through how operators are prepping for this potential increase over 2Q and potentially 3Q from a labor perspective and all the other sort of bigger line items in terms of food and maybe even PPE. Just, like how have the operators already staffed up? Do we anticipate margins inflecting in near term, at least? And then, if you could just extend that to talk about labor?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'market value', 'gross margin', 'bridge loan']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Good morning. Thank you for the questions and the acknowledgment of the useful data provided in slides 8, 9, and 10. Let's dive into the margin and expense side. \n\nJustin, could you please elaborate on how operators are preparing for the potential increase in expenses over the second and third quarters? Specifically, how are they addressing labor, food costs, and PPE? Have they already staffed up, and can we anticipate an inflection in margins in the near term? \n\nAdditionally, let's explore the labor aspect in more detail. How are operators navigating the labor market challenges? Are they implementing strategies to attract and retain employees? What impact is this having on overall labor costs?\n\nYour insights on these matters will provide valuable context for understanding the company's operational dynamics and financial performance.",
+        "Response With KG(len)":131,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "near term"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "near term"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

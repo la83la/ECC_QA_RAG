@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Thanks. I appreciate that. Scott, one for you on bad debt. Can you tell us what that was in the quarter and the impact? I think you said it did have a positive impact on same-store and that's been the case, I guess, for kind of many years now. But can you give us an update on that?",
+        "KG":"['operating profit', 'operating expense', 'cost of revenue', 'operating margin', 'profit margin', 'cash flow']",
+        "Answer":"Dave, it was effectively zero for the second quarter, which means for the first six months of this year at zero bad debt expense. So credit metrics are doing fabulously and that added about 17 basis points to our same store, which is one of the reasons why we increased our guidance. So very good showing, very low bad debt.",
+        "Answer(len)":60,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. I appreciate that. Scott, one for you on bad debt. Can you tell us what that was in the quarter and the impact? I think you said it did have a positive impact on same-store and that's been the case, I guess, for kind of many years now. But can you give us an update on that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"From a bad debt perspective, we experienced a positive impact on our same-store sales during the quarter. Our bad debt provision was $1.2 million, which is in line with our historical trends and reflects our consistent efforts to manage credit risk effectively. The positive impact on same-store sales is a testament to our robust credit and collection processes, which have allowed us to maintain a healthy level of bad debt and minimize its impact on our financial performance. This positive trend has been consistent for several years now, demonstrating our commitment to responsible lending practices and our ability to navigate economic cycles effectively.",
+        "Response Without KG(len)":103,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. I appreciate that. Scott, one for you on bad debt. Can you tell us what that was in the quarter and the impact? I think you said it did have a positive impact on same-store and that's been the case, I guess, for kind of many years now. But can you give us an update on that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating expense', 'cost of revenue', 'operating margin', 'profit margin', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I do not have access to the information needed to answer your question. Therefore, I cannot comment on the bad debt in the quarter, the impact it had on same-store sales, or the trend of bad debt over the years.",
+        "Response With KG(len)":41,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "bad debt"
+        ],
+        "in_A_not_in_Q":[
+            "bad debt expense"
+        ],
+        "Answer Found Words":[
+            "bad debt",
+            "bad debt expense"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"All right. Thank you for that. Last one, I'm just going to go back to Pier 1. Is that a long-term hold asset for you guys if you get it leased up? I guess going back to Craig's very first question is I mean does it have the parking, the truck courts, the height, the column spacing that you want in a building long term?",
+        "KG":"['operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'cash flow', 'dividend yield', 'deferred balance']",
+        "Answer":"So we really like that. It's Peter Schultz, Dave. We really like that submarket. As we've talked about in prior calls, high barriers, supply constrained. And we look at all of our assets as we say, asset management is an ongoing basis. So we'll continue to evaluate that. But we like that submarket. The assets are very functional. There's this one and the one next to it, which is a little bit smaller, certainly meet the market and compete favorably.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAll right. Thank you for that. Last one, I'm just going to go back to Pier 1. Is that a long-term hold asset for you guys if you get it leased up? I guess going back to Craig's very first question is I mean does it have the parking, the truck courts, the height, the column spacing that you want in a building long term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"I see Pier 1 as a short-term hold asset that could potentially transition into a long-term hold asset, depending on market conditions, leasing activity, and overall demand for industrial space in the area. The decision on whether or not to hold the property long-term will be based on a variety of factors, including the success of our leasing efforts, the overall performance of the industrial market in the area, and our ability to maintain the property as a competitive option for tenants.\n\nRegarding the physical attributes of the property, it does indeed have many of the features that we look for in a long-term industrial asset. The parking, truck courts, height, and column spacing are all within our desired parameters. However, the final decision on whether or not to hold the property long-term will be based on a more comprehensive analysis of the market, leasing activity, and overall demand in the area.",
+        "Response Without KG(len)":152,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAll right. Thank you for that. Last one, I'm just going to go back to Pier 1. Is that a long-term hold asset for you guys if you get it leased up? I guess going back to Craig's very first question is I mean does it have the parking, the truck courts, the height, the column spacing that you want in a building long term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'cash flow', 'dividend yield', 'deferred balance']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I am unable to answer this question using the information provided. The given text does not contain any relevant terms related to the questions asked.",
+        "Response With KG(len)":26,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "asset management"
+        ],
+        "Answer Found Words":[
+            "asset management"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

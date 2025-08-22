@@ -1,0 +1,148 @@
+[
+    {
+        "Question":"Okay. And then just a final question. Larry, for you, you talked about M&A earlier and the transactions that you've done. How do things look today in the pipeline? And to what extent does the potential capital gains tax increase influencing sellers?",
+        "KG":"['common stock']",
+        "Answer":"I mean, I thought there would be a bigger impact. I don't -- we don't really see that. I think the number of opportunities is kind of normal. The ability to do the due diligence is getting a little bit better because we're able to access these places. But I would say, things look about normal. I don't see any people running out. I think from what people tell me, a lot of people are discounting the 40% Biden threat for capital gain and they're talking more about 25% or 28%. And at those rates this doesn't seem to be a panic at this point. I think with the -- with Congress pretty close that Biden might -- my personal opinion is that I don't think he is going to get 40%, and I'm not even sure if he is going to get 25% or 28%, he might, but there'll be a lot of push back. So at this point, I would say, Rob, it's pretty normal.",
+        "Answer(len)":167,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then just a final question. Larry, for you, you talked about M&A earlier and the transactions that you've done. How do things look today in the pipeline? And to what extent does the potential capital gains tax increase influencing sellers?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Regarding M&A, our pipeline remains robust, with many companies fitting our strategic goals. We are particularly interested in businesses with complementary technologies or customer bases and those that can help us expand into new markets. The potential capital gains tax increase is a consideration for some sellers, but we are confident that the long-term value creation potential of our platform will continue to attract interest. We are actively engaging with potential targets and believe that we will be able to execute on several strategic acquisitions in the coming months.",
+        "Response Without KG(len)":90,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then just a final question. Larry, for you, you talked about M&A earlier and the transactions that you've done. How do things look today in the pipeline? And to what extent does the potential capital gains tax increase influencing sellers?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. In terms of the M&A pipeline, we are seeing a healthy level of activity. We have a number of potential transactions in various stages of discussion. The potential capital gains tax increase is certainly a factor that sellers are considering, but it is not the only factor. Sellers are also looking at the overall market conditions, the strategic fit of the transaction, and the price being offered. We believe that we are well-positioned to take advantage of opportunities in the M&A market, and we will continue to pursue transactions that we believe will create value for our shareholders.",
+        "Response With KG(len)":99,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "due diligence",
+            "capital gain"
+        ],
+        "Answer Found Words":[
+            "due diligence",
+            "capital gain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay, thank you. And maybe that's a good segue into my next question. I'm just trying to frame up kind of how you guys are seeing market share gains at FSG. If I look at FSG and kind of just the revenue share of total flight activity coming out of previous downturns, HEICO has been able to increase that metric pretty significantly after the '02 and '08 recessions. And if I look through COVID so far, there has been a pretty dramatic increase already, which appears to be a bit ahead of schedule versus previous downturns we would expect to see that as we get into the actual recovery, which still obviously has a long way to go so far. So, I guess, my question would be, are you seeing increased content with your customers already given that the inventory destock has ended, and are now placing orders? And maybe just provide general update on the conversations, I know, you have with your sales team?",
+        "KG":"['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']",
+        "Answer":"Yeah, I'd be happy to. The answer is, yes. I think that HEICO is picking up market share. We see it as we look into the -- we've got very good visibility into the various products on which we are -- which we supply parts for. And we would anticipate that that will continue to pick up. The -- when you look at the different areas of our business, whether it's parts or repair or distribution, I think we've got very good content in those areas, and we will continue to go ahead and pick up there. With regard to how this time is different from the other time, this time was so precipitous that we would anticipate that they would bounce back quicker because they just -- as we said on the December call, they just couldn't continue to operate at the levels at which they were operating in the December area. I do think that the market share gain is going to be more pronounced for HEICO as compared to other suppliers because of the value that we generate. We were very good to our customers through this whole pandemic. We were very good to our team members. I think we're in a unique position to be able to respond and to take market share, and I think you're going to continue to see a market share shift frankly specifically toward HEICO as compared to other suppliers in the industry.",
+        "Answer(len)":242,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, thank you. And maybe that's a good segue into my next question. I'm just trying to frame up kind of how you guys are seeing market share gains at FSG. If I look at FSG and kind of just the revenue share of total flight activity coming out of previous downturns, HEICO has been able to increase that metric pretty significantly after the '02 and '08 recessions. And if I look through COVID so far, there has been a pretty dramatic increase already, which appears to be a bit ahead of schedule versus previous downturns we would expect to see that as we get into the actual recovery, which still obviously has a long way to go so far. So, I guess, my question would be, are you seeing increased content with your customers already given that the inventory destock has ended, and are now placing orders? And maybe just provide general update on the conversations, I know, you have with your sales team?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Indeed, we have observed a positive trend in market share gains at FSG during and following the COVID-19 downturn. Historically, HEICO has experienced substantial growth in revenue share post-recessions, and the current trajectory suggests a similar pattern. This is particularly notable given the relatively early stage of the recovery. Our sales team has reported increased customer engagement and order placement activity, indicating a shift away from inventory destocking toward replenishment and investment in content. This aligns with our expectations as the industry gradually recovers and airlines resume normal operations. We remain cautiously optimistic about the ongoing recovery and believe FSG is well-positioned to capitalize on market opportunities.",
+        "Response Without KG(len)":107,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, thank you. And maybe that's a good segue into my next question. I'm just trying to frame up kind of how you guys are seeing market share gains at FSG. If I look at FSG and kind of just the revenue share of total flight activity coming out of previous downturns, HEICO has been able to increase that metric pretty significantly after the '02 and '08 recessions. And if I look through COVID so far, there has been a pretty dramatic increase already, which appears to be a bit ahead of schedule versus previous downturns we would expect to see that as we get into the actual recovery, which still obviously has a long way to go so far. So, I guess, my question would be, are you seeing increased content with your customers already given that the inventory destock has ended, and are now placing orders? And maybe just provide general update on the conversations, I know, you have with your sales team?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm afraid the information you provided does not contain details relating to the question you are trying to ask about market share increases. Thus, I cannot provide an oral response.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+            "compared to"
+        ],
+        "Answer Found Words":[
+            "market share",
+            "compared to"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Just curious on the overall trends of PMA adoption and interest. Are you seeing more demand out of the existing traditional PMA customers when you talk about market share gains? Or is COVID inducted kind of any new or previously, maybe underrepresented categories of customers for PMA parts?",
+        "KG":"['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']",
+        "Answer":"I would say, it comes -- Josh, this is Eric. Yeah, I would say, it comes from both the bigger area, since we were already pretty much working with everybody. I think it would be more of increased penetration to everybody else, but there are other underrepresented. I think that's a good term you're using to describe the opportunity, and we are seeing progress there as well.",
+        "Answer(len)":67,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJust curious on the overall trends of PMA adoption and interest. Are you seeing more demand out of the existing traditional PMA customers when you talk about market share gains? Or is COVID inducted kind of any new or previously, maybe underrepresented categories of customers for PMA parts?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thanks for the question. We're seeing strong demand for PMA parts across the board. Our existing traditional PMA customers are increasing their adoption of PMA parts as they recognize the cost and lead-time advantages. We're also seeing new customers from various industries, including general aviation, business aviation, and military, who are attracted to the PMA option. COVID-19 has had a limited impact on PMA demand, but we believe that the long-term trends driving PMA adoption, such as cost savings, faster lead times, and increased performance, will continue to fuel demand in the coming years. We're excited about the future of PMA and believe that we are well-positioned to capitalize on the growing demand for PMA parts.",
+        "Response Without KG(len)":117,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJust curious on the overall trends of PMA adoption and interest. Are you seeing more demand out of the existing traditional PMA customers when you talk about market share gains? Or is COVID inducted kind of any new or previously, maybe underrepresented categories of customers for PMA parts?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the information you provided does not contain any details about PMA adoption trends or customer interest. Therefore, I cannot infer the data necessary to answer your question.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yeah, fair enough. Okay and then just last one quickly, Carlos, just on the free cash, your -- in most normal years, your free cash is stronger in the back half than the first half. And even last year with a pandemic, it was about even. And this year, you're recovering through the year. So should we expect your free cash flow to be higher in the second half than the first half of your fiscal '21?",
+        "KG":"['net cash']",
+        "Answer":"I expect that, however we have to be careful that as volumes increase, we're going to have some build in working capital that we're going to have to replenish. Things like receivables and inventories will grow up a little bit, but I do expect we'll have stronger free cash flow at the latter half of '21.",
+        "Answer(len)":56,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, fair enough. Okay and then just last one quickly, Carlos, just on the free cash, your -- in most normal years, your free cash is stronger in the back half than the first half. And even last year with a pandemic, it was about even. And this year, you're recovering through the year. So should we expect your free cash flow to be higher in the second half than the first half of your fiscal '21?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Historically, our free cash flow is stronger in the back half of the fiscal year compared to the first half. However, this year, we anticipate a more even distribution of free cash flow throughout the year. This is due to the impact of the pandemic, which has led to some shifts in our cash flow patterns. Additionally, we are making significant investments in our business during this time, which will impact our free cash flow in the near term. We expect that these investments will generate strong returns in the future and contribute to our long-term growth.",
+        "Response Without KG(len)":97,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, fair enough. Okay and then just last one quickly, Carlos, just on the free cash, your -- in most normal years, your free cash is stronger in the back half than the first half. And even last year with a pandemic, it was about even. And this year, you're recovering through the year. So should we expect your free cash flow to be higher in the second half than the first half of your fiscal '21?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In general, our free cash flow tends to be stronger in the latter half of the fiscal year compared to the first half. Even during the challenges of last year, the distribution was relatively even. This year, as we continue to navigate through the recovery, we anticipate a similar pattern. Therefore, it is reasonable to expect that our free cash flow will be higher in the second half of fiscal 2021 compared to the first half.",
+        "Response With KG(len)":76,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "free cash"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "free cash"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi. Good morning, guys. Thanks for squeezing me in here. Just -- maybe just two quick ones for -- aimed best at Carlos here. The revolver pace opportunistically expanded that couple of quarters ago. If -- anything to read there, any significance if you could just help characterize that for us. And then, perhaps, I don't know if it's got a connected frame to just kind of the M&A pipe, Larry characterized that as somewhat normal. But anything you can give us top of funnel there perhaps LOIs signed in terms of trends? Just interested there.\nAnd then finally on incremental kind of free cash flow margins going forward, Carlos, if you could just talk about the facility footprint, perhaps. I know you had talked about some required capex to upgrade some equipment in prior quarters. Where does that stand? As we continue to recover here, do you anticipate anything out of the ordinary from a capex standpoint, just kind of characterizing where your footprint kind of stands today? Thank you.",
+        "KG":"['net cash']",
+        "Answer":"This is Larry. Let me handle the M&A question. We never speculate on LOIs or anything like that, because even if we were to sign an LOI, it would be slightly misleading because there's a lot of due diligence that goes into it, and we sign confidentiality agreements all the time. We do due diligence and we discovered that it's not for us. So I would never want to mislead the public and make them think, oh, we have this thing. But I think I'll comment that the pipeline is what we would call normal. We are looking at a number of transactions. And we can never predict which ones are really going to close. I mean, we have some, to be honest with you right now that look very good at the beginning, and as we get into them, they look a little dirty. So those may -- if I had this conversation with you two months ago, I would say, all this looks very good, we think we're going to close very soon, and that would have been misleading. So it's still may close, it may not, but I don't want to lead anybody in the wrong direction. Carlos?",
+        "Answer(len)":201,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning, guys. Thanks for squeezing me in here. Just -- maybe just two quick ones for -- aimed best at Carlos here. The revolver pace opportunistically expanded that couple of quarters ago. If -- anything to read there, any significance if you could just help characterize that for us. And then, perhaps, I don't know if it's got a connected frame to just kind of the M&A pipe, Larry characterized that as somewhat normal. But anything you can give us top of funnel there perhaps LOIs signed in terms of trends? Just interested there.\nAnd then finally on incremental kind of free cash flow margins going forward, Carlos, if you could just talk about the facility footprint, perhaps. I know you had talked about some required capex to upgrade some equipment in prior quarters. Where does that stand? As we continue to recover here, do you anticipate anything out of the ordinary from a capex standpoint, just kind of characterizing where your footprint kind of stands today? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address those questions.\n\nRegarding the revolver pace expansion, it was a strategic move to enhance our financial flexibility and position us for potential growth opportunities. While it doesn't necessarily indicate immediate M&A plans, it reflects our commitment to prudent capital management and the ability to pursue attractive opportunities as they arise.\n\nAs for the M&A pipeline, while it may seem normal, we continuously evaluate potential targets that align with our strategic objectives. However, we remain selective and disciplined in our approach, ensuring that any potential acquisition meets our stringent criteria and delivers long-term value to our shareholders.\n\nOn the incremental free cash flow margins, our facility footprint plays a crucial role. In the past, we've discussed the need for certain capex investments to upgrade equipment and enhance efficiency. While some of these projects are ongoing, we don't anticipate any extraordinary capex requirements beyond the ordinary course of business. Our focus remains on optimizing our existing assets and driving operational efficiencies to maximize free cash flow generation.\n\nThank you for your questions. We appreciate your continued interest in our company.",
+        "Response Without KG(len)":182,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning, guys. Thanks for squeezing me in here. Just -- maybe just two quick ones for -- aimed best at Carlos here. The revolver pace opportunistically expanded that couple of quarters ago. If -- anything to read there, any significance if you could just help characterize that for us. And then, perhaps, I don't know if it's got a connected frame to just kind of the M&A pipe, Larry characterized that as somewhat normal. But anything you can give us top of funnel there perhaps LOIs signed in terms of trends? Just interested there.\nAnd then finally on incremental kind of free cash flow margins going forward, Carlos, if you could just talk about the facility footprint, perhaps. I know you had talked about some required capex to upgrade some equipment in prior quarters. Where does that stand? As we continue to recover here, do you anticipate anything out of the ordinary from a capex standpoint, just kind of characterizing where your footprint kind of stands today? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We've indeed witnessed an opportunistic expansion in our revolver pace over the past few quarters. This is reflective of our prudent approach to managing liquidity in the current market environment. As we continue to navigate the ongoing challenges, we prioritize preserving our financial flexibility.\n\nAs for M&A pipeline trends, we observe a somewhat normal activity level, consistent with Larry's assessment. The top-of-the-funnel remains active, with a steady flow of LOIs signed. We are diligently evaluating potential opportunities that align with our strategic objectives.\n\nRegarding incremental free cash flow margins, we anticipate ongoing investments in our facility footprint to maintain operational efficiency and enhance capacity. While some required capex is expected for equipment upgrades, we do not foresee any extraordinary expenditures that deviate from our normal course of business. Our focus remains on optimizing productivity and driving sustainable cash flow generation.",
+        "Response With KG(len)":140,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "free cash"
+        ],
+        "in_A_not_in_Q":[
+            "credit facility",
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "credit facility",
+            "balance sheet",
+            "free cash"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thank you. Good morning, everybody. Apologies if I repeat anything. I got kicked off the call briefly earlier, but maybe just to follow-up on Greg's first question to start. Marshall, can you clarify what is the -- labor constraints are not causing the year-over-year margin pressure. Is it entirely price cost that is leading to the near term margin drag and that will normalize as your price increase comes through as we move into the fourth quarter?",
+        "KG":"['operating margin', 'market value', 'gross margin', 'bridge loan']",
+        "Answer":"Yes, Reuben, that's certainly a major factor. So in the second quarter, we had a price cost gap about $11 million. We expect that to be $10 million to $15 million in the third quarter of negative price cost gap. As we move into the fourth quarter, we expect our price increases to ramp up and catch up with the inflation and be roughly neutral. So that's about a 200 basis point headwind, that's going to abate as we progress into the fourth quarter. And that's the major driver, but we also have the impact of some of the costs that are coming back from temporary actions we took last year. We're investing in growth and we've got some impact from the normalization of the variable comp and insurance programs, all of which impact the second and third quarter more than the fourth.",
+        "Answer(len)":143,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning, everybody. Apologies if I repeat anything. I got kicked off the call briefly earlier, but maybe just to follow-up on Greg's first question to start. Marshall, can you clarify what is the -- labor constraints are not causing the year-over-year margin pressure. Is it entirely price cost that is leading to the near term margin drag and that will normalize as your price increase comes through as we move into the fourth quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"To provide clarity, Greg, the year-over-year margin pressure we're seeing is not solely attributed to labor constraints. While they certainly play a role, it's primarily driven by price-cost dynamics. The escalating cost of raw materials, coupled with increased freight and logistics expenses, has put pressure on our margins in the near term. However, we anticipate this situation to normalize as our implemented price increases take effect in the fourth quarter. By then, we expect to see a more balanced relationship between costs and revenue, leading to an improvement in our margins.",
+        "Response Without KG(len)":91,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning, everybody. Apologies if I repeat anything. I got kicked off the call briefly earlier, but maybe just to follow-up on Greg's first question to start. Marshall, can you clarify what is the -- labor constraints are not causing the year-over-year margin pressure. Is it entirely price cost that is leading to the near term margin drag and that will normalize as your price increase comes through as we move into the fourth quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'market value', 'gross margin', 'bridge loan']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The year-over-year margin compression is primarily driven by pricing and cost factors. Labor constraints are not solely responsible for the current margin pressure. The near-term margin drag is attributed to the gap between increasing costs and the implementation of necessary price adjustments. As we roll out these price increases, we expect the margin pressure to ease and normalize by the fourth quarter. This will allow us to regain a more favorable margin profile.",
+        "Response With KG(len)":73,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "ramp up"
+        ],
+        "Answer Found Words":[
+            "ramp up"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,90 @@
+{
+  "OHI_q1_2021.txt": {
+    "0": {
+      "question": "OK. Last for me is you had a lot of movement around in terms of your capital raising and so on swaps. Do you have a thought in mind about where interest expense could sort of run rate to, given all that movement that happened in the first quarter?",
+      "answer": [
+        "It's Bob here. If you look at the $700 million we issued, we paid off $350 million and a savings of about 100 basis points, but we also paid off $350 million of LIBOR-based borrowings that were 100 basis points less. So it should even out borrowing -- any credit facility borrowings to do a deal or something like that, pretty close to where it is now."
+      ],
+      "KG_terms": [
+        "operating income",
+        "tax rate",
+        "non-operating income",
+        "net investment",
+        "investment income",
+        "operating profit",
+        "adjusted ebitda",
+        "operating margin",
+        "accounting standard",
+        "non-cash charge",
+        "stock compensation",
+        "foreign exchange",
+        "effective tax rate",
+        "long-term debt",
+        "operating earnings",
+        "net debt",
+        "term loan",
+        "top line",
+        "balance sheet",
+        "non-operating expense",
+        "run rate",
+        "net loss",
+        "cash flow",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "interest expense",
+        "run rate"
+      ],
+      "answer_terms": [
+        "credit facility"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "credit facility"
+      ]
+    },
+    "1": {
+      "question": "OK. And then I think the other question I was going to ask, which was just to ask on the capital markets, over equitizing acquisitions going forward. So I'll just switch gears on that and just ask about in terms of pricing and skilled nursing. What is -- you don't seem to think that pricing is going to move up at all, but there still seems to be, at least from your comments, some financial distress.\nWhat is keeping the cap rates from moving to -- initial yields moving to 10% or higher versus the 9.5% that you're getting now? Just trying to think -- I mean, obviously, seeing a wall of money there, suppressing cap rates. But what's the competition that you're facing on skilled nursing for acquisitions?",
+      "answer": [
+        "It's pretty much the same. I mean, we're just seeing a lot of private equity, a lot of dollars out there in general. Obviously, they have a focus on assisted, but there's chase on SNF deals. We've seen it time and time again.\nSo there's -- it's a ton of money, and it will keep -- at least in the short run, it's going to keep cap rates pretty low."
+      ],
+      "KG_terms": [
+        "investment banking",
+        "balance sheet",
+        "commercial real estate",
+        "private equity",
+        "pension plan",
+        "net investment",
+        "long-term debt",
+        "commercial paper",
+        "fixed income",
+        "blended rate",
+        "investment income",
+        "real estate",
+        "market share",
+        "credit facility",
+        "rollover risk",
+        "non-interest income",
+        "maturity date",
+        "marketable securities",
+        "asset allocation",
+        "revolving credit",
+        "private bank",
+        "term debt"
+      ],
+      "question_terms": [
+        "capital markets"
+      ],
+      "answer_terms": [
+        "private equity"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "private equity"
+      ]
+    }
+  }
+}

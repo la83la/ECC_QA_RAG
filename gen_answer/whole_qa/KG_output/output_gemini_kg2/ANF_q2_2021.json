@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Good morning. Nice job on the quarter. I guess, you could touch on gross margin, I think, you mentioned the highest since '09. And if you look back historically, it looks like it's been even higher in the upper-60%. So, I'm just curious if you think there is more room there and how confident you are in maintaining that margin level as we look forward? And then, just for third quarter, it looks like you're expecting gross margin to be a bit below second quarter, is that really just all increased freight costs?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Hey, Susan. It's Scott, I'll grab this one. So, yeah, thinking about gross margin, yeah, high since 2009, extremely pleased with the progress we've made in pulling back on promotions. Obviously, we learned a ton through COVID on inventory levels, and just the product acceptance has been great and a huge thanks to our merchant and design teams. Thinking about the past, I don't think we'll get back to our peak. The business was very different back in 2006 and 2007 than it is today. But we are making great progress on that gross margin.\nThinking about -- let's see the second part of the question...",
+        "Answer(len)":106,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Nice job on the quarter. I guess, you could touch on gross margin, I think, you mentioned the highest since '09. And if you look back historically, it looks like it's been even higher in the upper-60%. So, I'm just curious if you think there is more room there and how confident you are in maintaining that margin level as we look forward? And then, just for third quarter, it looks like you're expecting gross margin to be a bit below second quarter, is that really just all increased freight costs?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you. Regarding the gross margin, we are pleased to have achieved our highest level since 2009. Historically, it has fluctuated depending on various factors. While we are confident in maintaining a strong margin level moving forward, we continually assess market dynamics and adjust our strategies accordingly.\n\nFor the third quarter, we anticipate a slight decrease in gross margin compared to the second quarter. As you mentioned, the primary driver is the increase in freight costs. The global supply chain disruptions have led to rising transportation expenses, which we expect to persist in the short term. However, we are actively working with our suppliers and logistics partners to mitigate these impacts and maintain our overall profitability.",
+        "Response Without KG(len)":116,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Nice job on the quarter. I guess, you could touch on gross margin, I think, you mentioned the highest since '09. And if you look back historically, it looks like it's been even higher in the upper-60%. So, I'm just curious if you think there is more room there and how confident you are in maintaining that margin level as we look forward? And then, just for third quarter, it looks like you're expecting gross margin to be a bit below second quarter, is that really just all increased freight costs?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding your query about our healthy margins, it's important to remember that our current standing represents the best performance since 2009. Historically, we've even achieved levels in the upper 60%. While aiming to sustain such margins, we also account for market and industry forces that may cause slight fluctuations. In terms of the third quarter's projections, the marginal reduction can be largely linked to increased freight costs. Nonetheless, we stay committed to preserving margins as a top priority.",
+        "Response With KG(len)":78,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

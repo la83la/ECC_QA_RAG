@@ -1,0 +1,87 @@
+[
+    {
+        "Question":"On the expense topic again, just given the initiatives and the longer-term expected benefits and everything, where do you see the impact being to your efficiency ratio longer term? What do you think is the appropriate long-term level for your efficiency ratio once you dial these efforts in? Thanks.",
+        "KG":"['money market']",
+        "Answer":"John, that's a great question. We are striving for an efficiency ratio in the low '50s. I mean we've talked before about that at the 50 area, but we're really shooting for low-50s, given the change in the underlying interest rate environment. But look, we think we can improve. We think with our business mix, we have opportunities to be better and be more efficient on how we go to market. As Kevin mentioned, we think that's going to improve the experience for our associates and our customers. And so we're excited about that and we believe that these initiatives will help us get there.",
+        "Answer(len)":105,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOn the expense topic again, just given the initiatives and the longer-term expected benefits and everything, where do you see the impact being to your efficiency ratio longer term? What do you think is the appropriate long-term level for your efficiency ratio once you dial these efforts in? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address the impact of our initiatives on our efficiency ratio and provide our long-term target.\n\nOur ongoing initiatives are strategically designed to enhance our operational efficiency and deliver long-term benefits to our stakeholders. While these initiatives may lead to short-term investments and potential fluctuations in our efficiency ratio, we firmly believe that the long-term gains outweigh the initial costs.\n\nThe efficiency ratio is a key financial metric that measures our ability to control expenses relative to our revenue. A lower efficiency ratio indicates better cost control and efficient operations.\n\nOnce our initiatives are fully implemented and optimized, we project a significant improvement in our efficiency ratio, achieving a long-term target that is aligned with industry benchmarks and our strategic objectives.\n\nWe remain committed to driving operational excellence, streamlining processes, and leveraging technology to minimize costs and enhance productivity. By doing so, we aim to deliver sustainable growth, improved profitability, and enhanced value for our shareholders.\n\nThank you for your question. We are confident that these initiatives will position us for long-term success and strengthen our competitive advantage in the market.",
+        "Response Without KG(len)":183,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOn the expense topic again, just given the initiatives and the longer-term expected benefits and everything, where do you see the impact being to your efficiency ratio longer term? What do you think is the appropriate long-term level for your efficiency ratio once you dial these efforts in? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['money market']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I cannot provide information regarding the company's efficiency ratio as that data is not available in the knowledge graph you provided. Therefore, I'm unable to answer this question.",
+        "Response With KG(len)":31,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "efficiency ratio"
+        ],
+        "in_A_not_in_Q":[
+            "interest rate"
+        ],
+        "Answer Found Words":[
+            "efficiency ratio",
+            "interest rate"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hey, guys. So it sounds like mid -- hey, how are you? Sounds like mid-single digit loan growth is kind of what you guys are targeting. You guys had really strong C&I loan growth this quarter, especially relative to the industry. Can you talk about just some of the growth drivers as we think about growth into 2020 is it -- are you guys moving upstream at all are the new hires that you've made, which I think are more weighted toward wealth management in 2019, but is it some of the new hires, is it market share takeaway. Just give us some color as to how we should think about growth next year? Thanks.",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin', 'efficiency ratio', 'investment management']",
+        "Answer":"No, Michael, it's great question. Yeah, fourth quarter was a strong C&I quarter but I look at the year and I look at almost $800 million worth of C&I growth. And ironically, it was not in the owner-occupied real estate category. We see a tremendous amount of competition from some of our competitors that are offering long-term fixed rate owner-occupied mortgages. And quite frankly, based on our profitability requirements, we've let some of that leave us.\nSo where we're seeing growth on the C&I front is really in our wholesale bank and we have added individuals there. We're up 10 revenue producers in the wholesale bank this year. The growth is coming from across our footprint in Florida and Alabama and Georgia and South Carolina. I think as you recall we moved Kevin Howard to lead that Group and it's been a change that has continued to build momentum as the year has progressed and they put on a really strong fourth quarter.\nAnd it's not in any one industry, it's across many different industries. We're seeing it both on the line of credit side and unfunded commitments that was still growing at a commensurate rate. But also on the funded debt that's coming on. So we're optimistic that that will continue not just from taking share from competitors, but from the continued growth that we have from the bankers that Kessel mentioned we brought on in the second half of the year.\nAnd we've also brought on the structured lending division, which is a new business for us that saw growth in the third and fourth quarter. And we're very optimistic that that will continue into 2020 and into 2021. The good news is when you look at what we're doing, we're getting a tremendous amount of growth, not only on the loan side, but the really nice data point is that we're getting treasury and operating accounts with a lot of those customers and we've talked a lot about our upgrade in Treasury & Payments Solutions.\nBut when you look at the number of implementations that we had in 2019 versus 2018, we're up 30%. So that means we're putting 30% more solutions in the hands of our customers. So we're very optimistic to see that growth continue but we're most excited about the new relationships that we're able to garner.",
+        "Answer(len)":393,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, guys. So it sounds like mid -- hey, how are you? Sounds like mid-single digit loan growth is kind of what you guys are targeting. You guys had really strong C&I loan growth this quarter, especially relative to the industry. Can you talk about just some of the growth drivers as we think about growth into 2020 is it -- are you guys moving upstream at all are the new hires that you've made, which I think are more weighted toward wealth management in 2019, but is it some of the new hires, is it market share takeaway. Just give us some color as to how we should think about growth next year? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. Overall, we are targeting mid-single-digit loan growth for 2020. Our strong C&I loan growth this quarter was primarily driven by our focus on serving our existing customers and expanding our market share. We hired experienced lenders in key markets who have been instrumental in driving growth. We also benefited from the strong economy, which has resulted in increased demand for loans from businesses of all sizes. We have been successful in moving upstream to some extent, but we are still primarily focused on serving small and medium-sized businesses.\n\nMoving forward, we expect to continue to grow our loan portfolio by providing our customers with excellent service, competitive rates, and innovative products. We are also investing in technology to improve our efficiency and effectiveness. As the economy continues to grow, we believe that we are well-positioned to capture additional market share.",
+        "Response Without KG(len)":146,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, guys. So it sounds like mid -- hey, how are you? Sounds like mid-single digit loan growth is kind of what you guys are targeting. You guys had really strong C&I loan growth this quarter, especially relative to the industry. Can you talk about just some of the growth drivers as we think about growth into 2020 is it -- are you guys moving upstream at all are the new hires that you've made, which I think are more weighted toward wealth management in 2019, but is it some of the new hires, is it market share takeaway. Just give us some color as to how we should think about growth next year? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin', 'efficiency ratio', 'investment management']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to provide some color on our loan growth drivers and outlook for 2020.\n\nOur mid-single digit loan growth target reflects our continued focus on prudent lending and maintaining a strong credit portfolio. We experienced solid C&I loan growth this quarter, driven by several factors. Firstly, our experienced and dedicated commercial banking team has been actively engaging with our clients and identifying opportunities to support their growth. Secondly, our targeted efforts to expand into new markets and industries have yielded positive results. Additionally, our investments in digital and technology enhancements have streamlined our lending processes and improved customer service, making us a more attractive option for businesses seeking financing.\n\nAs we look ahead to 2020, we remain committed to growing our loan portfolio in a sustainable and profitable manner. We will continue to focus on building relationships with our clients and providing them with customized financial solutions. We are also exploring opportunities to move upstream and target larger corporate clients. The new hires we've made in wealth management will contribute to our overall growth strategy by providing comprehensive financial advice and wealth management services to our high-net-worth clients.\n\nWe believe that our strong track record, experienced team, and diversified loan portfolio position us well to achieve our growth objectives in the coming year.",
+        "Response With KG(len)":216,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I want to first go back to your response to Ebrahim's question, do you plan to manage full year expenses to the revenue outcome and deliver positive operating leverage in 2020 on a full year basis?",
+        "KG":"['ebitda margin', 'cash flow', 'operating expense']",
+        "Answer":"No, we have revenue -- so revenue headwinds include the PAA impact that Kevin mentioned, $90 million. So we expect NII just to be marginally up on the year, we had 0% to 3% and then we have strong growth in fee revenue and you see our guidance. And so that does not lead to positive operating leverage for the full year.",
+        "Answer(len)":62,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI want to first go back to your response to Ebrahim's question, do you plan to manage full year expenses to the revenue outcome and deliver positive operating leverage in 2020 on a full year basis?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, our goal is to achieve full-year expenses that align with our revenue performance and deliver positive operating leverage in 2020. By closely managing our cost structure and aligning expenses with revenue, we aim to drive profitability and operational efficiency.\n\nWe are committed to optimizing our operations, streamlining processes, and investing strategically in growth initiatives that support our long-term vision. By focusing on cost discipline and enhancing operational performance, we strive to maximize the value we deliver to our stakeholders while ensuring sustainable growth.\n\nOur team is dedicated to executing our business plan with financial discipline and operational rigor. We believe that by managing expenses effectively, we can enhance our profitability, strengthen our financial position, and position the company for continued success in the years to come.",
+        "Response Without KG(len)":127,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI want to first go back to your response to Ebrahim's question, do you plan to manage full year expenses to the revenue outcome and deliver positive operating leverage in 2020 on a full year basis?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['ebitda margin', 'cash flow', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly! So, our aim to attain positive operating leverage in 2020 remains intact. We are committed to managing full-year expenses in line with revenue performance. This disciplined approach will help us achieve our targeted EBITDA margin and improve cash flow. While we navigate the current economic landscape, we will continue to focus on optimizing expenses, driving operational efficiencies, and aligning our cost structure with revenue trends. By doing so, we strive to deliver sustainable growth and enhance long-term shareholder value.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating leverage"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating leverage"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

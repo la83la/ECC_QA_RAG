@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. And in terms of your new joint venture, I'm curious what's the higher level of thought process there [Indecipherable] joint ventures 10 years ago at a smaller company base and trying to optimize return on equity, like I get that math today much bigger cost of bed, cost of equity is all there for you and bright green light. It does feel like maybe there is something more thinking behind it or more rationale behind it?",
+        "KG":"['price target', 'pro forma']",
+        "Answer":"So our, you said joint ventures serves a number of purposes. The primary one is it enhances our returns. So, in an environment where we think our view is that the marked is expensive, it allows us to continue to grow and make good returns to our investors.\nSo let me give you an example, we've approved so far this year 12 wholly owned acquisitions, and they're all lease up stores. The first year yield is in the mid-threes and the stabilized yields about six, 16-month average stabilization. We have also proved five joint venture deals, also all lease up, 12 months to stabilization. But the first year yield is 6.9 and stabilized yield is 9.9. So there is a meaningful difference to our returns when you transact in the joint venture. Now you get less money out the door. So there's constantly the discussion about to invest more money at a lower return or less money at a higher return. But the impact to the returns to our investors is meaningful. We also on top of that get the opportunity to earn a promote, none of those numbers include the promoter. And right now we're in the cash flow promote on a number of our ventures and we've also realized back end promotes a number of times.\nThe other thing it helps us to de-risk transactions, right, to the extent that we invest less money in a transaction, we are balancing our portfolio in an interesting way. And then lastly, I'll say, we have really good smart partners, and they having another set of eyes on a deal or a market or an opportunity, it is never a bad thing.",
+        "Answer(len)":281,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And in terms of your new joint venture, I'm curious what's the higher level of thought process there [Indecipherable] joint ventures 10 years ago at a smaller company base and trying to optimize return on equity, like I get that math today much bigger cost of bed, cost of equity is all there for you and bright green light. It does feel like maybe there is something more thinking behind it or more rationale behind it?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We recognize that our new joint venture may raise questions given our past approach to joint ventures. However, this decision was made after careful consideration and strategic alignment with our long-term goals. The current market dynamics, characterized by higher costs of debt and equity, demand a different approach to optimizing returns. This joint venture presents a unique opportunity to mitigate risks and leverage complementary strengths, enabling us to navigate the current economic landscape more effectively. It allows us to access new markets, technologies, and capabilities that would be challenging to develop independently. Additionally, the joint venture structure provides us with greater flexibility and agility, allowing us to respond swiftly to changing market conditions. We believe this strategic move will ultimately enhance shareholder value and position us for sustainable growth in the years to come.",
+        "Response Without KG(len)":134,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And in terms of your new joint venture, I'm curious what's the higher level of thought process there [Indecipherable] joint ventures 10 years ago at a smaller company base and trying to optimize return on equity, like I get that math today much bigger cost of bed, cost of equity is all there for you and bright green light. It does feel like maybe there is something more thinking behind it or more rationale behind it?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'pro forma']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's unpack the rationale behind our new joint venture. The idea here is not just about optimizing return on equity; it's about creating long-term strategic value. By joining forces with [partner company name], we gain access to complementary capabilities, technologies, and market reach. This allows us to offer a more comprehensive suite of products and services to our customers, while expanding our geographic footprint and diversifying our revenue streams. We believe this partnership will drive top-line growth and enhance our overall competitiveness in the market. Moreover, by sharing costs and resources, we can achieve economies of scale and improve operational efficiencies. It's a win-win situation that positions us for continued success in the years to come.",
+        "Response With KG(len)":117,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

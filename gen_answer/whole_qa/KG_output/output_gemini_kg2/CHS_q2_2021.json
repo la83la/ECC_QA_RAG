@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Great. That's good to hear. And then also maybe if you could talk about the gross margin, a very nice performance in the second quarter. How much of that sustainable longer term? And then also, do you see more opportunity on the gross margin front as we look out over the next couple of years?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Sure. Thanks, Susan. Regarding gross margin, we're not providing guidance long term on gross margin at this time. But the biggest factors regarding gross margin, as you look back over the years, as we've been overpurchasing, and we've had four product in recent years, in particular, in the apparel brands.\nSo we've become more disciplined in how we're managing our inventories, and we're improving our product. And I think both will benefit gross margin performance moving forward.",
+        "Answer(len)":77,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. That's good to hear. And then also maybe if you could talk about the gross margin, a very nice performance in the second quarter. How much of that sustainable longer term? And then also, do you see more opportunity on the gross margin front as we look out over the next couple of years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'm happy to discuss our gross margin performance and our outlook for the next couple of years.\n\nFirst, I'd like to point out that our strong gross margin in Q2 reflects the hard work and dedication of our team. They have been laser-focused on cost control and operational efficiency, and their efforts have paid off.\n\nLooking ahead, we believe that the majority of our gross margin gains are sustainable in the long term. We have a number of initiatives in place that will help us to maintain our strong margins, including:\n\n* Continued focus on cost control: We are constantly looking for ways to streamline our operations and reduce our costs without sacrificing quality.\n* Increased automation: We are investing in automation to improve our efficiency and reduce our labor costs.\n* Improved supply chain management: We are working with our suppliers to get better pricing and terms, and we are also exploring new ways to optimize our supply chain.\n* Innovation: We are constantly innovating to develop new products and services that meet the needs of our customers. This helps us to differentiate ourselves from our competitors and maintain our pricing power.\n\nIn addition to these initiatives, we are seeing opportunities to further improve our gross margin in the next couple of years. For example, we are expanding into new markets where we can sell our products at higher prices. We are also developing new products and services that have higher margins.\n\nOverall, we are confident that we can continue to improve our gross margin in the next couple of years. Our strong performance in Q2 is a testament to the hard work of our team, and we are committed to continuing to deliver strong results for our shareholders.",
+        "Response Without KG(len)":291,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. That's good to hear. And then also maybe if you could talk about the gross margin, a very nice performance in the second quarter. How much of that sustainable longer term? And then also, do you see more opportunity on the gross margin front as we look out over the next couple of years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly. Our gross margin showed a solid performance in Q2, and we believe a good portion of this improvement is sustainable in the long term. Several factors contributed to this enhanced margin. Firstly, we focused on optimizing our product mix, prioritizing higher-margin products and services. Secondly, we implemented cost-saving initiatives across the organization, leading to improved operational efficiency. Additionally, we saw favorable pricing dynamics in certain segments, which further boosted our gross margin. As we move forward, we will continue to explore opportunities to enhance our gross margin further. We're examining potential revenue growth areas, optimizing our cost structure, and monitoring market trends to capitalize on favorable pricing conditions. By maintaining this focus, we aim to drive sustainable improvements in our gross margin over the next couple of years.",
+        "Response With KG(len)":129,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "long term"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Hey guys. Jim, I think in your remarks, you broke down the demand from e-commerce and 3PLs. I was just interested to hear that 3PLs have increased their business so much when their inventories are probably the hardest for them to get, especially quickly, and that's in the business that a lot of them are in. So are they taking space hoping that the supply chain for their own inventories ramps? Is it just not affecting their business? Or am I just misthinking what their business is today?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"You got to remember, the 3PLs are only taking space when they've got contracts for customers. And the material is their customers' material. So whether they're doing 3PL work for a pure [Technical Issues] Amazon, who does use 3PLs outside of their own supply chain, or a traditional retailer. They're fighting much the same struggles. They've got labor issues. They've got the flow of product that's been somewhat disrupted. But they're -- like everybody else, they're managing through as best they can.",
+        "Answer(len)":82,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey guys. Jim, I think in your remarks, you broke down the demand from e-commerce and 3PLs. I was just interested to hear that 3PLs have increased their business so much when their inventories are probably the hardest for them to get, especially quickly, and that's in the business that a lot of them are in. So are they taking space hoping that the supply chain for their own inventories ramps? Is it just not affecting their business? Or am I just misthinking what their business is today?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, I can take that question. Hey, Jim, thanks for your question. You're right to point out the apparent paradox of 3PLs increasing their business even as their inventories are harder to come by. The answer lies in the fact that 3PLs are essentially logistics experts who manage the movement and storage of goods for other companies. So while their own inventories may be constrained, their expertise in supply chain management allows them to continue growing their business.\n\nIn fact, the current supply chain challenges have created new opportunities for 3PLs. With traditional supply chains disrupted, many companies are turning to 3PLs to help them navigate the complexities of global trade and ensure that their products reach their customers on time. This has led to increased demand for 3PL services, which is why we are experiencing such strong growth in this segment.\n\nIn addition, 3PLs are often able to secure inventory from suppliers that individual companies may not be able to access. This is because 3PLs have long-standing relationships with suppliers and can negotiate favorable terms. As a result, 3PLs are able to provide their customers with a reliable source of inventory, even in challenging times.\n\nSo while the supply chain challenges are certainly having an impact on 3PLs, they are also creating new opportunities for growth. 3PLs are well-positioned to help companies navigate these challenges and ensure that their products reach their customers on time. This is why we are confident in the long-term growth prospects of our 3PL business.",
+        "Response Without KG(len)":251,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey guys. Jim, I think in your remarks, you broke down the demand from e-commerce and 3PLs. I was just interested to hear that 3PLs have increased their business so much when their inventories are probably the hardest for them to get, especially quickly, and that's in the business that a lot of them are in. So are they taking space hoping that the supply chain for their own inventories ramps? Is it just not affecting their business? Or am I just misthinking what their business is today?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The increased business from 3PLs despite their inventory challenges can be attributed to several factors. Firstly, while their own inventories may be difficult to obtain quickly, they are still fulfilling orders for their clients. This means that they need to lease space to store and manage the products they are handling on behalf of their clients.\n\nSecondly, some 3PLs may be taking on additional business in anticipation of future supply chain improvements. They may believe that the current inventory challenges are temporary and that they will be able to ramp up their own inventories and operations once the supply chain normalizes. By taking on additional business now, they can position themselves to capitalize on the expected increase in demand once the supply chain issues are resolved.\n\nThirdly, the business models of 3PLs can vary, and some may be less affected by inventory challenges than others. For example, 3PLs that focus on providing warehousing and distribution services may be less impacted by inventory shortages than those that provide more comprehensive logistics services, such as procurement and transportation.\n\nOverall, the increased business from 3PLs despite their inventory challenges can be seen as a sign of their resilience and adaptability in the face of supply chain disruptions. They are taking steps to mitigate the impact of these challenges and position themselves for continued growth in the future.",
+        "Response With KG(len)":224,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey good afternoon everyone. So turning back to the supply chain disruptions, we all know what's going on. Everything is costing more, containers, vessels and rents for warehouses. And I'm curious on where the rubber meets the road for you in warehouses. How impactful is that to your rent growth? I don't know if you can quantify this at all. But we obviously have great demand from e-commerce and 3PLs going on. But is there another layer of growth that's actually more than just a rounding error that's coming from the disruptions?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Yes, Rich, it's Jim. Let me start and then Steve can jump in. The supply chain has gotten a lot of ink lately, a lot of airtime. I would tell you that's a separate and distinct issue from the growth drivers that we're seeing. We've talked in investor meetings and in our material about the five main drivers of our business today, and that has nothing to do with supply chain. That's growth in e-commerce sales, reverse logistics, near-shoring and on-shoring, safety stock. That's what our -- that's what's driving our customers' need for more space. If you go back and look at the IS ratio today, which has historically been between 1.4 and 1.5, sits at 1.1. So what that means effectively is our customers need to bring in another $1 trillion of inventory into the U.S. Occupancies are at historic highs in the portfolios.\nUtilization rates within ours and our peers' portfolios are at historic highs. So that's what's driving this projected demand over the next five years of a huge, huge amount of space. So it really doesn't have a whole lot to do with the supply chain disruption. It really is driven by growth in sales, need for a lot of new facilities and a lot of different facilities than the traditional. We've talked in the past about the need for modern buildings for fulfillment centers, for infill development for last-mile facilities, and our customers need a lot more of that.",
+        "Answer(len)":245,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey good afternoon everyone. So turning back to the supply chain disruptions, we all know what's going on. Everything is costing more, containers, vessels and rents for warehouses. And I'm curious on where the rubber meets the road for you in warehouses. How impactful is that to your rent growth? I don't know if you can quantify this at all. But we obviously have great demand from e-commerce and 3PLs going on. But is there another layer of growth that's actually more than just a rounding error that's coming from the disruptions?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Regarding the impact of supply chain disruptions on our warehouse rent growth, we're undoubtedly seeing upward pressure on warehouse rents due to increased demand from e-commerce and 3PLs. However, the current disruptions particularly related to elevated container, vessel, and warehouse rental costs are exacerbating this trend. As a result, we're witnessing additional rent growth beyond what could be attributed solely to demand-driven factors.\"",
+        "Response Without KG(len)":63,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey good afternoon everyone. So turning back to the supply chain disruptions, we all know what's going on. Everything is costing more, containers, vessels and rents for warehouses. And I'm curious on where the rubber meets the road for you in warehouses. How impactful is that to your rent growth? I don't know if you can quantify this at all. But we obviously have great demand from e-commerce and 3PLs going on. But is there another layer of growth that's actually more than just a rounding error that's coming from the disruptions?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The supply chain disruptions have certainly impacted our rent growth in warehouses. The increased costs of containers, vessels, and warehouse rents have had a direct impact on our bottom line. While the demand from e-commerce and 3PLs is strong, the additional layer of growth attributed to these disruptions is not insignificant. Quantifying this impact precisely is challenging, but it's a factor we are closely monitoring.",
+        "Response With KG(len)":65,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks. Nick, can you provide an update on the CBRE joint venture? Is the third tranche still on track to close in early 2022? And is there a desire both from you and\/or CBRE to add to this joint venture in the near term? Is that something that could be announced as we go into 2022 also?",
+        "KG":"['operating margin', 'market value', 'gross margin', 'bridge loan', 'organic sales', 'organic growth']",
+        "Answer":"Yes, Michael. The first two tranches have closed. And then we've got a third tranche that consists of three assets that will close in January of next year. We push it there for tax reasons. There are no existing assets that are definitely going into the joint venture right now, but we are talking about a couple of them. And I would expect that to happen over time. And as far as the relationship, we've got a long-term relationship with CBRE Global. We've had other joint ventures with them in the past. And the relationship's still very good. And they're looking for assets, and we're looking to identify assets that fit the profile that we want to put in this joint venture.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Nick, can you provide an update on the CBRE joint venture? Is the third tranche still on track to close in early 2022? And is there a desire both from you and\/or CBRE to add to this joint venture in the near term? Is that something that could be announced as we go into 2022 also?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Regarding the CBRE joint venture, the third tranche closing is still on track for early 2022. We're excited about this milestone and the continued partnership with CBRE, which has been highly fruitful. Both parties are committed to exploring opportunities for further collaboration and additions to the joint venture. However, right now, our focus is ensuring a smooth closing of the third tranche. As we move into 2022, we'll keep you updated on any new developments or potential expansions of our partnership with CBRE. Our aim is to maximize the potential of this joint venture and create long-term value for both companies and our investors.",
+        "Response Without KG(len)":105,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Nick, can you provide an update on the CBRE joint venture? Is the third tranche still on track to close in early 2022? And is there a desire both from you and\/or CBRE to add to this joint venture in the near term? Is that something that could be announced as we go into 2022 also?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'market value', 'gross margin', 'bridge loan', 'organic sales', 'organic growth']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the information you are seeking cannot be found in the context you provided. The terms \"operating margin,\" \"market value,\" \"gross margin,\" \"bridge loan,\" \"organic sales,\" and \"organic growth\" are not present in the knowledge graph extracted from the earnings call. Therefore, I am unable to answer your question.",
+        "Response With KG(len)":51,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "joint venture"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "joint venture"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

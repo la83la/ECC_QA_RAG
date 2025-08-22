@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Hey. Excellent. So if I can go back to perhaps where we started at the top of the Q&A here. Can you elaborate a little bit on the comments on balance sheet strength? How are you thinking about debt pay down? Is this just relative to the lost cash flow from the sale? Or are you thinking about proportionately deleveraging from where you are today? I just want to clarify the comments that you made in the prepared remarks, as well as any tax leakage you might be willing to share?",
+        "KG":"['price target', 'unit cost', 'net debt', 'inflection point', 'net interest income', 'equity market', 'gross margin', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yeah. I think that on prior calls, you may recall that we mentioned that we did not expect to have any cash tax consequences associated with the transaction, because of the buildup of NOLs we have, the kind of 2024, 2025 timeframe. I think the most important takeaway from our earlier remarks is that, we're going to be in a position at our Analyst Conference, Julien, to provide our 2022 guidance, and I think that's the appropriate thing to focus on.\nThe use of proceeds for this transaction will be important. I've talked about the importance of making sure that we can fund our capital program. There is nothing unique or nuanced about the balance sheet issue. I think you've seen us go from an equity layer that was closer to 40%, 41%, 42% in Q2 of 2018 and we finished this year -- last year on December 31 with the balance sheet that had an equity layer at about 51%. So we really have improved our balance sheet and thickened our equity layer. But as we look at paying down debt, we'll look at our various maturities. We'll look at our make whole payments. We'll get to the right economic decision and we'll balance that with other offensive opportunities to fund our capital program. So, we feel good about the Sempra Infrastructure transaction. It was premised on sourcing lowest cost of capital, right, finding a partner that has a shared vision for growth and it's going to be accretive.",
+        "Answer(len)":250,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey. Excellent. So if I can go back to perhaps where we started at the top of the Q&A here. Can you elaborate a little bit on the comments on balance sheet strength? How are you thinking about debt pay down? Is this just relative to the lost cash flow from the sale? Or are you thinking about proportionately deleveraging from where you are today? I just want to clarify the comments that you made in the prepared remarks, as well as any tax leakage you might be willing to share?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly! Our balance sheet strength remains a key strategic focus, and we recognize the importance of maintaining a sound financial position. The recent sale of our non-core assets will undoubtedly impact our cash flow. However, it also presents an opportunity to reduce our outstanding debt and improve our overall financial flexibility.\n\nRegarding debt paydown, our primary objective is to use the proceeds from the asset sale to make significant debt reduction. By doing so, we aim to lower our interest expenses and enhance our overall financial health. This move is not solely driven by the lost cash flow but aligns with our broader strategy of optimizing our capital structure.\n\nNow, let's address the potential tax implications. The sale of assets may result in certain tax liabilities, which we will need to carefully evaluate. Our finance team is diligently assessing the tax implications to ensure compliance and minimize any potential leakage. We will provide a more detailed update on the tax impact during our next earnings call.\n\nIn summary, our focus remains on maintaining a strong balance sheet. We will use the proceeds from the asset sale to pay down debt, improving our financial flexibility. We recognize the potential tax implications and are actively working to mitigate any adverse impact.",
+        "Response Without KG(len)":209,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey. Excellent. So if I can go back to perhaps where we started at the top of the Q&A here. Can you elaborate a little bit on the comments on balance sheet strength? How are you thinking about debt pay down? Is this just relative to the lost cash flow from the sale? Or are you thinking about proportionately deleveraging from where you are today? I just want to clarify the comments that you made in the prepared remarks, as well as any tax leakage you might be willing to share?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'net debt', 'inflection point', 'net interest income', 'equity market', 'gross margin', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our balance sheet strength, our primary focus is maintaining a solid financial position and managing debt effectively. We are committed to reducing debt, although this strategy isn't limited to offsetting cash flow loss from the sale. We aim to lower our debt-to-equity ratio and improve overall leverage. While we consider tax implications, our primary goal is to improve our balance sheet health.",
+        "Response With KG(len)":63,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+            "cost of capital"
+        ],
+        "Answer Found Words":[
+            "cost of capital",
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

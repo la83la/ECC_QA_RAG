@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Understood. Okay. And maybe tying this discussion back into Alex's earlier question, in regards to net interest income. If I strip away PPP, I'm looking at core NII this quarter in around $86 million. As you deploy or think about deploying half of liquidity, do you think that number -- that $86 million represents a floor for where we are in this current economic and interest rate environment?",
+        "KG":"['interest expense', 'pro forma', 'dividend payout ratio', 'payout ratio', 'prime brokerage', 'operating margin', 'interest income', 'debt restructuring', 'cost of capital', 'open interest']",
+        "Answer":"Good question, Matt. I think it's pretty close to the floor. If we do deploy some of that excess liquidity, that certainly will help. And I think, for Alex's question, we had a -- late in the fourth quarter, we had a significant maturity of investment securities and we redeployed some of that during the first quarter and it wasn't -- not all of it was deployed right at the beginning of the quarter. So we do have a little momentum from the deployment of that $400 plus million of investment securities. And I know, we're looking at the PPP as non-core, and I do understand that. I mean, the other side of that, it was earned and that was the part where we've dealt and we did, I think, a pretty good job of playing that card and originating PPP. And we will have some recognition, I think, of the deferred fees throughout this year. And if we continue to deploy some of that securities and have some loan growth, we potentially start to restore some of that net interest income outlook. So we're obviously hopeful that that $86 million is in the floor, and I think that we do have some potential momentum filling in behind the PPP recognition after we conclude 2021.",
+        "Answer(len)":215,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood. Okay. And maybe tying this discussion back into Alex's earlier question, in regards to net interest income. If I strip away PPP, I'm looking at core NII this quarter in around $86 million. As you deploy or think about deploying half of liquidity, do you think that number -- that $86 million represents a floor for where we are in this current economic and interest rate environment?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. Looking at our core net interest income, excluding PPP, we see a solid figure of around $86 million this quarter. As we strategically deploy half of our liquidity, we believe this $86 million represents a solid foundation in the current economic and interest rate environment. While there may be some fluctuations due to market dynamics, we are confident that our core NII will remain resilient and continue to grow over time. Our focus on prudent lending, disciplined risk management, and diversified revenue streams positions us well to navigate the evolving landscape and capture opportunities for profitable growth. We remain committed to delivering long-term value for our shareholders and stakeholders.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood. Okay. And maybe tying this discussion back into Alex's earlier question, in regards to net interest income. If I strip away PPP, I'm looking at core NII this quarter in around $86 million. As you deploy or think about deploying half of liquidity, do you think that number -- that $86 million represents a floor for where we are in this current economic and interest rate environment?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'pro forma', 'dividend payout ratio', 'payout ratio', 'prime brokerage', 'operating margin', 'interest income', 'debt restructuring', 'cost of capital', 'open interest']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I can't answer your question based on the terms provided. The question pertains to net interest income (NII) and liquidity deployment, whereas the given terms are unrelated to these concepts.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "net interest income"
+        ],
+        "in_A_not_in_Q":[
+            "investment securities"
+        ],
+        "Answer Found Words":[
+            "investment securities",
+            "net interest income"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

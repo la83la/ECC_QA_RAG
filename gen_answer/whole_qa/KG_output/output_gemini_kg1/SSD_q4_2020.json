@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Wanted to focus, I guess first on gross margin and the outlook. Finished the year of gross margins in the low -- 43.3% somewhere in that ballpark, a little below expectations as you described the guidance as essentially flat to up 100 bps roughly. I'm just wondering why you wouldn't expect to see a little bit more recovery. Are you expecting incremental steel price pressures. Any changes in mix or just kind of simply be conservative as we start the year?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"There's a couple of pieces, Dan. Certainly as we've talked about -- we'll start getting into a little bit better steel and we have seen in the last part of the year, steel prices go down and now we're seeing steel prices go up again. So really we're just basing on what we got from a steel inventory standpoint and what we're looking at from those low single digit housing starts. Those are really the main elements that are impacting that gross margin. Certainly we're very comfortable with labor factory tooling, but those two elements are really the ones that are driving it.",
+        "Answer(len)":103,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nWanted to focus, I guess first on gross margin and the outlook. Finished the year of gross margins in the low -- 43.3% somewhere in that ballpark, a little below expectations as you described the guidance as essentially flat to up 100 bps roughly. I'm just wondering why you wouldn't expect to see a little bit more recovery. Are you expecting incremental steel price pressures. Any changes in mix or just kind of simply be conservative as we start the year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Several factors influence our gross margin outlook for the upcoming year. While we witnessed some level of recovery in the second half of 2022, we anticipate that certain headwinds will continue to impact our margins in the near term.\n\nFirstly, we expect ongoing pressure from steel prices. Despite some moderation in recent months, steel prices remain elevated compared to historical levels. Since steel is a significant input cost for our business, these elevated prices will continue to exert pressure on our margins.\n\nSecondly, we are closely monitoring the potential impact of changes in the product mix. As we continue to transition towards higher-value products and solutions, the cost structure associated with these offerings may differ from our traditional product lines. This transition may temporarily impact our overall gross margins until we achieve economies of scale and optimize our production processes.\n\nLastly, we are taking a cautious approach to our guidance, given the uncertain economic environment. While we remain optimistic about the long-term prospects of our business, we want to ensure that we are adequately prepared for potential challenges that may arise. By setting realistic expectations, we can proactively manage our costs and mitigate any potential risks to our profitability.\n\nRest assured, we are committed to driving operational efficiencies, optimizing our supply chain, and exploring opportunities to improve our cost structure. We believe that these efforts, coupled with the strength of our business model, will enable us to navigate the current challenges and emerge stronger in the long run.",
+        "Response Without KG(len)":249,
+        "Prompt With KG":"Below are the questions during the earnings call:\nWanted to focus, I guess first on gross margin and the outlook. Finished the year of gross margins in the low -- 43.3% somewhere in that ballpark, a little below expectations as you described the guidance as essentially flat to up 100 bps roughly. I'm just wondering why you wouldn't expect to see a little bit more recovery. Are you expecting incremental steel price pressures. Any changes in mix or just kind of simply be conservative as we start the year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I do not have access to the earnings call knowledge graph, so I cannot provide an oral response based on the relevant terms obtained from the call.",
+        "Response With KG(len)":28,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. Maybe sneak one more in. Obviously return to healthy amounts, over $100 million to shareholders in fiscal '19, including over $60 million of buybacks, if stock stays in and around current levels, would you expect a similar amount of share repurchase activity next year? Just any commentary there would be helpful, thank you.",
+        "KG":"['price target', 'operating profit', 'equity market', 'gross margin', 'cash flow', 'forward contract']",
+        "Answer":"Dan, it's Brian. So we review our capital allocation strategy on a regular basis with our Board. And as of now, we don't have any changes to announce, but we'll be reporting any updates as we go through the year. As we've talked in the past we do have that goal to return 50% of the cash flow from operations to shareholders. However, we've been utilizing a bit of a mix of trying to be opportunistic as well as meeting that 50% number, looking at the current price and the return that we get at various levels and we'll continue those analysis. So don't have -- have much more other than that, but you're right, with the current prices as it is today and that far exceeds the average price that we were able to acquire stock back in 2019, we'll have to look at that, but we are mindful of the return at the current price. And as I mentioned, we'll continue to have those capital allocation discussions with the Board and see if we make any adjustments there, but those are -- those are ongoing.",
+        "Answer(len)":187,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Maybe sneak one more in. Obviously return to healthy amounts, over $100 million to shareholders in fiscal '19, including over $60 million of buybacks, if stock stays in and around current levels, would you expect a similar amount of share repurchase activity next year? Just any commentary there would be helpful, thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. We've been committed to returning cash to shareholders through share repurchases, and we see that as an important part of our capital allocation strategy. The amount we repurchase each year will depend on a number of factors, including our cash flow, our investment opportunities, and the valuation of our stock. However, we do expect to continue repurchasing shares at a healthy pace in the future. We believe that our shares are undervalued at current levels, and we see share repurchases as a way to create value for our shareholders. In fiscal '19, we returned over $100 million to shareholders, including over $60 million of buybacks. And if the stock stays in and around current levels, we would expect a similar amount of share repurchase activity next year. We'll continue to evaluate our repurchase activity on a quarterly basis and make decisions based on what we believe is in the best interests of our shareholders.",
+        "Response Without KG(len)":155,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Maybe sneak one more in. Obviously return to healthy amounts, over $100 million to shareholders in fiscal '19, including over $60 million of buybacks, if stock stays in and around current levels, would you expect a similar amount of share repurchase activity next year? Just any commentary there would be helpful, thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'operating profit', 'equity market', 'gross margin', 'cash flow', 'forward contract']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, the provided question does not contain any information about the terms mentioned in the knowledge graph. Therefore, I am unable to generate an oral response based on the context provided.",
+        "Response With KG(len)":32,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And you know what is it that could -- I mean push you off, presumably not returning the target 50% of cash flow to shareholders, but I mean presumably you're filtering it through some sort of return on capital lens, what are other items could rise to the front?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"I think you touched on it. The current screening, if you will, or the evaluation is the returns at today's price for those -- for that capital and not to say that we're doing this but -- versus looking to reduce share count regardless of price and finding if there is a different balance to those two elements today. We very much utilize the return lens as we're looking at the share repurchase and as you noted it's at a much higher price today than what we saw as an average through the year in 2019. So again -- continuing to evaluate the return obviously the return for the 2019 repurchases would be much better than they would be at today's level and just making sure we're taking that lens into account.",
+        "Answer(len)":132,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd you know what is it that could -- I mean push you off, presumably not returning the target 50% of cash flow to shareholders, but I mean presumably you're filtering it through some sort of return on capital lens, what are other items could rise to the front?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, there are several factors that could potentially prevent us from returning 50% of our cash flow to shareholders. One key consideration is our focus on maintaining a strong financial position and preserving capital. We prioritize investing in our business to drive long-term growth and profitability. This may include strategic acquisitions, capacity expansions, or research and development initiatives. These investments can generate attractive returns over time but may require upfront capital expenditures.\n\nAdditionally, we evaluate potential acquisitions and organic growth opportunities based on their return on capital. We aim to allocate capital to projects that offer attractive returns, considering both financial and strategic factors. If we identify opportunities that align with our strategic goals and offer superior returns, we may allocate a larger portion of our cash flow to these initiatives.\n\nFurthermore, we consider the overall economic and market conditions. In periods of economic uncertainty or industry headwinds, we may prioritize preserving cash and maintaining a strong balance sheet. This can help us navigate challenges and position the company for future success.\n\nFinally, we are committed to maintaining a responsible and sustainable approach to capital allocation. We consider the impact of our decisions on our stakeholders, including employees, customers, and the communities in which we operate. We strive to balance the interests of our shareholders with our long-term vision and values.",
+        "Response Without KG(len)":221,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd you know what is it that could -- I mean push you off, presumably not returning the target 50% of cash flow to shareholders, but I mean presumably you're filtering it through some sort of return on capital lens, what are other items could rise to the front?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While returning 50% of our cash flow to shareholders remains a key objective, we also have other important considerations that could potentially impact this target. One factor is our focus on maintaining a healthy return on capital. If we identify attractive investment opportunities that offer a higher return than our current payout ratio, we may choose to allocate more capital to those projects, potentially reducing the amount available for shareholder returns. Additionally, we continually evaluate our capital structure and may use excess cash flow to reduce debt or strengthen our balance sheet, which could also impact the payout ratio. Ultimately, our goal is to strike a balance between returning cash to shareholders and investing in the long-term growth and stability of the company.",
+        "Response With KG(len)":123,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

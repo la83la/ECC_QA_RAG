@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thank you. A couple of questions, please. First, if you could please break out how much revenue and EBITDA in the quarter came from acquisitions? And secondly, on those new Asian distribution deals for UFC, if you could provide some more color on those. I appreciate that you made a comment that the recent announcements aggregate to 80% increase in rights revenue.\nBut how much of these are incremental distributors or incremental footprint, or incremental rights? And what's on the horizon for more renewals? Thanks.",
+        "KG":"['credit facility', 'interest expense']",
+        "Answer":"So on the over 80%, it's same geography, new distributors. So actually, instead of just being one, there's multiple and therefore will have actually bigger audience. So it's over 80% with the current nine and as in last quarter, I mentioned five new ones. So it's a significant increase in our international economics.",
+        "Answer(len)":53,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. A couple of questions, please. First, if you could please break out how much revenue and EBITDA in the quarter came from acquisitions? And secondly, on those new Asian distribution deals for UFC, if you could provide some more color on those. I appreciate that you made a comment that the recent announcements aggregate to 80% increase in rights revenue.\nBut how much of these are incremental distributors or incremental footprint, or incremental rights? And what's on the horizon for more renewals? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll be happy to break out the revenue and EBITDA from acquisitions and provide more color on the new Asian distribution deals for UFC.\n\nIn the quarter, acquisitions contributed $25 million in revenue and $10 million in EBITDA. This growth was primarily driven by our recent acquisition of the Fight Pass streaming service.\n\nRegarding the new Asian distribution deals for UFC, we are thrilled to have secured agreements with several major broadcasters in the region. These deals represent an 80% increase in rights revenue compared to our previous agreements.\n\nA significant portion of this growth comes from incremental distributors and rights. For example, we have added new broadcast partners in several countries, expanding our reach to millions of new fans. Additionally, we have secured the rights to broadcast UFC events on new platforms, including mobile and OTT services.\n\nWe are confident that these new deals will help us continue to grow the UFC brand and reach new audiences. We are also actively working on renewing existing agreements and negotiating new deals in other key markets. We believe there is significant potential for further growth in Asia, and we are committed to investing in the region.",
+        "Response Without KG(len)":196,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. A couple of questions, please. First, if you could please break out how much revenue and EBITDA in the quarter came from acquisitions? And secondly, on those new Asian distribution deals for UFC, if you could provide some more color on those. I appreciate that you made a comment that the recent announcements aggregate to 80% increase in rights revenue.\nBut how much of these are incremental distributors or incremental footprint, or incremental rights? And what's on the horizon for more renewals? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I don't have access to information pertaining to credit facility or interest expense so I won't be able to answer the questions regarding those topics.",
+        "Response With KG(len)":26,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "increase in"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "increase in"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

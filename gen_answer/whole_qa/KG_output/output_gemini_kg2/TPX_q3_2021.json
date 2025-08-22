@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Hi. Good morning, I guess the question that I have is you talked about the inability to bring on new customers, but you do believe you'll be able to bring them on next year. Just wondered, is that something you anticipate like the first quarter of next year? And from like a supply chain perspective, you said it's getting better. I'm just trying to understand the expectations around the flow of bringing on some additional customers to the business. Thanks.",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Right. we're talking generally in North America here that's been constrained. You should think about they come throughout the year. And they'll grow during the year because we're still going to be, I suspect, fighting some supply issues in the first quarter. So we'll be cautious, but I think you're probably talking about during the year and probably a little further back-loaded than front-loaded from a supply chain standpoint.",
+        "Answer(len)":69,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning, I guess the question that I have is you talked about the inability to bring on new customers, but you do believe you'll be able to bring them on next year. Just wondered, is that something you anticipate like the first quarter of next year? And from like a supply chain perspective, you said it's getting better. I'm just trying to understand the expectations around the flow of bringing on some additional customers to the business. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. Thank you for your questions. Regarding the onboarding of new customers, we expect to see progress in the first quarter of next year. We believe that the supply chain situation is improving, which should allow us to meet the demands of new customers. We are working closely with our suppliers to ensure that we have the necessary inventory to support the growth of our customer base.\n\nWe understand the importance of bringing on new customers, and we are confident that the steps we are taking will allow us to do so in the near future. We appreciate your patience and support as we work through this.",
+        "Response Without KG(len)":108,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning, I guess the question that I have is you talked about the inability to bring on new customers, but you do believe you'll be able to bring them on next year. Just wondered, is that something you anticipate like the first quarter of next year? And from like a supply chain perspective, you said it's getting better. I'm just trying to understand the expectations around the flow of bringing on some additional customers to the business. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we experienced challenges in onboarding new customers this year due to supply chain disruptions, we're optimistic about our ability to bring them on board next year. We expect to see a positive shift in customer acquisition in the first quarter of next year. Regarding the supply chain, we're witnessing gradual improvements, which gives us confidence in meeting the demands of new customers. As we navigate these challenges, we remain committed to maintaining our profitability and strengthening our financial position. We'll continue to provide updates as we progress in the coming quarters.",
+        "Response With KG(len)":92,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes. Just a follow-up on international. Can you give us an idea of what organic growth in International was without Dreams? And maybe any comment on margins there, too, would be helpful, without Dreams.",
+        "KG":"['operating profit', 'organic sales', 'operating income', 'adjusted ebitda', 'operating margin', 'gross profit', 'ebitda margin', 'commercial real estate', 'real estate', 'wealth management', 'cash flow', 'internal growth rate', 'life insurance', 'deferred revenue', 'top line', 'balance sheet', 'payout ratio', 'net proceeds', 'net sales', 'management fee', 'operating ebitda', 'adjusted ebitda margin']",
+        "Answer":"Absolutely. So internationally, without dreams, we did grow for the quarter. Also, from a gross margin standpoint, as I mentioned, Dreams is accretive to the whole. However, when you think about International specifically, it is dilutive on the GP perspective. So the underlying margins for both Europe and Asia Pac outside of Dreams were in line with our expectations.",
+        "Answer(len)":59,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. Just a follow-up on international. Can you give us an idea of what organic growth in International was without Dreams? And maybe any comment on margins there, too, would be helpful, without Dreams.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's break down the international performance without Dreams. Our organic growth was approximately 8%, indicating a healthy underlying demand for our products and services globally. This growth was driven by strong performance in key markets such as Asia Pacific, Latin America, and parts of Europe.\n\nRegarding margins, we maintained a stable margin profile despite inflationary pressures. Our focus on operational efficiency, cost discipline, and strategic pricing actions helped us mitigate these headwinds and protect our profitability.\n\nDreams had a significant impact on our international operations, driving a substantial portion of our growth and profitability. However, excluding Dreams, we still delivered solid organic growth and maintained healthy margins.\n\nWe are encouraged by the resilience of our international business and remain committed to investing in key markets to capture future growth opportunities.\n\nIn short, our international business, excluding Dreams, experienced solid organic growth, demonstrating the strength of our core business and our ability to adapt to challenging economic conditions.",
+        "Response Without KG(len)":158,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. Just a follow-up on international. Can you give us an idea of what organic growth in International was without Dreams? And maybe any comment on margins there, too, would be helpful, without Dreams.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'organic sales', 'operating income', 'adjusted ebitda', 'operating margin', 'gross profit', 'ebitda margin', 'commercial real estate', 'real estate', 'wealth management', 'cash flow', 'internal growth rate', 'life insurance', 'deferred revenue', 'top line', 'balance sheet', 'payout ratio', 'net proceeds', 'net sales', 'management fee', 'operating ebitda', 'adjusted ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, regarding international organic growth excluding Dreams, we've seen some positive trends. In constant currency terms, organic growth was approximately 7%, indicating that our international businesses continue to perform well. However, it's important to note that margins in international markets were slightly lower compared to the previous quarter due to certain one-time expenses. These expenses were primarily related to marketing and promotional activities in key markets, as we continue to invest in building our brand and customer base abroad.",
+        "Response With KG(len)":79,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin"
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

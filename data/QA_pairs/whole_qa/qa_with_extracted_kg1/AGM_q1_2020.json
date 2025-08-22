@@ -1,0 +1,77 @@
+{
+  "AGM_q1_2020.txt": {
+    "0": {
+      "question": "Yes, thank you. My question was regarding the balance sheet, the stockholders' equity. And I assume it's due to accumulated other comprehensive income, which was a loss of $100 million. So I wondered, to what extent will that come back in? Does that accrue and -- or is that kind of a permanent loss? Or what will be the process of having that recovered? Thank you.",
+      "answer": [
+        "Yeah, Mr. Eidelman, thank you very much for that question. And you saw reflected in our GAAP statements of this quarter, with a rapid plunge of interest rates -- keep in mind that the accounting treatment of our assets and liabilities is not symmetric. And so, we have a mark-to-market on our derivative swap transactions that flows through those statements, even though from an economic or financial standpoint, there really hasn't been any harm. In fact, we've been very well hedged. But Aparna, do you want to add a bit of color to that and what would happen if interest rates, for example, were to reverse?",
+        "Yeah. I think, Brad, you encapsulated it very well. The financial derivatives that are designated in cash flow hedge relationships is really what's causing this, and it's recorded in other comprehensive income. Essentially, these are not expected to be permanent, and they really have to do with the fluctuations of interest rates. I think it's also important to note that as interest rates move up and down, we are going to see some of these fluctuations. But we don't hold our derivatives for speculative purposes. We hold them for purposes of risk management. So, as Brad pointed out, this is not anything fundamental to our business. It's really just much more market risk driven."
+      ],
+      "KG_terms": [
+        "net interest income",
+        "price target",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "net debt",
+        "deferred revenue",
+        "dividend yield"
+      ],
+      "question_terms": [
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow"
+      ]
+    },
+    "1": {
+      "question": "Hey, thanks. Good morning. Can you guys speak to any of the conditions you're seeing in the funding markets and what kind of spreads you think you might be able to issue out over the near term? And on the asset and credit side, what kind of amendments have you guys made to the credit box, both in Farm & Ranch and things like institutional credit? Thanks for taking my question.",
+      "answer": [
+        "Yeah. Eric, let me start with the second question and then turn to Aparna for the first. On the second question, the credit box is quite interesting. We really haven't -- we've always emphasized the underwriting of cash flow as well as collateral for our loans. And so, given that we have debt service coverage ratios, for example, for different lines of business that we look to, we really haven't been adjusting those so much. We have been looking at projections as well as historical realized financial results through a prism of the increased volatility of the markets. But our standards hold up remarkably well. There may be a fewer borrowers who are not meeting them, but the standards have held up well.\nBut on the first question regarding market volatility, that has been a point of extreme focus since early March. And Aparna and her team every morning at 9 o'clock have a markets call to share information about markets. And we have really seen interesting developments. But we've done very well. And Aparna, why don't you just provide some further explanation of how the market has changed and how we have done within that market?",
+        "Yeah, definitely. Thank you. That's an excellent question. As I noted in my commentary, when we went into the crisis, we really did see bullet spreads widen fairly significantly, reaching its peak through March. But we've had very good coordination between our asset liability teams, treasury and fixed income strategy teams. We also have existing relationships with various investors and dealers. And obviously, our size has been quite a good advantage for us because we've -- one, we actually went into this with a very balanced set of prices and tenors in terms of our funding. So, that was one piece that really helped us. But we were actually able to issue pretty successfully across the curve in a variety of structures.\nAnd just to give you some examples, we did unique structures, really custom tailored structures such as a 22-year structure for a particular investor. We've obviously had, like other GSEs, a very good access at the shorter end of the curve. But in general, we have really not seen any disruption through this time. And so much so that we've actually been able to take advantage of auctions, as well as we've been able to get ahead of our funding needs, even looking out 30 days. So, we actually feel very confident, at least for the next month or so, in terms of what we need by say of access. And if the access levels continue, we continue to remain very optimistic that we'll be able to both fund at the short end -- long end of the curve and work with our existing investor and dealer base such as various cities and counties that we have existing relationships with. And I can give you further examples, but the short answer is that our access to capital markets remains pretty robust."
+      ],
+      "KG_terms": [
+        "price target",
+        "net debt"
+      ],
+      "question_terms": [
+        "near term"
+      ],
+      "answer_terms": [
+        "fixed income"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "fixed income"
+      ]
+    },
+    "2": {
+      "question": "Hi, guys. First of all, I just wanted to say on the record, Jackson's commentary is very helpful. So, thank you for providing that, guys. I just wanted to clarify a couple of points. In your core -- reconciliation of core earnings, is basically what you're saying that the losses on -- the hedging losses are non-cash, they're marked to market and that effectively you will -- as your loans mature, you're going to be cash neutral on those? And would we expect to reverse them ultimately at maturation? That's the first question.\nAnd the second question is, with regard to the overall interest rate environment, it seems like you are able to keep your NIM pretty effective. But maybe you could speak to the demand side of the equation? As gross rates start to continue to stay low and are lowered, is there any difference that you guys are seeing on the demand side?",
+      "answer": [
+        "Yeah, the quick answer to your first question is, yes, and yes, it will. And if you want to get into a much more technical discussion, we're happy to set up a time to do that for you and bring in a full team.\nOn the second point, and I think Zack should share his perspective here with you too, but we are seeing strong demand for term credit, particular refinances, because of today's interest rates. And one of the things we've been doing is anticipating that and being more proactive and getting in front of customers who have loans at rates that are above today's market, and rather than waiting for them to request to refinance or reprice them, actually get in front of them and propose such. So, the aggregate amount of credit is not increasing as quickly as, frankly, our market share. And I'll let Zack elaborate on that and why that is."
+      ],
+      "KG_terms": [
+        "interest expense",
+        "pro forma",
+        "debt restructuring",
+        "cost of capital",
+        "open interest"
+      ],
+      "question_terms": [
+        "interest rate"
+      ],
+      "answer_terms": [
+        "market share"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "market share"
+      ]
+    }
+  }
+}

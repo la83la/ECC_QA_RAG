@@ -1,0 +1,63 @@
+[
+    {
+        "Question":"Got it. And in terms of your new joint venture, I'm curious what's the higher level of thought process there [Indecipherable] joint ventures 10 years ago at a smaller company base and trying to optimize return on equity, like I get that math today much bigger cost of bed, cost of equity is all there for you and bright green light. It does feel like maybe there is something more thinking behind it or more rationale behind it?",
+        "KG":"['operating cost']",
+        "Answer":"So our, you said joint ventures serves a number of purposes. The primary one is it enhances our returns. So, in an environment where we think our view is that the marked is expensive, it allows us to continue to grow and make good returns to our investors.\nSo let me give you an example, we've approved so far this year 12 wholly owned acquisitions, and they're all lease up stores. The first year yield is in the mid-threes and the stabilized yields about six, 16-month average stabilization. We have also proved five joint venture deals, also all lease up, 12 months to stabilization. But the first year yield is 6.9 and stabilized yield is 9.9. So there is a meaningful difference to our returns when you transact in the joint venture. Now you get less money out the door. So there's constantly the discussion about to invest more money at a lower return or less money at a higher return. But the impact to the returns to our investors is meaningful. We also on top of that get the opportunity to earn a promote, none of those numbers include the promoter. And right now we're in the cash flow promote on a number of our ventures and we've also realized back end promotes a number of times.\nThe other thing it helps us to de-risk transactions, right, to the extent that we invest less money in a transaction, we are balancing our portfolio in an interesting way. And then lastly, I'll say, we have really good smart partners, and they having another set of eyes on a deal or a market or an opportunity, it is never a bad thing.",
+        "Answer(len)":281,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And in terms of your new joint venture, I'm curious what's the higher level of thought process there [Indecipherable] joint ventures 10 years ago at a smaller company base and trying to optimize return on equity, like I get that math today much bigger cost of bed, cost of equity is all there for you and bright green light. It does feel like maybe there is something more thinking behind it or more rationale behind it?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely! Our new joint venture is not simply a financial decision but a strategic move driven by several key factors. Firstly, it allows us to combine our strengths with a like-minded partner, creating synergies that would be impossible to achieve independently. This collaboration amplifies our capabilities, providing a more comprehensive and compelling offering to our customers. Secondly, we recognize the evolving market dynamics and the need for continuous innovation. The joint venture propels us into new domains, granting us access to cutting-edge technologies, expertise, and perspectives. By pooling our resources, we can accelerate our innovation cycles and stay ahead of the curve. Thirdly, it enables us to optimize our capital allocation, ensuring that our investments align with our long-term growth objectives. By leveraging the venture's combined resources, we can minimize redundancies and maximize the impact of our investments. Lastly, we view this joint venture as a catalyst for growth. It provides us with access to untapped markets, broader customer segments, and enhanced distribution channels. We are confident that this collaboration will unlock significant growth opportunities and further strengthen our position in the industry.",
+        "Response Without KG(len)":183,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And in terms of your new joint venture, I'm curious what's the higher level of thought process there [Indecipherable] joint ventures 10 years ago at a smaller company base and trying to optimize return on equity, like I get that math today much bigger cost of bed, cost of equity is all there for you and bright green light. It does feel like maybe there is something more thinking behind it or more rationale behind it?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating cost']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The primary motivation behind this joint venture is to optimize return on equity. Given our larger size and higher cost of debt and equity, we believe this strategic partnership will enable us to leverage synergies and enhance our overall financial performance. By combining our respective strengths and resources, we aim to achieve improved operational efficiency, reduced operating costs, and enhanced market reach, ultimately leading to increased profitability and shareholder value.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow",
+            "wholly owned"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "wholly owned"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Thanks. Just on the bridge loan, looks like you sold some or one. We don't usually see that, it's usually the borrower refies [Phonetic] out of it at a lower rate, but maybe just some context around the sale?",
+        "KG":"['term loan', 'interest expense', 'interest rate', 'maturity date', 'debt financing', 'purchase price', 'fixed interest rate', 'long-term debt', 'first mortgage', 'balance sheet', 'cash equivalents', 'loan commitment', 'net proceeds', 'exchange rate', 'term debt']",
+        "Answer":"So when we started the bridge loan program, we would simultaneously close the loans in, where we would keep the mezz position and the first mortgage would at closing go to a debt partner. We found that a better execution was for us to close the loan, close both pieces of the loans on our balance sheet, package up a bunch of the first and then sell them to one of our debt partners. We now have two debt partners who buy first from us. So in the first quarter we sold $82 million of first loans that we had previously closed and kept the mezz position.",
+        "Answer(len)":107,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Just on the bridge loan, looks like you sold some or one. We don't usually see that, it's usually the borrower refies [Phonetic] out of it at a lower rate, but maybe just some context around the sale?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"As for the sale of the bridge loan, it's not typical for us to do that, but it was a strategic move. We saw an opportunity to exit the loan at a profit while still maintaining a good relationship with the borrower. This allowed us to free up capital that can be used for other projects and investments, while also generating a return for our investors. It's a move that aligns with our overall strategy of optimizing our portfolio and maximizing shareholder value.",
+        "Response Without KG(len)":83,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Just on the bridge loan, looks like you sold some or one. We don't usually see that, it's usually the borrower refies [Phonetic] out of it at a lower rate, but maybe just some context around the sale?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['term loan', 'interest expense', 'interest rate', 'maturity date', 'debt financing', 'purchase price', 'fixed interest rate', 'long-term debt', 'first mortgage', 'balance sheet', 'cash equivalents', 'loan commitment', 'net proceeds', 'exchange rate', 'term debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can provide some context around the sale of the bridge loan.\n\nTypically, a borrower would refinance out of a bridge loan at a lower interest rate. However, in this instance, we made the strategic decision to sell the loan. This enabled us to realize the gain on the sale and capture the value of the loan's favorable terms.\n\nBy selling the loan, we were able to generate additional liquidity and strengthen our overall financial position. This provides us with greater flexibility to pursue new opportunities and invest in the growth of our business.\n\nThe sale of the bridge loan also allowed us to optimize our debt portfolio and reduce our interest expense. This will have a positive impact on our profitability going forward.\n\nWe believe that the sale of the bridge loan was the most prudent course of action and will ultimately benefit our shareholders.",
+        "Response With KG(len)":147,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "bridge loan"
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "first mortgage"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "bridge loan",
+            "first mortgage"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

@@ -1,0 +1,87 @@
+[
+    {
+        "Question":"I just kind of wanted to follow-up on that last line of questioning, you just kind of get your sense on thoughts on the organic growth outlook just given the hires that you've made and the strength of the pipeline and the production that you're generating, we kind of talked high single digits, you've knocked that out of the park. Just curious your thoughts on growth going forward and expectations for production as well?",
+        "KG":"['operating profit', 'organic sales', 'operating income', 'adjusted ebitda', 'operating margin', 'gross profit', 'ebitda margin', 'commercial real estate', 'real estate', 'wealth management', 'cash flow', 'internal growth rate', 'life insurance', 'deferred revenue', 'top line', 'balance sheet', 'payout ratio', 'net proceeds', 'net sales', 'management fee', 'operating ebitda', 'adjusted ebitda margin']",
+        "Answer":"Yeah, thanks. Thanks a lot. This is Arnold. As we move into the -- into Q4, our pipeline looks pretty strong across all loan categories. I think the improving economic conditions in Hawaii is going to help to build our pipeline as we move forward. Looking at Q4, CRE, resi and consumer will probably be the drivers for us. For resi, we expect to have somewhat of a supercharged quarter. We're looking at production in the $300 million to $320 million range, really augmented by a few high rise projects that have completed in which we are the lead take out, take out lender.\nAnd then with regard to how that translates to gain on sale, we are looking at $1.2 million to $1.5 million range in Q4 and as we start to ship back to normal mix between sell and portfolio of loans, I think I've mentioned in the past quarter and past quarters that we've -- because of the PPP fee income that we've been been opportunistic about putting more of the resi loans in the portfolio, but we start -- we're starting to see a shift in that as we move forward in the future.",
+        "Answer(len)":198,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI just kind of wanted to follow-up on that last line of questioning, you just kind of get your sense on thoughts on the organic growth outlook just given the hires that you've made and the strength of the pipeline and the production that you're generating, we kind of talked high single digits, you've knocked that out of the park. Just curious your thoughts on growth going forward and expectations for production as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. We are very pleased with our organic growth outlook. We have made a number of strategic hires in recent months, and we have a strong pipeline of new products and services in development. We are also seeing strong demand for our existing products and services. As a result, we are confident that we can continue to deliver high single-digit organic growth in the quarters and years to come. In terms of production, we are expecting to see a modest increase in output in the coming quarters. This will be driven by the new hires we have made and the increased demand for our products and services. We are confident that we have the capacity to meet this demand and continue to grow our business.",
+        "Response Without KG(len)":129,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI just kind of wanted to follow-up on that last line of questioning, you just kind of get your sense on thoughts on the organic growth outlook just given the hires that you've made and the strength of the pipeline and the production that you're generating, we kind of talked high single digits, you've knocked that out of the park. Just curious your thoughts on growth going forward and expectations for production as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'organic sales', 'operating income', 'adjusted ebitda', 'operating margin', 'gross profit', 'ebitda margin', 'commercial real estate', 'real estate', 'wealth management', 'cash flow', 'internal growth rate', 'life insurance', 'deferred revenue', 'top line', 'balance sheet', 'payout ratio', 'net proceeds', 'net sales', 'management fee', 'operating ebitda', 'adjusted ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our organic growth outlook, we are quite optimistic given the strategic hires we've made, the robust pipeline we've built, and the impressive production we've achieved. We've consistently surpassed our initial high single-digit growth target, and we expect to maintain this momentum moving forward. Our focus on innovation, product development, and customer-centricity will further drive organic growth. Additionally, we are actively exploring strategic acquisitions to complement our organic growth initiatives and further expand our market reach. As for production, we anticipate a steady increase in output, driven by our investments in production capacity and the efficiency gains from our operational improvements.",
+        "Response With KG(len)":101,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "economic conditions"
+        ],
+        "Answer Found Words":[
+            "economic conditions"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay, no, that's great color. And then just maybe touching on expenses, appreciate the detail on the branch closure. Could you maybe just talk about some of the puts and takes as we look forward, just balancing the continued investments that you have with the cost saving initiatives that we've talked about, just what you think is a good run rate going forward as we had in '20 Q and just some of the puts and takes within that line?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"David, it's David. Right now, we're sticking with the quarterly guidance of $40 million to $42 million on total other operating expense. We think that's a good run rate.",
+        "Answer(len)":29,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, no, that's great color. And then just maybe touching on expenses, appreciate the detail on the branch closure. Could you maybe just talk about some of the puts and takes as we look forward, just balancing the continued investments that you have with the cost saving initiatives that we've talked about, just what you think is a good run rate going forward as we had in '20 Q and just some of the puts and takes within that line?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to discuss our expense outlook. In terms of puts and takes, we see a few key factors influencing our expenses going forward.\n\nFirstly, we're committed to continuing our investments in strategic areas, such as technology and innovation, to enhance the customer experience and drive efficiency. These investments will help us stay competitive and position the company for long-term growth.\n\nSecondly, we're implementing cost-saving initiatives across various areas of the business. This includes optimizing our branch network, streamlining operations, and renegotiating contracts with vendors. These initiatives are expected to result in meaningful cost reductions over time.\n\nTaking these factors into account, we believe that our expense run rate in 2020 Q4 is a good starting point for modeling purposes. However, it's important to note that there may be some fluctuations in expenses quarter-to-quarter due to seasonality, changes in the competitive landscape, and other factors.\n\nOverall, we're confident that our ongoing investments, combined with our cost-saving efforts, will enable us to strike the right balance between growth and profitability. We remain committed to delivering sustainable returns to our shareholders.",
+        "Response Without KG(len)":181,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, no, that's great color. And then just maybe touching on expenses, appreciate the detail on the branch closure. Could you maybe just talk about some of the puts and takes as we look forward, just balancing the continued investments that you have with the cost saving initiatives that we've talked about, just what you think is a good run rate going forward as we had in '20 Q and just some of the puts and takes within that line?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As we move forward, we expect to see a balance between continued investments and the implementation of cost-saving initiatives, resulting in a run rate for noninterest expenses that is comparable to what we experienced in the fourth quarter of 2020.\n\nSpecific areas where we anticipate putting increasing focus include:\n\n1. Branch Optimization: We will continue to optimize our branch network, with a focus on consolidating underperforming locations and investing further in our digital channels. This will lead to ongoing cost savings in terms of rent, utilities, and staff.\n\n2. Technology Investments: We plan to make strategic investments in technology to enhance customer experience, improve operational efficiency, and streamline internal processes. While these investments may lead to some initial expenses, they are expected to generate long-term cost savings and revenue growth.\n\n3. Expense Management: We are committed to implementing stringent cost control measures across the organization. This includes carefully scrutinizing discretionary spending, optimizing vendor contracts, and leveraging economies of scale in procurement.\n\n4. Efficiency Initiatives: We are actively pursuing various efficiency initiatives, such as process automation, digitization of manual tasks, and workforce optimization. These initiatives aim to enhance productivity and reduce redundancies, leading to lower operating costs.\n\nOverall, our goal is to achieve a sustainable cost structure that supports our strategic objectives and ensures long-term profitability. We believe that the combination of strategic investments and cost-saving initiatives will enable us to maintain a competitive operating margin while positioning the company for continued success.",
+        "Response With KG(len)":242,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+            "operating expense"
+        ],
+        "Answer Found Words":[
+            "run rate",
+            "operating expense"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Yeah, hi, thanks. Good morning. Just hoping that you could help us think about net interest margin a little bit, obviously PPP impact was outsized this quarter and you have told there is $7.9 million unamortized fees remaining that you provided. So if we think about most of that happening in the fourth quarter into the first quarter, how should we think about what margin is looking like as we kind of move past that? And specifically to any comments on your cost of deposits is remarkably well, your core deposits ex CD is sitting at 3 basis points [Indecipherable] movement there. So I guess how should we be putting everything together? Any help, any guidance you can give us will be appreciated.",
+        "KG":"['income statement']",
+        "Answer":"Sure. Hey, Laurie, it's David. So, when you normalize for PPP, the core NIM was 296 in the third quarter, which was a 3 basis point expansion from the second quarter. And what we're guiding to for the next few quarters is a NIM in the 290 to 3% range. So we're hoping that the NIM is relatively at its trough and we can start to hopefully see increases as we roll into 2022. But the sequential quarter NIM, the 3 basis points expansion, the majority of that came from our bond swaps that we executed in the investment portfolio. So we were successful in doing the bond swaps to down and coupon MBS bond swaps which brought the premium amortization under control. So that was the majority of the sequential quarter increase. So, loan and deposit -- core loan and deposit yields were relatively flattish sequential quarter, which obviously is a good thing. If we can, then now if we can drive asset yields up from here, we'll see might some margin expansion.",
+        "Answer(len)":174,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, hi, thanks. Good morning. Just hoping that you could help us think about net interest margin a little bit, obviously PPP impact was outsized this quarter and you have told there is $7.9 million unamortized fees remaining that you provided. So if we think about most of that happening in the fourth quarter into the first quarter, how should we think about what margin is looking like as we kind of move past that? And specifically to any comments on your cost of deposits is remarkably well, your core deposits ex CD is sitting at 3 basis points [Indecipherable] movement there. So I guess how should we be putting everything together? Any help, any guidance you can give us will be appreciated.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. Thank you for your question. As you mentioned, the PPP impact was significant this quarter. We had $7.9 million in unamortized fees remaining which we expect to be recognized mostly in Q4 and Q1. Excluding this impact, our net interest margin would have been approximately 3.05%. Looking ahead, we expect our margin to remain stable. We have seen some pressure on our cost of deposits, but we have been able to offset this with higher loan yields. Our core deposits, excluding CDs, are still growing at a healthy rate. Overall, we are confident in our ability to maintain a strong net interest margin.",
+        "Response Without KG(len)":105,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, hi, thanks. Good morning. Just hoping that you could help us think about net interest margin a little bit, obviously PPP impact was outsized this quarter and you have told there is $7.9 million unamortized fees remaining that you provided. So if we think about most of that happening in the fourth quarter into the first quarter, how should we think about what margin is looking like as we kind of move past that? And specifically to any comments on your cost of deposits is remarkably well, your core deposits ex CD is sitting at 3 basis points [Indecipherable] movement there. So I guess how should we be putting everything together? Any help, any guidance you can give us will be appreciated.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['income statement']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our net interest margin was impacted by the Paycheck Protection Program (PPP) this quarter. We reported $7.9 million in unamortized fees remaining, and I expect most of this to be realized in the fourth quarter and the first quarter of next year. Core deposits, excluding CDs, currently sit at 3 basis points. We are pleased with this result and are working to maintain this low cost of deposits. I am confident that our net interest margin will improve as we move past the PPP impact.",
+        "Response With KG(len)":85,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "investment portfolio"
+        ],
+        "Answer Found Words":[
+            "investment portfolio"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

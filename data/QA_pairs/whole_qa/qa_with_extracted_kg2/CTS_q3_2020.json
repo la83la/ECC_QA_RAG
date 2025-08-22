@@ -1,0 +1,103 @@
+{
+  "CTS_q3_2020.txt": {
+    "0": {
+      "question": "Yes. Justin, I'll start, and I'll hand it over to Ashish as well. Yes, we've seen a good transition in. We are feeling it's pretty solid. And we are also looking in terms of who is rebalancing on the inventory front. So do we think we're going to see a big dip or anything like that? No. Could we see adjustments of a few million up or down? Yes. And we've looked at not just the OEMS, but the distribution side of it. So that's on the top line side. On the earnings and margins, I'll let Ashish comment. We've rolled back in some of the savings. That will have some impact. But obviously, we get any leverage on growth as well. But Ashish?",
+      "answer": [
+        "Yes. Justin, just on the sales real quick. The -- we talked about medical being soft in Q3. We are expecting that continued softness in Q4. And then typically, in December, some of the OEMs could take shutdowns. So you might have an impact from that. But generally, as Kieran mentioned, we are cautiously optimistic about Q4. And on the cost side, as the sales have improved, to be fair with our employee base, we have reinstated some of the temporary cost measures that we had taken early on in the year. So that will also have a little bit of an impact on the cost structure."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "operating income",
+        "adjusted ebitda",
+        "operating profit",
+        "cash flow",
+        "net sales",
+        "operating leverage",
+        "gross margin",
+        "written premium",
+        "operating ratio",
+        "share repurchase",
+        "organic sales",
+        "tax benefit",
+        "restructuring charge",
+        "bottom line",
+        "balance sheet",
+        "financial performance",
+        "organic growth",
+        "efficiency ratio",
+        "expense ratio",
+        "non-gaap earnings",
+        "gross profit",
+        "ebit margin"
+      ],
+      "question_terms": [
+        "top line"
+      ],
+      "answer_terms": [
+        "cost structure"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cost structure"
+      ]
+    },
+    "1": {
+      "question": "Thank you, Kieran, for giving us review on your 2025 electric vehicle market opportunity. You did mention about high-temperature center application for EV. Can you help us hear your EV product strategy, including how to build your EV product portfolio? In other words, like how much can we build based on your current core product portfolio? And then how much must come from acquisitions?",
+      "answer": [
+        "Yes. And Hendi, just to give you some color on that. Obviously, we talked about charging circuits and some other things that relate to the battery circuit. There's other things that we wouldn't have in the product portfolio today that we want to add to it going forward to give us much more capability on the EV side. So that's an evolving story at the moment. As you know, we're always a little cautious about getting too bullish until we have our products ready and got some good traction. But you can see some early signs there that we're making progress and part of the longer-term thinking that we had as we move forward with the first steps on that acquisition, too."
+      ],
+      "KG_terms": [
+        "net sales"
+      ],
+      "question_terms": [
+        "product portfolio"
+      ],
+      "answer_terms": [
+        "product portfolio"
+      ],
+      "in_A_in_Q": [
+        "product portfolio"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "2": {
+      "question": "Got it. And then let me switch to Ashish. First question for Ashish. Looking back historically, how much gross margin have been -- were caused by lower run rate at Mexico location? And resolving your ceramic foundry issues?",
+      "answer": [
+        "Hendi, we have not talked about specific numbers there, but generally, what I would say to you is we have talked about our gross margin expectation to be in the range of 34% to 37%. And we are working hard to get back -- break back into that range. We used to be there several quarters ago, and that is our first goal to get back there on a sustainable basis and then make further improvements from there as we go forward."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "operating income",
+        "operating profit",
+        "gross profit",
+        "adjusted ebitda",
+        "operating earnings",
+        "profit margin",
+        "pro forma",
+        "net sales",
+        "operating expense",
+        "operating leverage",
+        "bottom line",
+        "non-gaap earnings",
+        "net loss",
+        "cash flow",
+        "operating loss",
+        "operating overhead",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "gross margin",
+        "run rate"
+      ],
+      "answer_terms": [
+        "gross margin"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "MAN_q2_2021.txt": {
+    "0": {
+      "question": "Good morning, Jonas, it's Andrew. I wanted to ask you if you felt like we were at the beginning of a new economic expansion cycle. I definitely took note of your U.S. comments, where you've said demand for your labor feels stronger than expected in a typical economic recovery. And then I heard the caveat that the supply, at least through the summer months, seemed more constrained than a typical economic recovery. And so my question is for the U.S. and for Europe, do you feel like this is the beginning of an economic expansion where temporary help really benefits for a couple of years? Or do you feel like we're going to kind of get back to where we were in 2019?",
+      "answer": [
+        "Good morning, Andrew. And, yes, it's a great question. And our view would be twofold. First of all, there are some anomalies in terms of how we got into the economic recession and how we're getting out of that economic recession. So the speed of the downturn, the speed of the recovery, the supply shortages that we're seeing in the U.S. and frankly, also in other countries for various reasons as we spoke about in our prepared remarks. But our feeling is that all of this leads to the beginning of a new economic cycle. And we are seeing -- stepping back from some of these anomalies -- really the signs of what that would look like. And to your point around the increased demand for strategic and operational flexibility, we truly believe that our penetration rates will continue to improve and will surpass prior peak levels from the previous cycle. Because if you ever needed a reminder of the benefit of flexibility both in terms of increasing the need for workforce, adjusting to an unexpected event. But longer term, adjusting to structural changes with skills changing as companies want to make sure they have the skill sets in the workforce to take advantage of technological progress and other structural drivers, we feel -- we really feel that this is going to be a question of long-term demand for our services and solutions over this new economic cycle."
+      ],
+      "KG_terms": [
+        "u.s. treasury",
+        "default rate"
+      ],
+      "question_terms": [
+        "economic recovery"
+      ],
+      "answer_terms": [
+        "economic cycle"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "economic cycle"
+      ]
+    },
+    "1": {
+      "question": "Okay. Fair enough. In looking at your operating margin guidance for the third quarter, it looks like the revenues compared to 3Q 2019 should be higher, yet your operating margin guidance of 3% to 3.2% is lower than 3Q'19's 3.6%. Is there something structurally going on now? Or are you just maybe being a little bit more conservative?",
+      "answer": [
+        "Jeff, this is Jack. I'd be happy to take that. So we did say at the end when we gave the third quarter guide, when you compare it to 2019, we're still below. So we were down. I think the range we provided was down minus 1% to minus 3%. So just to clarify that, that was still below 2019. So at the midpoint, that's about 2% below 2019 levels. And I think the -- if you think about our biggest businesses, France, we mentioned was still below by 12% in the second quarter. That's going to improve in the third quarter, but they'll still be below by 5% from 2019 levels. So that's the biggest business we have 25% of our revenues, and that's having an impact.\nThe good news is the operating margin is definitely improving on an underlying basis. As I look at the second quarter, we did talk about the accrual adjustment we had in France that added about 20 basis points. If you take that out, our 3.2% is about 3%. And if you look at the guidance into the third quarter, that improves to the 3.1%. So we are seeing sequential underlying improvement. And in the U.S., we mentioned it's still below 2019. And we think with the forecast for the third quarter, we're going to continue to narrow that gap as well.\nSo those are the top-two businesses. The good news is we are making progress in narrowing that gap. And on an underlying basis, if you look back, first quarter, we were down from 2019, about 5.5%. Second quarter, as we mentioned, we were down about 4%. So we saw that ongoing improvement. And we're projecting another 2% improvement to minus 2% in the third quarter versus 2019. So quarter-by-quarter, we continue to narrow that gap, and you should expect that our operating profit margin will continue to improve with that same trend."
+      ],
+      "KG_terms": [
+        "operating income",
+        "net sales",
+        "operating profit",
+        "operating activities",
+        "operating earnings",
+        "% change",
+        "net cash",
+        "interest expense",
+        "gross profit",
+        "supply chain",
+        "annual report",
+        "goodwill impairment"
+      ],
+      "question_terms": [
+        "operating margin",
+        "compared to"
+      ],
+      "answer_terms": [
+        "operating profit",
+        "operating margin",
+        "as well"
+      ],
+      "in_A_in_Q": [
+        "operating margin"
+      ],
+      "in_A_not_in_Q": [
+        "operating profit",
+        "as well"
+      ]
+    }
+  }
+}

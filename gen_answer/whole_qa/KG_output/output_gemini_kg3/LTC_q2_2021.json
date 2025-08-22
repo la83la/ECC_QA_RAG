@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. And then, I just -- I followed you guys on the SLC update very thorough. But I was wondering, because it's pretty granular. And I guess, you can do the work here, but could you guys summarize sort of the original rent versus maybe the pro forma rent? I am thinking the 23 properties last year were scheduled to pay $18.4 million. I think you sold four for $36 million and you've transitioned or about to transition the rest. What's the pro forma total rent from the remaining 19 properties or 18 properties for let's say the second half of 2021 or for 2022? How much do you expect to get now in total?",
+        "KG":"['credit facility', 'tax rate', 'purchase price', 'leverage ratio', 'effective tax rate', 'financial statements', 'coverage ratio', 'net sales', 'current assets', 'capital stock', 'adjusted ebitda', 'transaction costs', 'interest expense', 'average life', 'fair value', 'administrative expenses', 'investment income', 'net investment', 'unconsolidated subsidiaries', 'long-term debt', 'weighted average', 'net of tax', 'other current', 'holding company', 'income tax', 'intangible asset', 'term loan', 'net proceeds', 'international finance', 'net loss', 'revolving credit']",
+        "Answer":"One of the challenges on that Jordan is the buildings that we're transitioning to Juniper and as well as to Oxford which as I articulated, we're ramping up rents as occupancy increases. The two properties that we have with Juniper and Pittsburgh, those two buildings were really substantial contributor under the Senior Lifestyle portfolio previously. So to be able to get back to where we're at and those buildings will play a big part in increasing the rents. And then, once we redeploy the capital on the asset sales. So I think as we get into next quarter or starting into the first of 2022, we'll be able to give that better comparison of where we're at but it's still in drops right now.",
+        "Answer(len)":124,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then, I just -- I followed you guys on the SLC update very thorough. But I was wondering, because it's pretty granular. And I guess, you can do the work here, but could you guys summarize sort of the original rent versus maybe the pro forma rent? I am thinking the 23 properties last year were scheduled to pay $18.4 million. I think you sold four for $36 million and you've transitioned or about to transition the rest. What's the pro forma total rent from the remaining 19 properties or 18 properties for let's say the second half of 2021 or for 2022? How much do you expect to get now in total?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can summarize the original rent versus the pro forma rent for the SLC properties. Last year, the 23 properties were scheduled to pay $18.4 million in rent. However, we sold four of those properties for $36 million and are in the process of transitioning the remaining 19 properties. Once the transition is complete, we expect to receive approximately $22 million in total rent from the remaining properties for the second half of 2021. For 2022, we anticipate the total rent to increase to approximately $24 million, reflecting a significant increase over the original rent of $18.4 million. This increase in rent is a testament to the successful implementation of our strategic initiatives and the overall strength of the SLC market. We are confident that these properties will continue to generate strong rental income and contribute to the overall growth of our portfolio.",
+        "Response Without KG(len)":144,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then, I just -- I followed you guys on the SLC update very thorough. But I was wondering, because it's pretty granular. And I guess, you can do the work here, but could you guys summarize sort of the original rent versus maybe the pro forma rent? I am thinking the 23 properties last year were scheduled to pay $18.4 million. I think you sold four for $36 million and you've transitioned or about to transition the rest. What's the pro forma total rent from the remaining 19 properties or 18 properties for let's say the second half of 2021 or for 2022? How much do you expect to get now in total?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'tax rate', 'purchase price', 'leverage ratio', 'effective tax rate', 'financial statements', 'coverage ratio', 'net sales', 'current assets', 'capital stock', 'adjusted ebitda', 'transaction costs', 'interest expense', 'average life', 'fair value', 'administrative expenses', 'investment income', 'net investment', 'unconsolidated subsidiaries', 'long-term debt', 'weighted average', 'net of tax', 'other current', 'holding company', 'income tax', 'intangible asset', 'term loan', 'net proceeds', 'international finance', 'net loss', 'revolving credit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to real-time information or specific details about the company's financial situation. Therefore, I cannot provide an answer to your question about the pro forma rent from the remaining properties in 2021 or 2022.",
+        "Response With KG(len)":37,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

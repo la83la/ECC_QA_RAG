@@ -1,0 +1,48 @@
+{
+  "TPX_q3_2021.txt": {
+    "0": {
+      "question": "Hi. Good morning, I guess the question that I have is you talked about the inability to bring on new customers, but you do believe you'll be able to bring them on next year. Just wondered, is that something you anticipate like the first quarter of next year? And from like a supply chain perspective, you said it's getting better. I'm just trying to understand the expectations around the flow of bringing on some additional customers to the business. Thanks.",
+      "answer": [
+        "Right. we're talking generally in North America here that's been constrained. You should think about they come throughout the year. And they'll grow during the year because we're still going to be, I suspect, fighting some supply issues in the first quarter. So we'll be cautious, but I think you're probably talking about during the year and probably a little further back-loaded than front-loaded from a supply chain standpoint."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "price target",
+        "market share",
+        "operating margin",
+        "public sector"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Yes. Just a follow-up on international. Can you give us an idea of what organic growth in International was without Dreams? And maybe any comment on margins there, too, would be helpful, without Dreams.",
+      "answer": [
+        "Absolutely. So internationally, without dreams, we did grow for the quarter. Also, from a gross margin standpoint, as I mentioned, Dreams is accretive to the whole. However, when you think about International specifically, it is dilutive on the GP perspective. So the underlying margins for both Europe and Asia Pac outside of Dreams were in line with our expectations."
+      ],
+      "KG_terms": [
+        "top line",
+        "life insurance",
+        "price target"
+      ],
+      "question_terms": [
+        "organic growth"
+      ],
+      "answer_terms": [
+        "gross margin"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "gross margin"
+      ]
+    }
+  }
+}

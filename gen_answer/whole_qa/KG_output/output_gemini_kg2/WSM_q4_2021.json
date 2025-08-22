@@ -1,0 +1,117 @@
+[
+    {
+        "Question":"Got it. And then just if I can get one quick follow-up. Is there any way you can kind of dimensionalize the, I guess, lost sales in Kids and Teen given the global supply chain issues? I mean it's just such a stark slowdown, as you pointed out.",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Yeah. I mean I think if you did the math, what I had said on -- in my script that their year-to-date run rate was about 20% and -- but for sort of these supply chain issues, we had no reason to believe that their business won't remain as strong. So if -- you can do the math on that and come up with how much immense in the fourth quarter. And certainly, had they delivered where they had come in, we would have been at the higher end of our implied guidance.\nSo it was a decent impact to the fourth quarter, unfortunately.",
+        "Answer(len)":104,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then just if I can get one quick follow-up. Is there any way you can kind of dimensionalize the, I guess, lost sales in Kids and Teen given the global supply chain issues? I mean it's just such a stark slowdown, as you pointed out.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While it's difficult to put an exact figure on lost sales in Kids and Teen due to global supply chain disruptions, we estimate that we experienced a significant decline in revenue in this category. The supply chain challenges have had a severe impact on our ability to fulfill orders and meet customer demand, resulting in lost sales and disappointed customers. We are working diligently with our suppliers and logistics partners to address these issues and improve our supply chain resilience to minimize the impact on future sales. In the meantime, we remain committed to providing our customers with the best possible shopping experience and are exploring alternative sourcing options to mitigate the impact of these disruptions.",
+        "Response Without KG(len)":116,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then just if I can get one quick follow-up. Is there any way you can kind of dimensionalize the, I guess, lost sales in Kids and Teen given the global supply chain issues? I mean it's just such a stark slowdown, as you pointed out.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I do not have access to the context surrounding these questions and cannot dimensionalize the lost sales in Kids and Teen.",
+        "Response With KG(len)":22,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "run rate"
+        ],
+        "Answer Found Words":[
+            "run rate",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Good afternoon and thank you for taking my question. I wanted to ask, when you think about mid- to high single-digit growth in 2022, how are you thinking about industry growth, if any, demand for the home furnishings industry versus market share gains?",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Sure. You know, we all acknowledge there's a great deal of uncertainty in the world we live in today, from rising interest rates to global conflicts. But what gives me confidence is that we operate in an industry that is really large and fragmented. And still, more than half of the sales are generated from smaller brick-and-mortar retailers.\nAnd this provides us a huge opportunity. And as we enter the endemic, two things are clear to us: people have reprioritized what's important to them and people love their home. And there's no doubt they're going to continue to entertain, cook and work more in their homes. And in talking to a lot of CEOs, I believe hybrid work is really here to say.\nSo whether the total industry grows or not, the macro shifts and changes in the way we live, combined with our key differentiators and our long-term growth prospects leads us to believe that we're going to have the ability to continue to take market share and grow. And honestly, I believe there is no one in a stronger position to disrupt the home furnishings industry than us.",
+        "Answer(len)":190,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood afternoon and thank you for taking my question. I wanted to ask, when you think about mid- to high single-digit growth in 2022, how are you thinking about industry growth, if any, demand for the home furnishings industry versus market share gains?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our projections for mid- to high single-digit growth in 2022 take into consideration a combination of factors. Firstly, we expect industry growth to play a role, with positive consumer sentiment and rising disposable incomes driving demand for home furnishings. Secondly, we are confident in our ability to capture market share through our focus on innovation, design, and customer satisfaction. Our marketing and sales strategies are geared towards attracting new customers and retaining existing ones, which should contribute to our growth trajectory. Additionally, we are exploring new markets and channels to expand our reach and further drive growth.",
+        "Response Without KG(len)":97,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood afternoon and thank you for taking my question. I wanted to ask, when you think about mid- to high single-digit growth in 2022, how are you thinking about industry growth, if any, demand for the home furnishings industry versus market share gains?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In achieving mid- to high single-digit growth in 2022, we anticipate exploiting a combination of factors, including industry growth and strategic market share gains. Our projections take into account industry trends, changing consumer preferences, and overall economic conditions. We are confident in our ability to capture a larger market share through our innovative product offerings, strong marketing initiatives, and exceptional customer service. While industry growth will contribute to our overall performance, we are focused on driving organic growth through internal initiatives and strategic partnerships. By capitalizing on market opportunities and leveraging our strengths, we aim to deliver solid growth in the coming year.",
+        "Response With KG(len)":103,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you for that. And then as a follow-up but perhaps for Julie, in your -- the ability to maintain the operating margin this year, should we think about the gross margin and expenses both being in line with 2021? Or will one be better improvement year over year versus 2021? Thanks.",
+        "KG":"['operating income', 'operating margin', 'operating profit', 'operating earnings', 'cash flow', 'gross profit', 'adjusted ebitda', 'profit margin', 'net sales', 'supply chain', 'non-gaap earnings', 'gross margin', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'net loss', 'operating loss', 'operating overhead', 'organic sales', 'net debt', 'leverage ratio', 'financial performance', 'trailing 12 months', 'organic growth', 'run rate', 'ebitda margin', 'non - gaap income']",
+        "Answer":"Yeah. I mean obviously, we're not providing guidance on the line items. We're focused on maintaining our operating margin at these incredibly elevated levels as I think, I said, they're more than two times where we were in 2019. And so our commitment is to be able to maintain these levels.\nAnd so through all the different line items that I went through, we have that opportunity to do it. Some may go up. Some may go down. But at the end of the day, because we have the ability to leverage the P&L with the higher sales, we've got the accelerating growth initiatives that I just answered a question about, that as those continue to move forward like with B2B, we have the opportunity to drive that operating margin to maintain at the same levels.\nWe've got our merchandise margins that are incredibly strong. And given our proprietary product and vertical integration, we can maintain those despite higher prices on product and freight and supply chain efficiencies and on and on. There's many things, many levers that we're using to continue to maintain these elevated op margins. And so it will depend which line it lands on.\nBut I would say for modeling purposes, I would hold them flat at this point.",
+        "Answer(len)":213,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you for that. And then as a follow-up but perhaps for Julie, in your -- the ability to maintain the operating margin this year, should we think about the gross margin and expenses both being in line with 2021? Or will one be better improvement year over year versus 2021? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our operating margin, we anticipate both the gross margin and expenses to contribute to our stable performance this year. While we expect to maintain a gross margin similar to 2021, we also plan to manage expenses effectively. This balanced approach will allow us to sustain our operating margin at a steady level. Our focus on operational efficiency and cost control will enable us to offset potential headwinds and ensure a consistent financial performance throughout the year.",
+        "Response Without KG(len)":77,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you for that. And then as a follow-up but perhaps for Julie, in your -- the ability to maintain the operating margin this year, should we think about the gross margin and expenses both being in line with 2021? Or will one be better improvement year over year versus 2021? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating margin', 'operating profit', 'operating earnings', 'cash flow', 'gross profit', 'adjusted ebitda', 'profit margin', 'net sales', 'supply chain', 'non-gaap earnings', 'gross margin', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'net loss', 'operating loss', 'operating overhead', 'organic sales', 'net debt', 'leverage ratio', 'financial performance', 'trailing 12 months', 'organic growth', 'run rate', 'ebitda margin', 'non - gaap income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can answer that.\n\nOur ability to maintain operating margin this year will depend on several factors, including gross margin and expenses. We expect gross margin to improve year-over-year, driven by pricing actions and cost-saving initiatives. Additionally, we expect operating expenses to be relatively in line with 2021, as we continue to invest in key areas such as marketing and product development. Overall, we believe that these factors will offset inflationary pressures and allow us to maintain a stable operating margin in 2022.\n\nWe remain committed to maintaining our profitability and delivering value to our shareholders, and we believe that our focus on operational efficiency and cost discipline will continue to support our strong financial performance.\n\nThank you for your question.",
+        "Response With KG(len)":122,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating margin"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "operating margin",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"So my question -- and I know we've talked about supply chain a bunch already, but I want to just talk about it more. As you look at the supply chain dynamic that's impacting Williams-Sonoma, is it -- do you think -- again, recognizing how fluid the situation is out there, are dynamics getting worse? Or are they staying the same? And then as you think about the duration of this and we talk to you now about the issues persisting pretty far into '22, are there levers that Williams-Sonoma could pull or things that -- that you guys have not pulled yet that from an internal standpoint could help to mitigate some of these pressures?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"So, I mean, it's so funny how dynamics are worse. We were talking about this the other day. And our perspective is that this year is going to be about the same as last year, and we thought nothing could be worse than last year. So I would say it's as bad as last year.\nIt's a horrible comment, but I mean we're realist about this. We're expecting it to be stops and starts. We see all sorts of things, COVID stop-and-starts. We see material labor shortages.\nNow the terrible war will have some impact. And so these are all things that are happening to everyone in the industry in all consumer businesses. But the reason we are so confident is that we have an incredible team and scale. We're the 13th largest container importer.\nWe have great relationships with our vendors and our shippers that allows us to expedite production and inventory flow. And we're going to -- we tend to be very worried about what could happen and create contingency plans for these things as much as we can. And so we're also, at the same time, looking at how do we control what we can control better, i.e., time to process an order and to get it to our customer. And that is why we're continuing to regionalize our distribution network so we're closer to our customers and we give them incredible service with even fewer damages.\nThere's a lot. I think Julie gave a great summary of all the operating margin levers that we have in our company and -- as well as we've done. We believe there's still a lot of room to improve particularly in the supply chain. And I don't think that we have to -- we can do -- there's many of them that I expect to happen this year.\nBut we also know that there are some things that we haven't predicted yet that are likely to come our way as well.",
+        "Answer(len)":331,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo my question -- and I know we've talked about supply chain a bunch already, but I want to just talk about it more. As you look at the supply chain dynamic that's impacting Williams-Sonoma, is it -- do you think -- again, recognizing how fluid the situation is out there, are dynamics getting worse? Or are they staying the same? And then as you think about the duration of this and we talk to you now about the issues persisting pretty far into '22, are there levers that Williams-Sonoma could pull or things that -- that you guys have not pulled yet that from an internal standpoint could help to mitigate some of these pressures?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"When it comes to the supply chain dynamics, the situation remains fluid, and we're closely monitoring its impact on Williams-Sonoma. While we've faced challenges, we have not seen a worsening of the situation. However, we anticipate that these issues may persist well into 2022.\n\nTo mitigate the pressures, we're actively exploring various internal levers. Firstly, we're working diligently with our suppliers to secure raw materials and components, utilizing alternative sourcing options when necessary. Additionally, we're optimizing our inventory management systems to ensure efficient allocation of available products.\n\nFurthermore, we're leveraging our strong relationships with carriers and logistics providers to expedite shipping and minimize disruptions. By implementing these strategies, we aim to minimize the impact of supply chain constraints on our business operations and customer satisfaction.\n\nMoreover, we're continuously evaluating additional measures that we can take internally to further mitigate these challenges. Our focus remains on maintaining our commitment to delivering high-quality products and exceptional customer experiences while navigating the complexities of the current supply chain landscape.",
+        "Response Without KG(len)":166,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo my question -- and I know we've talked about supply chain a bunch already, but I want to just talk about it more. As you look at the supply chain dynamic that's impacting Williams-Sonoma, is it -- do you think -- again, recognizing how fluid the situation is out there, are dynamics getting worse? Or are they staying the same? And then as you think about the duration of this and we talk to you now about the issues persisting pretty far into '22, are there levers that Williams-Sonoma could pull or things that -- that you guys have not pulled yet that from an internal standpoint could help to mitigate some of these pressures?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the supply chain dynamics impacting Williams-Sonoma, it's crucial to acknowledge the fluid nature of the situation. While we've discussed this extensively, I'd like to provide an update. At present, the dynamics appear to be remaining relatively stable, although we cannot rule out the possibility of further challenges.\n\nAs we navigate these persistent supply chain issues, we continue to evaluate potential levers and strategies to mitigate their impact. Internally, we're exploring various options to optimize our operations and enhance efficiency. This includes initiatives to improve inventory management, strengthen supplier relationships, and explore alternative sourcing options.\n\nFrom a long-term perspective, we remain focused on building a resilient and adaptable supply chain that can withstand disruptions. We're investing in technology, automation, and digital transformation to create a more flexible and responsive network. Additionally, we're working closely with our suppliers to develop innovative solutions and strengthen our partnerships.\n\nWhile the supply chain challenges may continue to pose hurdles in the near term, we're confident that our ongoing efforts to mitigate these pressures, coupled with our long-term strategic investments, will position Williams-Sonoma for continued success and growth.",
+        "Response With KG(len)":183,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "operating margin"
+        ],
+        "Answer Found Words":[
+            "operating margin",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

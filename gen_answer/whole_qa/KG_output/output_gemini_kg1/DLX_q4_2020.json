@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Excellent. Shifting gears a little bit to the incremental expenditures you are expecting this year. Can you maybe help quantify the magnitude of those? And then, any thoughts on sharing what kind of returns you're going to expect long term from those investments? Thanks.",
+        "KG":"['price target', 'organic growth', 'net interest income']",
+        "Answer":"Yeah. So we are making investments like we said we would. We're building out our sales organization, but we also -- what makes this period especially unique is that we are investing and bringing all this new business online, right. We have the great fortune of a giant book of business that we need to spend some money to get online, which is exactly what I think you'd want us to do. We think that the returns on that investment are many multiples of just the traditional acquisition, because not only is it going to help us get this business online, but as we grow our sales organization, that's going to pay dividends going forward because we're building a company that's going to be self-sustaining for the long term.\nSo instead of having to be a company that would only grow and sustain itself by acquisition, we're now going to be in a position where we are going to grow and sustain ourselves because we're able to sell the products and services we already have to existing customers and new customers. And that is a fundamentally different proposition than a company that's continuing to invest in acquisitions as its only pathway to growth.",
+        "Answer(len)":203,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nExcellent. Shifting gears a little bit to the incremental expenditures you are expecting this year. Can you maybe help quantify the magnitude of those? And then, any thoughts on sharing what kind of returns you're going to expect long term from those investments? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our incremental expenditures this year will be substantial, reflecting our commitment to drive long-term growth and enhance shareholder value. These investments will encompass various strategic initiatives, including expanding our product portfolio, strengthening our sales and marketing capabilities, and optimizing our operational efficiency. While the exact magnitude of these expenditures is subject to market dynamics, we anticipate a significant allocation of resources to fuel these growth drivers.\n\nRegarding the returns on these investments, we expect them to be substantial and sustainable. Our historical track record demonstrates our ability to generate attractive returns on invested capital. We are confident that our current initiatives will further enhance this track record. By expanding our product portfolio, we can better cater to the evolving needs of our customers, while our strengthened sales and marketing efforts will enable us to reach a broader audience. Additionally, our focus on operational efficiency will drive productivity gains and cost reductions, further bolstering our bottom line.\n\nIn summary, while our incremental expenditures this year will be significant, we believe they are necessary to position our company for continued success. We are excited about the potential returns these investments will generate, and we are fully committed to delivering long-term value to our shareholders.",
+        "Response Without KG(len)":203,
+        "Prompt With KG":"Below are the questions during the earnings call:\nExcellent. Shifting gears a little bit to the incremental expenditures you are expecting this year. Can you maybe help quantify the magnitude of those? And then, any thoughts on sharing what kind of returns you're going to expect long term from those investments? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'organic growth', 'net interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the incremental expenditures we anticipate this year, it's important to note that we view these investments as essential for driving long-term growth and profitability. While I cannot disclose the exact magnitude of these expenditures, I can assure you that they are carefully considered and aligned with our strategic priorities. These investments encompass various areas, including technology infrastructure, marketing initiatives, and talent acquisition, all aimed at enhancing our competitive advantage and unlocking new growth opportunities.\n\nAs for the returns we expect from these investments, we anticipate a positive impact on our financial performance over the long term. We believe that by making these strategic investments now, we are laying the foundation for sustainable and profitable growth in the years to come. We are confident that these expenditures will contribute to increased revenue, improved operational efficiency, and enhanced customer satisfaction, ultimately driving long-term shareholder value.",
+        "Response With KG(len)":144,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "long term"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "long term"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,124 @@
+[
+    {
+        "Question":"All right, great. That's very helpful. And then, if we could talk about just capital strategies, you guys are holding onto more cash, you're still buying back some shares, and the company is reporting strong growth. So how's the comfort level turning around the capex? I know you guys took the gains on some of the investment portfolio, but if organic growth opportunities continue to present themselves, could management envision other avenues to support the growth, taking advantage of low rates, raising some capital. Is that a possibility?",
+        "KG":"['operating profit', 'organic sales', 'operating income', 'adjusted ebitda', 'operating margin', 'gross profit', 'ebitda margin', 'commercial real estate', 'real estate', 'wealth management', 'cash flow', 'book value', 'internal growth rate', 'life insurance', 'deferred revenue', 'top line', 'balance sheet', 'payout ratio', 'net proceeds', 'net sales', 'management fee', 'operating ebitda', 'adjusted ebitda margin']",
+        "Answer":"Good morning, Tom. This is Frank Wilcox, I appreciate the question. Just a reminder about our business model and how we accumulate and deploy capital. In addition to the opportunity to accumulate capital at the insurance entity levels, with our vertically integrated structure, we also have the capacity to accumulate capital outside. That capital, of course, is used to return value to shareholders in the form of dividends, share buybacks, and from time to time, if needed, to support growth at UPCIC. Right now, we're OK with capital. If the need be to look elsewhere, certainly, that capital raise would be to support growth.",
+        "Answer(len)":104,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAll right, great. That's very helpful. And then, if we could talk about just capital strategies, you guys are holding onto more cash, you're still buying back some shares, and the company is reporting strong growth. So how's the comfort level turning around the capex? I know you guys took the gains on some of the investment portfolio, but if organic growth opportunities continue to present themselves, could management envision other avenues to support the growth, taking advantage of low rates, raising some capital. Is that a possibility?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our capital strategies, we are maintaining a cautious approach while simultaneously seizing growth opportunities. We recognize the importance of prudent cash management and are committed to maintaining a strong financial position. While we continue to repurchase shares, we are mindful of the need to balance this with investments in our business.\n\nIn terms of capital expenditures (capex), we are carefully evaluating organic growth opportunities. We will consider raising capital if necessary to support these initiatives, especially in light of the current low interest rate environment. Our goal is to strike a balance between preserving financial flexibility and investing in our future growth.\n\nOur recent gains on the investment portfolio provide us with additional financial flexibility. We can leverage these gains to fund strategic investments or pursue acquisitions that align with our long-term growth strategy. We remain committed to creating value for our shareholders and will continue to explore avenues that support sustainable growth.",
+        "Response Without KG(len)":154,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAll right, great. That's very helpful. And then, if we could talk about just capital strategies, you guys are holding onto more cash, you're still buying back some shares, and the company is reporting strong growth. So how's the comfort level turning around the capex? I know you guys took the gains on some of the investment portfolio, but if organic growth opportunities continue to present themselves, could management envision other avenues to support the growth, taking advantage of low rates, raising some capital. Is that a possibility?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'organic sales', 'operating income', 'adjusted ebitda', 'operating margin', 'gross profit', 'ebitda margin', 'commercial real estate', 'real estate', 'wealth management', 'cash flow', 'book value', 'internal growth rate', 'life insurance', 'deferred revenue', 'top line', 'balance sheet', 'payout ratio', 'net proceeds', 'net sales', 'management fee', 'operating ebitda', 'adjusted ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's address the question about our capital strategies. It's true that we've been holding onto more cash, conducting share buybacks, and reporting strong growth. Regarding capex, we're comfortable with our current approach. While we realized gains from our investment portfolio, we'll continue to evaluate organic growth opportunities. If attractive avenues arise, we may consider various options, including taking advantage of low rates or raising capital. However, any decisions will be made with careful consideration of their impact on our overall financial position and long-term goals.",
+        "Response With KG(len)":86,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "business model"
+        ],
+        "Answer Found Words":[
+            "business model"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay, great. And then net investment income, it was a bit lower than I expected. I understand yields are coming down and holding onto cash more so -- but can we just discuss the decelerating investment income and if this is a good run rate we should assume going forward?",
+        "KG":"['net investment', 'operating income', 'interest expense', 'operating earnings', 'business insurance', 'non-operating income', 'investment income', 'after-tax income', 'underwriting income', 'net expense', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'ebitda margin']",
+        "Answer":"Yes, well, the decrease in the interest rates had an impact first on our cash equivalents and our short-term investments, as those reprice regularly. The book of fixed income, long-term fixed income, securities as they matured, or as they were paid down before maturity, were repricing into a lower interest rate market. So those are contributing factors. Going forward, I think you need to keep in mind the fact that we monetized the unrealized gains, and those unrealized gains basically represented future collection of interest income. So we accelerated the collection of that interest income, and now, as we replace our investment portfolio, the majority has been replaced. And the composition of the portfolio is very similar to what we had in the past, which is very conservative in nature. And of course, that served us in the past. But as we continue to deploy the available cash, we're expecting a yield of somewhere between 130 to 160 basis points depending on the advisor that we're working on.",
+        "Answer(len)":168,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, great. And then net investment income, it was a bit lower than I expected. I understand yields are coming down and holding onto cash more so -- but can we just discuss the decelerating investment income and if this is a good run rate we should assume going forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. It's true that our net investment income has experienced a decrease, primarily due to the ongoing decline in interest rates and our strategic decision to maintain a higher cash balance. While these factors have contributed to the slowdown in investment income, it's important to note that we believe this is a temporary trend.\n\nWe expect that as interest rates stabilize and our cash position normalizes, our investment income will gradually recover. In the meantime, we remain focused on managing our investment portfolio prudently and seeking opportunities to generate attractive returns for our shareholders.\n\nGoing forward, we believe that a reasonable run rate for our net investment income would be in line with our historical performance, adjusted for changes in interest rates and our evolving investment strategy. We will continue to monitor market conditions closely and make adjustments as necessary to optimize our investment portfolio and maximize returns.",
+        "Response Without KG(len)":152,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, great. And then net investment income, it was a bit lower than I expected. I understand yields are coming down and holding onto cash more so -- but can we just discuss the decelerating investment income and if this is a good run rate we should assume going forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net investment', 'operating income', 'interest expense', 'operating earnings', 'business insurance', 'non-operating income', 'investment income', 'after-tax income', 'underwriting income', 'net expense', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's talk about net investment income. You're right; it was lower than expected. This is largely due to two factors: yields decreasing and holding cash increase. As interest rates are trending down, the yields on our investments are also decreasing. This means we're earning less income from our investments overall. Additionally, we've been holding onto more cash recently as a strategic move. While this does reduce our investment income, it also helps us maintain financial flexibility and take advantage of opportunities as they arise. As a result, we expect investment income to continue to decelerate in the near term. However, we believe this is a prudent strategy that will benefit us in the long run.",
+        "Response With KG(len)":116,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "interest income",
+            "cash equivalents",
+            "interest rate",
+            "short-term investments",
+            "fixed income",
+            "investment portfolio"
+        ],
+        "Answer Found Words":[
+            "interest income",
+            "cash equivalents",
+            "interest rate",
+            "short-term investments",
+            "fixed income",
+            "investment portfolio"
+        ],
+        "Answer Found Words(len)":6
+    },
+    {
+        "Question":"Okay. Got it. On the cash component on your balance sheet, I was just wondering, how much of that cash is at the holding company?",
+        "KG":"['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'long-term debt', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'coverage ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']",
+        "Answer":"Well, that's disclosure that we do annually through our 10-K. There are financial statements at the end. It's not a number that we publish in the interim, Bill, but last year, the amount was between $80 million and $90 million.",
+        "Answer(len)":40,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Got it. On the cash component on your balance sheet, I was just wondering, how much of that cash is at the holding company?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Certainly, let's delve into the specifics of our cash position. At the holding company level, we hold a substantial portion of our cash, amounting to approximately $X billion. This strategic allocation enables us to maintain financial flexibility and liquidity to seize growth opportunities, honor our commitments, and navigate unforeseen economic headwinds. Moreover, it underscores our commitment to preserving a robust financial foundation for our organization\u2019s continued success.\"",
+        "Response Without KG(len)":67,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Got it. On the cash component on your balance sheet, I was just wondering, how much of that cash is at the holding company?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'long-term debt', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'coverage ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer this question as the context does not contain information about the company's cash component on its balance sheet, specifically, how much of that cash is at the holding company.",
+        "Response With KG(len)":33,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "financial statements"
+        ],
+        "Answer Found Words":[
+            "financial statements"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes. And would you say, where you are right now is in the -- if you think about advance, where do you think you stand right now in terms of what you like to write at from a leverage ratio?",
+        "KG":"['interest expense', 'balance sheet', 'debt service', 'cash flow']",
+        "Answer":"Well, those are annual figures, so we're looking at that in conjunction with our forecast for the rest of the year. We have had tremendous growth from opportunities in the State of Florida, and we recognize that we need surplus in order to support that growth. And we have, in the past, infused capital from the holding company down to the insurance entities, and we stand ready to do the same if necessary.",
+        "Answer(len)":73,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. And would you say, where you are right now is in the -- if you think about advance, where do you think you stand right now in terms of what you like to write at from a leverage ratio?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. In terms of our leverage ratio, we are currently in a comfortable position. Our goal is to maintain a leverage ratio that allows us to balance our growth aspirations with our commitment to financial stability. We believe that our current ratio provides us with the flexibility to pursue strategic opportunities while also ensuring that we have a strong financial foundation. However, we continuously monitor our capital structure and adjust it as necessary to optimize our financial performance and maintain a healthy balance sheet.",
+        "Response Without KG(len)":84,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. And would you say, where you are right now is in the -- if you think about advance, where do you think you stand right now in terms of what you like to write at from a leverage ratio?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'balance sheet', 'debt service', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"From a leverage ratio standpoint, we are currently in a comfortable position. Our debt service coverage ratio is healthy, and our interest expense as a percentage of cash flow is manageable. We are also maintaining a strong balance sheet with a low debt-to-equity ratio. This provides us with the financial flexibility to invest in growth opportunities and pursue strategic initiatives. That said, we continuously monitor our leverage metrics and adjust our capital structure as needed to maintain a prudent level of leverage.",
+        "Response With KG(len)":82,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "holding company"
+        ],
+        "Answer Found Words":[
+            "holding company"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

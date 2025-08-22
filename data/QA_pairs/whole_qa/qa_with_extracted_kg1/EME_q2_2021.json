@@ -1,0 +1,55 @@
+{
+  "EME_q2_2021.txt": {
+    "0": {
+      "question": "And then, Mark, any thoughts on back half cash flow? Is it better than the first half?",
+      "answer": [
+        "Yes. I mean in my commentary, Adam, I specify that we're expecting full year operating cash flow to be in excess of $300 million. So obviously, we're, what, negative 6% or 7% through the first half. So you could force that math."
+      ],
+      "KG_terms": [
+        "price target",
+        "unit cost",
+        "inflection point",
+        "equity market",
+        "gross margin",
+        "net debt",
+        "market value",
+        "payout ratio",
+        "pro forma",
+        "deficit spending",
+        "dry powder"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "And so I guess what I'm asking here, Tony, is how constraining is this rise in materials prices to margins now or potentially into the second half? Because if that's the case, I know your gross profit dollars should grow, but is it really meaningful enough to potentially weigh on margins for new jobs you add?",
+      "answer": [
+        "Now it might be a short-term dislocation on one project or two projects. And look, we may choose to do that. Because just like we talk about how our suppliers protect us, on the right projects, we protect our customers. That's life. And we're not going to blow up a long-term relationship because of that if we think, hey, the customer did everything right here, we need to make this right. That doesn't typically happen on the large projects, but the smaller stuff we may do that. The second thing is what is constraining is potentially new starts. We haven't seen that yet. We might. But I'll give you a flip side to the argument that is likely to happen, I think, we talked a lot about reshoring and onshoring and manufacturing capacity.\nI think this whole supply chain issue is actually an opportunity for us long term. In long term, meaning the next two to five years, as more people look at creating flexibility in their factories and making them less labor dependent after what they've experienced over the last six months and more things come onshore. Trade relations aren't getting better with China. The situation is not any more improved in Mexico. And one of the things I know we talk to our customers is we got collectively in industrial America and a bad habit. We always thought about our most important products being dual-sourced at least dual source from a facility standpoint. It might be with the same supplier, but the supplier, we expected to have dual facilities. We got away from that the last 10 years, and we see that coming back pretty substantially right now across the board."
+      ],
+      "KG_terms": [
+        "operating income",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "gross profit"
+      ],
+      "answer_terms": [
+        "long term",
+        "supply chain"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "long term",
+        "supply chain"
+      ]
+    }
+  }
+}

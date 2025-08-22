@@ -1,0 +1,31 @@
+{
+  "WSO_q1_2021.txt": {
+    "0": {
+      "question": "Got it. And I would assume you still have some kind of -- I guess we're just trying to still parse out the strong selling margin. I mean was any of that due to kind of -- I mean price cost is the wrong way to put it for you guys because you basically pay for the units. That is your cost. But was any of that due to kind of inventory dynamics, stuff you had on hand before all these price increases are going through? Like should we assume the gross margin stays this way? Or is it going to kind of narrow over the course of the year?",
+      "answer": [
+        "It's -- one of our major focuses, again, is being able to maintain and grow our gross profit. So we've got a lot of initiatives in place to make sure that we can continue our growth in gross margin. That's our plan."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "top line",
+        "net sales",
+        "organic sales"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "gross profit",
+        "gross margin"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": [
+        "gross profit"
+      ]
+    }
+  }
+}

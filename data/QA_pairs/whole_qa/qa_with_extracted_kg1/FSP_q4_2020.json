@@ -1,0 +1,27 @@
+{
+  "FSP_q4_2020.txt": {
+    "0": {
+      "question": "Yeah. That's helpful. And then just last one for me, you mentioned of client proceeds from dispositions to pay down some debt. Is there a leverage ratio that you're targeting?",
+      "answer": [
+        "This is John Demeritt. We don't have a -- necessarily have a leverage ratio that we're targeting, but the net debt-to-EBITDA ratio has been running a little high. And so, we're looking to get that ratio down and got a little tight on our covenants with some of the rent write-offs that we've had. So, we're just looking to get that down a little bit."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "balance sheet"
+      ],
+      "question_terms": [
+        "leverage ratio"
+      ],
+      "answer_terms": [
+        "leverage ratio",
+        "net debt"
+      ],
+      "in_A_in_Q": [
+        "leverage ratio"
+      ],
+      "in_A_not_in_Q": [
+        "net debt"
+      ]
+    }
+  }
+}

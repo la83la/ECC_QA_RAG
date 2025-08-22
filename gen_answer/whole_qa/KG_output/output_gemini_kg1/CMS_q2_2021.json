@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hey, good morning Garrick. Thank you so much. Just one quick question on the dividend. You've laid out a nice plan for earnings growth rate, and you're pretty confident in that 2025 high end. But you -- what's your concern over providing that type of detail on the dividend growth rate?",
+        "KG":"['peer group']",
+        "Answer":"Well, you said pretty confident. I would change that word to really confident. And so there's a little bit [Indecipherable] your question. But I'm equally confident in our dividend piece. And what you heard from me is that confidence in dividend growth for 2022, we recognize the importance of it, and we have it built into our financial plan. I really want to hand it over to Rejji here because there is an important piece that's associated with the sale of the bank and closure in Q4 that also shapes that dividend. And so that's why we're -- most pieces have to come together so that we can share that potential here at the end of the year. But go ahead, Rejji.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning Garrick. Thank you so much. Just one quick question on the dividend. You've laid out a nice plan for earnings growth rate, and you're pretty confident in that 2025 high end. But you -- what's your concern over providing that type of detail on the dividend growth rate?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"As you know, we're committed to balancing our capital allocation priorities to drive long-term shareholder value. While we're confident in our earnings growth potential, we want to be prudent in our dividend policy. The dividend is an important part of our overall shareholder return strategy, and we want to ensure that we're maintaining a sustainable payout ratio while also investing in the business to drive future growth. We're committed to providing attractive returns to our shareholders through a combination of dividend growth and share price appreciation.",
+        "Response Without KG(len)":86,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning Garrick. Thank you so much. Just one quick question on the dividend. You've laid out a nice plan for earnings growth rate, and you're pretty confident in that 2025 high end. But you -- what's your concern over providing that type of detail on the dividend growth rate?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['peer group']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we're confident in our ability to generate strong earnings growth in the coming years, we're taking a more cautious approach to providing specific guidance on dividend growth rates. Our primary consideration is to ensure that our dividend policy remains sustainable over the long term. We want to make sure that we're able to continue paying a reliable and growing dividend to our shareholders, even during periods of economic uncertainty. We believe that this approach is in the best interests of all of our stakeholders. We'll continue to evaluate our dividend policy on a regular basis and make adjustments as needed to ensure that it remains aligned with our long-term goals and objectives. In the meantime, we remain committed to delivering strong returns to our shareholders through a combination of earnings growth and dividend payments.",
+        "Response With KG(len)":135,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "near term"
+        ],
+        "Answer Found Words":[
+            "near term"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

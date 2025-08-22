@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"Jeff, can you -- can we maybe just talk a little bit about the visibility into '22? I mean, obviously, you and Trevor reiterated guidance. There is more capex coming into Texas, which includes some contemporary instrument recovery. Can you maybe talk about the other moving pieces or changes in assumptions for '22, i.e., maybe cost of capital? Anything else that can move you in the range or actually incremental to the range?",
+        "KG":"['discount rate']",
+        "Answer":"Right. I would start, Shar, by indicating that we're very pleased with our first half results. To be able to produce $4.58 of adjusted EPS in the first half, I think, is an extraordinary outcome. And that does cause us to be fairly bullish against our increased guidance for 2021. And we certainly think there will be some pull-through of that strength into 2022. And I think it's a function of the growth that we're seeing in front of all three platforms.\nI think there's a portfolio of opportunities here in California and in Texas in the Sempra Infrastructure, which really highlights why we need to perform and execute well. I could not be more pleased. We obviously did this transaction back in March of 2018 with Oncor. We forecasted internally with our Board that there would be increased capital opportunities. We were pleased at the time, that they had a $7.4 billion commitment to the regulator about their capital program. In November of 2017, they launched a great CIS program.\nWhat we were not prepared for was the quality of that management team. So Allen Nye is on the call with us today. Don Clevenger, who's the CFO; Matt Henry, the General Counsel; and Jim Greer, the COO, they are knocking the socks off of it, by prioritizing what we think is most important at Sempra, which is strength of operations and safety.\nMore to your point on what we can expect next year, you did raise cost of capital. We talked a little bit about that at the analyst conference. And in our assumptions for 2022, we indicated that we did not expect in those assumptions to include any type of triggering at SDG&E or SoCalGas.\nBut we did mention, Shar, that if there is a trigger to occur, which looks more likely now, it would probably be limited only to SDG&E. And within the confines of that business, Kevin Sagara and his team thinks that they can limit the impact to that forward guidance to roughly $0.05 to $0.10.\nSo I would just summarize by saying the first half of this year caused us great optimism for our performance even against the increased guidance we provided for this year. I will be disappointed if we're not back in front of our investors, taking an increased view of what our performance might be in 2021. We do expect some of that pull-through to continue into 2022.\nWe're obviously not prepared to revise the guidance for 2022 yet, largely because this cost of capital mechanism is still out there. But we think at least to that SDG&E, it's well managed to something around $0.05 to $0.10 of impact.",
+        "Answer(len)":449,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJeff, can you -- can we maybe just talk a little bit about the visibility into '22? I mean, obviously, you and Trevor reiterated guidance. There is more capex coming into Texas, which includes some contemporary instrument recovery. Can you maybe talk about the other moving pieces or changes in assumptions for '22, i.e., maybe cost of capital? Anything else that can move you in the range or actually incremental to the range?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"- We expect an increase in capital expenditures in 2022, including continued investment in instrument recovery.\n- We are closely monitoring changes in the cost of capital and other economic factors that could impact our operations.\n- Our goal is to maintain a strong financial position and continue to generate value for our shareholders.",
+        "Response Without KG(len)":54,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJeff, can you -- can we maybe just talk a little bit about the visibility into '22? I mean, obviously, you and Trevor reiterated guidance. There is more capex coming into Texas, which includes some contemporary instrument recovery. Can you maybe talk about the other moving pieces or changes in assumptions for '22, i.e., maybe cost of capital? Anything else that can move you in the range or actually incremental to the range?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['discount rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our 2022 capex guidance, there are a few other moving pieces and changing assumptions to consider. Firstly, we anticipate some impact on our cost of capital, and we are continually working to optimize our capital structure to ensure we secure the most favorable financing terms. Secondly, we are closely monitoring global economic conditions, particularly with regards to inflation and the potential implications on our costs. While we remain confident in our ability to mitigate these factors, their evolution could influence our overall financial performance.",
+        "Response With KG(len)":85,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cost of capital"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cost of capital"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I want to follow-up after the significant Oncor capex increase that you talked all about. How should we think about the potential for share repurchases and just overall thoughts on the balance sheet targets you previously articulated?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yes. I'll start with share repurchases. And you recall, Paul, that last summer, we did an accelerated share repurchase program, where we put to work about $500 million. I think the weighted average cost of that program was right around $123, plus or minus. The Board also supported a new authorization of $2 billion. And the way we've longtime thought about this is, we're really stewards of capital for you, our owners.\nAnd whatever creates the best paths for our owners, that's what we're going to do. So we have a current outstanding authorization, as I mentioned. We actively review this as an opportunity from time to time and we expect to be opportunistic in our approach.\nSo it's something that we continue to evaluate, and it's something that we'll use as we have in the past, opportunistically. In terms of the balance sheet, Trevor, you'll make some comments in terms of how you think about -- we ended last year in terms of FFO to debt and how you've grown the equity layer.",
+        "Answer(len)":174,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI want to follow-up after the significant Oncor capex increase that you talked all about. How should we think about the potential for share repurchases and just overall thoughts on the balance sheet targets you previously articulated?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's address the potential impact of the Oncor capex increase on share repurchases and our balance sheet targets. We recognize that the substantial investment in Oncor will require careful consideration of our capital allocation strategy. While we remain committed to returning value to shareholders through share repurchases, we must balance this with the need to maintain a strong financial position and invest in the business for long-term growth. Regarding our balance sheet targets, we will continue to prioritize maintaining a healthy debt-to-equity ratio and liquidity profile. We will assess the appropriate level of share repurchases in light of these considerations and the overall financial health of the company. Our goal is to strike a balance that allows us to pursue strategic investments while also returning capital to shareholders in a responsible manner. Rest assured, we will keep our stakeholders updated as we navigate these decisions and work towards achieving our long-term financial objectives.",
+        "Response Without KG(len)":154,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI want to follow-up after the significant Oncor capex increase that you talked all about. How should we think about the potential for share repurchases and just overall thoughts on the balance sheet targets you previously articulated?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding share repurchases and balance sheet targets:\n\n1. Share Repurchases:\n   - Capex increase at Oncor may impact share repurchases.\n   - Depending on the cash flow situation, we may still consider share repurchases.\n   - Balancing capital allocation priorities and long-term objectives.\n\n2. Balance Sheet Targets:\n   - Target to maintain investment-grade credit rating.\n   - Committed to maintaining a strong balance sheet.\n   - Adjusting plans as necessary to achieve financial goals.\n\n3. Overall Approach:\n   - Prioritizing debt reduction and maintaining financial flexibility.\n   - Aiming for a balanced approach to capital allocation.\n   - Adapting to changing circumstances while focusing on long-term stability.",
+        "Response With KG(len)":98,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+            "shareholder value",
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "shareholder value",
+            "balance sheet",
+            "organic growth"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"[Technical Issues] the EchoPark inflection point, it sounds like it's right on the almost immediate horizon. Is that sort of a second or third quarter event or is that more like '22 and '23, when enough stores have been open, opening 25 stores a year matters less on the cost ramp? I'm just trying to understand the inflection point on EchoPark.",
+        "KG":"['cash flow']",
+        "Answer":"Yeah, so '22, I mean, look, we are really having some great success with these stores we're opening right now, and getting them profitable and then selling right immediately the three year cars, but we're still opening more stores this year than we started the year with. And that'll be the last time that happens. So 22 is going to be the, there's really going to be the inflection point here, when you really start seeing the profitability compared carrying the drag and really not having as big of an impact on us which is doing right now. But it's -- on gas pedal, we know we have a model that produces both volume and profitability. We slowed down in order to speed up. We've done all that and we're going to have a bunch of stores this year, and EchoPark is really picking up. It's a lot of fun to watch. Why years going into the -- we put a decade into getting this all right. We learned a lot and now we can reap the benefits back. And so -- it's just be a great year. Even that we have that $12 million to $14 million for the drag, the inflection point comes in '22.",
+        "Answer(len)":207,
+        "Prompt Without KG":"Below are the questions during the earnings call:\n[Technical Issues] the EchoPark inflection point, it sounds like it's right on the almost immediate horizon. Is that sort of a second or third quarter event or is that more like '22 and '23, when enough stores have been open, opening 25 stores a year matters less on the cost ramp? I'm just trying to understand the inflection point on EchoPark.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The EchoPark inflection point, where we expect to see significant financial improvement, is approaching rapidly. It is likely to occur within the next few quarters, rather than in the longer timeframe of 2022 or 2023. This is primarily driven by our aggressive store expansion plans. With approximately 25 new stores opening each year, we are quickly expanding our reach and customer base. As we bring more stores online, the cost ramp associated with each new store opening becomes less significant, allowing us to achieve profitability more quickly. The inflection point will be a testament to the success of our EchoPark strategy and will mark a new phase of growth and profitability for the company.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\n[Technical Issues] the EchoPark inflection point, it sounds like it's right on the almost immediate horizon. Is that sort of a second or third quarter event or is that more like '22 and '23, when enough stores have been open, opening 25 stores a year matters less on the cost ramp? I'm just trying to understand the inflection point on EchoPark.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm excited to share insights into EchoPark's inflection point. We anticipate it to occur in the near term, potentially within the second or third quarter. The timing will largely hinge on achieving a critical mass of store openings. As we continue to expand our physical presence and approach our goal of 25 new stores annually, we expect EchoPark's profitability to ramp up. Reaching this inflection point will significantly impact our cash flow and overall financial position. We are confident that EchoPark's unique business model and growing market share will drive substantial growth and value creation in the years to come.",
+        "Response With KG(len)":100,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "inflection point"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "inflection point"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

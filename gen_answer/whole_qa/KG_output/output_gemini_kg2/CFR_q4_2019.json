@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Yeah, thanks for taking my question. Just want to follow up on the consumer loan portfolio. I know it's a pretty small part of the overall portfolio. But if we go back a few years ago, the consumer portfolio had some pretty strong growth and it's since slowed down quite a bit.\nSo can you just talk more about that portfolio? What drove the growth a few years ago and what's driven the slowdown more recently? And we have seen some higher charge-offs in that book more recently. Anything to note there? Thanks.",
+        "KG":"['net interest margin', 'net interest income', 'interest margin']",
+        "Answer":"Yeah, it's -- the main component of the portfolio that is slowing, in fact is declining some year-over-year has been in the personal lines of credit, unsecured lines of credit. The losses that you're seeing there really related to some loans to some individuals whose companies had some issues and we've tightened up in that area on PLC's and in the underwriting there. And so you've seen that drop.\nAnd so we don't expect that to be a systemic or a recurring issue. We've actually had really good growth as it relates to the consumer real estate part of that portfolio, which includes home equity loans, home improvement loans etc. and that continues to grow and we were happy with that.\nSo really what you're seeing is really an offset on one side of the portfolio being in personal lines of credit offsetting what is good growth in the consumer real estate and which has extremely great credit metrics and great performance.",
+        "Answer(len)":162,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, thanks for taking my question. Just want to follow up on the consumer loan portfolio. I know it's a pretty small part of the overall portfolio. But if we go back a few years ago, the consumer portfolio had some pretty strong growth and it's since slowed down quite a bit.\nSo can you just talk more about that portfolio? What drove the growth a few years ago and what's driven the slowdown more recently? And we have seen some higher charge-offs in that book more recently. Anything to note there? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide some color on the consumer loan portfolio. A few years ago, we saw strong growth in this portfolio, primarily driven by our focus on expanding our product offerings and reaching new customer segments. We introduced new loan products, such as personal loans and auto loans, which resonated well with consumers. Additionally, we invested in digital channels and improved our online application process, making it easier for customers to apply for and obtain loans. These efforts contributed to the solid growth we experienced in the consumer loan portfolio.\n\nMore recently, we have seen a slowdown in the growth of this portfolio. This is partly due to the competitive landscape, with other lenders also offering similar products and services. Additionally, we have been more selective in our lending criteria, as we focus on maintaining a high credit quality portfolio. As a result, the growth rate of the consumer loan portfolio has moderated.\n\nRegarding the higher charge-offs in the consumer loan book, it's important to note that this is a relatively small portfolio, so even a small number of charge-offs can have a noticeable impact. We have been monitoring this trend closely and have taken steps to mitigate the risk, such as enhancing our credit underwriting process and working with customers experiencing financial difficulties to help them manage their loans.\n\nOverall, we remain committed to the consumer loan portfolio and believe it has the potential to be a significant growth driver for our company. We are focused on maintaining a high credit quality portfolio while exploring opportunities to expand our product offerings and reach new customer segments. We believe that by continuing to adapt to the changing market dynamics and implementing prudent risk management practices, we can drive sustainable growth in the consumer loan portfolio over the long term.",
+        "Response Without KG(len)":300,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, thanks for taking my question. Just want to follow up on the consumer loan portfolio. I know it's a pretty small part of the overall portfolio. But if we go back a few years ago, the consumer portfolio had some pretty strong growth and it's since slowed down quite a bit.\nSo can you just talk more about that portfolio? What drove the growth a few years ago and what's driven the slowdown more recently? And we have seen some higher charge-offs in that book more recently. Anything to note there? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest margin', 'net interest income', 'interest margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question about our consumer loan portfolio. A few years ago, the growth in this portfolio was driven by strong demand for our products and services, as well as our efforts to expand our customer base. However, more recently, we have seen a slowdown in growth due to increased competition in the market and changes in consumer spending habits.\n\nRegarding the higher charge-offs in this portfolio, it is primarily due to the overall economic downturn and the impact of the pandemic. We have seen an increase in delinquencies and defaults, which has led to higher charge-offs. We are closely monitoring the situation and taking steps to mitigate the impact on our portfolio. Additionally, we are continuing to focus on underwriting quality and risk management to ensure that we maintain a healthy and sustainable consumer loan portfolio.",
+        "Response With KG(len)":139,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate",
+            "home equity"
+        ],
+        "Answer Found Words":[
+            "real estate",
+            "home equity"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

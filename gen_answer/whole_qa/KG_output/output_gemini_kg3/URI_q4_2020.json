@@ -1,0 +1,94 @@
+[
+    {
+        "Question":"Yeah, yeah. Okay. And then Matt, just on the kind of the interplay between fleet age and operating costs or R&M costs. There's been a lot of discussion here in the last, I guess, that was in the second half about elevated R&M costs and I guess that a lot of that was moving stuff in and out of the oil and gas regions and repositioning fleet, but at almost 50 months, do you -- is that start to put some pressure on R&M or is that, I mean, I know used sales are up, so presumably that's somewhat a response to that, but can you just maybe speak to that in terms of that interplay?",
+        "KG":"['fair value', 'interest rate', 'dividend yield']",
+        "Answer":"Yeah, on the margin, right, and you could pick apart how much of it's inflation, how much of it's just fleet age, but it's on the margin. The real opportunity and what you pointed to is that take advantage of a strong used market and a strong retail market to make sure we continue to manage that fleet age because when that market is not there, whenever there becomes a downturn, we don't know how to predict that, but we're not predicting it certainly for 2020, we're going to need to age that fleet. And then there may be some trade-off for R&M as you age it a year and you really turn off the inflow for a while, that's when you may see a little bit more of an impact on R&M, but the trade-off between that and having too much fleet and the positive free cash flow is the way we plan -- think about it long term, which is why it's so important we drive used sales here, so we're not aging the fleet too quickly, while there is still growth to be had.",
+        "Answer(len)":187,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, yeah. Okay. And then Matt, just on the kind of the interplay between fleet age and operating costs or R&M costs. There's been a lot of discussion here in the last, I guess, that was in the second half about elevated R&M costs and I guess that a lot of that was moving stuff in and out of the oil and gas regions and repositioning fleet, but at almost 50 months, do you -- is that start to put some pressure on R&M or is that, I mean, I know used sales are up, so presumably that's somewhat a response to that, but can you just maybe speak to that in terms of that interplay?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. So, as you mentioned, our fleet is getting older, and that can lead to some increased R&M costs. However, we're taking steps to mitigate this by investing in preventive maintenance and by having a robust used sales program. We've also been able to offset some of the increased R&M costs by increasing our utilization rates.\n\nSo, while the fleet age is a factor, we're managing it well and we don't see it as a major concern at this time. We expect R&M costs to remain elevated in the near term, but we're confident that we can manage them effectively.\n\nAdditionally, the strong used sales market has helped us to offset some of the elevated R&M costs. We're able to sell our older trucks at a premium, which helps us to recoup some of the costs of maintaining them.\n\nIn summary, we're aware of the potential impact of fleet age on R&M costs, but we're taking steps to mitigate this and we don't see it as a major concern at this time.",
+        "Response Without KG(len)":172,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, yeah. Okay. And then Matt, just on the kind of the interplay between fleet age and operating costs or R&M costs. There's been a lot of discussion here in the last, I guess, that was in the second half about elevated R&M costs and I guess that a lot of that was moving stuff in and out of the oil and gas regions and repositioning fleet, but at almost 50 months, do you -- is that start to put some pressure on R&M or is that, I mean, I know used sales are up, so presumably that's somewhat a response to that, but can you just maybe speak to that in terms of that interplay?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'interest rate', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, I am unable to provide an oral response in English narrative format based on the provided context as there is no mention of 'fair value', 'interest rate', or 'dividend yield' in the information you provided.",
+        "Response With KG(len)":37,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "long term",
+            "free cash"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "long term",
+            "free cash"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Thanks very much. Good morning. In specialty, a nice trajectory in gross margin, certainly improving and I'm talking about getting synergies there as well. But just could -- Matt, could you delve into cross-selling, how that's progressing, how you're integrating things like Total Control with Fluid Solutions perhaps? And can we see perhaps positive gross margins maybe in the back half of 2020 in the specialty?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'distribution channel', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Yeah, absolutely. And I think also the maturation of it, it's been a lot of cold starts for the last few months as well as, as we continue to get the whole Fluid Solutions team continuing to get momentum from being two separate companies, right? Our Pump business and Baker and how that continues much like I talked about the BlueLine integration, how that matures over time is another opportunity to get margins up in the specialty business. So, we absolutely feel good about that.\nAnd the cross-sell opportunities is, as I said earlier, something that we view as a real differentiator and something we spend a lot of time with all of our leaders in Minneapolis and workshops on selling that continued value because we're big believers in it. We expect that to contribute to margin expansion for specialty as well.",
+        "Answer(len)":142,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks very much. Good morning. In specialty, a nice trajectory in gross margin, certainly improving and I'm talking about getting synergies there as well. But just could -- Matt, could you delve into cross-selling, how that's progressing, how you're integrating things like Total Control with Fluid Solutions perhaps? And can we see perhaps positive gross margins maybe in the back half of 2020 in the specialty?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thanks for the question. So, in specialty, we're really pleased with the trajectory of gross margin. We're seeing nice improvements, and that's really being driven by a number of factors, including synergies and cross-selling. On the cross-selling front, we're making good progress integrating things like Total Control with Fluid Solutions. This is allowing us to offer our customers a more comprehensive suite of products and services, which is leading to increased sales and improved margins. For example, we're seeing customers who use Total Control are also more likely to purchase Fluid Solutions. This is because the two products complement each other well and provide a more complete solution for our customers. We're also seeing success with our other cross-selling initiatives, such as bundling our products and services together. This is making it easier for customers to do business with us and is also leading to increased sales and improved margins.\n\nWe expect to see continued improvement in gross margin in the back half of 2020. This is due to the continued integration of our businesses, as well as the continued execution of our cross-selling initiatives. We're confident that we can achieve positive gross margins in specialty in the back half of 2020.",
+        "Response Without KG(len)":203,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks very much. Good morning. In specialty, a nice trajectory in gross margin, certainly improving and I'm talking about getting synergies there as well. But just could -- Matt, could you delve into cross-selling, how that's progressing, how you're integrating things like Total Control with Fluid Solutions perhaps? And can we see perhaps positive gross margins maybe in the back half of 2020 in the specialty?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'distribution channel', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly. In terms of cross-selling progress, we have witnessed positive traction by integrating Total Control with Fluid Solutions. Our sales teams have been working closely together to identify opportunities where we can offer complementary products and services to our customers. This collaboration has resulted in an increase in cross-selling activity, leading to improved gross margins. We anticipate continued improvement in gross margins as we further integrate our operations and leverage our combined capabilities. Regarding the potential for positive gross margins in the back half of 2020, it is a possibility that we are working towards. However, it is important to consider that market conditions and other factors may influence our actual results. We remain committed to driving operational efficiencies and enhancing our product offerings to deliver long-term profitability.",
+        "Response With KG(len)":128,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "long term",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Great. Thanks, Jess. And then as a follow-up and it's a follow-up to the prior question on SG&A, which you covered pretty well, but I want to delve into bad debt what you called out in prepared remarks that you got that $15 million lower. That was impressive and I don't recall you calling out bad debt before. So, A, kind of what was happening in the fourth quarter and then, B, how does that play into the SG&A consideration in 2020? Thanks.",
+        "KG":"['administrative expenses', 'operating income', 'operating margin', 'tax rate', 'net sales', 'bad debt expense', 'operating expense', 'operating activities', 'effective tax rate', 'adjusted ebitda', 'net loss', 'tax liability', 'gross profit', 'operating profit', 'discontinued operations', 'income tax', 'retained earnings', 'net cash', 'maintenance expenses', 'corporate tax', 'fiscal year-end', 'open market', 'past due', 'home office', 'tax benefit', 'deferred tax liability', 'expense ratio', 'operating ebitda', 'income tax benefit', 'deferred compensation', 'tax expense', 'foreign exchange', 'non-cash charge', 'interest expense', 'cost of revenue', 'capital markets', 'customer service', 'net interest']",
+        "Answer":"Sure. So that $15 million is actually, you could break that down. There's about $10 million of that $15 million is just better bad debt expense experience, right? Doing better on collections, the DSO coming down, just the actual bad debt activity that we had this quarter versus last year. $5 million of the $15 million is actually a change. We had a change in the accounting standard for revenue. That moved $5 million out of G&A and actually moved it up contra revenue, right? So that's actually a burden in OER.",
+        "Answer(len)":92,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks, Jess. And then as a follow-up and it's a follow-up to the prior question on SG&A, which you covered pretty well, but I want to delve into bad debt what you called out in prepared remarks that you got that $15 million lower. That was impressive and I don't recall you calling out bad debt before. So, A, kind of what was happening in the fourth quarter and then, B, how does that play into the SG&A consideration in 2020? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. I'm happy to address it. In the fourth quarter, we saw a significant improvement in our bad debt situation, resulting in a $15 million reduction compared to the previous quarter. This was primarily due to our focused efforts on collections and improved underwriting practices. This improvement played a positive role in our SG&A considerations for 2020. As we continue to refine our collections process and underwriting criteria, we expect to maintain this positive trend in bad debt reduction, which will contribute to our overall SG&A efficiency.",
+        "Response Without KG(len)":91,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks, Jess. And then as a follow-up and it's a follow-up to the prior question on SG&A, which you covered pretty well, but I want to delve into bad debt what you called out in prepared remarks that you got that $15 million lower. That was impressive and I don't recall you calling out bad debt before. So, A, kind of what was happening in the fourth quarter and then, B, how does that play into the SG&A consideration in 2020? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['administrative expenses', 'operating income', 'operating margin', 'tax rate', 'net sales', 'bad debt expense', 'operating expense', 'operating activities', 'effective tax rate', 'adjusted ebitda', 'net loss', 'tax liability', 'gross profit', 'operating profit', 'discontinued operations', 'income tax', 'retained earnings', 'net cash', 'maintenance expenses', 'corporate tax', 'fiscal year-end', 'open market', 'past due', 'home office', 'tax benefit', 'deferred tax liability', 'expense ratio', 'operating ebitda', 'income tax benefit', 'deferred compensation', 'tax expense', 'foreign exchange', 'non-cash charge', 'interest expense', 'cost of revenue', 'capital markets', 'customer service', 'net interest']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. In Q4, we saw a significant reduction in our bad debt. This was due to various factors, including improved collection efforts, better underwriting strategies, and a more prudent approach to lending. This reduction in bad debt played a role in our overall SG&A reduction, as it led to lower collection costs.\n\nGoing forward, we will continue to focus on our credit risk management to ensure that we maintain a healthy level of bad debt. This will help us to keep our SG&A costs low and improve our overall profitability.",
+        "Response With KG(len)":94,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "bad debt"
+        ],
+        "in_A_not_in_Q":[
+            "bad debt expense",
+            "accounting standard"
+        ],
+        "Answer Found Words":[
+            "bad debt expense",
+            "bad debt",
+            "accounting standard"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

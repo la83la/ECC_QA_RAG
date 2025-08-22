@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Great. That's good to hear. And then also maybe if you could talk about the gross margin, a very nice performance in the second quarter. How much of that sustainable longer term? And then also, do you see more opportunity on the gross margin front as we look out over the next couple of years?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Sure. Thanks, Susan. Regarding gross margin, we're not providing guidance long term on gross margin at this time. But the biggest factors regarding gross margin, as you look back over the years, as we've been overpurchasing, and we've had four product in recent years, in particular, in the apparel brands.\nSo we've become more disciplined in how we're managing our inventories, and we're improving our product. And I think both will benefit gross margin performance moving forward.",
+        "Answer(len)":77,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. That's good to hear. And then also maybe if you could talk about the gross margin, a very nice performance in the second quarter. How much of that sustainable longer term? And then also, do you see more opportunity on the gross margin front as we look out over the next couple of years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. We are pleased with our gross margin performance in Q2. The increase was primarily driven by favorable product mix and cost controls. We believe that these gains are sustainable in the long term as we continue to focus on innovation and efficiency. Additionally, we see further opportunities to improve gross margin through strategic pricing initiatives, supply chain optimization, and investments in automation. We are committed to maintaining a strong gross margin profile while delivering value to our customers.",
+        "Response Without KG(len)":83,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. That's good to hear. And then also maybe if you could talk about the gross margin, a very nice performance in the second quarter. How much of that sustainable longer term? And then also, do you see more opportunity on the gross margin front as we look out over the next couple of years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our gross margin for Q2 was driven by strong pricing and cost control, which are both sustainable long-term strategies. We do see opportunities for further gross margin improvement as we continue to focus on operational efficiencies and explore new markets.",
+        "Response With KG(len)":40,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "long term"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Good morning. Nice to see the progress. Can you unpack the performance between the stores and digital by brand? What did you see? Was there anything different that you noticed? And with the full price sell-through on raw materials, are you taking price increases that you think are sticky? And then I have a quick follow-up.",
+        "KG":"['net cash', 'gross margin', 'adjusted ebitda', 'gross profit', 'net sales', 'operating activities', 'production costs', 'operating earnings', 'obsolete inventory', 'replacement cost', 'promissory note']",
+        "Answer":"So let me start with the stores and things that we've noticed between the different channels. The customer that we saw when we really first started to open up more in the second quarter was excited to come back to stores. However, we do still see that her behavior of pre-shopping online has not waned. So she's spending a lot of looking online and then either contacting her stylist to make sure that she can get things in the fitting room for her to try on, which then makes our trip to the store much shorter and faster in terms of the transaction.\nSo we're still seeing the behavior between both channels, and very interactive. But there was early in the quarter, a lot of euphoria for customers to get back into stores and meet with their person. And that traffic has pretty much remained consistent between the 3 brands during the quarter. So if that answers your question in terms of how we're seeing the stores and the digital.\nThey're definitely playing and supporting one another, which is what we hope to do. In terms of prices and how we're thinking about prices. There are cost pressures, as you know, in logistics, sourcing, fulfillment, and even fabric and manufacturing. And our primary goal is to maintain or improve the quality of our product and then deliver that product as quickly as possible to customers.\nSo having said that, we have surgically looked at ticket prices by style and by category and raised ticket prices where we feel it is in a price value that our customer would expect. So we've done that very judiciously and surgically.",
+        "Answer(len)":277,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Nice to see the progress. Can you unpack the performance between the stores and digital by brand? What did you see? Was there anything different that you noticed? And with the full price sell-through on raw materials, are you taking price increases that you think are sticky? And then I have a quick follow-up.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning and thank you for joining us today. I'm pleased to report that we saw strong performance in both our stores and digital channels across all our brands. In our stores, we saw a surge in foot traffic and increased sales per customer, indicating that customers are excited to return to in-person shopping. Our digital channels continued to perform well, with a significant increase in online sales driven by targeted marketing campaigns.\n\nRegarding the full-price sell-through on raw materials, we're implementing strategic price adjustments to maintain our profit margins. We're confident that these price increases will be accepted by our customers, given the high quality and uniqueness of our products. We're closely monitoring customer feedback and market trends to ensure that our pricing strategy remains competitive and sustainable.\n\nOverall, we're thrilled with the progress we've made and remain optimistic about the future. We're committed to delivering exceptional products and experiences to our customers, and we believe that our recent performance is a testament to our dedication to excellence.",
+        "Response Without KG(len)":169,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Nice to see the progress. Can you unpack the performance between the stores and digital by brand? What did you see? Was there anything different that you noticed? And with the full price sell-through on raw materials, are you taking price increases that you think are sticky? And then I have a quick follow-up.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'gross margin', 'adjusted ebitda', 'gross profit', 'net sales', 'operating activities', 'production costs', 'operating earnings', 'obsolete inventory', 'replacement cost', 'promissory note']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Good morning and thank you for joining us today. I'm pleased to report that we're seeing continued progress in our business, with strong growth across both our store and digital channels.\n\nIn terms of brand performance, we saw solid growth across the board. Our flagship brand continues to be a top performer, with double-digit growth in both stores and digital. Our newer brands are also gaining traction, with one in particular showing particularly strong growth in the digital channel.\n\nWe're also pleased with the progress we're making on our full-price sell-through. We've been able to reduce our reliance on markdowns and promotions, which has helped to improve our gross margins.\n\nTo answer your question about price increases, we're carefully monitoring the rising cost of raw materials and taking targeted price increases where necessary. We believe that these increases are necessary to maintain our profitability and that they will be sticky, given the strength of our brands and the loyalty of our customers.\n\nFinally, you asked about any differences we've noticed between our store and digital channels. One trend we're seeing is that customers are increasingly using our digital channels to research and purchase our products, even if they ultimately make their purchase in a store. This is a trend that we expect to continue, and we're investing in our digital capabilities to ensure that we're providing our customers with the best possible experience.\n\nThank you for your questions.",
+        "Response With KG(len)":238,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

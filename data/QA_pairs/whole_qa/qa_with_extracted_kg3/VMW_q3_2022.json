@@ -1,0 +1,145 @@
+{
+  "VMW_q3_2022.txt": {
+    "0": {
+      "question": "Hey. Thanks for taking my question, and congrats from me as well. Can I go back to Matt's question a little bit in terms of pragmatics? As you talk with your clients, but as you also think about the sales and incentives, the change in incentives next year a little bit, what do you see in terms of clients' understanding appreciation of your subscription, SaaS offering versus taking the choice around more of the license part? Because that's the one thing that everyone is focusing on, and it feels like you don't getting as much credit for the license part. So where are clients is coming out of the pandemic kind of their focus more to do more license again? Or how do we have to think about it? How can you influence that as well? Thank you.",
+      "answer": [
+        "Yeah. Thanks, Raimo. I'll start and then Sumit can add additional color as well. So, what I would say from our customers' point of view, it depends on a couple of factors. One is the product category that we are talking about. For example, if you think about Cloud Management, there is definite decided industry shift toward consuming management as a SaaS service. So we are seeing -- that's part of the reason why we are seeing our SaaS offerings and subscription offerings for management grow very nicely.\nIf you think about our core universal offering, which is for the infrastructure, that is designed to help customers on their journey to the cloud. So very often, they are starting on-premise with licensed software. And then over a period of time, they intend to shift to the cloud. And then in terms of the third big bucket, which is the end-user computing, it depends on the customer segment.\nAnd let me give it over to Sumit to add more color."
+      ],
+      "KG_terms": [
+        "net sales",
+        "operating margin",
+        "operating profit",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "sales and",
+        "as well"
+      ],
+      "answer_terms": [
+        "which is",
+        "as well"
+      ],
+      "in_A_in_Q": [
+        "as well"
+      ],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    },
+    "1": {
+      "question": "Hey. Good afternoon. Thanks for taking my question. I wanted to ask you about the Q4 guidance. It looked like on the license side, the upside didn't fully flow through. Just curious if there was any type of kind of unusual activity you saw in Q3, whether pull-forward? And then just some comments overall, what you're expecting for fiscal year-end, just with budget flush and typical Q4 activity? Thank you.",
+      "answer": [
+        "Yeah. Sure, Tyler. It's a good question. As you point out, we increased the total guide, but we didn't obviously pull in -- take all of what we saw in Q3 into Q4. We're really pleased with our view of the second half of the year. And obviously, as you heard in our prepared remarks, as well as the commentary here, I mean, the macro is clearly supporting good growth across the Company, and we're quite encouraged with the momentum we're building across the portfolio. So, as we looked at it, we think our second half looks good. We were encouraged by our ability to execute in Q3. So there may have been a few deals that may have either landed in Q3 or Q4 that we saw in Q3, but we believe the demand is there. We're pleased with the execution across the Board and correspondingly with the guide.\nSo I'll leave it at that, but obviously, we're encouraged by what we're seeing heading into Q4. And, obviously, with some of the high-level comments I provided for FY'23, we see that momentum continuing into the new fiscal year for us."
+      ],
+      "KG_terms": [
+        "tax rate",
+        "corporate tax",
+        "tax benefit",
+        "tax expense",
+        "income tax",
+        "adjusted ebitda",
+        "deferred compensation",
+        "deferred revenue",
+        "investment management"
+      ],
+      "question_terms": [
+        "fiscal year-end"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    },
+    "2": {
+      "question": "Great. Thank you so much for fitting me in. My question is for Sumit. Sumit, it's now two quarters in a row where you've had more customers within EUC opt for term licenses versus subscription and SaaS. Is there something specific happening within VMware or within that particular product line that would explain for this? Or is there any reason to perhaps believe that customers are recommitting to self-managed infrastructure?",
+      "answer": [
+        "Hi. Yeah. I think this is a little bit of a reflection of both timing, as well as choice. As with Horizon, we have given customers choice and flexibility for adopting the subscription and SaaS -- sorry, cloud products and cloud-based virtual desktops at their own timing and their own when they're ready. And they oftentimes start with term. And I think I've stated that in the past that each of these customers as we are signing them up with term-based license, they all have plans and intent to move their desktops to the cloud. And as the terms that they are signing up for come up for renewal is usually the time window when we get the opportunity to get them over to the cloud. And the window of the time when they sign up for term is just the duration it takes for them to plan moving their desktop to the cloud. So that's the best way for you to think about the business. There's really not sort of lack of intent or desire by customers to take their desktops to the cloud."
+      ],
+      "KG_terms": [
+        "net cash",
+        "net sales",
+        "gross profit",
+        "fair value",
+        "purchase price",
+        "administrative expenses",
+        "gross margin",
+        "balance sheet",
+        "transaction costs",
+        "operating profit",
+        "operating income",
+        "foreign exchange",
+        "non-cash charge",
+        "operating activities",
+        "accelerated depreciation",
+        "interest expense",
+        "cost of revenue",
+        "fixed asset",
+        "organic sales",
+        "effective tax rate",
+        "adjusted ebitda",
+        "operating margin",
+        "tax rate",
+        "net proceeds",
+        "non-operating income",
+        "net loss",
+        "net of tax",
+        "gross profit rate"
+      ],
+      "question_terms": [
+        "product line"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    },
+    "3": {
+      "question": "Hi. Thank you very much. I'll add my congratulations as well. I wanted to just ask your perspective on the subscription and SaaS, and in particular, there are two important drivers strategically for the Company. One is the cloud provider partnership in particular. Wanted you to expand your comments, if you could? On AWS, what do you see in terms of the pipeline going ahead? Obviously, with re:Invent coming up the next week or so, how is that partnership with AWS progressing as far as the pipeline visibility is concerned? And also, if you could touch upon Tanzu, any big pivotal deals -- not pivotal, but pivotal Tanzu deals that are truly transformative that give you conviction that Tanzu is certainly headed strategically in the right path? Thank you so much and congrats.",
+      "answer": [
+        "Yeah. So on the -- and let me start and Sumit can talk about the pipeline. So with AWS, as you know, Kash, they are our preferred partner, and we do some deep engineering collaboration with them. And we continue to do that, and we've got a number of items planned in our roadmap. Over the next months or so, that will further expand the addressable set of workloads that can be served using our joint solution. So the partnership is going very well, and the two teams have been working very well.\nAnd before I turn it over to Sumit for the pipeline, let me briefly touch upon the Tanzu question. Yeah, we -- if you think about what we are trying to do with Tanzu, we're trying to do two sets of things. One is, we are trying to provide a modern application operations team that's in the public cloud or in the private cloud with a comprehensive set of solutions that help them manage their modern application environment, their cloud-native environment, secure them and connect them. So our products like Tanzu Service Mesh, Tanzu Observability, of course, Tanzu Mission Control, all of them put together serve as a very comprehensive portfolio. And we have seen customers buy into it. One of the key reasons they buy into it is this breadth of portfolio.\nThe second reason they buy into it is the fact that this is available to them regardless of where their network cloud data application is running. And we have got a number of wins on Azure. We've got a number of wins on AWS. Of course, we've got wins on top of vSphere as well.\nAnd then the second part of the portfolio is the Tanzu Application Platform, which accelerates developer productivity on the public cloud of their choice. That is still on beta, so we don't have transformative wins to announce there as yet. But we are super excited about the reception to both. Sumit?",
+        "Kash, I'd add on -- I'll start off with cloud providers. First of all, I'm excited about the portfolio expansion that we did on the VMware Cloud front during last quarter. Certifications to expand us to target larger sort of federal customer base sort of expansion of services and sort of zones where the service is available across all hyperscalers, newer services that we have introduced on VMware Cloud on AWS such as Tanzu now integrated, as well as VMware Cloud on AWS Outposts. So tremendous opportunity and all of that leads to new use cases that we are able to serve.\nNow, in terms of wins that give you -- a win that gives you a picture of how we are winning with cloud services, the best sort of story that I would provide is, our financial services firm where they're now looking at our cloud to provide all their loan officers, call center agents, a full sort of service that is fully automated and scaled out through our cloud environment. And now trying to do that modernization in their own infrastructure would have required them to have talent and time, neither of which were possible without our solution. And that's what we are seeing as a predominant reason why customers are looking at our cloud infrastructure across all of our -- all the cloud providers as a predominant use of going to VMware Cloud solution.\nAnd then for Tanzu, I think Raghu already touched. For modern applications using Kubernetes across multi-cloud, we are seeing customers start with either one module or adopt our full platforms that Raghu talked about in a very, very easy-to-adopt fashion at this point of time from Tanzu."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [
+        "as well"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "4": {
+      "question": "Thank you very much. Good evening. Raghu, I wanted to see if I could direct this to you. In the past management, VMware management has talked about 80% of apps are running on the cloud -- running on-premise, 20% on cloud and over time that would invert. And I wanted to try to get a feedback on some of that growth is transitioning existing applications to the cloud, but a lot of it is the growth of new applications. And I want to hear your characterization of VMware's attach rates, ARR contribution and/or growth rates of new applications versus existing applications. What does that look like in terms of your ability to win for the new applications today in particular? And how would you think about that changing over the next year or two as Tanzu begins to -- or not begins to, but continues to mature?",
+      "answer": [
+        "Yeah. So as I've spoken about in the Financial Analyst Meeting, we are in an age of explosive growth with respect to applications. And we see applications growing, obviously, in the public cloud, in the data centers and private clouds and increasingly at the edge as well. I think by some industry analyst estimates, two out of three applications -- new applications are in the public cloud are a little higher, depending on which analysts you believe in. So for the applications that are going into the data center, given our preponderance in the data center and private cloud, they tend to invariably land on top of our platform -- the applications on top of our infrastructure platform. And then as we build out our Tanzu portfolio, they start to use Tanzu as well. Similarly, as applications go into the edge, we've got a pretty significant presence at the edge, and those applications tend to land on our platform as well.\nThe applications on the public cloud, clearly, there's a large set of those applications landing on the Cloud Providers infrastructure. But as Tanzu gains more maturity and as we introduce new capabilities like Tanzu Application Platform, etc., we are seeing customers start to use that as well to make the task of building new applications on public clouds easier.\nAnd then last, but not the least, with the VMware Cloud offerings on the public Cloud Providers, we are starting to see new applications land there as well because we just recently handed -- added Kubernetes capability to the VMware Cloud offerings. So as we build those out, we expect to see getting a good share of new applications on the public cloud as well. So on the whole, if you look at public cloud, data center, edge, we are well positioned to capture a good chunk of the new applications."
+      ],
+      "KG_terms": [
+        "fair value",
+        "pro rata",
+        "goodwill impairment"
+      ],
+      "question_terms": [
+        "growth rates"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    }
+  }
+}

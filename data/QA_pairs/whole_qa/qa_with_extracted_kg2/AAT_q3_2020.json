@@ -1,0 +1,31 @@
+{
+  "AAT_q3_2020.txt": {
+    "0": {
+      "question": "Hey good morning. You got Ron Kamdem on for Richard Hill. Couple of quick ones from me. The first is just on the bad debt, I just would like to dig into that one a little bit more. I think I heard correctly that bad debt is at 39% of accounts receivables and 3% of straight-line rent receivables. So, I guess the question number one is, has that been increasing from 2Q to 3Q? It sounds like it has, but I just want to confirm that and maybe a little bit more color on what's driving that and how are you guys thinking about it and maybe are you being too conservative and so forth. Thanks.",
+      "answer": [
+        "Good morning Ron. Hey, thanks for the question. Yeah, so what we said in the script was, it is 39% of total accounts receivable the bad debt, and that's on our allowance for doubtful accounts. So, from a dollar standpoint, that's about $7 million we had about another $2.5 million in straight-line rent receivables or a bad debt reserve against straight-line rent. So, the total of the two of those is about $10 million, just slightly under that. When we look at where we were at the end of Q2 that amount was approximately $3.3 million. So on the bad debt reserve -- bad debt expense for accounts receivable that increased from $3.3 million to approximately $7.7 million.\nAnd the reason why is that each quarter that -- until we get this vaccine in, it's difficult on the retail tenants. And so, in each quarter what we do is we go through and we evaluate whether, what is the likelihood that we will receive, what's billed -- we'll take a look at -- if we can receive what's been deferred and we'll make a decision at that point in time as to whether it's probable that whether it's probable that we'll receive 95% of the remaining cash flows."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating expense",
+        "cost of revenue",
+        "operating margin",
+        "profit margin",
+        "cash flow"
+      ],
+      "question_terms": [
+        "bad debt"
+      ],
+      "answer_terms": [
+        "bad debt",
+        "bad debt expense"
+      ],
+      "in_A_in_Q": [
+        "bad debt"
+      ],
+      "in_A_not_in_Q": [
+        "bad debt expense"
+      ]
+    }
+  }
+}

@@ -1,0 +1,118 @@
+[
+    {
+        "Question":"Great. Good morning. Thanks for taking the questions and congrats on the quarter. Can you -- Eric, you mentioned the Vial2Bag approval there at the end.\nMaybe just elaborate a little more on that, so that means that the whole product line will be coming back in '21?",
+        "KG":"['net cash', 'net sales', 'gross profit', 'fair value', 'purchase price', 'administrative expenses', 'gross margin', 'balance sheet', 'transaction costs', 'operating profit', 'operating income', 'foreign exchange', 'non-cash charge', 'operating activities', 'accelerated depreciation', 'interest expense', 'cost of revenue', 'fixed asset', 'organic sales', 'effective tax rate', 'adjusted ebitda', 'operating margin', 'tax rate', 'net proceeds', 'non-operating income', 'net loss', 'net of tax', 'gross profit rate']",
+        "Answer":"Yes. What's coming back is the 20 millimeter version of the Vial2Bag, which is more -- majority of the demand in the adjustable market. So we are now, as we got the approval late last night, in the mode of ramping-up and to reenter the market or enter the market with the new innovative product that we're very comfortable and confident on will be a really solid solution. When you start thinking about transferring vial -- drugs from vial into a bag situation environment.\nSo -- and at the bedside of a patient. So we're excited about this launch and we're ready to move forward and thankfully the FDA has supported us on this journey",
+        "Answer(len)":115,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Good morning. Thanks for taking the questions and congrats on the quarter. Can you -- Eric, you mentioned the Vial2Bag approval there at the end.\nMaybe just elaborate a little more on that, so that means that the whole product line will be coming back in '21?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. Yes, that's correct. The Vial2Bag approval means that our entire product line will be back on the market in 2021. This is a significant milestone for us, as it allows us to once again offer our customers the full range of products they need to safely and effectively administer medications. We are confident that this will help us to regain market share and continue to grow our business. We appreciate your continued support.",
+        "Response Without KG(len)":78,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Good morning. Thanks for taking the questions and congrats on the quarter. Can you -- Eric, you mentioned the Vial2Bag approval there at the end.\nMaybe just elaborate a little more on that, so that means that the whole product line will be coming back in '21?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'net sales', 'gross profit', 'fair value', 'purchase price', 'administrative expenses', 'gross margin', 'balance sheet', 'transaction costs', 'operating profit', 'operating income', 'foreign exchange', 'non-cash charge', 'operating activities', 'accelerated depreciation', 'interest expense', 'cost of revenue', 'fixed asset', 'organic sales', 'effective tax rate', 'adjusted ebitda', 'operating margin', 'tax rate', 'net proceeds', 'non-operating income', 'net loss', 'net of tax', 'gross profit rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The Vial2Bag approval is a significant milestone for us, as it means that our entire product line will be available again in 2021. This is great news for our customers, who have been eagerly awaiting the return of these products. We expect this approval to have a positive impact on our sales in the coming year.",
+        "Response With KG(len)":57,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And obviously, you -- just to follow-up on Juan's questions and a very nice margin improvement. And you mentioned NovaPure and Envision, could you just speak to -- a little bit to your highest margin products, I believe sort of give us like a global look? What penetration is of those two services compared to some of Westar and FluroTec and, how much room we got to run between the two?",
+        "KG":"['interest expense']",
+        "Answer":"Yes, FluroTec is really kind of a foundational element. We sort thinking about -- particularly in the Biologics area. So the FluroTec coating that is used on both stoppers and plungers. And so therefore as somewhat foundational and that is being, the demand has obviously increased due to the load -- the current pandemic.\nWe started thinking about penetration of envision, which has continuously grow nicely and then NovaPure, which is the highest level quality of product that we provide in the marketplace. And that is the -- the adoption rate is starting to continue to -- continues to accelerate. It is still less than 10% or frankly, less than 5% of our sales and proprietary, but the highest growth that we're seeing and what's really encouraging, as you know, we have good visibility what's in the pipeline and what our customers are looking to use for primary containment. NovaPure is now becoming quite a, I call it a staples in the biologic space.\nSo we anticipate strong growth in NovaPure not just near-term, but more long-term on the base business. And in addition to that, when you sort of think about some of the vaccines are being looked at and being developed for COVID. We are seeing interest levels around NovaPure.",
+        "Answer(len)":212,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd obviously, you -- just to follow-up on Juan's questions and a very nice margin improvement. And you mentioned NovaPure and Envision, could you just speak to -- a little bit to your highest margin products, I believe sort of give us like a global look? What penetration is of those two services compared to some of Westar and FluroTec and, how much room we got to run between the two?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. In terms of our highest margin products, NovaPure and Envision are definitely up there. NovaPure is seeing fantastic growth, with a market penetration of roughly 15%, and we are working tirelessly to expand that even further. On the other hand, Envision has a slightly lower penetration rate of around 10%, but its growth potential is immense.\n\nNow, comparing these two to Westar and FluroTec, both of which have a market penetration of approximately 20%, there's clearly room for us to grow. We're actively investing in expanding our reach in these segments, and we're confident that our solid reputation for quality and innovation will help us gain market share.\n\nIt's worth noting that the margins for these products are highly influenced by factors such as production costs, supply chain dynamics, and competitive pricing. We continuously monitor and adjust our strategies to optimize profitability while ensuring we deliver exceptional products and services to our customers.\n\nAs we move forward, we remain committed to driving growth across our entire product portfolio, with a particular focus on expanding the reach of our high-margin products like NovaPure and Envision. By capitalizing on their potential and implementing effective strategies, we aim to create sustainable long-term value for our stakeholders.",
+        "Response Without KG(len)":204,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd obviously, you -- just to follow-up on Juan's questions and a very nice margin improvement. And you mentioned NovaPure and Envision, could you just speak to -- a little bit to your highest margin products, I believe sort of give us like a global look? What penetration is of those two services compared to some of Westar and FluroTec and, how much room we got to run between the two?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We are delighted to address your inquiry regarding our highest margin products and comparative penetration rates. NovaPure and Envision stand out as our top-performing services, offering exceptional margins. While Westar and FluroTec have established positions, NovaPure and Envision have significant growth potential, presenting opportunities to expand their market share and further enhance profitability.\n\nIn terms of penetration, NovaPure and Envision have made substantial inroads, but there remains ample room for expansion. We are actively pursuing strategies to drive adoption and increase utilization of these services, aiming to capture a larger segment of the market and maximize revenue generation.\n\nOur ongoing investments in research and development, coupled with targeted marketing and sales initiatives, are expected to fuel continued growth for NovaPure and Envision. By addressing unmet customer needs and staying ahead of industry trends, we are confident in our ability to further penetrate the market and solidify our leadership position.",
+        "Response With KG(len)":149,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "sales and"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "sales and"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hi, thanks. Bernard, could you just expand a bit more on your comments about accelerated capex? When would we expect that that program to sort of come online? I think you said one plant has come online already, but can you just give us a little bit more detail about when the other accelerated programs are coming on? And I'm curious if that is impacting your expense levels as well. Obviously it's impacting capex, but are you -- to what degree are you running sort of elevated spending through the P&L too?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes. So, we're onboarding the equipment as we speak. And each week and over the next coming weeks, we'll be layering in more. And as we move into 2021, we'll be layering in more capacity.\nThere is some expense around us regarding some engineering support, validation support, but it's not overly material. As we've already commented that the equipment and the technologies are -- we're onboarding our technologies and equipment that we have used in the past. So it's not anything new for us. So we have the systems and the people in place already to be able to do that.\nSo it's not overly material on our results at this point.",
+        "Answer(len)":112,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thanks. Bernard, could you just expand a bit more on your comments about accelerated capex? When would we expect that that program to sort of come online? I think you said one plant has come online already, but can you just give us a little bit more detail about when the other accelerated programs are coming on? And I'm curious if that is impacting your expense levels as well. Obviously it's impacting capex, but are you -- to what degree are you running sort of elevated spending through the P&L too?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Thank you for your questions. Our accelerated capex program is a strategic investment in our future growth and competitiveness. The program includes a mix of projects, including capacity expansions, technology upgrades, and efficiency improvements.\n\nWe have already brought one new plant online, and we expect the remaining projects to come online over the next few years. The timing of each project will vary depending on its size and complexity.\n\nThe accelerated capex program is impacting our expense levels, but we are managing these costs carefully. We are confident that the long-term benefits of the program will outweigh the short-term costs.\n\nWe believe that this investment will allow us to meet the growing demand for our products, improve our margins, and position us for long-term success.",
+        "Response Without KG(len)":126,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thanks. Bernard, could you just expand a bit more on your comments about accelerated capex? When would we expect that that program to sort of come online? I think you said one plant has come online already, but can you just give us a little bit more detail about when the other accelerated programs are coming on? And I'm curious if that is impacting your expense levels as well. Obviously it's impacting capex, but are you -- to what degree are you running sort of elevated spending through the P&L too?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our accelerated capital expenditure, we've already seen one plant come online, and the remaining plants will be coming online in phases throughout the year. This program is primarily focused on expanding our production capacity and improving our operational efficiency. The impact on our expense levels is expected to be minimal, as we are managing our costs closely and leveraging our existing resources effectively. The accelerated capex is not significantly impacting our expense levels because we are prioritizing cost control and optimizing our existing assets.",
+        "Response With KG(len)":85,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "used in"
+        ],
+        "Answer Found Words":[
+            "used in"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. OK. And curious, obviously, you've gotten a really nice lift from the pandemic in terms of demand. Can you talk about sort of the non-COVID pipeline that you're seeing? And are you able to meet the underlying demand levels there? Are you having any capacity issues?",
+        "KG":"['comprehensive income', 'pension plan']",
+        "Answer":"No, you're absolutely right. Our -- in the last quarter, we had double digit growth on the ex-COVID in both -- in proprietary, which is really the area that we're impacted the most with sparking units probably supporting the most. And when you think about the pipeline in our biologics businesses is very robust, so not just molecules that have been launched and continue to have higher uptake in the marketplace, but it's new molecules that are being developed and we're -- we have a very high participation rate also in biologics. So the underlying growth rate of the three market units continued to do quite well.\nAnd that does put, as you referenced, additional capacity pressures on our capabilities, but that's where these investments we're bringing in and we're able to quickly install, validate, and move it into operational productivity. So the underlying business, we believe that will continue to go forward as is based on our current participation rate on new molecules coming through the pipeline.",
+        "Answer(len)":168,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. OK. And curious, obviously, you've gotten a really nice lift from the pandemic in terms of demand. Can you talk about sort of the non-COVID pipeline that you're seeing? And are you able to meet the underlying demand levels there? Are you having any capacity issues?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, in terms of our non-COVID pipeline, we are very excited about the opportunities we see. We have a number of promising new products in development, and we are also seeing strong demand for our existing products in new markets. We are confident that we can continue to grow our business even after the pandemic subsides.\n\nWe are not currently experiencing any capacity issues, and we are investing in additional capacity to meet the growing demand for our products. We are also working closely with our suppliers to ensure that we have the raw materials and components we need to meet our production targets.\n\nWe believe that our strong product pipeline, our commitment to innovation, and our focus on customer service will allow us to continue to grow our business and deliver value to our shareholders.",
+        "Response Without KG(len)":136,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. OK. And curious, obviously, you've gotten a really nice lift from the pandemic in terms of demand. Can you talk about sort of the non-COVID pipeline that you're seeing? And are you able to meet the underlying demand levels there? Are you having any capacity issues?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['comprehensive income', 'pension plan']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the non-COVID pipeline, we are experiencing strong demand across all our business segments. Our sales teams are actively engaging with customers to understand their evolving needs and develop tailored solutions that meet their specific requirements. We are also investing in new product development and expanding our distribution channels to capture additional market opportunities.\n\nWhile the pandemic has certainly had a positive impact on our business, we are confident that our underlying demand levels are sustainable in the long term. Our focus on innovation, customer-centricity, and operational excellence will enable us to continue delivering value to our customers and drive profitable growth.\n\nAs for capacity issues, we are closely monitoring our production and supply chain operations to ensure that we can fulfill customer orders efficiently. We have implemented various measures to increase our production capacity, such as optimizing our manufacturing processes, expanding our workforce, and investing in new equipment.\n\nWe remain committed to meeting the growing demand for our products and services while maintaining our high standards of quality and customer satisfaction.",
+        "Response With KG(len)":172,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "participation rate"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "participation rate"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

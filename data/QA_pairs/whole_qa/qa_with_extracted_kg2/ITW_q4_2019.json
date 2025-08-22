@@ -1,0 +1,69 @@
+{
+  "ITW_q4_2019.txt": {
+    "0": {
+      "question": "Good morning. Just looking at your segment organic growth forecast. Could you just walk us through the various segments and where you see the upside versus the downside risks?",
+      "answer": [
+        "Well, I'd say, these are all first of all based on kind of current run rate. And so I think there are a couple of segments here that have a slightly wider range; Automotive OEM, Welding, which reflects maybe a little more market uncertainty in those. I think Food Equipment has a measurement, those look pretty solid. Food Equipment in that 2% to 4% range, Test & Measurement, 1% to 3%. And then you can see the rest; Polymers & Fluids, Construction, Specialty kind of in that low-single-digit at the midpoint. So that's kind of I think how we'd characterize. I mean, as you know, Ann, this is a pretty uncertain environment, right? I mean this is -- 2019 was a challenging year. 2020, we've got to -- we have to see how this China situation plays out that we just talked about. And so as we sit here today, this is kind of our current forecast using the current levels of demand that we're seeing in these businesses."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "organic sales",
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "gross profit",
+        "ebitda margin",
+        "commercial real estate",
+        "real estate",
+        "wealth management",
+        "cash flow",
+        "internal growth rate",
+        "life insurance",
+        "deferred revenue",
+        "top line",
+        "balance sheet",
+        "payout ratio",
+        "net proceeds",
+        "net sales",
+        "management fee",
+        "operating ebitda",
+        "adjusted ebitda margin"
+      ],
+      "question_terms": [
+        "organic growth"
+      ],
+      "answer_terms": [
+        "run rate"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "run rate"
+      ]
+    },
+    "1": {
+      "question": "Okay. That's helpful. And then just to follow-up again on Welding. Where does the current run rate of business puts you within that range of minus 2% to plus 2%. I know you said you're -- it's one of the businesses where you're assuming a wider range of outcomes. So just curious where that -- where it puts you in that range because it does seem like there could be some additional headwinds there. So I'm also wondering if within that consumable piece that's keeping it relatively steady overall, are there some of the drivers that are more positive and some that are more negative?",
+      "answer": [
+        "I think to answer your questions. So what we try to do is bracket kind of the midpoint of what the run rate would suggest for 2020 adjusted for typical seasonality. So that's probably the best I can give you for Welding, so."
+      ],
+      "KG_terms": [
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "run rate"
+      ],
+      "in_A_in_Q": [
+        "run rate"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

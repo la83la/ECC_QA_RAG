@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"Just maybe to start out at the very last point, in terms of the build-out of the -- I think restaurant finance, and you mentioned the corporate investment bank. How meaningful are those build-outs going to be as we think about operating leverage over the next few quarters? You've been in that 54%, 55% adjusted efficiency. I'm just wondering, are we on track where over the next -- course of the next year or two, we are moving to the low 50s? Give us a sense of just maybe the cadence of what that investment spend around building out those businesses look like.",
+        "KG":"['ebitda margin', 'cash flow', 'operating expense']",
+        "Answer":"You know, Ebby, it's a really good question because as we've said in previous quarters, our focus is getting back to a long-term positive operating leverage environment. And for us, that's going to be the calibration for how we evaluate how much money we're willing to spend on certain investments. And so when we look at the corporate and investment banking unit or some of the other build-outs, like the restaurant services division or new talent in Florida, we're going to make sure that when we make those investments, number one, that they have a solid earn-back that we look at what that business or product unit would bring to the P&L, and we want to make sure that it's a relatively short payback period. Two, as we build out some of these units, and we'll share that with you, we believe that we'll be able to continue to invest while finding efficiencies in other areas that will allow us to maintain that positive operating leverage.\nSo I wouldn't want you to think that we're going to go out and build out these new businesses and it's going to be a side note as it relates to our overarching goals on the efficiency front. Now we're not in a position today to give you our 2022 or 2023 efficiency targets. But based on the goal of maintaining positive operating leverage, you should assume that our goal is to continue to push that efficiency ratio lower, despite some of these investments. And the way that we're laddering many of these investments, many will start to produce, and that will allow us to start to fund new initiatives and build out the teams at an even greater scale over time.\nBut to us, it needs to be synergistic to where we're not only growing the bank, but it's helping to fund future growth.",
+        "Answer(len)":311,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJust maybe to start out at the very last point, in terms of the build-out of the -- I think restaurant finance, and you mentioned the corporate investment bank. How meaningful are those build-outs going to be as we think about operating leverage over the next few quarters? You've been in that 54%, 55% adjusted efficiency. I'm just wondering, are we on track where over the next -- course of the next year or two, we are moving to the low 50s? Give us a sense of just maybe the cadence of what that investment spend around building out those businesses look like.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The build-outs of restaurant finance and corporate investment bank are significant investments for our company. We believe these investments will provide meaningful operating leverage over the next few quarters. In terms of adjusted efficiency, we are on track to move to the low 50s over the next one to two years. \n\nThe cadence of the investment spend will vary depending on the specific needs of each business. However, we expect to see a steady increase in investment over the next few quarters as we continue to build out these businesses. We are confident that these investments will position us for long-term growth and profitability.\n\nThank you for your questions.",
+        "Response Without KG(len)":110,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJust maybe to start out at the very last point, in terms of the build-out of the -- I think restaurant finance, and you mentioned the corporate investment bank. How meaningful are those build-outs going to be as we think about operating leverage over the next few quarters? You've been in that 54%, 55% adjusted efficiency. I'm just wondering, are we on track where over the next -- course of the next year or two, we are moving to the low 50s? Give us a sense of just maybe the cadence of what that investment spend around building out those businesses look like.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['ebitda margin', 'cash flow', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of the build-out of the restaurant finance and corporate investment bank, we expect these initiatives to contribute positively to our operating leverage over the next few quarters. We believe that the investments we are making in these businesses will enable us to capture significant growth opportunities and improve our overall profitability.\n\nWith regards to the adjusted efficiency ratio, we are targeting to move towards the low 50s over the next year or two. This improvement will be driven by the benefits of scale from our expanding operations, as well as the cost-saving initiatives we are implementing. \n\nWe expect the cadence of investment spend for these build-outs to be gradual, with the majority of the costs being incurred in the near term. As these businesses mature, we anticipate the associated costs to stabilize and eventually decline, contributing to our long-term profitability goals.",
+        "Response With KG(len)":143,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating leverage"
+        ],
+        "in_A_not_in_Q":[
+            "efficiency ratio",
+            "investment banking"
+        ],
+        "Answer Found Words":[
+            "operating leverage",
+            "efficiency ratio",
+            "investment banking"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"No, that's great. I get all the background there. And I guess in addition to the positive operating leverage that you and Jamie both talked about this morning, is it fair that the per-transaction cost for Synovus is going to be a lot different in future years than what we've seen in the past?",
+        "KG":"['ebitda margin', 'cash flow', 'operating expense']",
+        "Answer":"Absolutely. I mean, we talk about internally radically automating our platforms to make it not only -- to cut the cycle times but to reduce the expense. In addition, when you think about the costs associated with our bricks and mortar, we'll continue to consolidate that network and have the opportunity to reduce that cost of operations and ultimately then reduce our cost to serve. But that has to be a key component of positive operating leverage.\nYou won't do it just from asset sensitivity. You won't do it through balanced augmentation. You're going to have to do it by growing your business, which is a keen focus of ours, but at the same time, cutting your cost to serve.",
+        "Answer(len)":120,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nNo, that's great. I get all the background there. And I guess in addition to the positive operating leverage that you and Jamie both talked about this morning, is it fair that the per-transaction cost for Synovus is going to be a lot different in future years than what we've seen in the past?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Yes, we expect our per-transaction cost structure to improve significantly over the next several years. As we see more and more customers interact with us digitally, we will be able to leverage our technology investments to automate more processes and reduce our overall operating costs. Additionally, as we continue to grow our scale, we will be able to spread our fixed costs over a larger number of transactions, which will also help to reduce our per-transaction costs. We believe that these cost savings will be a key driver of our future profitability.",
+        "Response Without KG(len)":92,
+        "Prompt With KG":"Below are the questions during the earnings call:\nNo, that's great. I get all the background there. And I guess in addition to the positive operating leverage that you and Jamie both talked about this morning, is it fair that the per-transaction cost for Synovus is going to be a lot different in future years than what we've seen in the past?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['ebitda margin', 'cash flow', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Absolutely, our per-transaction cost structure is poised to undergo a significant transformation in the years ahead. As we continue to scale our operations and leverage technology advancements, we anticipate a notable reduction in our per-transaction costs compared to historical levels. This strategic focus will not only enhance our overall profitability but also position us to provide even more value and competitive offerings to our customers. By optimizing our cost structure, we aim to unlock further operating leverage, driving improved margins and increased shareholder value over the long term.",
+        "Response With KG(len)":88,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating leverage"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating leverage"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

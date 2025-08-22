@@ -1,0 +1,92 @@
+{
+  "CMA_q4_2020.txt": {
+    "0": {
+      "question": "To follow-up first on John's question on expenses; so if you look at the 3% expected increase in 2020, is there anything unusual you would call out? I mean pension sounds like it was $7 million, or do you -- do you think that's a good run rate for the company here, as you continue to reinvest?",
+      "answer": [
+        "Yeah, pension would be the only real unusual item there. I would say normal inflation, including merits, would be the largest item. So nothing too unique in terms of what makes up that expense base.\nGoing forward, I'd be hesitant to call that a run rate. What we're really focused on, is really operating leverage going forward. We do have a bit of a transition year at some of the pension expense and some of the strong non-interest income headwinds that we talked about earlier. But we're really more focused on positive operating leverage, and that's where we expect to get in the future."
+      ],
+      "KG_terms": [
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "operating leverage",
+        "run rate",
+        "non-interest income"
+      ],
+      "in_A_in_Q": [
+        "run rate"
+      ],
+      "in_A_not_in_Q": [
+        "operating leverage",
+        "non-interest income"
+      ]
+    },
+    "1": {
+      "question": "Good morning. I just wanted to follow-up to your response to Steve's earlier question on operating leverage. Obviously in '20, given the poor comparison to '19 NII, that's obviously quite difficult. But is the message that, as we look out into 2021, there is more flexibility for the expense growth to be less than 3%, or at least you have more levers to pull it lower than revenue growth?",
+      "answer": [
+        "So Erika, this is Curt, I would say that, when you look at the history of our company, especially the last year, we definitely have had a proven expense discipline and you look at the performance metrics, they really are the top of our peer group, and we expect them to be near the top of our peer group, once everybody reports, and especially the efficiency ratio. So we know how to manage expenses. We've done a good job of that in our history. We remain very focused on expense management. There are a few dynamics in play in 2020 that Jim talked about, and we are going to continue to strike the right balance between managing expenses and investing the things that we need to invest in longer term, to help our customers and to serve our customers appropriately and to grow the institution. But you should expect for us longer term, to remain focused on positive operating leverage. And there's always additional levers that we can pull. We don't believe strategically, that sometimes these are the right things to do, and again striking the right balance between investing in technology and things of that nature and -- that's for the overall expense growth numbers."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "adjusted ebitda",
+        "operating earnings",
+        "operating income",
+        "cash flow",
+        "operating profit",
+        "gross margin",
+        "efficiency ratio",
+        "effective tax rate",
+        "income statement",
+        "organic growth",
+        "profit margin",
+        "overhead ratio",
+        "tax rate",
+        "ebitda margin",
+        "operating ratio",
+        "operating ebitda"
+      ],
+      "question_terms": [
+        "operating leverage"
+      ],
+      "answer_terms": [
+        "operating leverage",
+        "peer group"
+      ],
+      "in_A_in_Q": [
+        "operating leverage"
+      ],
+      "in_A_not_in_Q": [
+        "peer group"
+      ]
+    },
+    "2": {
+      "question": "Okay, thank you. And the second question is, can you remind me, do you have a target dividend payout ratio?",
+      "answer": [
+        "We do not. Our goal of the dividend is simply to make sure that it is sustainable. That's really where our focus is and obviously, you don't want the dividend payout ratio to get too high, if you have a -- what I'll call a normal income stream, which we consider -- the stream to be somewhat normal right now. So simply sustainable and strong and we're comfortable with where it is right now."
+      ],
+      "KG_terms": [
+        "payout ratio",
+        "cash flow"
+      ],
+      "question_terms": [
+        "dividend payout ratio"
+      ],
+      "answer_terms": [
+        "dividend payout ratio"
+      ],
+      "in_A_in_Q": [
+        "dividend payout ratio"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

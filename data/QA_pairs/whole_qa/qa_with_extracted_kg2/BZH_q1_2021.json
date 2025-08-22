@@ -1,0 +1,64 @@
+{
+  "BZH_q1_2021.txt": {
+    "0": {
+      "question": "Thank you and good afternoon, guys. Great job on the quarter. I had a question about the interest expense or the margin I guess and related to the interest expense. I'm guessing your comments around margins going up 50 basis points is that outside of the impact of your interest capitalization and all that?",
+      "answer": [
+        "So just to be clear, Alex the comment very clearly was slight increase on a year-over-year basis in the gross margin in Q2, and up more than 50 basis points in the back half of the year. And yeah, that's excluding the interest."
+      ],
+      "KG_terms": [
+        "operating income",
+        "tax rate",
+        "non-operating income",
+        "net investment",
+        "investment income",
+        "operating profit",
+        "accounting standard",
+        "non-cash charge",
+        "adjusted ebitda",
+        "operating margin",
+        "stock compensation",
+        "foreign exchange",
+        "effective tax rate",
+        "long-term debt",
+        "operating earnings",
+        "net debt",
+        "term loan",
+        "top line",
+        "balance sheet",
+        "non-operating expense",
+        "run rate",
+        "net loss",
+        "cash flow"
+      ],
+      "question_terms": [
+        "interest expense"
+      ],
+      "answer_terms": [
+        "gross margin"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "gross margin"
+      ]
+    },
+    "1": {
+      "question": "Right. Now, on your comments about the orders being flattish and I'm guessing and you can correct me if I'm wrong, I'm guessing that has more to do with the drop in community count. So two questions, one is, where do you see the inflection point for community count is going up? And if that's not the reason are you guys just limiting sales at this point because of starts or some other factor?",
+      "answer": [
+        "Well, you are 100% right. We expect our pace will be stronger in Q2 this year than Q2 last year, but very unlikely we'll let that yes, high enough that it will offset what we know the reduction in community count is, which is why we won't probably match last year's total orders and absolutely we are being very careful at the community level about releases, not because we're so much trying to manage the community count, we're trying to maximize the value of every asset, and given the scarcity of homes in our markets, selling a little bit slower and the pricing power that is associated with that to us in this environment makes a lot of sense. So that is the thought process. You can appreciate that every community in each market has a slightly different set of issues. But the macro approach that we are taking is definitely slowing the sales pace with price, which is having the effect of dampening that pace a little bit.\nIn terms of when the inflection point is going to occur, we found, at least I found in my experience here that making projections about community count a couple of quarters out is really foolish, because of the vagaries of land development. We know that we will trough in the 120s mid-to-late this year and we know that next year we will have a higher community count, but trying to be precise enough to tell you what day, at what week that's going to happen, I'm sorry. Alex, I just can't do that."
+      ],
+      "KG_terms": [
+        "cash flow"
+      ],
+      "question_terms": [
+        "inflection point"
+      ],
+      "answer_terms": [
+        "inflection point"
+      ],
+      "in_A_in_Q": [
+        "inflection point"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+    {
+        "Question":"Thank you. Good morning. Gene, you stated that Darden is well positioned to thrive in this operating environment and I think that's just a pretty powerful statement giving all the labor challenges and cost issues that we're hearing from all of your peers. What is your reaction to these dynamics and why specifically, do you believe Darden is standing out from the crowd as it relates to the near-term impacts from these issues?",
+        "KG":"['baking soda']",
+        "Answer":"Let's start with, on the labor front, I mean, we've made significant investments over time in our people starting way back when we had the tax reform. We made the choice to invest in our people at that point in time. We've invested in our people throughout the pandemic. Our best people have stayed with us through this. We have an attractive employment proposition, we're able to attract people to our businesses to work for us. We think that we're fairly well staffed right now, and as the environment continues to improve, we see no reason why we are not the employer of choice in our businesses. And I've been pretty clear saying I think the restaurant industry has got -- is going to continue to struggle attracting workers but there is enough great hospitality workers out there to staff all at Darden Restaurants if we provide the best employment proposition.\nAnd not just in employment proposition, today it's about potential growth. Our ability to promote from within, we're promoting 1,000 team members a year into management. We're providing other opportunities through training and going out in opening new restaurants. I think our team members royal love the experience. And so I think that we're in great shape from an employment standpoint. We'll continue to invest, we'll manage, we'll do great salary administration, ensure that we are paying competitive wages. And I think that we have the flexibility to manage the wage inflation because of our margin structure and combined with our pricing philosophy, I think we have some room there, if need be to offset that and to be able to increase wages if we need to.\nAs far as food inflation goes, I mean, our team has done a fantastic job, we're fairly long on the things that we need to be long on and I think using our platform and our scale to our advantage. Through this has been a big advantage. And we feel like we're very well positioned to manage whatever inflation comes our way in the near term and even in the long term.",
+        "Answer(len)":350,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning. Gene, you stated that Darden is well positioned to thrive in this operating environment and I think that's just a pretty powerful statement giving all the labor challenges and cost issues that we're hearing from all of your peers. What is your reaction to these dynamics and why specifically, do you believe Darden is standing out from the crowd as it relates to the near-term impacts from these issues?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our success in navigating the challenging operating environment stems from a combination of strategic initiatives and operational excellence. We made deliberate investments in our team members, technology, and restaurant infrastructure, enabling us to adapt swiftly to changing market conditions. Our focus on creating a positive and inclusive work culture has resulted in high employee engagement and retention, which has been crucial in addressing the industry-wide labor challenges.\n\nFurthermore, our ongoing investments in digital innovation, including mobile ordering, contactless payment, and loyalty programs, have enhanced the guest experience while increasing operational efficiency. These initiatives have positioned us well to meet the evolving needs of our customers in a post-pandemic world.\n\nAdditionally, our disciplined approach to cost management has allowed us to mitigate the impact of rising expenses on our bottom line. We have implemented targeted cost-saving measures without compromising the quality of our food or service.\n\nOur commitment to culinary innovation and delivering exceptional hospitality has also contributed to our resilience. We consistently introduce new menu items and culinary experiences that resonate with our guests, driving repeat visits and building brand loyalty.\n\nIn summary, our strong foundation, strategic investments, and unwavering focus on operational excellence have enabled us to thrive amid industry headwinds. We are confident in our ability to continue delivering exceptional results and maintaining our leadership position in the restaurant industry.",
+        "Response Without KG(len)":222,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning. Gene, you stated that Darden is well positioned to thrive in this operating environment and I think that's just a pretty powerful statement giving all the labor challenges and cost issues that we're hearing from all of your peers. What is your reaction to these dynamics and why specifically, do you believe Darden is standing out from the crowd as it relates to the near-term impacts from these issues?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['baking soda']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot provide a response to the question based on the provided knowledge graph as it does not contain any relevant information or terms related to baking soda.",
+        "Response With KG(len)":28,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "long term",
+            "near term"
+        ],
+        "Answer Found Words":[
+            "long term",
+            "near term"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Great, thanks. Raj, you guys impressively raised your dividend 25% to $1.10 and if you think about the historical 50% to 60% target payout ratio, this would imply EPS of $7.33 to $8.80 versus the former guidance of $7 to $7.50. Can you help rectify that a little bit? Is it just conservatism reflected in the former guidance?",
+        "KG":"['price target']",
+        "Answer":"Okay, great question. Let me -- let me start with. When you think about how we look at our dividend. The 50% to 60% is our target range, right. But in this point -- at this point given where we are with our cash on the balance sheet, we feel pretty good about going to the higher end of that range. So as you pointed out, if you look at 60%, then we're right, it is closer to the middle of our guidance. So if you take the middle of our guidance we are basically a 60% payout. So that's not that -- I would argue that's not that different from the 50% to 60% especially given we're sitting on a $1.2 billion cash flow and we expect to still generate significant free cash flow.\nAnd at the end of the day when we look at our business model, this will -- only the proposed dividend out of the dividend that we actually announced this morning only it's up about 50% of our free cash flow. So it feels really good about where we are and also just remember the target is over time, we had a year where we were below the target. So think of this as a way to kind of make up for a little bit of that.",
+        "Answer(len)":222,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat, thanks. Raj, you guys impressively raised your dividend 25% to $1.10 and if you think about the historical 50% to 60% target payout ratio, this would imply EPS of $7.33 to $8.80 versus the former guidance of $7 to $7.50. Can you help rectify that a little bit? Is it just conservatism reflected in the former guidance?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for the question. Yes, it's true that our recent dividend increase may imply a higher EPS range compared to our previous guidance. Our historical target payout ratio of 50% to 60% suggests an EPS range of $7.33 to $8.80, while our previous guidance was $7 to $7.50. \n\nThe difference between these figures primarily reflects conservatism in our former guidance. Our previous guidance was based on a more cautious view of the economic environment and potential headwinds. However, given the resilience of our business and the positive momentum we've seen, we are now more confident in our ability to deliver stronger results.\n\nWe're pleased to share this increased dividend with our shareholders as a testament to the company's financial strength and commitment to returning value to our investors. We're also excited about the opportunities ahead and remain focused on driving long-term growth and profitability.\"",
+        "Response Without KG(len)":145,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat, thanks. Raj, you guys impressively raised your dividend 25% to $1.10 and if you think about the historical 50% to 60% target payout ratio, this would imply EPS of $7.33 to $8.80 versus the former guidance of $7 to $7.50. Can you help rectify that a little bit? Is it just conservatism reflected in the former guidance?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I understand your question about the apparent discrepancy between our raised dividend and our previous EPS guidance. Let me explain.\n\nOur decision to increase the dividend by 25% reflects our confidence in the company's strong financial position and our commitment to returning value to shareholders. However, our previous EPS guidance was provided before the dividend increase was announced.\n\nTo clarify, the new dividend of $1.10 per share implies an annual EPS range of approximately $7.33 to $8.80, assuming a payout ratio of 50% to 60%. This is higher than our previous guidance of $7 to $7.50 per share.\n\nThe difference between the two guidance ranges is primarily due to the impact of the dividend increase. The previous guidance was provided before the dividend increase was determined, and thus did not reflect the impact of the higher dividend on EPS.\n\nWe believe that the new EPS guidance range is more reflective of the company's current financial position and prospects. We are confident in our ability to generate strong earnings and cash flow, and we believe that the increased dividend is a sustainable and appropriate use of our capital.",
+        "Response With KG(len)":187,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow",
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

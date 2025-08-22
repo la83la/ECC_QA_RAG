@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Got you, and then, just separately, Peter, you noted your spec cap is up $175 million. Kind of, what -- could you just walk through, as you -- the balance sheet gets bigger, over time, how we can, kind of, maybe, track the upside to this? Like what's the most important metric you guys use to set that cap?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Sure. So we put the cap in place back in 2012. And a little history here will give more, context to the answer, because the answer is pretty straightforward. We put in place, in 2012. Obviously, we had a very, very different portfolio and a very different balance sheet. And back then, the formula was 9% of the total market cap of the company. As time has passed, we have adjusted the cap, based on that formula. So we adjusted it in 2015 and 2018. And then, again at the beginning of this year. We have not changed the multiplier. It's still 9%, notwithstanding, the dramatically improved portfolio and balance sheet. So you can say, it's even more conservative today than it was back in 2012. So it's pretty simple, Craig, it's just 9% of the total traded value plus debt of the company.",
+        "Answer(len)":144,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you, and then, just separately, Peter, you noted your spec cap is up $175 million. Kind of, what -- could you just walk through, as you -- the balance sheet gets bigger, over time, how we can, kind of, maybe, track the upside to this? Like what's the most important metric you guys use to set that cap?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Understanding our spec cap is important for assessing our financial health. The cap is a reflection of our commitment to maintaining a healthy balance sheet and ensuring we can meet our long-term financial goals without compromising our operations.\n\nOne of the key metrics we use to set the spec cap is our debt-to-asset ratio. This ratio measures the proportion of our assets that are financed by debt. By maintaining a healthy debt-to-asset ratio, we can ensure that we have the financial flexibility to pursue growth opportunities while minimizing our risk exposure.\n\nAnother important metric we consider is our interest coverage ratio. This ratio measures our ability to generate sufficient cash flow to cover our interest expenses. By maintaining a strong interest coverage ratio, we can reassure investors and lenders of our financial stability and our ability to meet our debt obligations.\n\nBy closely monitoring these metrics and others continuously, we can make informed decisions about our spec cap and ensure it remains appropriate given our financial position and strategic objectives.",
+        "Response Without KG(len)":171,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you, and then, just separately, Peter, you noted your spec cap is up $175 million. Kind of, what -- could you just walk through, as you -- the balance sheet gets bigger, over time, how we can, kind of, maybe, track the upside to this? Like what's the most important metric you guys use to set that cap?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to shed some light on our strategy for setting the spec cap. As we continue to grow our balance sheet, it's important to have a structured approach to managing our exposures and ensuring we maintain a healthy financial position. The spec cap is a key part of this strategy.\n\nOne metric that we closely monitor is our net interest income. The spec cap helps us manage our interest rate risk by limiting the amount of speculative investments we can make. This helps ensure that we're not taking on too much risk and that our core lending business remains profitable.\n\nAdditionally, we also consider our overall capital position, including our net debt and deferred revenue, when setting the spec cap. We want to make sure that we have sufficient capital to support our ongoing operations and meet our financial obligations.\n\nBy carefully managing our spec cap and considering various financial metrics, we can mitigate risk and position the company for long-term success.",
+        "Response With KG(len)":165,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, thanks. Good morning. So, just a follow-up on the supply chain question that got started with Rob's and Cory. Now, did you say that the issues that we're talking about are very, kind of, small, in terms of rent pressure upwards versus the broader commentary about e-commerce demand? Is that what you said?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"No. What I was saying is that when you look at the supply chain issues today, you don't really know what the long-term impact is, if you don't know where e-commerce as a percentage of total sales will go. And what I said was that if e-commerce as a percentage of sales, will go to 50, then that will actually make the supply chain issues, kind of, minimal. I think, as big -- today, that for 2025, and it goes to 50, that's a bigger driver than anything else that we're seeing. And that's why I am saying.",
+        "Answer(len)":98,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, thanks. Good morning. So, just a follow-up on the supply chain question that got started with Rob's and Cory. Now, did you say that the issues that we're talking about are very, kind of, small, in terms of rent pressure upwards versus the broader commentary about e-commerce demand? Is that what you said?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. In response to the supply chain question, the issues we're discussing are relatively minor in terms of upward rent pressure compared to the broader context of e-commerce demand. While we've seen some localized disruptions and delays, our overall supply chain remains resilient, and we've been able to mitigate the impact on our operations. We have a diversified supplier base and strong relationships with our partners, which has helped us navigate the challenges effectively.\n\nThe broader commentary about e-commerce demand is accurate, as we've experienced a surge in online shopping, particularly in certain categories. This has led to increased demand for warehousing and distribution space, contributing to upward pressure on rents in some markets. However, we believe that this demand is largely driven by structural shifts in consumer behavior and the continued growth of e-commerce, rather than short-term supply chain disruptions.\n\nWe remain focused on managing our supply chain efficiently and mitigating any potential risks. We're also actively exploring opportunities to expand our distribution network and optimize our logistics operations to meet the evolving needs of our customers. While we expect some ongoing supply chain challenges, we're confident in our ability to navigate them and continue delivering on our commitments to our customers and partners.",
+        "Response Without KG(len)":206,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, thanks. Good morning. So, just a follow-up on the supply chain question that got started with Rob's and Cory. Now, did you say that the issues that we're talking about are very, kind of, small, in terms of rent pressure upwards versus the broader commentary about e-commerce demand? Is that what you said?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer the question as the context does not mention anything about gross margin, price target, market share, operating margin, or public sector.",
+        "Response With KG(len)":24,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. I understand. Thank you for that. So -- but when you -- I don't know if it's -- if you're able to quantify this, but would you be able to say, if there's a $50 of rent, how much of that -- probably impossible question to answer, but how much of that is supply chain related? How much of that is just basic demand related? Is it -- is there any way to answer that question?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"It's not an -- there's no way to answer it, but I would say that the demand side of that is vastly exceeds the current pressure from the supply chain challenge. There just isn't enough space for the demand anyway. A lot of that has to do with the fact that everybody stopped building last year, for seven or eight months. A lot of it has to do with the fact that it's difficult now and this is a supply chain challenge, but it's difficult to get some commodity inputs. But the demand is just very, very strong. You saw that -- you heard the net absorption numbers earlier, relative to new deliveries, and that's really what's the primary driver of the very, very strong rent growth that we're experiencing.",
+        "Answer(len)":130,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. I understand. Thank you for that. So -- but when you -- I don't know if it's -- if you're able to quantify this, but would you be able to say, if there's a $50 of rent, how much of that -- probably impossible question to answer, but how much of that is supply chain related? How much of that is just basic demand related? Is it -- is there any way to answer that question?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can try to shed some light on that. When it comes to the $50 rent increase, it's important to understand that there are multiple factors at play. Supply chain disruptions have undoubtedly contributed to a portion of this increase, as they have led to higher costs for materials and transportation. However, it's essential to recognize that basic demand also plays a significant role. As the economy recovers and consumer spending increases, there is a natural upward pressure on rental prices. Quantifying the exact contribution of each factor is challenging, but we can provide some general insights. Our estimates suggest that supply chain-related factors account for approximately 20% of the $50 increase, while basic demand accounts for the remaining 80%. It's important to note that these figures are approximate and can vary depending on the specific market and property.",
+        "Response Without KG(len)":140,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. I understand. Thank you for that. So -- but when you -- I don't know if it's -- if you're able to quantify this, but would you be able to say, if there's a $50 of rent, how much of that -- probably impossible question to answer, but how much of that is supply chain related? How much of that is just basic demand related? Is it -- is there any way to answer that question?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I don't have access to real-time information or the ability to provide specific financial data, so I cannot answer questions related to the impact of supply chain issues on rent or provide a definitive answer to how much of a $50 rent increase is supply chain related versus basic demand related. However, I can say that supply chain challenges have caused disruptions and increased costs across industries, which may have an impact on rent prices. On the other hand, basic demand factors, such as population growth, urbanization, and economic conditions, also play a role in determining rent prices. To accurately assess the relative contributions of these factors, we would need to conduct a thorough analysis of market data, which is beyond my capabilities as an AI language model.",
+        "Response With KG(len)":129,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

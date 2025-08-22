@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Okay. And just in terms of what's going on right now in the labor market and your proactive stance and increase in wages, and then repair and maintenance, can you just help us bracket reasonable best and worst-case scenarios for expense growth over next year? Just help us understand what kind of [Indecipherable] on the labor side, and the repair and maintenance and the pressure on expense growth?",
+        "KG":"['operating expense', 'bottom line']",
+        "Answer":"That kind of a tough one to put up. We don't really have any -- we don't have guidance out for next year. So, it's tough to give you specifics on that. I would think that with the wage increase that we did put in place, that proactive wage increase, it's something -- that was pretty, pretty standard for wage increases. I think that if you just think about expenses overall and potential inflation impact, since we already did wages, we've got, let's say, we're in the process of renewing our property insurance right now. So, we'll have a better idea on pricing, very near term. We already talked about real estate taxes and how dependent they are on assessments, and we hope, successful appeals. So, that leaves supply and repair expenses that have that potential, inflationary pressure, no different than any other company, any operating business. So -- and supply and repairs are about 12% to 13% of our opex. So, I think that's as much color as I can provide you on seeing something for next year.",
+        "Answer(len)":179,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And just in terms of what's going on right now in the labor market and your proactive stance and increase in wages, and then repair and maintenance, can you just help us bracket reasonable best and worst-case scenarios for expense growth over next year? Just help us understand what kind of [Indecipherable] on the labor side, and the repair and maintenance and the pressure on expense growth?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Labor market dynamics have been shifting, and we've responded proactively by raising wages to attract and retain talent. Additionally, we've invested in repair and maintenance to uphold the integrity of our operations.\n\nRegarding expense growth, we acknowledge the potential impact of these factors. Our repair and maintenance expenditures are likely to stabilize over the next year as we complete certain initiatives. However, labor costs will depend on the overall job market conditions and our ability to recruit and retain skilled workers.\n\nIn a best-case scenario, the labor market stabilizes, and we effectively manage our workforce, resulting in moderate expense growth. On the other hand, in a worst-case scenario, if the labor market remains tight and competition for skilled workers intensifies, we may experience higher expense growth.\n\nWe're committed to optimizing our operations, including labor utilization and productivity enhancements, to mitigate potential cost pressures. We'll continue monitoring the situation and adjusting our strategies as needed to ensure sustainable growth.",
+        "Response Without KG(len)":159,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And just in terms of what's going on right now in the labor market and your proactive stance and increase in wages, and then repair and maintenance, can you just help us bracket reasonable best and worst-case scenarios for expense growth over next year? Just help us understand what kind of [Indecipherable] on the labor side, and the repair and maintenance and the pressure on expense growth?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating expense', 'bottom line']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's talk about expenses. We've been taking proactive measures to address the current labor market challenges. To attract and retain top talent, we've increased our wages. Additionally, we're putting more resources into repair and maintenance to ensure our assets are in good condition.\n\nThese initiatives will inevitably have an impact on our operating expense. However, we're committed to managing expenses carefully and finding ways to optimize our operations without compromising the quality of our services. We're confident that these investments will ultimately benefit our bottom line by improving productivity and customer satisfaction, leading to increased revenue.\n\nAs for specific figures, it's difficult to predict the exact expense growth over the next year as it depends on various factors. But we're aiming for a reasonable balance between investing in our people and assets while maintaining cost discipline. We'll continue to monitor the situation closely and adjust our plans as needed.",
+        "Response With KG(len)":150,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate",
+            "near term"
+        ],
+        "Answer Found Words":[
+            "real estate",
+            "near term"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Got it. Maybe one more for me. The home sales numbers have been very strong, is this sort of a new run rate of home sales for you or it will [Technical Issue] even further? And is there any kind of one-time bump in home sales, given just all the increased demand due to COVID, dislocation, migration? Any color there would be great.",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"I think it's a run rate we can expect maybe with a little bit more growth in front of it, too. So, I mean that's what we aim for each year. And it's just some incremental pickup in terms of clients, price and margin. And then, really on the price and the margin side, it's really got a lot to do with all of it, frankly, as once again, it speaks to the high quality of the communities and the demand that's out there for affordable housing, and that's what we offer. So, I'd expect it to grow a little bit.",
+        "Answer(len)":101,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Maybe one more for me. The home sales numbers have been very strong, is this sort of a new run rate of home sales for you or it will [Technical Issue] even further? And is there any kind of one-time bump in home sales, given just all the increased demand due to COVID, dislocation, migration? Any color there would be great.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The recent surge in home sales we've witnessed is a remarkable trend that has undoubtedly transformed our business. While it's too early to declare this as a permanent new run rate, we are observing a significant shift in consumer behavior and market dynamics.\n\nThe COVID-19 pandemic has undeniably played a pivotal role in this phenomenon. The global health crisis has led to a reevaluation of lifestyles and priorities, with many individuals seeking larger living spaces, proximity to nature, and a better work-life balance. This has fueled demand for homes in suburban and rural areas, driving up sales.\n\nFurthermore, the economic fallout from the pandemic has prompted many homeowners to consider selling their properties to free up equity or relocate to more affordable areas. This has further contributed to the surge in home sales.\n\nIt is essential to acknowledge that the current market conditions are not entirely attributable to COVID-19. Underlying factors such as low mortgage rates, a strong economy, and a growing millennial population are also contributing to the increased demand for homes.\n\nWhile we anticipate that some of the COVID-related demand may subside as the pandemic eases, we believe that many of the underlying factors supporting the current market strength will persist. Consequently, we are cautiously optimistic about the sustainability of the elevated home sales numbers, though we acknowledge the possibility of some moderation in the future.",
+        "Response Without KG(len)":228,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Maybe one more for me. The home sales numbers have been very strong, is this sort of a new run rate of home sales for you or it will [Technical Issue] even further? And is there any kind of one-time bump in home sales, given just all the increased demand due to COVID, dislocation, migration? Any color there would be great.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the context does not provide any information about the financial terms you mentioned, so I am unable to answer your question. The provided information is solely focused on home sales and does not contain any details related to financial metrics like operating income, adjusted EBITDA, or operating margin.",
+        "Response With KG(len)":49,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

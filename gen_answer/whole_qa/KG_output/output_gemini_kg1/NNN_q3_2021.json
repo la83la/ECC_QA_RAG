@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Hi. Good morning, guys, Since the pandemic, you guys have been averaging around $250 million of cash on the balance sheet. And you have a strong cash balance in this quarter even pro forma for the preferred redemption. So I guess is that the plan next year, to carry a large cash balance throughout the year?",
+        "KG":"['net debt', 'interest rate', 'price target', 'net interest income', 'dividend yield', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'adjusted ebitda']",
+        "Answer":"Yes, thanks, Wes. This is Kevin. No, yes, typically, over the last 30 years, that's not been the case. But you are correct in saying over the last 18 months, that has been correct. And part of that was a matter of timing as we entered 2020 -- early in 2020, we did a debt offering. And so that really gave us a lot of liquidity just on the eve -- literally on the eve of the pandemic. And so we kind of stuck with that without creating any net real usage of that liquidity as we worked our way through the pandemic. And so -- but I think you'll see us revert back more to normal, which historically has involved some modest usage of our bank credit facility. So eliminating the cash balance and then call it a couple of hundred million dollars out on the bank line before we start thinking about longer-term capital. So I think we'll -- you'll see us shifting back to more normal cash profile in the coming quarters.",
+        "Answer(len)":175,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning, guys, Since the pandemic, you guys have been averaging around $250 million of cash on the balance sheet. And you have a strong cash balance in this quarter even pro forma for the preferred redemption. So I guess is that the plan next year, to carry a large cash balance throughout the year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Our strong cash balance has been a deliberate strategy in light of the economic uncertainty caused by the pandemic. Having ample liquidity has allowed us to navigate challenges and seize opportunities during this unprecedented time. While we expect to maintain a healthy cash position in the coming year, our ultimate goal is to utilize these resources effectively to drive long-term growth and shareholder value. As we see opportunities for strategic investments, acquisitions, or other initiatives that align with our business objectives, we will evaluate and deploy our cash accordingly. Our focus remains on making prudent decisions that position the company for sustainable success beyond the immediate post-pandemic environment.",
+        "Response Without KG(len)":113,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning, guys, Since the pandemic, you guys have been averaging around $250 million of cash on the balance sheet. And you have a strong cash balance in this quarter even pro forma for the preferred redemption. So I guess is that the plan next year, to carry a large cash balance throughout the year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'interest rate', 'price target', 'net interest income', 'dividend yield', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'adjusted ebitda']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm afraid I cannot answer your question as the provided text does not contain information about our plans regarding our cash balance for next year or any of the financial terms you mentioned.",
+        "Response With KG(len)":33,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "credit facility"
+        ],
+        "Answer Found Words":[
+            "credit facility"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes. That makes sense. And then when you, I guess, look at this quarter's acquisition activity, you did more than what you did in the first half of the year. Was this, I guess, driven by M&A transactions with your tenants doing the M&A? Or is it more organic growth on their part?",
+        "KG":"['top line', 'life insurance', 'price target']",
+        "Answer":"Wes, this is Steve. This quarter wasn't as much about M&A. It was more sale-leaseback funding and then organic growth with the tenants. But there's really a couple of larger transactions, one I mentioned was kind of in the car wash industry, and that was part of an M&A. But the rest of them are all balance sheet reinforcement for the tenants.",
+        "Answer(len)":62,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. That makes sense. And then when you, I guess, look at this quarter's acquisition activity, you did more than what you did in the first half of the year. Was this, I guess, driven by M&A transactions with your tenants doing the M&A? Or is it more organic growth on their part?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our strategic acquisition activity this quarter was driven by a combination of factors. Firstly, we observed a surge in M&A transactions involving our tenants. These transactions presented us with opportunities to acquire properties that align with our portfolio strategy and deliver immediate value to our shareholders. Secondly, our tenants experienced considerable organic growth, allowing us to capitalize on their success by acquiring properties within their expanding footprints. This approach not only strengthens our relationships with our tenants but also ensures that we remain an integral part of their growth journey.",
+        "Response Without KG(len)":91,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. That makes sense. And then when you, I guess, look at this quarter's acquisition activity, you did more than what you did in the first half of the year. Was this, I guess, driven by M&A transactions with your tenants doing the M&A? Or is it more organic growth on their part?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'life insurance', 'price target']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have enough information to answer that question. The provided context does not contain information on this quarter's acquisition activity, M&A transactions, or organic growth.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "organic growth"
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "organic growth"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

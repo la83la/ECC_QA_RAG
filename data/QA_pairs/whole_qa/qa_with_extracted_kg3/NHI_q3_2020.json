@@ -1,0 +1,26 @@
+{
+  "NHI_q3_2020.txt": {
+    "0": {
+      "question": "The one that I wanted to hone in on here in terms of your operators that seems to have not really stabilized, and we did just talk about Holiday. The occupancy there continues to slide. It sounds like Eric, you're saying that, that continues to be a pressure point likely through October as well. Are they current on rent? And do you foresee any issues? And how to think about what would be happening in terms of coverage there real time?",
+      "answer": [
+        "Yes. They're current on rent. And recall that we do have credit on that. We've got deposits and they've got working capital deposits, what we call a sinking fund on their balance sheet as a result of our restructure. So, their occupancy decline is worrisome, but they seem to be managing through it."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "sinking fund"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet",
+        "sinking fund"
+      ]
+    }
+  }
+}

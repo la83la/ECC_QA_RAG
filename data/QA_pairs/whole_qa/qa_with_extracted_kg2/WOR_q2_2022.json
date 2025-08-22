@@ -1,0 +1,111 @@
+{
+  "WOR_q2_2022.txt": {
+    "0": {
+      "question": "And just the last one here. Where is your -- where approximately -- where is your pro forma liquidity right now? Thanks guys.",
+      "answer": [
+        "So again, pro forma liquidity, we're -- because of the acquisition and some working capital builds or into our revolver to kind of $75-ish million, that revolver is -- has a $500 million limit. And we believe that based on where our working capital is and where funding availability is that if we wanted additional liquidity, we would not have a hard time finding it at all."
+      ],
+      "KG_terms": [
+        "net sales",
+        "retail sales",
+        "operating margin",
+        "operating income",
+        "growth rates",
+        "balance sheet",
+        "organic growth",
+        "interest expense",
+        "fixed debt"
+      ],
+      "question_terms": [
+        "pro forma"
+      ],
+      "answer_terms": [
+        "pro forma"
+      ],
+      "in_A_in_Q": [
+        "pro forma"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Thank you very much. Is the Tempel Steel acquisition going to be immediately accretive? Or is it something that over five to 10 years as electrification advances becomes robust but doesn't make a big difference in the short term?",
+      "answer": [
+        "No, John, it's a profitable business and will be immediately accretive. I think in this quarter -- there may be some purchase accounting, the first month or two. But this is a business that -- in the steel processing world, we're excited for a lot of reasons about this business. It's a fantastic team. They've got great market share globally, but the growth prospects are fantastic. And when you throw on top of that, that it's already a nicely profitable business, it's easy to get excited about the future."
+      ],
+      "KG_terms": [
+        "current liabilities",
+        "direct investment",
+        "capital markets",
+        "purchase price"
+      ],
+      "question_terms": [
+        "short term"
+      ],
+      "answer_terms": [
+        "market share"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "market share"
+      ]
+    },
+    "2": {
+      "question": "Are there any of the JVs that have managed inventory better or worse than the Worthington consolidated balance sheet we see?",
+      "answer": [
+        "Yes. I would say the JVs are -- again, they're all unique in their own right. But if you're specifically referring to WAVE and ClarkDietrich, those are unique businesses. But I would say both of them have done exceptional work in terms of managing their inventory and managing price to try and stay ahead of cost inflation in their environment. ClarkDietrich has, I think, had a more orderly market than maybe in past cycles with competition sort of behaving more rationally, and so that's enabled them to do better on that front. But there's still -- it wasn't that long ago, a quarter or two back where we were talking about steel supply chain issues where people couldn't even get steel. And so those issues have somewhat subsided, not completely. But even if you wanted to build a bunch of inventory, in many cases, it wasn't possible."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "marketable securities",
+        "net interest income",
+        "net debt",
+        "book value",
+        "cash equivalents",
+        "short-term investments",
+        "operating activities",
+        "capital markets",
+        "credit facility",
+        "net cash",
+        "interest expense",
+        "share repurchase",
+        "deferred revenue",
+        "pro forma",
+        "debt-to-capital ratio",
+        "net interest margin",
+        "unrestricted cash",
+        "net debt-to-ebitda ratio",
+        "adjusted ebitda",
+        "foreign exchange",
+        "tax credit",
+        "credit rating",
+        "first mortgage",
+        "long-term debt",
+        "corporate finance",
+        "top line",
+        "unsecured debt",
+        "efficiency ratio",
+        "run rate",
+        "interest rate",
+        "tier 1 capital",
+        "funded debt",
+        "liquidity ratio",
+        "purchase price",
+        "level 3 assets",
+        "net premiums written",
+        "level 3",
+        "revolving credit",
+        "net interest revenue"
+      ],
+      "question_terms": [
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "supply chain"
+      ]
+    }
+  }
+}

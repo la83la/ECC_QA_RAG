@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"So on -- just a couple of questions here. First, from a modeling perspective, you mentioned with Senior Care, you've got all your past due rents. So is there an adjustment, I assume, as a -- to recreate the run rate starting in the first quarter? Do I take sort of $2 million out and start fresh? Is that the right way to handle it?",
+        "KG":"['operating income', 'organic sales', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Of revenue, take $1.2 million, because that was the rent. The rest was reimbursement of some legal costs of that and G&A. But off your revenue run rate, take $1.2 million off, because I don't think we're going to get 13 months of rent in 2020.",
+        "Answer(len)":46,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo on -- just a couple of questions here. First, from a modeling perspective, you mentioned with Senior Care, you've got all your past due rents. So is there an adjustment, I assume, as a -- to recreate the run rate starting in the first quarter? Do I take sort of $2 million out and start fresh? Is that the right way to handle it?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding Senior Care, indeed, we collected all our past due rents. As a result, there will be an adjustment to the run rate starting in the first quarter. To calculate this adjustment accurately, you can deduct approximately $2 million from the previous run rate. This approach will provide a more accurate representation of the updated financial position. By incorporating this adjustment, we can move forward with a refreshed run rate that reflects the current circumstances.",
+        "Response Without KG(len)":75,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo on -- just a couple of questions here. First, from a modeling perspective, you mentioned with Senior Care, you've got all your past due rents. So is there an adjustment, I assume, as a -- to recreate the run rate starting in the first quarter? Do I take sort of $2 million out and start fresh? Is that the right way to handle it?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'organic sales', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I do not have access to the knowledge graph mentioned and cannot provide information regarding modeling perspectives, adjustments, or run rates based on the provided context.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

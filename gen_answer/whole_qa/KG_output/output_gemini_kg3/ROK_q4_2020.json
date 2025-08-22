@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Hi, good morning and thanks Patrick for all the help and look forward to working with you again, Steve. Perhaps the first question just around the top line again. Understand that I think you called out good orders and good backlog trends in the short-cycle business and products. But wanted perhaps to focus on that solutions and service and process piece. I think the process sales were down 20% or so in Q4, you're guiding for low single-digit growth in the year ahead. Maybe help us understand how quickly do you get to that return to growth in fiscal '21? And when we should start with the solutions and services book-to-bill look a bit healthy, I think it was down year-on-year, the book-to-bill in Q4?",
+        "KG":"['loss ratio']",
+        "Answer":"That's right, Julian. Typically the book-to-bill is down for Solutions and Services in Q4, as we see normal seasonality increase the amount of shipments in the quarter. That being said, we are expecting orders to pick up in the first half of the year. Oil & Gas is probably the most subdued. As we talked about in some other areas like Mining and Pulp & Paper, the activity is a little bit more vigorous. We continue to focus on the opex expenditures in Oil & Gas through Sensia. I would also say, if we look at the typical performance of our various businesses as we come out of a downturn like this, products are almost always going to lead the Solutions and Services orders, we've seen that repeated over many years in multiple cycles. So we're not surprised by this.\nBut at the end of the day, you have to compete and win for each order that's up, there's is still business out there. We are confident that, that activity is going to increase, but we have to be on the winning side as that business comes up and that's what we're focused on, not only with our traditional resources, but with some of the new acquisitions that are really helping in that space. And I mentioned Kalypso. But there are other unsung heroes when we look at some of the acquisitions in OT cybersecurity with Avnet and Oylo. When we look at MES Tech and the ability to quote even more competitively for the delivery of software-based projects. Those are all going to help us recover just as fast as possible as those projects increase in frequency.",
+        "Answer(len)":278,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning and thanks Patrick for all the help and look forward to working with you again, Steve. Perhaps the first question just around the top line again. Understand that I think you called out good orders and good backlog trends in the short-cycle business and products. But wanted perhaps to focus on that solutions and service and process piece. I think the process sales were down 20% or so in Q4, you're guiding for low single-digit growth in the year ahead. Maybe help us understand how quickly do you get to that return to growth in fiscal '21? And when we should start with the solutions and services book-to-bill look a bit healthy, I think it was down year-on-year, the book-to-bill in Q4?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the questions. The Solutions and Service segment's performance was impacted by the pandemic, particularly in the process solutions business. The shutdown of customer facilities and travel restrictions affected sales and installations. We anticipate a return to growth in fiscal '21 as economic activity normalizes and customers resume their investment plans. We expect to see the solutions and services book-to-bill ratio improve as the year progresses, reflecting the increasing demand for our products and services. We are confident in our ability to deliver long-term growth in this segment by leveraging our strong market position, innovative product portfolio, and global reach.",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning and thanks Patrick for all the help and look forward to working with you again, Steve. Perhaps the first question just around the top line again. Understand that I think you called out good orders and good backlog trends in the short-cycle business and products. But wanted perhaps to focus on that solutions and service and process piece. I think the process sales were down 20% or so in Q4, you're guiding for low single-digit growth in the year ahead. Maybe help us understand how quickly do you get to that return to growth in fiscal '21? And when we should start with the solutions and services book-to-bill look a bit healthy, I think it was down year-on-year, the book-to-bill in Q4?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to specific information on loss ratio from the provided context. Therefore, I am unable to provide a response to your question.",
+        "Response With KG(len)":26,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you. And then maybe, Blake, just a more strategic one and perhaps we'll hear more about this at the Investor Day. But it did seem as if the broadening of that strategic alliance with PTC was quite substantive that you talked about a couple of weeks ago. Maybe give us some background as to why the relationship now includes PLM and SaaS and maybe higher own perspectives on the benefits of co-offering PLM may have shifted, if at all?",
+        "KG":"['net sales', 'tender offer', 'option agreement']",
+        "Answer":"Sure. Julian, couple of aspects of the expanded relationship. The starting point is that we have a great foundation. The pace of competitive wins is picking up. I mentioned before that it seems to be catalyzing the increased size of all of our software wins. So not just what we're doing directly with PTC, but on the MES side as well for instance and in our own FactoryTalk analytics offering.\nAnother specific example of the way that the partnership is evolving is that we're focused on annual recurring revenue now, so it's not just [Technical Issues] the new annual contract value of wins, but it's also about the total value of the business, including the renewals, and of course that's absolutely essential for us to be on the same side of the table as we're both focused on increasing that recurring base.\nSpecifically with respect to PLM and Onshape and some of their offerings, we see the opportunity to help pull through PTC in some of these digital thread opportunities. We preserve an open approach and respect customers installed base. But having the ability when a customer is looking at PTC, the ability to include that in a digital thread offering is proving to be very valuable and with the recent acquisition of Kalypso, we have formidable capabilities with respect to digital thread. So this is just another tool that we have at our disposal and we continue to look for meaningful ways to integrate PTC technology with our own offering, not just on the software side, but also really importantly, on the way that data is pulled from the control and brought up to that information layer.",
+        "Answer(len)":278,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. And then maybe, Blake, just a more strategic one and perhaps we'll hear more about this at the Investor Day. But it did seem as if the broadening of that strategic alliance with PTC was quite substantive that you talked about a couple of weeks ago. Maybe give us some background as to why the relationship now includes PLM and SaaS and maybe higher own perspectives on the benefits of co-offering PLM may have shifted, if at all?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to provide some context on our expanded strategic alliance with PTC. The decision to include PLM and SaaS in our partnership was a natural evolution driven by several factors.\n\nFirstly, our customers are increasingly looking for end-to-end solutions that seamlessly integrate product design, engineering, and manufacturing processes. By combining our strengths in IoT, AR, and digital twin technology with PTC's expertise in PLM and SaaS, we can offer a comprehensive solution that addresses these needs.\n\nSecondly, the industry is rapidly moving towards a SaaS model, and we believe that partnering with PTC will accelerate our transition to a recurring revenue model. PTC's strong track record in SaaS and their commitment to innovation will be invaluable as we continue to grow our subscription business.\n\nThirdly, we see significant opportunities for growth by expanding our offerings into new markets and industries. PTC's global reach and deep industry expertise will enable us to access new customer segments and accelerate our international expansion.\n\nOverall, we believe that the expanded alliance with PTC is a win-win for both companies and our customers. It will enable us to deliver more value to our customers, drive growth, and capture new opportunities in the rapidly evolving industrial technology landscape.\n\nMoreover, we are very excited to share more details about this partnership at our upcoming Investor Day. We believe that this alliance has the potential to transform the way our customers design, engineer, and manufacture products.",
+        "Response Without KG(len)":241,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. And then maybe, Blake, just a more strategic one and perhaps we'll hear more about this at the Investor Day. But it did seem as if the broadening of that strategic alliance with PTC was quite substantive that you talked about a couple of weeks ago. Maybe give us some background as to why the relationship now includes PLM and SaaS and maybe higher own perspectives on the benefits of co-offering PLM may have shifted, if at all?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'tender offer', 'option agreement']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The strategic alliance with PTC has evolved to encompass PLM and SaaS due to several key factors. PTC's strength in these areas complements our offerings, and by combining our expertise, we can provide a more comprehensive solution to our customers. The shift toward PLM is driven by the increasing need for manufacturers to manage complex product lifecycles and ensure compliance with regulatory requirements. SaaS delivery allows us to offer our solutions more flexibly and cost-effectively, making them accessible to a broader range of customers. We believe that co-offering PLM will enhance customer satisfaction, streamline processes, and drive growth for both companies.",
+        "Response With KG(len)":101,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "recurring revenue",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "recurring revenue",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

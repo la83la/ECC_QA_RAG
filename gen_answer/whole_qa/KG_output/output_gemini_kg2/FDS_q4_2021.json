@@ -1,0 +1,116 @@
+[
+    {
+        "Question":"Thank you. Good morning. So, I just had a question on the analytics business. It's been, I guess that could go 6%, 7% growth for the last couple of years. Is that the right growth rate for this business? Or is there any initiative embedded to probably get that higher?",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"Hey, Manav, thanks for the question. We certainly think analytics can do better. We did get off to a bit of a choppy start with analytics in the last fiscal year and we attributed that to I think sort of everyone getting their feet under them as we learn how to work through the pandemic. Analytics had a much stronger second-half, a very good performance with our front office solutions, which include our portfolio management platform, as well as our trading solutions. And analytics is setting up much better for next year. So we see like good pipeline for the first-half, and good pipeline within the buy side, which is you know, is where most of our analytics solutions are pointed.",
+        "Answer(len)":121,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning. So, I just had a question on the analytics business. It's been, I guess that could go 6%, 7% growth for the last couple of years. Is that the right growth rate for this business? Or is there any initiative embedded to probably get that higher?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The analytics business has been growing at a steady pace of 6% to 7% for the past few years. While this is a healthy growth rate, we recognize that there is potential for further acceleration. We have several initiatives in place to drive higher growth in this business. Firstly, we are continuing to invest in our data and analytics platform to make it more robust and scalable. Secondly, we are expanding our sales and marketing efforts to reach new customers and markets. Thirdly, we are developing new products and services that leverage our analytics capabilities to address emerging customer needs. We believe that these initiatives will help us achieve higher growth rates in the analytics business in the coming years.",
+        "Response Without KG(len)":125,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning. So, I just had a question on the analytics business. It's been, I guess that could go 6%, 7% growth for the last couple of years. Is that the right growth rate for this business? Or is there any initiative embedded to probably get that higher?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer your questions based on the context provided because the terms \"operating earnings\" and \"gross profit\" are not included in the context.",
+        "Response With KG(len)":24,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "portfolio management",
+            "front office"
+        ],
+        "Answer Found Words":[
+            "portfolio management",
+            "front office"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Got it. And just regarding removing the wealth disclosure in the future, I guess, why are you doing that? And how much is related to research versus CTS? And if you could sort of give the growth rates of the pieces so that we know how much to impact each of those segments by, that'd be helpful. Thank you.",
+        "KG":"['adjusted ebitda', 'organic growth']",
+        "Answer":"Yeah, so it's just we've realigned our business. So the wealth business, which was run by Goran Skoko, has now become research and advisory, which he'll be leading, once Kristi moved into the Chief Product officer role about a quarter ago. So really, there were two pieces to wealth, there was the web or workstation business, which lines up nicely with our research business line. And then, there's the digital part of wealth, which lines up very nicely with CTS. So there were really good synergies on the product and workflow side that we can capture, by organizing things this way.\nAnd the digital piece of wealth, some new really good capabilities have been built there, called FactSet Widgets, which is in line with our open strategies. So I believe after the call, you'll get all of the numbers that show you what the growth rates would have been this year for those three business lines, which I'm sure Rima will be happy to review with you later today.",
+        "Answer(len)":169,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And just regarding removing the wealth disclosure in the future, I guess, why are you doing that? And how much is related to research versus CTS? And if you could sort of give the growth rates of the pieces so that we know how much to impact each of those segments by, that'd be helpful. Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Regarding the removal of wealth disclosure, our decision is driven by a combination of factors. Firstly, we believe that overly focusing on wealth numbers can sometimes overshadow the fundamental performance metrics of our business. Instead, we want to emphasize our commitment to delivering long-term value to our shareholders through sustainable growth and innovation.\n\nIn terms of the impact on our research and CTS segments, the wealth disclosure removal is unlikely to have a significant bearing on either. Both segments are integral to our overall strategy and have distinct growth drivers. However, we recognize that some investors may have relied on this specific metric, and we are committed to providing alternative metrics and insights to help them gauge our performance accurately.\n\nLooking at the growth rates, our research segment has consistently demonstrated strong momentum, with a steady increase in demand for our products and services. We anticipate this trend to continue as we invest in expanding our offerings and strengthening our competitive position. On the other hand, our CTS segment has faced some headwinds recently, including supply chain disruptions and industry-specific challenges. However, we are taking proactive steps to address these issues and drive renewed growth in this segment.\n\nIn summary, the removal of wealth disclosure is a strategic decision aimed at aligning our reporting with our long-term objectives. While the impact on our research and CTS segments may not be substantial, we are committed to providing comprehensive and informative financial disclosures to support our investors' decision-making.\"",
+        "Response Without KG(len)":246,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And just regarding removing the wealth disclosure in the future, I guess, why are you doing that? And how much is related to research versus CTS? And if you could sort of give the growth rates of the pieces so that we know how much to impact each of those segments by, that'd be helpful. Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'organic growth']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding the removal of the wealth disclosure in the future, our decision is based on a few key factors. Firstly, we want to streamline our reporting process and focus on metrics that are more directly tied to our core business operations. The wealth disclosure has become less relevant to our overall financial performance and it can be challenging to accurately capture and report on it. Secondly, we believe that this move will allow us to better align our disclosures with industry standards and make it easier for investors and analysts to compare our company with its peers.\n\nAs for the growth rates of our research and CTS (Clinical Trial Services) segments, I can provide you with the following information:\n\n- **Research:** Our research segment has been experiencing steady growth over the past few quarters. In the most recent quarter, it grew by approximately 8% year-over-year. This growth is primarily driven by increased demand for our clinical research services and the launch of new products and services.\n- **CTS:** Our CTS segment has also been performing well, with growth of approximately 6% year-over-year in the most recent quarter. This growth is driven by strong demand for our Phase III and Phase IV clinical trials, as well as our growing portfolio of patient-centric services.\n\nWe believe that both of these segments have significant long-term growth potential, and we are committed to investing in them to drive continued success. We are confident that this decision to remove the wealth disclosure will not materially impact our financial performance and it will allow us to focus on delivering value to our shareholders.",
+        "Response With KG(len)":268,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "growth rates"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "growth rates"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks. And then for my follow-up, I mean, we've seen a lot of large M&A in the financial services space in general. Maybe you can just talk about what your willingness is to participate in a larger M&A? And specifically, are there any synergies with assets that are currently not in your portfolio today? And then are there any significant scale advantages today that you might be lacking?",
+        "KG":"['tax return']",
+        "Answer":"Well, I think our answer has been consistent regarding M&A. So we feel that we have the scale we need. We're one very well integrated platform. And we're very good at doing tuck-in acquisitions for a unique content and technology, which we demonstrated this year. So we're really happy with our platform and our ability to be a central player in the ecosystem, and be really agnostic to the data that's on our platform, whether it's ours or us integrating third-party content. We do have a very healthy balance sheet. And we've said historically, that if the right transaction comes around that's larger, we're in a position to execute on it. But we don't feel that it's something we need to do to be successful and we've demonstrated that this year.",
+        "Answer(len)":131,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. And then for my follow-up, I mean, we've seen a lot of large M&A in the financial services space in general. Maybe you can just talk about what your willingness is to participate in a larger M&A? And specifically, are there any synergies with assets that are currently not in your portfolio today? And then are there any significant scale advantages today that you might be lacking?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. We are always evaluating opportunities for M&A that align with our strategic goals and create value for our shareholders. We believe that there are still significant opportunities for consolidation in the financial services industry, and we are well-positioned to participate in these transactions.\n\nWe have a strong track record of successful M&A, and we are confident in our ability to integrate new businesses and achieve the desired synergies. We are particularly interested in assets that complement our existing portfolio and that can help us to expand our reach into new markets or customer segments.\n\nWe are also interested in assets that can help us to improve our scale and efficiency, as well as those that can provide us with new technologies or capabilities. We believe that there are a number of potential synergies that we could achieve through M&A, including:\n* Revenue growth through cross-selling and up-selling products and services to our combined customer base.\n* Cost savings through the elimination of duplicate functions and the realization of economies of scale.\n* Improved efficiency through the integration of our systems and processes.\n* Enhanced innovation through the sharing of ideas and the development of new products and services.\n\nWe are confident that we can use M&A to accelerate our growth and create long-term value for our shareholders.",
+        "Response Without KG(len)":218,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. And then for my follow-up, I mean, we've seen a lot of large M&A in the financial services space in general. Maybe you can just talk about what your willingness is to participate in a larger M&A? And specifically, are there any synergies with assets that are currently not in your portfolio today? And then are there any significant scale advantages today that you might be lacking?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['tax return']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. We are always evaluating potential M&A opportunities that align with our strategic goals and create value for our shareholders. However, we are selective in our approach and will only pursue transactions that meet our strict criteria. In terms of specific synergies, we are particularly interested in assets that complement our existing portfolio and expand our product and service offerings. We are also looking for opportunities to improve our operational efficiency and scale. While we believe we have a strong foundation in place, we are always open to exploring ways to enhance our capabilities and better serve our customers.",
+        "Response With KG(len)":103,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. No, no, that's helpful. Just wanted to make sure there wasn't anything super chunky. That seems like two larger things. And then just as a follow-up to a question earlier, I think you said that you think the environment added about a third of the growth. So I guess a little bit over 2% or so. So I guess as we look into 2022, what type of environment is kind of factored into your guidance from an overall industry perspective because you can't ignore as you just said yourself, that there's been a lot of tailwind in capital markets that have helped you. So just curious what you expect, if you expect us to persist or what kind of environment we should be thinking about?",
+        "KG":"['investment banking', 'balance sheet', 'commercial real estate', 'private equity', 'pension plan', 'net investment', 'long-term debt', 'commercial paper', 'fixed income', 'blended rate', 'investment income', 'real estate', 'market share', 'credit facility', 'rollover risk', 'non-interest income', 'maturity date', 'marketable securities', 'asset allocation', 'revolving credit', 'private bank', 'term debt']",
+        "Answer":"So just to be clear, I would say a third of the outperformance versus our guidance was due to those trends, not a third of our overall performance as a company. And as I mentioned in an earlier question, the buy side is setting up very nicely for us next year. We see a very healthy pipeline, good trends on the buy side. So even though there are some tough conditions out there for asset managers, our investment in our platform, our content, opening it up, really allow us to take market share and really help them with some of the challenges, which is managing data better, which CTS does a great job of, and then really being plug and play in terms of the workflow solutions. So, we feel good about the buy side going into next year. Of course, continued health on the sell side will help us, but we don't need that to be successful and to meet our guidance.",
+        "Answer(len)":163,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. No, no, that's helpful. Just wanted to make sure there wasn't anything super chunky. That seems like two larger things. And then just as a follow-up to a question earlier, I think you said that you think the environment added about a third of the growth. So I guess a little bit over 2% or so. So I guess as we look into 2022, what type of environment is kind of factored into your guidance from an overall industry perspective because you can't ignore as you just said yourself, that there's been a lot of tailwind in capital markets that have helped you. So just curious what you expect, if you expect us to persist or what kind of environment we should be thinking about?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the 2022 guidance, it's important to consider the external factors that have contributed to our recent growth. Approximately a third of our growth can be attributed to favorable market conditions. As we look ahead, we anticipate that the industry environment will remain supportive, but we recognize that it's subject to potential changes. Our guidance incorporates a balanced view that considers both the positive momentum and the potential for some market fluctuations. We remain focused on executing our strategic priorities, driving organic growth, and maintaining our strong financial position to navigate any uncertainties.",
+        "Response Without KG(len)":93,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. No, no, that's helpful. Just wanted to make sure there wasn't anything super chunky. That seems like two larger things. And then just as a follow-up to a question earlier, I think you said that you think the environment added about a third of the growth. So I guess a little bit over 2% or so. So I guess as we look into 2022, what type of environment is kind of factored into your guidance from an overall industry perspective because you can't ignore as you just said yourself, that there's been a lot of tailwind in capital markets that have helped you. So just curious what you expect, if you expect us to persist or what kind of environment we should be thinking about?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['investment banking', 'balance sheet', 'commercial real estate', 'private equity', 'pension plan', 'net investment', 'long-term debt', 'commercial paper', 'fixed income', 'blended rate', 'investment income', 'real estate', 'market share', 'credit facility', 'rollover risk', 'non-interest income', 'maturity date', 'marketable securities', 'asset allocation', 'revolving credit', 'private bank', 'term debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As we look into 2022, we expect the overall industry environment to remain favorable, although we recognize that some of the tailwinds we have benefited from in recent quarters may moderate. We expect the capital markets to continue to be active, although we may see some volatility. We also expect continued growth in the economy, although it may be at a slower pace than we have seen in recent quarters. We believe that we are well-positioned to navigate this environment and continue to deliver strong results. We have a strong balance sheet, a diverse range of businesses, and a talented team of professionals. We are also investing in our technology and infrastructure to ensure that we can continue to provide our clients with the best possible service.",
+        "Response With KG(len)":127,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "market share"
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

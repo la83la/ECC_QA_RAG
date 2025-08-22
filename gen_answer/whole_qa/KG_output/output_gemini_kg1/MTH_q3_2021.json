@@ -1,0 +1,119 @@
+[
+    {
+        "Question":"Yes. Thanks a lot, guys. Really impressive results, so congratulations on that. My first question relates to gross margin, which was obviously up tremendously. And you had mentioned that I think 26% of your closings this quarter were what we would call dirt sales. I was curious whether those dirt sales generated a lower gross margin than the units which you had sold already in the construction process. And if there is a differential between those dirt sales and spec margins, has that differential widened versus pre-pandemic?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"So I'll take that one, Stephen. So primarily our dirt sales -- as you know, we're a 100% spec builder and entry-level. So the dirt sales are coming from our 1MU move-up product. So there's not a tremendous variance between the two, although in today's environment there's a slight benefit, not necessarily for the fact that it's spec, but the entry-level process allows some additional efficiencies. So I don't think that we're prepared to quantify the difference between the two, but there is a slight benefit, particularly in today's supply chain constrained environment to selling spec, which for us is our entry level product.",
+        "Answer(len)":104,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. Thanks a lot, guys. Really impressive results, so congratulations on that. My first question relates to gross margin, which was obviously up tremendously. And you had mentioned that I think 26% of your closings this quarter were what we would call dirt sales. I was curious whether those dirt sales generated a lower gross margin than the units which you had sold already in the construction process. And if there is a differential between those dirt sales and spec margins, has that differential widened versus pre-pandemic?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our dirt sales indeed contributed to our impressive gross margin this quarter. These sales typically have a lower margin than units already under construction, as they require more time and resources to develop and build. However, the differential between dirt sale margins and spec home margins has narrowed compared to pre-pandemic levels. This narrowing is a result of increased demand for new homes and a shortage of available inventory, which has allowed us to sell dirt lots at higher prices. Additionally, we have been able to negotiate favorable terms with our contractors, enabling us to maintain healthy margins even on dirt sales.",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. Thanks a lot, guys. Really impressive results, so congratulations on that. My first question relates to gross margin, which was obviously up tremendously. And you had mentioned that I think 26% of your closings this quarter were what we would call dirt sales. I was curious whether those dirt sales generated a lower gross margin than the units which you had sold already in the construction process. And if there is a differential between those dirt sales and spec margins, has that differential widened versus pre-pandemic?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to real-time information or specific earnings call knowledge graphs, therefore I cannot provide an oral response to your question.",
+        "Response With KG(len)":24,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"That's great. Thank you for that comprehensive answer. And then looking at your own option split of lots, you've been reasonably consistent for a fairly long period of time now. You have some peers out there who shifted relatively aggressively to option lots. Can you talk a little bit about how you view the option market today and maybe in terms of availability of finished lots? I know you want to self develop often. But also the emergence of the land banking industry, which was an industry you levered pretty heavily in the early 2000s, as I recall. So you seem to be able to find land that you can put on balance sheet and turn into communities quickly. What is the thought on utilizing options on a go forward? Thanks.",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yes, I'll take that. I'm sure Hilla will have some comments as well. I would kind of answer it in three different ways. I think, first of all, we like the land we're finding. We find that certain projects provide a better residual for us. They're larger deals with development, big development jobs and those don't profile well for land bankers, but they profile well for us because we keep our land prices down. We're constantly looking to put more land off balance sheet.\nThat being said, we have a really strong balance sheet and we have a lot of liquidity, and we think the most effective use of that cash right now is to put it back into our business. And so, we're doing that. We are talking to a lot of different land bankers. The pricing model out there we think is still too high for the risk that they're taking. So we haven't done as much as I think some other builders have, although I think you should expect us to start doing some more as we're sort of trying to manage our liquidity and manage our net debt-to-cap ratios. Hilla, do you have anything to add to that?",
+        "Answer(len)":202,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's great. Thank you for that comprehensive answer. And then looking at your own option split of lots, you've been reasonably consistent for a fairly long period of time now. You have some peers out there who shifted relatively aggressively to option lots. Can you talk a little bit about how you view the option market today and maybe in terms of availability of finished lots? I know you want to self develop often. But also the emergence of the land banking industry, which was an industry you levered pretty heavily in the early 2000s, as I recall. So you seem to be able to find land that you can put on balance sheet and turn into communities quickly. What is the thought on utilizing options on a go forward? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. So as it relates to the option market, we are evaluating it continuously, and we have a dedicated team that is responsible for monitoring the availability of finished lots and the emergence of the land banking industry.\n\nRegarding our own option split of lots, we have historically maintained a reasonably consistent approach, emphasizing self-development to maintain control over the timing and quality of our homebuilding process. While we recognize that some peers have shifted aggressively toward option lots, we believe that our current approach is the best fit for our business model and allows us to deliver a superior product to our customers.\n\nThe land banking industry has indeed made a resurgence in recent years, and we are closely monitoring its impact on the market. We have experience working with land banks in the early 2000s, and we are evaluating opportunities to leverage their expertise and access to land to supplement our own efforts.\n\nOverall, our focus remains on securing land that aligns with our strategic goals and allows us to create vibrant communities for our customers. We will continue to assess the option market and the land banking industry to determine if adjustments to our approach are warranted in the future.",
+        "Response Without KG(len)":203,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's great. Thank you for that comprehensive answer. And then looking at your own option split of lots, you've been reasonably consistent for a fairly long period of time now. You have some peers out there who shifted relatively aggressively to option lots. Can you talk a little bit about how you view the option market today and maybe in terms of availability of finished lots? I know you want to self develop often. But also the emergence of the land banking industry, which was an industry you levered pretty heavily in the early 2000s, as I recall. So you seem to be able to find land that you can put on balance sheet and turn into communities quickly. What is the thought on utilizing options on a go forward? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer this question as the provided information does not contain any data about: 'net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', or 'dividend yield'. Therefore, I cannot provide an oral response in English narrative format, without paragraphs.",
+        "Response With KG(len)":50,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+            "interest rate",
+            "net debt"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "interest rate",
+            "net debt"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"I do appreciate that. And the efficiency -- the supply chain related to closings as a percent of backlog or inventory, what are you kind of looking for to perhaps see that or under these conditions that generate high pace? Is it reasonable to think that the industry is just at a lower level of efficiency from that closing perspective? Thank you.",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes, I think you're describing backlog conversion. And again, right now, our backlog conversion below 60% is not what we ideally model. As a spec builder with 77% of our communities being entry-level, we would like to see that closer to 80% plus. And that's where we were prior to the supply chain issues. So as the supply chain works its way out, I would hope our numbers would trend back up there, especially as we get these 300 communities ramped up. If we can get back up to that 80% number, that would be the goal we have as a company. Our cycle times are six to seven weeks longer than they were a year ago. We were building houses in three to four months prior to COVID. We'd like to see our cycle times get back down to that three or four a month, which means we're turning at two plus, close to three a year.",
+        "Answer(len)":158,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI do appreciate that. And the efficiency -- the supply chain related to closings as a percent of backlog or inventory, what are you kind of looking for to perhaps see that or under these conditions that generate high pace? Is it reasonable to think that the industry is just at a lower level of efficiency from that closing perspective? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can discuss supply chain efficiency in relation to closings as a percentage of backlog or inventory.\n\nThe supply chain efficiency has been affected by various challenges, including labor shortages, transportation issues, and material costs. The industry is currently experiencing a lower level of efficiency from a closing perspective. It's important to consider that these conditions are impacting the entire industry, and it may take some time for the supply chain to return to pre-pandemic levels of efficiency.\n\nIn terms of what we can expect in the future, it's difficult to say definitively. The supply chain is complex and subject to various external factors. However, we remain focused on working with our suppliers to improve efficiency and reduce lead times. We believe that by investing in technology and process improvements, we can overcome these challenges and achieve a higher level of efficiency in the future.\n\nThank you for your question.",
+        "Response Without KG(len)":151,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI do appreciate that. And the efficiency -- the supply chain related to closings as a percent of backlog or inventory, what are you kind of looking for to perhaps see that or under these conditions that generate high pace? Is it reasonable to think that the industry is just at a lower level of efficiency from that closing perspective? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I do not have the context about efficiency, the supply chain, closings, backlog or inventory, so I cannot answer the question. Furthermore, I do not have access to external websites or specific files over the internet or any specific file systems.",
+        "Response With KG(len)":42,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes. Thank you. Great job. Obviously, you guys have massively improved in the last year. I wanted to focus on the interest expense. This quarter, there was a more noticeable drop in the interest that went to the cost of goods sold. And obviously, you guys have been de-levering and refinancing your debt. So is that a pretty decent run rate? Should we expect that the interest that goes through cost of goods sold will continue to drop as a percentage of ASP -- of revenues?",
+        "KG":"['operating profit', 'operating income']",
+        "Answer":"Yes. So not to be very technical on the economy side, but as our assets grow and our debt doesn't grow, the relative ratio of the two that we take through the P&L is going to be lower on a per unit closing. So the benefit of the refinancing that we did earlier in the year -- and just as a reminder, last year also we had $500 million drawn on our credit facility for a short duration right at the onset of the COVID pandemic because we were unsure what was going to happen in the financial market. So that also kind of skewed the numbers a little bit. And obviously, you see that coming through the financials a couple of quarters later, so Q3 of '20 -- a little off from Q3 of 2021. But you should continue to expect to see that component of interest running through gross margin will be smaller over time.",
+        "Answer(len)":157,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. Thank you. Great job. Obviously, you guys have massively improved in the last year. I wanted to focus on the interest expense. This quarter, there was a more noticeable drop in the interest that went to the cost of goods sold. And obviously, you guys have been de-levering and refinancing your debt. So is that a pretty decent run rate? Should we expect that the interest that goes through cost of goods sold will continue to drop as a percentage of ASP -- of revenues?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. Yes, you're right. We've made significant progress in reducing our interest expense during the last year. This is largely due to our ongoing efforts to de-lever our balance sheet and refinance our debt at lower rates. The result is that the interest expense that goes through cost of goods sold has noticeably decreased as a percentage of ASP and revenues. We anticipate this trend will continue as we pay down debt and further improve our cost structure.",
+        "Response Without KG(len)":82,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. Thank you. Great job. Obviously, you guys have massively improved in the last year. I wanted to focus on the interest expense. This quarter, there was a more noticeable drop in the interest that went to the cost of goods sold. And obviously, you guys have been de-levering and refinancing your debt. So is that a pretty decent run rate? Should we expect that the interest that goes through cost of goods sold will continue to drop as a percentage of ASP -- of revenues?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The drop in interest expense allocated to cost of goods sold is a positive outcome of our ongoing efforts to reduce debt and refinance at more favorable terms. While I cannot guarantee a specific rate of decline, we expect this trend to continue as we make progress in optimizing our capital structure. Our focus remains on improving overall profitability, and we believe that reducing interest costs will contribute to this goal.",
+        "Response With KG(len)":71,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin",
+            "credit facility"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "credit facility"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

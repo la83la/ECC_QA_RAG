@@ -1,0 +1,56 @@
+{
+  "PFS_q4_2020.txt": {
+    "0": {
+      "question": "Got you. Okay. That helps square that up. And then looking at the run rate for expenses headed into 2021, if I back out the -- I guess, about $3.2 million in merger-related expenses in 4Q that, kind of, gets into the mid-50s [Phonetic] range or so, which was maybe a little lower than I had been expecting prior. Is that a good run rate heading into 2021? Or are there other factors and inflationary pressures that might kind of drive that higher? What are your expectations there?",
+      "answer": [
+        "Yes. I think it's more like 60 [Phonetic] to 61 [Phonetic] in the first part of the year per quarter, the normal increases, the payroll tax stuff that we talked about. But also you had an unusual reversal of the credit provisions on off-balance sheet commitments this quarter that was $3.9 million favorable. We wouldn't expect to see that recur."
+      ],
+      "KG_terms": [
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "payroll tax",
+        "balance sheet"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "payroll tax",
+        "balance sheet"
+      ]
+    },
+    "1": {
+      "question": "That's great, guys. I appreciate the thoughts there. And then the last one for me is just a follow-up. Tom, you mentioned the expense item that you wouldn't expect to run rate. Could you just clarify what that was? I apologize, I missed it.",
+      "answer": [
+        "Sure. That's the provision for credit losses on off-balance sheet credit exposure, so the commitments to extend credit. Again, with the favorable economic forecast that we saw coming out of Moody's, we had a fairly significant decrease in that. We could see some additional decrease if conditions continue to improve. But I wouldn't expect to see anything of that magnitude."
+      ],
+      "KG_terms": [
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "balance sheet"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet"
+      ]
+    }
+  }
+}

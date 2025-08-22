@@ -1,0 +1,94 @@
+{
+  "RE_q1_2020.txt": {
+    "0": {
+      "question": "Yeah. One, let me just follow up on that one. I noted today that California came out and, I guess, officially expanded presumption of coverage for employees there. So I'm assuming that your estimate actually included the expanded presumption of coverage for workers' compensation?",
+      "answer": [
+        "No, it is not. So that's recent information, right? Look, our point of view on presumption of coverage is that it's something that needs to be taken very seriously obviously. Any broad sweeping presumption measures, frankly, can cause long-lasting harm to the industry and don't make a lot of sense for a number of reasons. Retroactively restructuring the underpinnings of the workers' compensation system to shift the burden of proof of cost to employers and their insurers really undermines the spirit of the workers' compensation system. And that's not something that companies have underwritten or priced for, and thus, it materially weakens the system. And so that is something that needs to be considered. It also violates well-established principles for workers' comp law that the claimant has the burden of proving his or her claim was a workplace injury and is a covered claim. And so that's the way we tend to view this, but our estimate does not include an expansion of presumption at this point in time."
+      ],
+      "KG_terms": [
+        "credit facility",
+        "treaty reinsurance",
+        "financial statements",
+        "cash equivalents",
+        "restricted cash",
+        "revolving credit",
+        "business insurance",
+        "accrued liability",
+        "expense ratio",
+        "gross margin",
+        "underwriting expenses"
+      ],
+      "question_terms": [
+        "workers' compensation"
+      ],
+      "answer_terms": [
+        "workers' compensation"
+      ],
+      "in_A_in_Q": [
+        "workers' compensation"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Okay, thank you. I thought maybe I'd move away from COVID questions. I noticed there was a little bit of an uptick in the accident year loss ratio in insurance. Can you maybe talk about what drove that?",
+      "answer": [
+        "Yes. Sure thing, Yaron. This is Juan. I think as Craig mentioned also in his opening comments, when you look at the loss ratio for the quarter, very close or very stable to where we were at the end of the year. There's really a main driver on sort of the uptick, and that really has to do with mix. We saw a bit more growth in A&H, in casualty and in risk management. And those lines of business basically could carry higher loss picks than some of the other lines of business. So I would attribute it basically to the mix and the growth in those specific lines."
+      ],
+      "KG_terms": [
+        "combined ratio",
+        "net loss",
+        "net of tax",
+        "expense ratio",
+        "health insurance",
+        "net loss ratio"
+      ],
+      "question_terms": [
+        "loss ratio"
+      ],
+      "answer_terms": [
+        "risk management",
+        "loss ratio"
+      ],
+      "in_A_in_Q": [
+        "loss ratio"
+      ],
+      "in_A_not_in_Q": [
+        "risk management"
+      ]
+    },
+    "2": {
+      "question": "Got it. And is that mix also impacting part of the decline in the expense ratio year-over-year?",
+      "answer": [
+        "The expense ratio exactly, that was primarily on the commission side of things where because we did write some more risk management business, etc, you also had a mitigating effect on that. So that would be correct."
+      ],
+      "KG_terms": [
+        "combined ratio",
+        "net sales",
+        "underwriting expenses",
+        "operating activities",
+        "adjusted ebitda",
+        "net cash",
+        "earned premium",
+        "acquisition cost",
+        "loss ratio",
+        "acquisition cost ratio"
+      ],
+      "question_terms": [
+        "expense ratio",
+        "decline in"
+      ],
+      "answer_terms": [
+        "risk management",
+        "expense ratio",
+        "was primarily"
+      ],
+      "in_A_in_Q": [
+        "expense ratio"
+      ],
+      "in_A_not_in_Q": [
+        "risk management",
+        "was primarily"
+      ]
+    }
+  }
+}

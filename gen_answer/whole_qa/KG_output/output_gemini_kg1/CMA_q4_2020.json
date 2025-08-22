@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"Good morning. I just wanted to follow-up to your response to Steve's earlier question on operating leverage. Obviously in '20, given the poor comparison to '19 NII, that's obviously quite difficult. But is the message that, as we look out into 2021, there is more flexibility for the expense growth to be less than 3%, or at least you have more levers to pull it lower than revenue growth?",
+        "KG":"['ebitda margin', 'cash flow', 'operating expense']",
+        "Answer":"So Erika, this is Curt, I would say that, when you look at the history of our company, especially the last year, we definitely have had a proven expense discipline and you look at the performance metrics, they really are the top of our peer group, and we expect them to be near the top of our peer group, once everybody reports, and especially the efficiency ratio. So we know how to manage expenses. We've done a good job of that in our history. We remain very focused on expense management. There are a few dynamics in play in 2020 that Jim talked about, and we are going to continue to strike the right balance between managing expenses and investing the things that we need to invest in longer term, to help our customers and to serve our customers appropriately and to grow the institution. But you should expect for us longer term, to remain focused on positive operating leverage. And there's always additional levers that we can pull. We don't believe strategically, that sometimes these are the right things to do, and again striking the right balance between investing in technology and things of that nature and -- that's for the overall expense growth numbers.",
+        "Answer(len)":206,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. I just wanted to follow-up to your response to Steve's earlier question on operating leverage. Obviously in '20, given the poor comparison to '19 NII, that's obviously quite difficult. But is the message that, as we look out into 2021, there is more flexibility for the expense growth to be less than 3%, or at least you have more levers to pull it lower than revenue growth?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to discuss our operating leverage expectations for 2021.\n\nIn 2020, we faced significant challenges due to the pandemic, which resulted in lower NII compared to 2019. This made it difficult to achieve our target of 3% expense growth below revenue growth. However, as we look ahead to 2021, we are confident that we have more flexibility to manage our expenses while still driving revenue growth.\n\nWe have taken proactive steps to reduce our cost structure, including implementing cost-saving initiatives and optimizing our operations. These efforts have already started to yield results, and we expect to see continued benefits in the coming quarters.\n\nAdditionally, we are focused on leveraging technology and automation to improve our efficiency and productivity. By doing so, we can reduce our reliance on manual processes and lower our overall expenses.\n\nFurthermore, we are exploring new revenue streams and expanding our product offerings to further diversify our business and drive growth. This will allow us to spread our expenses across a larger revenue base, which will help us achieve our operating leverage goals.\n\nOverall, we are confident that we can achieve our target of 3% expense growth below revenue growth in 2021. We have taken the necessary steps to reduce our cost structure, improve our efficiency, and expand our revenue streams. We are committed to delivering strong financial results and creating value for our shareholders.",
+        "Response Without KG(len)":231,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. I just wanted to follow-up to your response to Steve's earlier question on operating leverage. Obviously in '20, given the poor comparison to '19 NII, that's obviously quite difficult. But is the message that, as we look out into 2021, there is more flexibility for the expense growth to be less than 3%, or at least you have more levers to pull it lower than revenue growth?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['ebitda margin', 'cash flow', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Looking forward to 2021, we have identified cost levers that will help us contain our operating expenses below the 3% revenue growth target in order to preserve our EBITDA margin and cash flow in the aftermath of 2020's challenging comparison to 2019 Net Investment Income (NII). We are taking proactive steps to optimize our cost structure and enhance our operational efficiency while judiciously investing in key growth initiatives.",
+        "Response With KG(len)":68,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating leverage"
+        ],
+        "in_A_not_in_Q":[
+            "peer group",
+            "efficiency ratio"
+        ],
+        "Answer Found Words":[
+            "peer group",
+            "operating leverage",
+            "efficiency ratio"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Okay, thank you. And the second question is, can you remind me, do you have a target dividend payout ratio?",
+        "KG":"['price target']",
+        "Answer":"We do not. Our goal of the dividend is simply to make sure that it is sustainable. That's really where our focus is and obviously, you don't want the dividend payout ratio to get too high, if you have a -- what I'll call a normal income stream, which we consider -- the stream to be somewhat normal right now. So simply sustainable and strong and we're comfortable with where it is right now.",
+        "Answer(len)":74,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, thank you. And the second question is, can you remind me, do you have a target dividend payout ratio?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We do indeed have a target dividend payout ratio. Our aim is to maintain a sustainable and consistent dividend policy for our shareholders. The target dividend payout ratio is determined by carefully considering various factors, including our financial performance, cash flow generation, investment opportunities, and the need to preserve financial flexibility. By adhering to a target payout ratio, we strive to balance our commitment to returning value to shareholders through dividends with our need to retain earnings for strategic investments and long-term growth. This approach allows us to strike a balance between rewarding our shareholders and ensuring the company's continued financial strength and future prospects.",
+        "Response Without KG(len)":105,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, thank you. And the second question is, can you remind me, do you have a target dividend payout ratio?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but I am unable to answer your question based on the provided context. The context does not contain any information regarding our dividend payout ratio or price target.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "payout ratio"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "payout ratio"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

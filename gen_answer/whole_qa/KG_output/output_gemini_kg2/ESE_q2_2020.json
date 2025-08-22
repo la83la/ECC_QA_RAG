@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Perfect. And I guess two last quick questions, if I may. Is there any change in your capital spending plans for the year based on COVID? And can you just talk a little about the tax rate in the quarter and what we should think about going forward?",
+        "KG":"['effective tax rate', 'income tax', 'tax expense', 'tax benefit', 'cash flow', 'operating margin', 'operating income', 'operating profit', 'foreign exchange', 'operating earnings', 'deferred income tax', 'interest expense', 'book value', 'economic value', 'operating expense', 'tax liability', 'tax credit', 'net investment', 'deferred tax liability', 'restructuring charge', 'fixed income', 'gross margin', 'corporate tax', 'investment income', 'business insurance', 'deferred tax asset', 'present value', 'non-gaap earnings', 'run rate', 'tax return', 'operating loss', 'tax charge', 'deferred tax', 'non - gaap income']",
+        "Answer":"OK. I'll talk about capital expenditure, and then let Gary talk about the tax rate. Certainly, we are taking a hard look at that. You know, we asked people to go back and rejustify everything.\nAnd then we're meeting with each of the CFOs and subsidiary presidents of each of the companies to go through their capital plan. So they're going to have to rejustify that. And they're \u2013 you know, these -- we got a really seasoned management team. S,o they were already doing that, but we'll be going through the details with them.\nBut certainly , I mean, for instance, we were looking to add on to one of our plants starting in the second half of this year. We've put that on hold. There have been some equipment buys that we put on hold. So that is an easy kind of, I won't say painless, but a fairly painless thing that we need to do.\nAnd so we're doing everything we can to conserve cash.",
+        "Answer(len)":168,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nPerfect. And I guess two last quick questions, if I may. Is there any change in your capital spending plans for the year based on COVID? And can you just talk a little about the tax rate in the quarter and what we should think about going forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our capital spending plans for the year, we've made some adjustments in light of the COVID-19 situation. Initially, we had planned to invest heavily in expanding our production facilities and opening new stores. However, we've decided to slow down these plans for the time being and focus on preserving our resources. The economic uncertainty caused by the pandemic has made it difficult to predict future demand for our products, so we feel it's prudent to take a more cautious approach with our capital expenditures.\n\nIn terms of our tax rate in the quarter, we saw a slightly lower rate compared to the same period last year. This was primarily due to a one-time benefit related to tax credits and deductions associated with some of our research and development activities. Going forward, we expect our tax rate to remain relatively stable, assuming no significant changes in tax laws or regulations. We continue to work closely with our tax advisors to optimize our tax strategies and minimize our overall tax burden.",
+        "Response Without KG(len)":170,
+        "Prompt With KG":"Below are the questions during the earnings call:\nPerfect. And I guess two last quick questions, if I may. Is there any change in your capital spending plans for the year based on COVID? And can you just talk a little about the tax rate in the quarter and what we should think about going forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['effective tax rate', 'income tax', 'tax expense', 'tax benefit', 'cash flow', 'operating margin', 'operating income', 'operating profit', 'foreign exchange', 'operating earnings', 'deferred income tax', 'interest expense', 'book value', 'economic value', 'operating expense', 'tax liability', 'tax credit', 'net investment', 'deferred tax liability', 'restructuring charge', 'fixed income', 'gross margin', 'corporate tax', 'investment income', 'business insurance', 'deferred tax asset', 'present value', 'non-gaap earnings', 'run rate', 'tax return', 'operating loss', 'tax charge', 'deferred tax', 'non - gaap income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding capital spending plans, we have meticulously reviewed our investments in light of the evolving situation. However, we are maintaining our previously announced capital expenditure plans for the year. We believe these investments are crucial for the long-term health and growth of our business.\n\nAs for the tax rate, our effective tax rate for the quarter was marginally higher than anticipated, primarily due to a one-time adjustment related to stock-based compensation. Going forward, we expect our effective tax rate to normalize to approximately 22% to 24%, subject to any unforeseen changes in tax laws or regulations.",
+        "Response With KG(len)":96,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "tax rate"
+        ],
+        "in_A_not_in_Q":[
+            "capital expenditure"
+        ],
+        "Answer Found Words":[
+            "capital expenditure",
+            "tax rate"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

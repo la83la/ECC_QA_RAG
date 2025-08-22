@@ -1,0 +1,33 @@
+{
+  "RE_q4_2020.txt": {
+    "0": {
+      "question": "Understood. I appreciate the thoughtful answer. And then my next question, probably for Jon Zaffino on the insurance side. So margins, underlying margins seemed very stable year-over-year, had a pretty good ratio there. But nonetheless, I think we did see an uptick at the end of the year, both in the expense ratio and the loss ratio, underlying loss ratio. Can you maybe talk about that? And is that just normal volatility? Or is that something that you really maybe was a step change or a small step change, I guess, into the end of the year?",
+      "answer": [
+        "Yes. Thanks for the question. Let me try to provide some additional color on this. So let me -- I'll start with taking on a couple of parts. First off, as you mentioned, we do think the year-to-date number is a better gauge and more reflective of our performance. As respect to the attritional loss ratio and that 140 basis point increase you saw in the quarter, there is noise in the quarter emanating predominantly from an unallocated loss adjustment expense, a UA expense catch-up that affected the attritional loss ratio. Excluding that catch-up, the pure attritional loss ratio actually declined by about 100 basis points. Again, on a year-to-date basis, the attritional is flat basically for the full year. I also want to add, and if you recall in prior calls, we did take a more conservative view of our work comp book earlier in the year. So on a year-to-date basis, that's also creating about a 70 basis point headwind, if you will, to the year-over-year comparative.\nAs respects, the expense ratio, as Craig mentioned, we experienced favorable prior period development in our work comp book as we have for the past couple of years, and associated with that was a onetime profit commission, which caused the commission ratio to go up a bit in the quarter. Absent that, we had about a 200 basis point improvement in the commission ratio. And secondly, there were some timing issues associated with expense accruals in 4Q, and we also had from prior year lower incentive comp accruals based on company performance, etc. So that just hopefully gives you a little bit of color as to sort of what was going on in the quarter. But again, we think the full year numbers are more indicative of our run rate and our trend."
+      ],
+      "KG_terms": [
+        "profit margin",
+        "operating income",
+        "pretax profit margin",
+        "operating earnings",
+        "combined ratio"
+      ],
+      "question_terms": [
+        "expense ratio",
+        "loss ratio"
+      ],
+      "answer_terms": [
+        "expense ratio",
+        "loss ratio",
+        "run rate"
+      ],
+      "in_A_in_Q": [
+        "expense ratio",
+        "loss ratio"
+      ],
+      "in_A_not_in_Q": [
+        "run rate"
+      ]
+    }
+  }
+}

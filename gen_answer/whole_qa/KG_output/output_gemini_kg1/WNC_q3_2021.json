@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Okay, that's great. And then, the last one for me is can you just talk a little bit about acquisitions? Would -- in your view, do you think we would be a little more technology focused or more capacity focused or more spreading out the product line? Just a little bit of color in that direction. And then I'm done.",
+        "KG":"['restructuring charge']",
+        "Answer":"So when I think about capital allocation in terms of acquisitions, technology is absolutely an area of capital deployment that would be useful, assuming that it fits into our innovative -- innovation pathway as we target our portfolio of customers. Second, I think there are opportunities from a capital deployment standpoint to shore up our supply chain, whether that's a level of vertical integration or expanding our ability to buffer those concerns over the next several years, let's just say, for the next half decade. I think that's an opportunity. And we absolutely are going to look at capital deployment for the purposes of capability enhancement for our Parts and Service business to round out a very extensive, what I want to say, worldly portfolio of service capabilities, business capabilities and in some cases, I'd say capacity but it's much more about organic capability that we want to put on.",
+        "Answer(len)":150,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, that's great. And then, the last one for me is can you just talk a little bit about acquisitions? Would -- in your view, do you think we would be a little more technology focused or more capacity focused or more spreading out the product line? Just a little bit of color in that direction. And then I'm done.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Yes, sure. In terms of acquisitions, we are definitely looking at a mix of technology focus, capacity expansion, and product line diversification. We believe that investing in technology will help us stay ahead of the curve and continue to innovate new products and services. At the same time, we are also looking at potential acquisitions that would allow us to expand our capacity and reach new markets. Additionally, we are interested in acquiring companies that have complementary product lines, as this would allow us to offer a more comprehensive suite of solutions to our customers. Ultimately, our goal is to make acquisitions that will help us grow our business, improve our profitability, and create value for our shareholders. We are actively evaluating a number of potential targets and are confident that we will be able to make acquisitions that will help us achieve our strategic goals.",
+        "Response Without KG(len)":146,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, that's great. And then, the last one for me is can you just talk a little bit about acquisitions? Would -- in your view, do you think we would be a little more technology focused or more capacity focused or more spreading out the product line? Just a little bit of color in that direction. And then I'm done.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['restructuring charge']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly. In terms of acquisitions, our focus remains on identifying opportunities that strategically align with our long-term goals. While we are open to exploring both technology-focused and capacity-focused targets, our primary emphasis is on expanding our product line and enhancing our overall offerings. We believe this approach will enable us to better serve our customers and solidify our position in the market. However, it's important to note that specific acquisition targets and strategies may evolve based on market conditions and emerging opportunities. We are committed to making informed decisions that drive growth and create value for our stakeholders.",
+        "Response With KG(len)":98,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. And then, you mentioned that you'll be around 1,000 MSC units next year. So when fully built out and we're going forward in '23 and '24, is MSC going to be around that 4,000 to 5,000 level that reefer was before? Is there kind of a ramp build? Or where do we see that MSC business size wise long term?",
+        "KG":"['price target', 'organic growth', 'net interest income']",
+        "Answer":"Yes. So when we think about -- let me be very specific when we talk about MSC as a technology and we'll break it into those product applications. Minimum expectation is that we are equal to our conventional historical production, so in that 4,000 to 5,000 range. We obviously have sites to be greater than that based on our commercialization efforts on how those truly and how. The thing that will be directionally around 1,000 in 2022, I think 4,000 to 5,000 is a reasonable target at this time. In addition, we are planning to build at least 900 to 1,000 MSC-related truck bodies which I would cast as primarily market share\/new business creation in the way that we're applying it. I think some things that will be giving to The Street in the next several weeks with detail is some output with some very interesting work that we've been doing with multiple players in the area of refrigerated delivery and how we're partnering with them to give them some very unique solutions with MSD. So when we think about MSC in total, while maybe 4,000 to 5,000 refrigerated vans, we may be well over that. We will be low on that in terms of MSC utilization as we lean into the marketplace, Jeff.",
+        "Answer(len)":214,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then, you mentioned that you'll be around 1,000 MSC units next year. So when fully built out and we're going forward in '23 and '24, is MSC going to be around that 4,000 to 5,000 level that reefer was before? Is there kind of a ramp build? Or where do we see that MSC business size wise long term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, in the coming years, we anticipate a significant expansion of our MSC business. While we expect to reach approximately 1,000 MSC units next year, our long-term goal is to grow to a scale comparable to our previous reefer business, which operated around 4,000 to 5,000 units. This growth will not happen overnight but rather through a carefully planned and executed ramp-up strategy. Our efforts will focus on securing new customers, expanding our service offerings, and optimizing our operational efficiency to deliver exceptional value to our clients. We firmly believe that the MSC segment holds immense potential for growth, and we are committed to investing in its development to achieve long-term success.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then, you mentioned that you'll be around 1,000 MSC units next year. So when fully built out and we're going forward in '23 and '24, is MSC going to be around that 4,000 to 5,000 level that reefer was before? Is there kind of a ramp build? Or where do we see that MSC business size wise long term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'organic growth', 'net interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding MSC unit growth, we anticipate reaching approximately 1,000 units next year. As we progress further into 2023 and 2024, we expect MSC to achieve a scale comparable to our previous reefer business, which operated at a capacity of 4,000 to 5,000 units. This growth will likely follow a gradual ramp-up trajectory. We are optimistic about the long-term potential of MSC and believe it has the potential to become a significant contributor to our overall business.",
+        "Response With KG(len)":76,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "market share"
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

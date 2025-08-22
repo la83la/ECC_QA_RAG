@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thanks, guys. On the buyback, it looks like you guys were in the market more active in the fourth quarter. I'd have to assume if you thought the stock was attractive, then you'd have to think it's significantly undervalued here. Will you be more aggressive in the market at these levels under your current authorization? And I guess, following on on that, will you consider using or leveraging the balance sheet to take advantage of the near term dislocation?",
+        "KG":"['price target', 'net interest income', 'net debt', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield']",
+        "Answer":"Well, answering the first -- the last part of your question, I think the capital structure strategy isn't going to change a lot. I don't -- I think we believe having a flexible capital structure that allows us to have the resources to pursue growth opportunities is probably more important even in the short term and we do have a lot of liquidity right now. So, I don't think that we would leverage up in a significant way to buy stock.\nOn the existing program, the existing program has about $415 million or so remaining authorization and we're going to continue to run that program the way we have, trying to buy at a significant discount to what we feel is intrinsic value constrained only by regulatory and other regulations that we have to -- disclosure and regulations we have to follow in the buyback. So clearly, right now, with the stock trading where it is, it's more attractive than it was.",
+        "Answer(len)":162,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks, guys. On the buyback, it looks like you guys were in the market more active in the fourth quarter. I'd have to assume if you thought the stock was attractive, then you'd have to think it's significantly undervalued here. Will you be more aggressive in the market at these levels under your current authorization? And I guess, following on on that, will you consider using or leveraging the balance sheet to take advantage of the near term dislocation?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We certainly recognize the recent market volatility presents attractive opportunities for share repurchases, and we'll continue to be opportunistic in executing our buyback program. Our goal is to maximize shareholder value, and we'll consider all options available to us, including leveraging the strength of our balance sheet, to take advantage of current market conditions.\n\nWe have a long-term perspective and are confident in the underlying strength of our business. We believe that our shares are undervalued at current levels, and we're committed to returning cash to shareholders through our buyback program. We'll continue to evaluate the market and make decisions that we believe are in the best interest of our shareholders.",
+        "Response Without KG(len)":111,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks, guys. On the buyback, it looks like you guys were in the market more active in the fourth quarter. I'd have to assume if you thought the stock was attractive, then you'd have to think it's significantly undervalued here. Will you be more aggressive in the market at these levels under your current authorization? And I guess, following on on that, will you consider using or leveraging the balance sheet to take advantage of the near term dislocation?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'net interest income', 'net debt', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the context you provided does not contain information on the terms you mentioned, such as price target, net interest income, net debt, cash dividend, money market, wealth management, after-hours trading, investment grade, deferred revenue, or dividend yield. Therefore, I cannot generate a response based on the provided context.",
+        "Response With KG(len)":51,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital structure"
+        ],
+        "Answer Found Words":[
+            "capital structure"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

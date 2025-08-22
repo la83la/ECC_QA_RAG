@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Good morning. I wanted to follow-up on your interest rate sensitivity commentary to the extent that the Fed proceeds with tapering asset purchases come to an end by the middle of next year and we start to get some hikes, but the short end of the curve rises faster than the long end, such that we get some flattening. Is that scenario consistent with the non-parallel shift in rates that you highlight on slide 18? I just wanted to confirm that.",
+        "KG":"['interest expense', 'pro forma', 'debt restructuring', 'cost of capital', 'open interest']",
+        "Answer":"Yeah. If we look at our modeling, it is an unparalleled shift and we do have long rates going up. They're not going up nearly at the same rate as short term rates, but they are up. So, and our scenario and baked into our interest sensitivity metrics that we quote in the deck. We do have a modest increase in long term rates, but most of the shift in terms of bps and dollar impact, of course, is tied to the short end.",
+        "Answer(len)":84,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. I wanted to follow-up on your interest rate sensitivity commentary to the extent that the Fed proceeds with tapering asset purchases come to an end by the middle of next year and we start to get some hikes, but the short end of the curve rises faster than the long end, such that we get some flattening. Is that scenario consistent with the non-parallel shift in rates that you highlight on slide 18? I just wanted to confirm that.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. In the scenario you describe, where the short end of the yield curve rises faster than the long end, resulting in a flattening yield curve, that would indeed be consistent with the non-parallel shift in rates that we highlighted on slide 18.\n\nAs we explained in the presentation, a non-parallel shift in rates refers to a situation where different parts of the yield curve move in different directions or at different speeds. In this case, the short-term rates are increasing while the long-term rates are either stable or increasing at a slower pace. This can happen due to various factors, including expectations of future economic growth, inflation, and monetary policy actions.\n\nIn the context of the Federal Reserve's tapering of asset purchases and potential interest rate hikes, it is plausible that the short-term rates could rise more rapidly due to market anticipation of tighter monetary policy. However, the long-term rates might not react as strongly, reflecting investors' belief that the Fed will be cautious in raising rates too quickly and will aim to maintain a gradual and measured approach to monetary policy normalization.\n\nOverall, a non-parallel shift in rates, with the short-term rates rising faster than the long-term rates, is a scenario that we are monitoring closely. We believe that this scenario could have implications for our business, particularly in terms of our interest rate risk exposure. We will continue to assess the market conditions and adjust our strategies accordingly to mitigate any potential risks.",
+        "Response Without KG(len)":246,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. I wanted to follow-up on your interest rate sensitivity commentary to the extent that the Fed proceeds with tapering asset purchases come to an end by the middle of next year and we start to get some hikes, but the short end of the curve rises faster than the long end, such that we get some flattening. Is that scenario consistent with the non-parallel shift in rates that you highlight on slide 18? I just wanted to confirm that.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'pro forma', 'debt restructuring', 'cost of capital', 'open interest']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize for any confusion, but the context you provided does not offer information or questions related to the terms you have mentioned. The provided context primarily focuses on interest rate sensitivity, tapering asset purchases, Fed hikes, and the flattening of the yield curve. It doesn't contain any references to interest expense, pro forma, debt restructuring, cost of capital, or open interest. Therefore, I'm unable to generate a response to your request. If you have any questions related to the provided context, feel free to ask.",
+        "Response With KG(len)":86,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "long term"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

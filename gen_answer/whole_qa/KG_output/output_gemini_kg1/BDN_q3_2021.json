@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Yeah, that's helpful. Maybe I'll slip one more in here like on Block A what you guys expect to start? I mean, just given supply chain issues where you guys are on procuring materials?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yeah, we are -- to refresh your memory, before we start a project we've gone through the full pricing exercise, have negotiated a full GNP that breaks -- that has really predicated upon subcontractor bids and in those bids what their delivery timelines are. So whether it would be a Broadmoor or the experience we have here up at Schuylkill Yards West or 250 which are the active once underway. We don't really anticipate any issues on the supply chain, our major components Craig, is steel, glass, in some cases plumbing, we do early release packages get ourselves in the queue for delivery cycles that meet our critical path. So all the projects we have underway we believe we're in very good shape from a supply chain issue.",
+        "Answer(len)":128,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, that's helpful. Maybe I'll slip one more in here like on Block A what you guys expect to start? I mean, just given supply chain issues where you guys are on procuring materials?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's address the question regarding Block A. As you know, the supply chain challenges we've been facing are still lingering. When it comes to procuring materials for Block A, we're working closely with our suppliers to mitigate these issues and ensure timely delivery. Our team is actively monitoring the situation and taking proactive measures to minimize disruptions. While we can't provide a specific start date at this point, we're committed to keeping you updated on our progress. Rest assured, we are dedicated to delivering Block A as soon as possible, staying focused on quality and meeting the expectations of our customers. We'll continue to provide transparent updates as the situation evolves.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, that's helpful. Maybe I'll slip one more in here like on Block A what you guys expect to start? I mean, just given supply chain issues where you guys are on procuring materials?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer your question as the context does not mention anything about Block A, supply chain issues, procurement of materials, or the terms provided.",
+        "Response With KG(len)":25,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

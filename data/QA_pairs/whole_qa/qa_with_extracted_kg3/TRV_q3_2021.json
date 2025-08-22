@@ -1,0 +1,101 @@
+{
+  "TRV_q3_2021.txt": {
+    "0": {
+      "question": "Hey, great. Good morning. Maybe moving to -- focusing on the Business segment, in Greg's commentary parsed apart the year-over-year improvement in the underlying loss ratio and it was noted that 2 points came from a favorable impact from the pandemic. Maybe you could give us more details on that and I believe that's a more favorable impact versus what you've laid out in previous quarters?",
+      "answer": [
+        "Hey, Mike. It's Dan Frey. So just to clarify Greg's comments. Of about a 4 point improvement, we had about 2 points come from current price versus trend and then 2 points come from the combination of favorable impact of the pandemic and some favorability in non-cat property losses. You're right in terms of the impact on Business Insurance from the pandemic. Last year, in the third quarter, we gave you that the favorable impact was about 0.5 point and that was the net of direct charges that we took related to COVID, things like workers' comp charges for COVID-19, somebody contracts the disease and that was more than offset by indirect impacts, things like lower frequency on commercial auto.\nThis year, you've got a larger net impact but it's really the impact of the absence of those direct charges, we're not seeing that anywhere near the same level we saw a year ago. But the 2 points you're talking about was not just attributable to COVID, it was attributable to the combination of COVID and non-cat property experience."
+      ],
+      "KG_terms": [
+        "combined ratio",
+        "net loss",
+        "net of tax",
+        "expense ratio",
+        "health insurance",
+        "net loss ratio"
+      ],
+      "question_terms": [
+        "loss ratio"
+      ],
+      "answer_terms": [
+        "offset by",
+        "net of"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "offset by",
+        "net of"
+      ]
+    },
+    "1": {
+      "question": "Okay. And if I could just ask one more, on personal auto, I think you were talking about sort of thinking about raising prices on the call last quarter as well, it doesn't seem like any of that was in your results this quarter. Have you already started implementing price hikes or is it more -- is more of the benefit going to flow through in 2022 just given the timing of getting more -- often getting permission and then implementing those?",
+      "answer": [
+        "Sure Jimmy, it's Michael. I think, first of all, we would not have expected any rate increases to take effect this quarter. As we talked about it last quarter, we were beginning to -- the process for seeking rate which means we've got to put together the filing package, we've got to file that with the state, we've got to negotiate with state, we've got to get it approved, we've got to agree upon an effective date which is always in the future from the date you get the approval. So there is a fairly long tail on the front end of any rate filing process up or down. And so we really wouldn't have expected any of those increases to take effect in the third quarter.\nAs I mentioned, we've got 40 planned over the course of the next three quarters and a couple two or three will likely take effect this month on several, call it, another handful will take effect probably before year-end, again all subject to getting approvals from the states that we are working toward those effective dates with and then the remainder will be in the first or second quarter of next year. The few that we have likely to take effect in the back half of this year will represent 25%, 30% of the written premium volume we have across the country. So it's a relatively small number, but it should be impactful on a written basis. But again, I'll just caution you it'd take time for that to earn into the book, but we've started and we are making progress."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "which is",
+        "written premium",
+        "effective dates"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is",
+        "written premium",
+        "effective dates"
+      ]
+    },
+    "2": {
+      "question": "Thank you for taking my question. I guess lot more personal auto, I apologize. I'm just wondering, it looked like that used car severity peaked in May and then again in September, and vehicle traffic level seem to get back to normal by about May, yet the 2Q loss ratio in personal auto was materially higher than -- actually the 3Q was materially higher than the 2Q loss ratio. Is there any intra-year development in that? What's the bridge between the 2Q and 3Q loss experience you guys have?",
+      "answer": [
+        "Josh, I would say the difference is sort of precisely what you just described. So you talked about driving levels in May, which is part way through Q2, you talked about severity in May which is part way through Q2. And so as we talked about in the second quarter, we saw frequency trending toward pre-pandemic levels throughout the quarter, which means that was below at the beginning of the quarter. And similarly, some of the severity impacts we've been describing really started to impact the results in the back half of Q2 and into Q3. So that's really, I think what's going on there and Dan -- no intra-period or intra-year agreements to talk about, right."
+      ],
+      "KG_terms": [
+        "combined ratio",
+        "net loss",
+        "net of tax",
+        "expense ratio",
+        "health insurance",
+        "net loss ratio"
+      ],
+      "question_terms": [
+        "loss ratio"
+      ],
+      "answer_terms": [
+        "which is"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    },
+    "3": {
+      "question": "Got it. Okay, thanks. And then maybe a question just for Greg, I was a little surprised that the workers' comp net premium written is still down year-over-year. I know you said that the rate is still slightly negative. I guess could you maybe talk about some of the other drivers of the decrease, I would think that there is some sort of wage inflation in there and the exposure base I would think is up versus last year, but maybe just talk about the puts and takes there and when you think we should start to see some growth in workers' comp net premium written?",
+      "answer": [
+        "Yeah, David. Let me give you a little bit of color on what's underneath the quarter number. Clearly, as I said earlier, we still have a slight negative in rate so that's going to have a large weight on the overall net-written premium delta. We've had strong retention overall, if there is an area that brought the number down was on the new business basis and when we look into the marketplace and particularly larger accounts for this quarter where we saw the clearing price relative to our price to risk to make sure that we're getting an adequate value over the long-term, we didn't hit on some larger deals. So really it's a function of disciplined underwriting. So the combination of all those drove that minus 3 [Phonetic]."
+      ],
+      "KG_terms": [
+        "operating activities",
+        "cash flow",
+        "fair value",
+        "net premiums written",
+        "expense ratio"
+      ],
+      "question_terms": [
+        "net premium"
+      ],
+      "answer_terms": [
+        "written premium"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "written premium"
+      ]
+    }
+  }
+}

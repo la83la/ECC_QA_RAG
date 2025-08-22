@@ -1,0 +1,80 @@
+{
+  "NLY_q4_2021.txt": {
+    "0": {
+      "question": "Yeah. Very helpful. Very helpful. And then, one follow-up, if I may.\nWondering if you could just talk about thoughts around how potential flattening of the yield curve could impact Annaly? Thanks.",
+      "answer": [
+        "Yeah. So always a good question. And I think it's -- our concern over a flattening of the yield curve is, I think, exemplified in the hedging that was done in the fourth quarter and even early into the first quarter. We do have a bias now toward a flattening with respect to our hedges.\nAt 95% hedge ratio, we feel like that's very strong, and we've actually increased it to over 100% since the beginning of the quarter. Part of that is attributable to the fact that we have some swaps rolling off in the second quarter that we wanted to get ahead in, but it's also a little bit defensive. And so, from the standpoint of the yield curve and protecting that, we feel like we're in good shape from a hedging standpoint. Now, in terms of earnings, those front-end swaps and those front-end hedges will offset higher repo expenses, and that's the design of those hedges.\nSo a flat yield curve is never a great environment for mortgages, but we've hedged it, as well as you can, I think."
+      ],
+      "KG_terms": [
+        "net investment",
+        "investment income",
+        "net interest income",
+        "net interest margin",
+        "investment securities",
+        "investment grade",
+        "fixed income",
+        "high-yield bond",
+        "interest rate",
+        "interest income",
+        "fixed rate"
+      ],
+      "question_terms": [
+        "yield curve"
+      ],
+      "answer_terms": [
+        "flat yield curve",
+        "yield curve"
+      ],
+      "in_A_in_Q": [
+        "yield curve"
+      ],
+      "in_A_not_in_Q": [
+        "flat yield curve"
+      ]
+    },
+    "1": {
+      "question": "Hey, thanks, good morning. I think a couple for me. Going back to the hedge portfolio and the short duration swaps. I think I can appreciate wanting to manage to a core earnings figure, but with five or six Fed hikes already priced into the yield curve, I think the fair value of those swaps should already reflect that.\nSo just going forward, I mean, are there any rebalancing efforts that you take toward that short-duration swap portfolio? And then it's really nice to see you guys so active as issuers of securitization. I would love to hear your view on how you think liquidity conditions develop for securitized assets as the Fed withdraws liquidity. Thanks.",
+      "answer": [
+        "Yeah. So I'll start off and then Ilker and Mike can jump in on the securitization. So look, yes, the market has well priced Fed expectations. We have -- as of this morning, there's six hikes priced in for 2022, and we get to two more out the horizon.\nAnd when you look at what the market's pricing versus what the Fed is priced. The market saying, we get to -- we peak at 2% when you look at OIS this morning at the end of next year. The Fed is saying they're going to get to 2.5% in the long run. So there's still remains somewhat of a debate, even though the market over the very recent past has moved closer to the Fed.\nAt some point, we would -- if we think the front end is too cheap, we will absolutely lift it, and I'll bring you back to a point at a similar time, the last time the Fed was entering into a policy normalization period, which was 2014, we had a considerable amount of front-end swaps, and we listed $27 billion in front-end hedges. We're not there yet, but we will be proactive if we do think the front-end is too cheap. And to the extent the market gets too far. So yes, we'll manage that actively.\nAnd on the securitization question, Fani, you can jump in.",
+        "Sure. Thanks, Eric. This is Mike. I think in terms of securitization, you've seen some of the numbers that we put out in terms of how active that we've been.\nAnd a lot of that is that the capital markets have been conducive to securitizing. So since the beginning of 2021, we've done 13 deals, $5.3 billion in issuance. We've created about $450 million of OBX securities through that. But I think most importantly for us, if you look at year-end, about 82% of our whole loan portfolio was financed through securitization.\nIf you fast forward to today, about 87% was financed. So we've locked in and about 90% of that is fixed rate. So we've locked in a very low 2% cost of funds on our whole loan portfolio. So I think we've been able to be very opportunistic in terms of accessing the capital markets.\nI think on a go forward, we just went through a year in which there was $210 billion of issuance in the non-agency market. You had to go back to 2019 to have anywhere near that level, and that was about $140 billion. So the market, I think, has done a fairly good job of digesting the technicals of increased supply over the past year and a half, two years. I think on a go forward, we've built up the investor base for AAA non-agency investors.\nBut in a market like this, there will be a lot of volatility. AAA spreads on non-QM are probably out 50 basis points since the end of Q3. But I think for us, we remain committed to term financing our portfolio, and we will be opportunistic in doing so. But I think we've done a fairly good job of locking in financing on close to 90% of that portfolio."
+      ],
+      "KG_terms": [
+        "net investment",
+        "investment income",
+        "non-interest income",
+        "net loss",
+        "net interest income",
+        "unrealized loss",
+        "goodwill impairment",
+        "fixed income",
+        "interest rate",
+        "operating profit",
+        "operating income",
+        "tax benefit",
+        "deferred revenue",
+        "income tax",
+        "asset management",
+        "cash flow",
+        "net interest margin",
+        "investment securities",
+        "investment grade",
+        "high-yield bond",
+        "interest income",
+        "fixed rate"
+      ],
+      "question_terms": [
+        "fair value",
+        "yield curve"
+      ],
+      "answer_terms": [
+        "fixed rate",
+        "capital markets"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "fixed rate",
+        "capital markets"
+      ]
+    }
+  }
+}

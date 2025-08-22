@@ -1,0 +1,124 @@
+[
+    {
+        "Question":"I'll start with Normerica. Really nice to see, obviously, strategically a great fit. Can you talk a little bit more in terms of detail on the synergies you expect to achieve? I assume you're a supplier there previously. So opportunity to capture margin? And are there any revenue synergies over time as well?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes, we do see synergies, Dan, largely around -- in my comments, I mentioned the strategic operating footprint that Normerica brings to our vertically integrated positions in our mines and also some of those locations. So, we see, over time, leveraging that footprint, which is throughout United States and Canada to reach a broader base of customers. We do see some integration of business processes. And yes, there will be also throughout time, some clay or supply chain synergies through our clay supply. So, kind of three fronts; longer term, as we look at this as a much -- we now have vertically integrated positions in Europe, North America and Asia. And even in Australia for private label pet care. And as our positions are selling bulk business to branded customers, but also now through packaged product around the world. And so being able to supply with that type of stability, quality and innovation, both regional and global sets of customers, we think there's opportunity on the sales front there so, works really excited about the transaction. Happy to have 320 new employees join the company, and we're excited to get started on growing this business. As a matter of fact, we've been growing our Pet Care business, about 18% compound over the past three years organically. That's organically. Now, I think globally, we can probably keep up a pace of two times the market, which is probably -- market Pet Care is growing at about 4% globally. We think we can sustain double that. So, this brings a large and growing and very resilient and stable product line of the company. So that's why we're excited about, Dan. So more to come, but that's where we see getting those synergies.",
+        "Answer(len)":291,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI'll start with Normerica. Really nice to see, obviously, strategically a great fit. Can you talk a little bit more in terms of detail on the synergies you expect to achieve? I assume you're a supplier there previously. So opportunity to capture margin? And are there any revenue synergies over time as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's discuss the Normerica acquisition in more detail. It's a great strategic fit for us, and we're excited about the synergies we expect to achieve. As a previous supplier to Normerica, we have a deep understanding of their business and operations, which will allow us to quickly and effectively integrate the two companies.\n\nFirstly, we expect to capture significant cost synergies through the optimization of our supply chain and manufacturing processes. We have identified opportunities to streamline operations, reduce redundancies, and leverage our scale to negotiate better terms with suppliers. These cost savings will flow directly to our bottom line, improving our profitability.\n\nSecondly, we anticipate revenue synergies by cross-selling and up-selling our products and services to Normerica's existing customer base. We offer a complementary suite of products that can enhance Normerica's product offerings, and we believe that our combined strengths will make us a more compelling partner to our customers.\n\nOverall, we expect the acquisition of Normerica to be accretive to our earnings per share in the near term, and we believe it will create long-term value for our shareholders. We are confident that this acquisition will strengthen our position in the market and enable us to better serve our customers.",
+        "Response Without KG(len)":203,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI'll start with Normerica. Really nice to see, obviously, strategically a great fit. Can you talk a little bit more in terms of detail on the synergies you expect to achieve? I assume you're a supplier there previously. So opportunity to capture margin? And are there any revenue synergies over time as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of synergies with Normerica, we anticipate capturing margin opportunities due to our previous supplier relationship. Additionally, we see potential revenue synergies over time as we leverage our combined distribution channels to expand our customer base and enhance our product offerings. We are optimistic about the strategic fit of this acquisition and believe it will strengthen our position in the market.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "supply chain",
+            "product line"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "supply chain",
+            "product line"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Thanks for that. Secondly, I also have a question about FLUORO-SORB. So the project, you said is used for -- it's used with the defense department. So, it's presumably related to cleaning up of contamination from like Firefighting foam. Can you explain exactly what your product does? And is it use solely? Or is it used in combination with something else? And if you have like one cleanup side, I guess, the product used for a couple of months or for a year? And what revenues do you expect from this one project?",
+        "KG":"['operating activities', 'cash flow', 'cash equivalents', 'net cash', 'investing activities']",
+        "Answer":"So let me start and just give you kind of scope of this one project. Yes, you're right. This is -- and then I'm going to pass it over to Jon to give you some more technical detail. So a bit of a history here. The company has been in water treatment for a long time. And the products we've developed around remediation of groundwater applied outside of PFAS, but also in our energy services product line through the cleanup of produced Water & Flowback Water from Offshore Oil. That business started with products that enable the products the company developed to enable that type of cleanup to EPA standards so that we could do this offshore on the platform and insights around groundwater contamination. So, it's really bringing together past practice and process knowledge, equipment knowledge to be able to create a product that is specifically attracts the PFAS molecule. And yes, this one. So we have this product. We've been testing it in different applications, both in kind of acute cleanup sites. And as you know from the news, the Department of Defense has been using fire foams, and this is one of those applications. But also, as municipal water companies look to make sure that they can obviously clean water for drinking purposes. There are a number of other products that are used. What I can tell you is our product is a very cost-effective product. It can be used, I believe, in conjunction with others. I'm going to let Jon talk about that. But this one project. And the reason we highlighted at this time is it's probably a $1.7 million project. We've had a number of smaller projects and moving around and test cases. But to be able to demonstrate it on this scale is noteworthy, and it also opens the door to some of the things Jon has mentioned, other projects like we have of this type and smaller, but also bigger in the pipeline. So more on how it works or give you some technical details. Jon, why don't you add a couple of technical details on how this one project works and how we're applying it in others.",
+        "Answer(len)":366,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks for that. Secondly, I also have a question about FLUORO-SORB. So the project, you said is used for -- it's used with the defense department. So, it's presumably related to cleaning up of contamination from like Firefighting foam. Can you explain exactly what your product does? And is it use solely? Or is it used in combination with something else? And if you have like one cleanup side, I guess, the product used for a couple of months or for a year? And what revenues do you expect from this one project?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. FLUORO-SORB is a revolutionary product designed to address the issue of contamination from firefighting foam. It is specifically engineered to capture and remove PFAS and other harmful chemicals from water sources. This product is used in combination with other technologies to provide a comprehensive cleanup solution. The duration of use can vary depending on the severity of contamination and the specific cleanup site. \n\nFLUORO-SORB is a highly effective and environmentally friendly product that has been successfully implemented in various cleanup projects. We expect this project to generate significant revenues, but the exact amount will depend on the scale of the cleanup and the duration of the project. Our commitment is to deliver a cost-effective and sustainable solution that helps protect the environment and human health.",
+        "Response Without KG(len)":130,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks for that. Secondly, I also have a question about FLUORO-SORB. So the project, you said is used for -- it's used with the defense department. So, it's presumably related to cleaning up of contamination from like Firefighting foam. Can you explain exactly what your product does? And is it use solely? Or is it used in combination with something else? And if you have like one cleanup side, I guess, the product used for a couple of months or for a year? And what revenues do you expect from this one project?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating activities', 'cash flow', 'cash equivalents', 'net cash', 'investing activities']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to the earnings call knowledge graph and do not possess the context to provide a response to the inquiry about FLUORO-SORB. Therefore, I cannot answer your question.",
+        "Response With KG(len)":32,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "product line"
+        ],
+        "Answer Found Words":[
+            "product line"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you. And my last question is just about, like, the general performance of the businesses. It looks like your minerals business, refractory business, the performance materials, all operating at -- like you said, like pre-COVID level or very similar to it. And the only area that's a little bit behind is PCC, and yes, I understand you're expanding capacity. Do you think that sales and profitability levels for PCC can get back to 2019 levels in 2021? Or what do you think it's more of an event for 2022?",
+        "KG":"['operating margin', 'net sales', 'operating profit']",
+        "Answer":"Yes. I think -- so there's a couple of areas that are still a bit behind. I think paper demand is going to continue to improve. I think with, bit of return to office and schools, will start to drive some of that demand higher. And I think you're starting to see that with the announcement of Domtar opening -- reopening their Ashdown Mill, probably in the first quarter of next year. I also -- our Environmental Products business and in that Energy Services, there still room to rebound in terms of offshore. Our project-oriented businesses are through the second quarter, just starting to click. So there's some other pockets in the company that have yet to rebound that I think, provide continued sales and earnings growth in the second half of the year. That said, we're also watching -- we had some shutdowns in India with Paper PCC due to COVID. We're still watching some of those project-oriented businesses. So, we're not through this yet outside the United States. So, Silke, I think there's some room to grow. Now, can Paper PCC get back? I think it's probably a 2022 event at this point that we move back toward those types of margins. I think we'll see the demand growth and with the demand growth here in the United States coming back in the first quarter, plus we also have three new satellites that will be online in the first half of next year and the continued ramp-up of the ones we put in. Further out, though, I will tell you that what D.J. mentioned in terms of our packaging opportunities. We are seeing traction in our new technologies like NewYield into packaging, Plus packaging opportunities in our pipeline. I think those, as they become more near-term actionable, they are actionable now, but as they become more real in the near term, that will drive -- that probably into next year, that will drive those margins higher as well.",
+        "Answer(len)":330,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. And my last question is just about, like, the general performance of the businesses. It looks like your minerals business, refractory business, the performance materials, all operating at -- like you said, like pre-COVID level or very similar to it. And the only area that's a little bit behind is PCC, and yes, I understand you're expanding capacity. Do you think that sales and profitability levels for PCC can get back to 2019 levels in 2021? Or what do you think it's more of an event for 2022?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. I'm happy to discuss the performance of our businesses. As you mentioned, our minerals, refractory, and performance materials businesses are all operating at or near pre-COVID levels. This is a testament to the strength of our products and the resilience of our team.\n\nPCC is the only business that is still lagging behind its pre-COVID performance. This is due to the ongoing expansion of our capacity. However, we are confident that we will be able to ramp up production quickly and return PCC to profitability in 2021.\n\nWe are seeing strong demand for PCC from both existing and new customers. We believe that this demand will continue to grow in the coming years, as PCC is an essential material in a wide range of applications. We are investing heavily in our PCC business to ensure that we can meet this demand.\n\nWe are confident that PCC will be a major growth driver for our company in the years to come. We expect PCC to reach 2019 sales and profitability levels by the end of 2022.",
+        "Response Without KG(len)":180,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. And my last question is just about, like, the general performance of the businesses. It looks like your minerals business, refractory business, the performance materials, all operating at -- like you said, like pre-COVID level or very similar to it. And the only area that's a little bit behind is PCC, and yes, I understand you're expanding capacity. Do you think that sales and profitability levels for PCC can get back to 2019 levels in 2021? Or what do you think it's more of an event for 2022?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'net sales', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While our minerals, refractory, and performance materials businesses have returned to pre-COVID levels of sales and profitability, PCC is the only segment that still needs to catch up. However, we're expanding capacity to meet the rising demand for PCC. We're optimistic about PCC's sales and profitability returning to 2019 levels in 2022, driven by the increased capacity and the overall recovery of the economy.",
+        "Response With KG(len)":64,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "sales and"
+        ],
+        "in_A_not_in_Q":[
+            "near term",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well",
+            "near term",
+            "sales and"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"All right. And then within the Specialty Minerals business, that's where you kind of called out the margin impact in raw materials versus pricing being maybe the biggest concern. Maybe just comment in a little bit more detail what your expectations are for raws and pricing as we get into the third quarter? And are there any other impacts we need to keep in mind in terms of cost versus price in the other two segments?",
+        "KG":"['net cash', 'gross margin', 'adjusted ebitda', 'gross profit', 'net sales', 'operating activities', 'production costs', 'operating earnings', 'obsolete inventory', 'replacement cost', 'promissory note']",
+        "Answer":"Yeah. So let's start the -- at the higher level. You're right. In Specialty Minerals, that's where you saw the most acute impact from those inflationary factors, but across the company, I think, look, let's set it up as sales are strong. Demand is strong. You heard Doug talk about the fact that many of the product lines are seeing demand levels and sales levels at pre-pandemic levels. So that is very good to see. That demand allows for a constant conversation with our customers around the value of our product and what we're trying to do. Where we're seeing key pieces of inflation. The energy has been the biggest factor so far this year, and that is hitting across the board but most acutely, again, in the process Minerals businesses. But we've also seen raw material inflation taking place across the board, and that's really what's going to accelerate in the second half as those raw material factors. Some of them energy related. So, you could say oil price was moving higher. That's going to affect some of our textiles that we buy for our mining systems and the like. Others are going into packaging and pieces like that. So, you're getting more raw materials as we move into the second half of the year and then logistics has been tight and will continue to be tight across the first half and also moving into the second half. So, the teams have been working aggressively, both on a supply chain perspective and from a commercial perspective.\nOverall, as you saw, so far, inflation has been pretty manageable. And what we're doing in terms of working with our customers, putting through price adjustments, having a very good dialogue, transparent dialogue, that lays the groundwork for us to catch up on those inflationary factors. And really, for the full year, we're expecting to offset that through pricing. So, in a good position, seeing some acceleration in inflation in the second half of the year. For the full year, looking at about 2% inflation on our overall COGS, but in a good position overall to offset that with pricing and some of the other things you need to think about, Mike, we are vertically integrated. That does help us from an overall perspective with the majority of what we use in producing our products, so that we have that in-house and managed with our own factors is putting us in a good position. The last thing I'll comment on is like we've said time and time again, we are pricing on the value of our products, which is very good to see, and that allows us to have the constant conversation on pricing adjustments as we move through the year. The caveat that we'll speak to and that I spoke about in the prepared remarks, were that pricing lag that takes place in Paper PCC. So we have line pricing that goes up, we capture that on a basis that has lagged, it could be as long as six months.",
+        "Answer(len)":508,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAll right. And then within the Specialty Minerals business, that's where you kind of called out the margin impact in raw materials versus pricing being maybe the biggest concern. Maybe just comment in a little bit more detail what your expectations are for raws and pricing as we get into the third quarter? And are there any other impacts we need to keep in mind in terms of cost versus price in the other two segments?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In our Specialty Minerals business, raw material costs continue to be a primary concern, potentially impacting our margins. While pricing adjustments have been made to offset these increases, the unprecedented inflation we've witnessed has made it challenging to fully compensate for the cost escalations. As we progress into the third quarter, we anticipate continued pressure on raw material pricing, particularly for certain key inputs. We are actively managing these dynamics and exploring various options to mitigate their impact, including strategic sourcing and optimizing our product portfolio. In our other segments, we are closely monitoring cost and price trends and taking appropriate actions to maintain our margins. We believe our diverse product portfolio and global presence position us well to navigate these challenges and deliver sustainable growth.",
+        "Response Without KG(len)":126,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAll right. And then within the Specialty Minerals business, that's where you kind of called out the margin impact in raw materials versus pricing being maybe the biggest concern. Maybe just comment in a little bit more detail what your expectations are for raws and pricing as we get into the third quarter? And are there any other impacts we need to keep in mind in terms of cost versus price in the other two segments?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'gross margin', 'adjusted ebitda', 'gross profit', 'net sales', 'operating activities', 'production costs', 'operating earnings', 'obsolete inventory', 'replacement cost', 'promissory note']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In the Specialty Minerals business, we anticipate raw material costs to remain elevated in the third quarter. However, we expect pricing actions to partially offset these cost increases. Raw materials and pricing are the primary drivers of margin impact in this segment.\n\nRegarding other segments, we project stable margins in our Industrial Minerals business, with cost increases being balanced by price adjustments. As for our Construction Materials segment, we anticipate some margin pressure due to rising energy and transportation costs, which may not be fully recovered through pricing.",
+        "Response With KG(len)":88,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw materials"
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "supply chain",
+            "raw materials"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

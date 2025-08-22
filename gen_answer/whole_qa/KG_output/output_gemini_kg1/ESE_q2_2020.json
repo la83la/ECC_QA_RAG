@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Perfect. And I guess two last quick questions, if I may. Is there any change in your capital spending plans for the year based on COVID? And can you just talk a little about the tax rate in the quarter and what we should think about going forward?",
+        "KG":"['operating profit', 'bottom line', 'operating income', 'pro forma', 'operating leverage', 'organic growth', 'price target', 'gross margin', 'share repurchase']",
+        "Answer":"OK. I'll talk about capital expenditure, and then let Gary talk about the tax rate. Certainly, we are taking a hard look at that. You know, we asked people to go back and rejustify everything.\nAnd then we're meeting with each of the CFOs and subsidiary presidents of each of the companies to go through their capital plan. So they're going to have to rejustify that. And they're \u2013 you know, these -- we got a really seasoned management team. S,o they were already doing that, but we'll be going through the details with them.\nBut certainly , I mean, for instance, we were looking to add on to one of our plants starting in the second half of this year. We've put that on hold. There have been some equipment buys that we put on hold. So that is an easy kind of, I won't say painless, but a fairly painless thing that we need to do.\nAnd so we're doing everything we can to conserve cash.",
+        "Answer(len)":168,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nPerfect. And I guess two last quick questions, if I may. Is there any change in your capital spending plans for the year based on COVID? And can you just talk a little about the tax rate in the quarter and what we should think about going forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Regarding our capital spending plans for the year, there has been no significant impact due to COVID. Our previously announced plans remain intact. We believe that investing in our business is crucial to maintaining our long-term competitiveness and driving growth.\n\nAs for the tax rate in the quarter, it was slightly lower than our effective rate last year. This was primarily due to favorable tax adjustments related to stock-based compensation. However, going forward, we expect our effective tax rate to normalize and be in line with our historical range.\n\nWe remain committed to managing our tax obligations responsibly while also ensuring that we are investing in our business and delivering value to our shareholders. Thank you for your questions.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nPerfect. And I guess two last quick questions, if I may. Is there any change in your capital spending plans for the year based on COVID? And can you just talk a little about the tax rate in the quarter and what we should think about going forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'bottom line', 'operating income', 'pro forma', 'operating leverage', 'organic growth', 'price target', 'gross margin', 'share repurchase']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding capital spending plans for the year, we have made adjustments in light of the COVID-19 situation. We are prioritizing investments that align with our long-term strategic objectives while ensuring financial prudence.\n\nAs for the tax rate in the quarter, it was influenced by various factors, including the impact of COVID-19 on our operations and the utilization of tax incentives. Going forward, we expect the tax rate to normalize as the situation stabilizes.",
+        "Response With KG(len)":73,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "tax rate"
+        ],
+        "in_A_not_in_Q":[
+            "capital expenditure"
+        ],
+        "Answer Found Words":[
+            "tax rate",
+            "capital expenditure"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

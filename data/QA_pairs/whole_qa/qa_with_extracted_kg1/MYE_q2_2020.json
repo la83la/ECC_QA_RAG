@@ -1,0 +1,31 @@
+{
+  "MYE_q2_2020.txt": {
+    "0": {
+      "question": "Thanks. Okay. And then Kevin, if you could talk, I know you went through it, and I'm struggling to keep up, but could you repeat what you'd said had driven the gross margin strength? I got that there was some operational improvements, but I missed the first half.",
+      "answer": [
+        "Yeah, so we gross margin strength we had favorable price-cost margins in the quarter compared to last year. And then also, we did a nice job with cost control really both in cost sales and in SG&A. And so that those were the two big factors that drove the gross margin improvement."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "top line",
+        "net sales",
+        "organic sales"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "cost control",
+        "gross margin"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": [
+        "cost control"
+      ]
+    }
+  }
+}

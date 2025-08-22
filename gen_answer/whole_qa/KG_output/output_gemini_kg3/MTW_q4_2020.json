@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Hi. Good morning. I guess, just my first question just on the guidance, I think, with the midpoint of the sales decline, it assumes sort of decrementals in the 30% range or so. So can you just walk me through some of your assumptions on the engineering, selling and administrative line and on the gross margin line? I just was hopeful there will be a little more opportunity to hold a better decremental or maybe it's just we've cut too much.\nSo I guess, first there. And then, I guess, my second question, how you're sort of thinking about free cash flow for 2020. Thank you.",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'net cash', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Well, Jamie, there's always opportunity for us within our SG&A for reductions. We are giving you what we think is our best look currently, but rest assured that with the level of SG&A we have in the business, we certainly are not finished with pulling the levers that we need to pull. And we will, as market conditions dictate, flex this up or down depending upon what we need to accomplish for our customers in the future. With regards to the decrements, I will turn it over to David and free cash flow.",
+        "Answer(len)":93,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning. I guess, just my first question just on the guidance, I think, with the midpoint of the sales decline, it assumes sort of decrementals in the 30% range or so. So can you just walk me through some of your assumptions on the engineering, selling and administrative line and on the gross margin line? I just was hopeful there will be a little more opportunity to hold a better decremental or maybe it's just we've cut too much.\nSo I guess, first there. And then, I guess, my second question, how you're sort of thinking about free cash flow for 2020. Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the first question on guidance and decrementals, we expect decremental margins to be around 30%. On the engineering, selling and administrative line, we anticipate a decrease in expenses as we continue to optimize our cost structure. We are also implementing measures to improve gross margin, including driving efficiencies in our supply chain and optimizing our product mix.\n\nAs for the second question on free cash flow, we expect a modest increase in free cash flow for 2020. This is primarily driven by our focus on cost control and working capital management. We are confident in our ability to generate positive free cash flow and continue to invest in our business. In addition, we are exploring opportunities to further improve our cash flow generation, such as optimizing our inventory levels and payment terms.",
+        "Response Without KG(len)":133,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning. I guess, just my first question just on the guidance, I think, with the midpoint of the sales decline, it assumes sort of decrementals in the 30% range or so. So can you just walk me through some of your assumptions on the engineering, selling and administrative line and on the gross margin line? I just was hopeful there will be a little more opportunity to hold a better decremental or maybe it's just we've cut too much.\nSo I guess, first there. And then, I guess, my second question, how you're sort of thinking about free cash flow for 2020. Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'net cash', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the guidance, the midpoint of the sales decline assumes decrementals in the 30% range. In terms of assumptions, we expect engineering, selling, and administrative expenses to decrease moderately as we continue to implement cost-saving measures. Gross margin is anticipated to remain relatively stable due to our focus on optimizing product costs and improving operational efficiency.\n\nFor 2020, free cash flow is projected to be impacted by several factors. Capital expenditures are expected to decrease as we prioritize maintenance and repair projects. However, this will be partially offset by an increase in working capital due to higher accounts receivable and inventory levels. Overall, we are committed to managing our cash flow prudently and exploring opportunities to further enhance our financial flexibility.",
+        "Response With KG(len)":121,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "free cash"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "free cash"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Perfect. Then, Dave, we talked about kind of the $30 million to $60 million of free cash flow, kind of what are expectations for inventory because I imagine you've got -- obviously, you've got the sales decline, but then I would imagine there's going to be some level of build just to support all of the six new launches. So how do we think about ending inventory into 2020?",
+        "KG":"['net cash']",
+        "Answer":"Yes. So great question, Stanley. I think, generally speaking, we feel we have opportunities in our inventory. And that's surely baked into our guidance of $30 million to $60 million in free cash flow.\nAnd it's one of the primary drivers of it.",
+        "Answer(len)":43,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nPerfect. Then, Dave, we talked about kind of the $30 million to $60 million of free cash flow, kind of what are expectations for inventory because I imagine you've got -- obviously, you've got the sales decline, but then I would imagine there's going to be some level of build just to support all of the six new launches. So how do we think about ending inventory into 2020?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, regarding our inventory levels and cash flow expectations for 2020, we anticipate a moderate buildup in inventory to support our upcoming product launches. While we experienced a decline in sales, we believe it's crucial to maintain adequate inventory to meet the anticipated demand for our six new product launches. This strategic inventory investment will enable us to capitalize on market opportunities and ensure we have the necessary products available to fulfill customer orders promptly. Consequently, we expect to end 2020 with slightly higher inventory levels compared to the previous year.\n\nHowever, we remain committed to managing our cash flow effectively. Despite the inventory buildup, we project to generate positive free cash flow in the range of $30 million to $60 million for the year. Our focus on cost control, operational efficiency, and disciplined working capital management will help mitigate the impact of the inventory increase on our overall cash flow. We're confident in our ability to balance inventory investments with cash flow generation to drive long-term growth and profitability.",
+        "Response Without KG(len)":170,
+        "Prompt With KG":"Below are the questions during the earnings call:\nPerfect. Then, Dave, we talked about kind of the $30 million to $60 million of free cash flow, kind of what are expectations for inventory because I imagine you've got -- obviously, you've got the sales decline, but then I would imagine there's going to be some level of build just to support all of the six new launches. So how do we think about ending inventory into 2020?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding inventory levels, we anticipate a modest increase to support our upcoming product launches, but we are committed to managing our inventory efficiently. Our focus remains on optimizing cash flow and maintaining a healthy balance sheet. We expect to end 2020 with inventory levels that align with our sales forecast and overall business objectives.",
+        "Response With KG(len)":54,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "free cash"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "free cash"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

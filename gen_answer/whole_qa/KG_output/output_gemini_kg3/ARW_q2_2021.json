@@ -1,0 +1,129 @@
+[
+    {
+        "Question":"And then just as a follow-up for Chris. Just kind of curious on the gross -- kind of implied gross margin for the September quarter. How should we think about the mix and the pricing? It seems like that can be pretty strong going into the September quarter?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Yes. I mean I think, again, we got to be careful about looking at points in time. The way we're looking at it, if we look at our Q2 performance, we're basically back to the gross margin levels in the components business that we were at before we went into the cyclical downturn in late 2019. So Q2 '19 to Q2 '21, gross margins are pretty flat. So I think what you're really seeing in the business is a return to those historical levels, but at much higher sales and gross profit dollar levels, which is driving operating leverage down through OI margin. So as you go to Q3, to specifically answer your question, we just really see that trend continuing given the current environment, and we'll continue to drive strong leverage -- operating leverage as we go forward.",
+        "Answer(len)":139,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then just as a follow-up for Chris. Just kind of curious on the gross -- kind of implied gross margin for the September quarter. How should we think about the mix and the pricing? It seems like that can be pretty strong going into the September quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide some insights into our gross margin expectations for the September quarter.\n\nWe anticipate a solid gross margin performance in Q3, supported by several factors. Firstly, we expect a favorable product mix, with a higher proportion of higher-margin products contributing to our revenue. Additionally, we have been implementing strategic pricing adjustments to optimize our margins without compromising our competitive position. These efforts, coupled with ongoing cost control measures, should positively impact our gross margin.\n\nHowever, there are some potential headwinds to consider. The ongoing supply chain disruptions and inflationary pressures could pose challenges in terms of sourcing materials and components at competitive costs. Additionally, we are keeping a close eye on currency fluctuations, as they can impact our margins if not managed effectively.\n\nOverall, while we are optimistic about our gross margin outlook for Q3, we remain cautious about the potential impact of external factors. Our focus remains on executing our strategic initiatives, optimizing our product portfolio, and managing costs efficiently to deliver sustainable gross margin improvements. We will provide a more detailed update on our financial performance during our upcoming earnings call.",
+        "Response Without KG(len)":186,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then just as a follow-up for Chris. Just kind of curious on the gross -- kind of implied gross margin for the September quarter. How should we think about the mix and the pricing? It seems like that can be pretty strong going into the September quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's dive into the dynamics of our gross margin for the September quarter. The mix and pricing factors are set to contribute positively to our overall performance. We anticipate an expansion in gross margin driven by favorable product mix shifts towards higher-margin offerings and effective pricing strategies. The September quarter historically exhibits strong demand for our products, enabling us to optimize pricing. Additionally, cost control initiatives and operational efficiencies will further support our gross margin expansion.",
+        "Response With KG(len)":77,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "operating leverage",
+            "sales and",
+            "gross profit"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "which is",
+            "operating leverage",
+            "gross profit",
+            "sales and"
+        ],
+        "Answer Found Words(len)":5
+    },
+    {
+        "Question":"Yes, thank you. Good afternoon. I just wanted to follow up on the previous question, that's regarding the gross margin and also just the pricing environment. And you looks like the mix certainly helped geographically with Europe growing year-over-year and really strong sequential growth in North America. But I would imagine that you're in a pretty beneficial position in terms of pricing, where you're not battling your competitors for orders. So how much of that is helping? And how sustainable do you see that?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Thanks, Matt. I think if you remember the last couple of quarters we had talked about, the design win business being off some, the engineering business being off some. And the ancillary business is in here where customers were focused on just getting product, not really driving more designs. We've had record design wins for the quarter. It's hard to find a business in-house that is not producing these days. So that helps a lot. The mix is sort of coming back, as Chris said, to pre decline levels. And I think that's really what you're seeing, Matt, other than something special because of demand. These contracts sort of roll off and roll on over the course of the year, so there's not a lot of room for a huge uptick in pricing.\nWe do have suppliers that raise their prices. That gives us more gross profit dollars, which is a benefit. And we've seen that from a few of our suppliers, but it has not been widely done at this point, although we do expect price increases over the balance of the next year. And I don't think there's any way to stop that given the raw materials that are coming in. So price increases are real, they're for a real reason more than just the demand piece. But on the second side of this, Matt, customers are being held more accountable for their forecast than ever. And I think that's going to be good for the industry going forward -- in the supply chain going forward. So I would say expect most of it to stick. And I'll leave it at that for right now.",
+        "Answer(len)":277,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, thank you. Good afternoon. I just wanted to follow up on the previous question, that's regarding the gross margin and also just the pricing environment. And you looks like the mix certainly helped geographically with Europe growing year-over-year and really strong sequential growth in North America. But I would imagine that you're in a pretty beneficial position in terms of pricing, where you're not battling your competitors for orders. So how much of that is helping? And how sustainable do you see that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, the pricing environment has been favorable for us, and we've been able to capitalize on our strong position in the market. As you mentioned, the mix of our business has shifted geographically, with Europe showing year-over-year growth and North America experiencing robust sequential growth. This has undoubtedly contributed to our improved gross margin. We're fortunate that we're not embroiled in intense price competition with our competitors for orders, which has allowed us to maintain a healthy pricing strategy.\n\nGoing forward, we believe that we can sustain a healthy pricing environment by continuously innovating and providing value to our customers. We're committed to developing products and solutions that meet the evolving needs of our customers and investing in research and development to stay ahead of the curve. Moreover, our strong brand reputation and customer loyalty provide us with pricing power, allowing us to command a premium for our products. While market dynamics can change, we're confident that our focus on customer-centricity, innovation, and operational excellence will enable us to maintain a sustainable pricing environment.",
+        "Response Without KG(len)":174,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, thank you. Good afternoon. I just wanted to follow up on the previous question, that's regarding the gross margin and also just the pricing environment. And you looks like the mix certainly helped geographically with Europe growing year-over-year and really strong sequential growth in North America. But I would imagine that you're in a pretty beneficial position in terms of pricing, where you're not battling your competitors for orders. So how much of that is helping? And how sustainable do you see that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly. The pricing environment has played a significant role in our improved gross margin. With limited competition for orders, we have been able to maintain pricing discipline and pass through cost increases. Our strong position as a market leader has also allowed us to negotiate favorable terms with suppliers. While we expect some moderation in pricing power in the future, we believe that our pricing strategy will continue to support our gross margin. The geographic mix has also contributed to our margin improvement. Europe's growth and North America's sequential growth have benefited us as these regions typically have higher margins. We believe this mix shift is sustainable, given our strong competitive position in these markets.",
+        "Response With KG(len)":115,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "supply chain",
+            "raw materials",
+            "gross profit"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "supply chain",
+            "raw materials",
+            "gross profit"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Yes. If we see the growth -- as we see growth, yes, I think you'll see some. The business operates to a certain level of the business, where all of your costs get based upon your mix. And if you're down in one area, your costs are a little higher, you feel that. Once the corporation gets to a certain breakeven size, everything becomes kind of a fixed cost after that. And I can have Chris detail that for you a little more when I finish. But when you have that fixed cost coupled with a little bit of margin improvement, that's exactly what you're seeing in the leverage, and we expect that to continue. Chris, do you want to add to that?",
+        "KG":"['net sales', 'operating profit', 'gross margin', 'operating income', 'gross profit', 'adjusted ebitda', 'ebitda margin', 'operating margin', 'net loss', 'expense ratio']",
+        "Answer":"Yes. Nick, just to put it in perspective, going back to the comment I made earlier on where we were pre the cyclical downturn in '19 and pre-COVID and where we are today. So ROI margin has grown by 120 basis points. That's entirely opex as a percentage of sales. It's entirely operating leverage. The gross margin is effectively flat. And so back to Mike's point, there's a lot of puts and takes that go on in the mix of the business, but this is an operating leverage model. And the more that we can drive in terms of sales on GP on opex efficiently, that's what really drives the OI margin where it is. So that's the big picture.",
+        "Answer(len)":120,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. If we see the growth -- as we see growth, yes, I think you'll see some. The business operates to a certain level of the business, where all of your costs get based upon your mix. And if you're down in one area, your costs are a little higher, you feel that. Once the corporation gets to a certain breakeven size, everything becomes kind of a fixed cost after that. And I can have Chris detail that for you a little more when I finish. But when you have that fixed cost coupled with a little bit of margin improvement, that's exactly what you're seeing in the leverage, and we expect that to continue. Chris, do you want to add to that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let me elaborate on the leverage we are witnessing. As we experience growth, we anticipate seeing some positive impact on leverage. The business operates at a level where costs are determined by the mix of products and services. If there is a decline in one area, our costs tend to increase, and we feel the impact. However, once the corporation reaches a certain breakeven size, most costs become fixed. When we combine these fixed costs with even a slight improvement in our margins, we see the leverage that is reflected in our results. We expect this trend to continue in the future.",
+        "Response Without KG(len)":103,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. If we see the growth -- as we see growth, yes, I think you'll see some. The business operates to a certain level of the business, where all of your costs get based upon your mix. And if you're down in one area, your costs are a little higher, you feel that. Once the corporation gets to a certain breakeven size, everything becomes kind of a fixed cost after that. And I can have Chris detail that for you a little more when I finish. But when you have that fixed cost coupled with a little bit of margin improvement, that's exactly what you're seeing in the leverage, and we expect that to continue. Chris, do you want to add to that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'operating profit', 'gross margin', 'operating income', 'gross profit', 'adjusted ebitda', 'ebitda margin', 'operating margin', 'net loss', 'expense ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our business operates with certain fixed costs based on our sales mix. If we have a shortfall in one area, our costs increase, impacting our profitability. However, once we reach a specific break-even point, most of our costs become fixed. Combining this with even a small improvement in margins can lead to significant leverage and improved profitability, which we anticipate will continue.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin",
+            "operating leverage"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "operating leverage"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Got it. Very helpful. If I can sneak one more. Free cash flow generation, very strong given the environment. Chris, it sounds like you got the right formula for working capital management. Maybe can you talk about the structural nature of free cash flow in a strong growing demand environment. Is this the new normal for Arrow to have positive free cash flow in this environment?",
+        "KG":"['fair value', 'comprehensive income', 'operating activities', 'net cash', 'interest expense', 'interest rate', 'cash equivalents', 'discount rate', 'interest rate swap', 'net of tax', 'credit facility', 'term loan', 'goodwill impairment', 'net loss', 'income tax', 'retained earnings', 'revolving credit', 'intangible asset', 'excess cash flow', 'unrealized loss', 'foreign exchange', 'common stock', 'tax expense', 'notional value', 'cash flow', 'product line', 'discontinued operations', 'balance sheet', 'purchase price', 'working interests', 'investment income', 'net proceeds', 'unrealized gain', 'tax benefit', 'cash dividend', 'ground lease', 'net sales', 'net investment', 'level 2', 'investment securities', 'present value', 'parent company', 'long-term debt', 'hedge accounting', 'pension plan', 'interest rate floor', 'restricted account', 'life insurance', 'noninterest expense', 'operating lease', 'financial statements', 'advance payment', 'administrative expenses', 'tax rate', 'net debt', 'fixed interest rate', 'short-term investments', 'crude oil', 'leverage ratio', 'restricted cash', 'call option', 'forward contract', 'net interest income', 'capital structure', 'preferred dividend', 'prepayment penalty', 'income approach', 'corporate income', 'fixed-rate payment', 'valuation approach', 'cash flow swap', 'share repurchase', 'adjusted ebitda', 'equity method', 'debt service', 'operating margin', 'u.s. treasury', 'open market', 'level 3', 'lease payments', 'coverage ratio', 'market price', 'contingent liability', 'operating profit', 'current assets', 'non-cash charge', 'risk management', 'loan loss provision', 'non-interest income', 'maturity date', 'tax return', 'annual return', 'pretax earnings', 'income statements', 'nonoperating expense']",
+        "Answer":"Yes. I wouldn't go so far to say it's the new normal. I mean the reality is back to Mike's comments on if we had more, we'd ship more. Ideally, if you were to take the current baseline of sales, we have a few hundred million more of inventory than we have today. Not crazy amounts higher, but we definitely have more inventory. And typically, in a window like of growth like we're going through now, you would see those additions coming in. But because of the supply constraints, it's a little tougher. So that will normalize over time. But that said, I think we can continue to manage our collections and our payables very tightly as well as those inventory turns and we will. And that has been a focus over the last 12 months. We generated over $700 million in cash, and it will continue to be a focus.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Very helpful. If I can sneak one more. Free cash flow generation, very strong given the environment. Chris, it sounds like you got the right formula for working capital management. Maybe can you talk about the structural nature of free cash flow in a strong growing demand environment. Is this the new normal for Arrow to have positive free cash flow in this environment?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our strong free cash flow generation in this challenging environment reflects our deliberate and disciplined approach to working capital management. We've implemented several initiatives to optimize our inventory levels, improve our trade terms, and enhance our supply chain efficiency. These efforts have enabled us to generate positive free cash flow even in a period of significant growth. Looking forward, we believe that these structural changes will continue to support strong free cash flow generation, even in a more normalized demand environment. We are confident that our robust financial position will allow us to continue investing in our business and executing our long-term growth strategy.",
+        "Response Without KG(len)":104,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Very helpful. If I can sneak one more. Free cash flow generation, very strong given the environment. Chris, it sounds like you got the right formula for working capital management. Maybe can you talk about the structural nature of free cash flow in a strong growing demand environment. Is this the new normal for Arrow to have positive free cash flow in this environment?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'comprehensive income', 'operating activities', 'net cash', 'interest expense', 'interest rate', 'cash equivalents', 'discount rate', 'interest rate swap', 'net of tax', 'credit facility', 'term loan', 'goodwill impairment', 'net loss', 'income tax', 'retained earnings', 'revolving credit', 'intangible asset', 'excess cash flow', 'unrealized loss', 'foreign exchange', 'common stock', 'tax expense', 'notional value', 'cash flow', 'product line', 'discontinued operations', 'balance sheet', 'purchase price', 'working interests', 'investment income', 'net proceeds', 'unrealized gain', 'tax benefit', 'cash dividend', 'ground lease', 'net sales', 'net investment', 'level 2', 'investment securities', 'present value', 'parent company', 'long-term debt', 'hedge accounting', 'pension plan', 'interest rate floor', 'restricted account', 'life insurance', 'noninterest expense', 'operating lease', 'financial statements', 'advance payment', 'administrative expenses', 'tax rate', 'net debt', 'fixed interest rate', 'short-term investments', 'crude oil', 'leverage ratio', 'restricted cash', 'call option', 'forward contract', 'net interest income', 'capital structure', 'preferred dividend', 'prepayment penalty', 'income approach', 'corporate income', 'fixed-rate payment', 'valuation approach', 'cash flow swap', 'share repurchase', 'adjusted ebitda', 'equity method', 'debt service', 'operating margin', 'u.s. treasury', 'open market', 'level 3', 'lease payments', 'coverage ratio', 'market price', 'contingent liability', 'operating profit', 'current assets', 'non-cash charge', 'risk management', 'loan loss provision', 'non-interest income', 'maturity date', 'tax return', 'annual return', 'pretax earnings', 'income statements', 'nonoperating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Absolutely. I'd be happy to address the topic of structural nature of free cash flow in a strong, growing demand environment.\n\nWe are pleased that we have been able to deliver strong free cash flow generation despite the challenges posed by the current environment. This reflects the effectiveness of our working capital management strategies. However, we believe that the current level of free cash flow is not necessarily the new normal. In a highly competitive market with strong demand, it's important to manage working capital and make strategic investments to maintain our growth trajectory. Our focus remains on balancing short-term cash generation with long-term growth opportunities.",
+        "Response With KG(len)":106,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,37 @@
+{
+  "HRB_q3_2021.txt": {
+    "0": {
+      "question": "And, Jeff, I know this might be way too early, but I'm curious on your Emerald Card. Obviously, you're trying and you have improved that product. Any signs or statistics that you can talk about that could show that consumers are using it just for more than getting their tax refund and taking that -- and spending that tax refund?",
+      "answer": [
+        "Yeah. And I appreciate the question a lot because I want to make sure to distinguish what we're doing this year with Emerald Card versus what we're building is separate for Emerald Card for the future when we talk about financial products because those are really different things. This year in Emerald Card, as Tony mentioned, we definitely saw some benefit from stimulus payments being loaded onto the card. This year, we enabled the ability to digitally provision the card into Google Pay or Apple Pay, and we've seen a significant increase in the usage of the card as it relates to that.\nThat's this year. That's quite different than building a fully featured mobile bank that were in development in now, and that will start to launch in iterations over the next year. And a lot more to say on that as we get deeper into the next year. But I just wanted to make sure to draw that distinction."
+      ],
+      "KG_terms": [
+        "operating activities",
+        "income tax",
+        "net cash",
+        "tax benefit",
+        "current assets",
+        "tax expense",
+        "tax rate",
+        "effective tax rate",
+        "administrative expenses",
+        "interest expense",
+        "real estate",
+        "cash flow",
+        "estate tax",
+        "third party",
+        "minority interest"
+      ],
+      "question_terms": [
+        "tax refund"
+      ],
+      "answer_terms": [
+        "increase in"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "increase in"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"OK, great. And then just on the margin expansion. Obviously, you had, I think, 160 bps you mentioned for the year, a little more than 100 on the growth side. As we look out and with the restructuring, do you see in 2020, I assume you're still sort of targeting that 100 bps plus overall margin expansion.\nDo you see it favoring the gross profit line more than operating expense line or any color on that?",
+        "KG":"['operating income', 'ebitda margin']",
+        "Answer":"Yeah. So we -- again, a lot of it is just driven by mix and high-value products. And then that's supported with improvements and efficiencies. So we would look at probably 70% to 80% of the growth coming on the gross margin line and then the balance coming from leveraging opex.",
+        "Answer(len)":51,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK, great. And then just on the margin expansion. Obviously, you had, I think, 160 bps you mentioned for the year, a little more than 100 on the growth side. As we look out and with the restructuring, do you see in 2020, I assume you're still sort of targeting that 100 bps plus overall margin expansion.\nDo you see it favoring the gross profit line more than operating expense line or any color on that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. As we look ahead to 2020, we remain committed to our goal of expanding our margins. We see opportunities for continued improvement in both our gross profit and operating expense lines. On the gross profit side, we expect to benefit from ongoing cost reduction initiatives and favorable product mix. On the operating expense side, we are implementing restructuring measures that will streamline our operations and improve our efficiency. We believe these efforts will enable us to achieve our target of 100 basis points of margin expansion in 2020.",
+        "Response Without KG(len)":89,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK, great. And then just on the margin expansion. Obviously, you had, I think, 160 bps you mentioned for the year, a little more than 100 on the growth side. As we look out and with the restructuring, do you see in 2020, I assume you're still sort of targeting that 100 bps plus overall margin expansion.\nDo you see it favoring the gross profit line more than operating expense line or any color on that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding margin expansion, we achieved a 160 basis point increase this year, with over 100 basis points from growth. Looking ahead to 2020, we aim to maintain our target of 100 basis points or more in overall margin expansion, while also considering the impact of our restructuring efforts.\n\nIn terms of where we see the expansion coming from, it is too early to say definitively. However, we anticipate that it could potentially favor the gross profit line more than the operating expense line. This is due to a number of factors, including our continued focus on cost optimization and efficiency initiatives.\n\nWe will provide more specific guidance on our margin expansion targets and the drivers behind them when we announce our 2020 financial outlook later this year.",
+        "Response With KG(len)":127,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin"
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

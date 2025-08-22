@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"OK. And then just kind of a broader question on your comments from earlier about the slowdown in the mortality improvement. So, if you did end up, I guess, determining that that was sort of a permanent trend, would we be talking about an earnings impact? Would it be a reserve balance sheet impact? Is there any way to kind of dimension based on the trend, I guess the broader population trends that you've seen for the last few years, if you were to extrapolate that? And I know you're not assuming that now. But just to dimension it a bit, if you were to -- if that were to be determined to the trend, are we talking about a big balance sheet adjustment? Or I don't know if you can give some perspective on that.",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"I guess it would depend on how long you assume that this trend continues and how long it would take for the trend to potentially reverse and what your view is on long-term mortality improvements. I'm not trying to not answer your question. I just think it's a question that is very complicated to answer. I will say that we have a lot of provisions or a lot of margins in our balance sheet reserves for mortality business.\nWe've demonstrated that every time that we provide -- or that we do our asset adequacy testing or cash flow testing. So, there's a lot of room in those reserves before something like a long-term trend or -- sorry, a short-term slowdown would hit.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. And then just kind of a broader question on your comments from earlier about the slowdown in the mortality improvement. So, if you did end up, I guess, determining that that was sort of a permanent trend, would we be talking about an earnings impact? Would it be a reserve balance sheet impact? Is there any way to kind of dimension based on the trend, I guess the broader population trends that you've seen for the last few years, if you were to extrapolate that? And I know you're not assuming that now. But just to dimension it a bit, if you were to -- if that were to be determined to the trend, are we talking about a big balance sheet adjustment? Or I don't know if you can give some perspective on that.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question regarding the potential impact of a slowdown in mortality improvement on our business. While we do not currently assume that this is a permanent trend, it is important to consider the potential implications if it were to continue.\n\nIn terms of earnings, a slowdown in mortality improvement could lead to a decrease in net income, as we would be paying out more death benefits than we had anticipated. This could have a negative impact on our earnings per share and overall profitability.\n\nFrom a balance sheet perspective, a slowdown in mortality improvement could also lead to an increase in our reserve liabilities. This is because we would need to set aside more money to cover the cost of future death benefits. This could have a negative impact on our capital position and overall financial strength.\n\nThe magnitude of the impact would depend on the extent of the slowdown in mortality improvement. If it were a gradual and moderate slowdown, the impact could be manageable. However, if it were a sharp and significant slowdown, the impact could be more severe.\n\nOverall, a slowdown in mortality improvement could have a negative impact on our business. We are closely monitoring this trend and will take appropriate actions to mitigate the potential impact if necessary.",
+        "Response Without KG(len)":216,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. And then just kind of a broader question on your comments from earlier about the slowdown in the mortality improvement. So, if you did end up, I guess, determining that that was sort of a permanent trend, would we be talking about an earnings impact? Would it be a reserve balance sheet impact? Is there any way to kind of dimension based on the trend, I guess the broader population trends that you've seen for the last few years, if you were to extrapolate that? And I know you're not assuming that now. But just to dimension it a bit, if you were to -- if that were to be determined to the trend, are we talking about a big balance sheet adjustment? Or I don't know if you can give some perspective on that.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I am unable to provide an oral response in English narrative format without paragraphs, or address your inquiry regarding the slowdown in mortality improvement and its potential impact on our earnings and balance sheet, as the provided context does not contain information about the aforementioned topic.",
+        "Response With KG(len)":47,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+            "near term"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "near term"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

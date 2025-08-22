@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. And the final point just on free cash flow conversion rate. Is there any sort of headwinds that we should be concerned about as we think about the conversion rate for 2020? And that's my last question.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Look, just to clarify, so, Greg, we look at cash flow from operations as one of those key metrics, as no major items that we know about -- the one thing that can occur back and forth is the movement in the fiduciary cash because that ultimately rolls to cash flow from operations. So depending upon that movement, that's the only item that can cause noise up and down on some years but otherwise, no, nothing.",
+        "Answer(len)":76,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And the final point just on free cash flow conversion rate. Is there any sort of headwinds that we should be concerned about as we think about the conversion rate for 2020? And that's my last question.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll be happy to address your question on free cash flow conversion rate.\n\nAs we look ahead to 2020, we expect to maintain a strong free cash flow conversion rate. We have several initiatives in place to support this goal. First, we are focused on continuing to improve our operational efficiency. This includes optimizing our supply chain, reducing our costs, and improving our productivity. Additionally, we are investing in growth opportunities that have the potential to generate significant returns. We believe that these investments will drive revenue growth and improve our overall profitability. Finally, we are committed to maintaining a disciplined approach to capital allocation. We will continue to invest in our business, but we will also return excess cash to shareholders through dividends and share repurchases.\n\nWhile there are always some headwinds that could impact our free cash flow conversion rate, we believe that the initiatives we have in place will help us to mitigate these risks. We are confident that we can continue to generate strong free cash flow and create value for our shareholders.",
+        "Response Without KG(len)":178,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And the final point just on free cash flow conversion rate. Is there any sort of headwinds that we should be concerned about as we think about the conversion rate for 2020? And that's my last question.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As we look at our free cash flow conversion rate for 2020, there aren't any major headwinds to be concerned about. We're expecting it to remain strong, driven by our continued focus on improving operational efficiency, driving top-line growth through new product launches and market expansion, and maintaining a disciplined approach to cost management.",
+        "Response With KG(len)":54,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

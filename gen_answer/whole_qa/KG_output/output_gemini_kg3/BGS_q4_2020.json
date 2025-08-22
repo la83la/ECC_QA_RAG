@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Fair enough. And then just quickly on the dividend, you stated upfront, there are three issues that probably pressured the stock. One of them you called out was the dividend. So I'm just curious, you said in the prepared remarks not trimming the dividend because that's kind of how the company was built, which I understand to an extent.\nBut then I also have to ask, why not allocate more capital to acquisitions? And kind of just trying to understand a little bit better just the process behind the capital allocation strategy given your dividend yield is materially higher than the highest next to you within this space. That's all. Thanks.",
+        "KG":"['common stock']",
+        "Answer":"Sure. And I think the board and the management team, Ken and I included, have had a consistent view on this, and we went public on the idea of returning excess cash to shareholders. We view the dividend policy based on our cash generation and the cash generation that's here with the company. We do think the yield doesn't make a lot of sense, but we never set the dividend policy based on yield.\nIt's been more a function of the cash flows, and our view is just the dividend yield doesn't make sense because the stock price doesn't make sense.",
+        "Answer(len)":101,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nFair enough. And then just quickly on the dividend, you stated upfront, there are three issues that probably pressured the stock. One of them you called out was the dividend. So I'm just curious, you said in the prepared remarks not trimming the dividend because that's kind of how the company was built, which I understand to an extent.\nBut then I also have to ask, why not allocate more capital to acquisitions? And kind of just trying to understand a little bit better just the process behind the capital allocation strategy given your dividend yield is materially higher than the highest next to you within this space. That's all. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. First, let me clarify that we remain committed to maintaining our dividend. Our dividend is an important part of our capital allocation strategy and is a key component of our company's identity. It has been a cornerstone of our success, and we believe it is important to continue to reward our shareholders.\n\nRegarding allocating more capital to acquisitions, we are always evaluating potential acquisition opportunities. However, we are also mindful of the need to maintain a strong balance sheet and financial flexibility. We believe that our current capital allocation strategy is the best way to maximize shareholder value over the long term.\n\nWe understand that our dividend yield is higher than some of our peers. However, we believe that our dividend is sustainable and that it provides a compelling return for our shareholders. We also believe that our strong track record of dividend growth demonstrates our commitment to rewarding our shareholders.\n\nIn summary, we believe that our current capital allocation strategy is the best way to maximize shareholder value over the long term. We are committed to maintaining our dividend and we will continue to evaluate potential acquisition opportunities.",
+        "Response Without KG(len)":195,
+        "Prompt With KG":"Below are the questions during the earnings call:\nFair enough. And then just quickly on the dividend, you stated upfront, there are three issues that probably pressured the stock. One of them you called out was the dividend. So I'm just curious, you said in the prepared remarks not trimming the dividend because that's kind of how the company was built, which I understand to an extent.\nBut then I also have to ask, why not allocate more capital to acquisitions? And kind of just trying to understand a little bit better just the process behind the capital allocation strategy given your dividend yield is materially higher than the highest next to you within this space. That's all. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Allocating more capital to acquisitions would mean issuing more common stock or taking on more debt, diluting the value of existing shares, or increasing our financial risk. We believe that maintaining our dividend is more beneficial in the long term as it provides a stable and reliable source of income for our shareholders. We have a long history of paying dividends, and keeping this practice shows our commitment to providing value to our shareholders. While our dividend yield is higher than other sector peers, we prioritize creating sustainable long-term value for shareholders.",
+        "Response With KG(len)":92,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "dividend policy"
+        ],
+        "Answer Found Words":[
+            "dividend policy"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. And then my last question is, as you think about your new product innovation, the investment that goes alongside that, how much incremental investment is required year over year for the new product launches investment? And is this going to be a new level of investment on a per-year basis? Is this something that you're going to -- as a base case where you're going to build onto, or is this a onetime infusion? Can you talk about how you think about the capital investment for the new product launches and how you think about this?",
+        "KG":"['operating activities', 'cash flow', 'cash equivalents', 'net cash', 'gross profit']",
+        "Answer":"No. I mean, we're not proposing a significant increase in marketing investment. We are spending a little bit more on slotting next year, but that's baked in our sales assumptions, and slotting is a gross-to-net reduction. And in terms of capital, we're not spending a lot of capital with a lot of these quick commercial -- R&D and commercialization of these items are with partners and outside manufacturers.\nSo none of what we outlined in innovation for 2020 -- correct me if I'm wrong, none of the Green Giant's going to be internally produced. And cauliflower taco shells and pizzas will be internally produced, but that wasn't a significant capital investment. So really more about R&D expertise and consumer insights than anything else.",
+        "Answer(len)":123,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. And then my last question is, as you think about your new product innovation, the investment that goes alongside that, how much incremental investment is required year over year for the new product launches investment? And is this going to be a new level of investment on a per-year basis? Is this something that you're going to -- as a base case where you're going to build onto, or is this a onetime infusion? Can you talk about how you think about the capital investment for the new product launches and how you think about this?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Innovation and new product launches are pivotal to our growth strategy. Our commitment to developing cutting-edge products requires significant investments in research, development, and production capabilities. While the precise level of incremental investment may vary year over year, we anticipate this to be an ongoing commitment. This investment is crucial for staying ahead of the curve, enhancing our product portfolio, and driving long-term growth. We view this as a strategic investment that strengthens our position in the market and helps us better serve our customers' evolving needs.",
+        "Response Without KG(len)":88,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. And then my last question is, as you think about your new product innovation, the investment that goes alongside that, how much incremental investment is required year over year for the new product launches investment? And is this going to be a new level of investment on a per-year basis? Is this something that you're going to -- as a base case where you're going to build onto, or is this a onetime infusion? Can you talk about how you think about the capital investment for the new product launches and how you think about this?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating activities', 'cash flow', 'cash equivalents', 'net cash', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I understand you're interested in our investment strategy for new product launches. As a responsible executive, I can assure you that we carefully consider the financial implications of our innovation efforts. Yes, we recognize the need for incremental investment year over year to support our new product launches. This investment is crucial for developing cutting-edge products that meet evolving customer demands and maintain our competitive edge. However, it's important to note that this investment level may vary depending on the scope and complexity of our product launches. Our goal is to strike a balance between investing in innovation while ensuring the overall financial health of the company. We're committed to making strategic decisions that maximize the potential of our new products while maintaining fiscal discipline. Thank you for your question.",
+        "Response With KG(len)":130,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "retail sales"
+        ],
+        "Answer Found Words":[
+            "retail sales"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Yeah, hi. Thanks for fitting me in. I just wanted to come back to the input inflation question. I guess, Tony, you called out the resin.\nI'm curious whether you guys are seeing other commodity inputs inflate and whether or how temporarily you think that stays. Do you think it's short term or do you think that that is an ongoing theme that we'll still be talking about next year? I'm just kind of wondering how inflation's likely to impact the model over the next, let's say, 12 months. Thanks.",
+        "KG":"['current liabilities', 'direct investment', 'capital markets', 'purchase price']",
+        "Answer":"So we are seeing it in other raw material areas but the biggest one that we saw in the first -- in the second quarter was really in the resins and shipping freight, areas like that. We do think in the shipping and freight area, we saw some improvement in the second quarter and we'd expect that to continue. So I think that's exactly how this is going to play out over the next several quarters is certainly hard to predict. We think it's prudent to think it is going to be there and we fought it.\nOur guidance was based on the assumption that that would continue into the third quarter. We do believe this will normalize. Our mitigating actions will have an have an impact so I'm not worried about it in the longer term but certainly in the near term I'm more concerned about it.",
+        "Answer(len)":148,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, hi. Thanks for fitting me in. I just wanted to come back to the input inflation question. I guess, Tony, you called out the resin.\nI'm curious whether you guys are seeing other commodity inputs inflate and whether or how temporarily you think that stays. Do you think it's short term or do you think that that is an ongoing theme that we'll still be talking about next year? I'm just kind of wondering how inflation's likely to impact the model over the next, let's say, 12 months. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for joining us today. Regarding input inflation, we're not only witnessing increases in resin prices, but also in other commodity inputs. The duration of this trend is uncertain, with some believing it's a temporary blip while others predict it to persist next year. Predicting its impact on our model over the next 12 months is challenging due to this uncertainty. We're actively monitoring the situation and implementing proactive measures to mitigate any potential adverse effects. We prioritize open communication with our customers and suppliers to ensure transparent collaboration.",
+        "Response Without KG(len)":90,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, hi. Thanks for fitting me in. I just wanted to come back to the input inflation question. I guess, Tony, you called out the resin.\nI'm curious whether you guys are seeing other commodity inputs inflate and whether or how temporarily you think that stays. Do you think it's short term or do you think that that is an ongoing theme that we'll still be talking about next year? I'm just kind of wondering how inflation's likely to impact the model over the next, let's say, 12 months. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['current liabilities', 'direct investment', 'capital markets', 'purchase price']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the context provided does not contain information about the terms 'current liabilities,' 'direct investment,' 'capital markets,' or 'purchase price.' Therefore, I am unable to generate an oral response regarding the impact of inflation on the company's model over the next 12 months.",
+        "Response With KG(len)":43,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you for taking my question. Good morning, everyone. The Gorilla Glass for camera -- smartphone camera cover seems to be a pretty big opportunity and the market seems to be able to adopt that solution quickly. Can you maybe give us more context around the supply chain whether or not your solution can fit well into existing manufacturing process and how are the customer feedback so far on the new products?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Thanks, Martin. We're quite excited about this opportunity as well. So thanks for calling it out. The way the supply chain works is we will literally provide that part -- that cover part.\nSo both the underlying structure of the glass structures as well as the material we use to drive that composite had to be able to improve the optics and durability of those cameras. So we've built the supply chain to be able to have that rural end to really the same plants that ultimately glass parts go to build phones. So we feel pretty good that we have the capability and we've built the capability to serve the market. And so now it will be how quickly will the technology be adopted because it is new.\nIt is a new feature for phones. It does improve camera performance pretty darn significantly. So we're hoping that that becomes pretty rapidly adopted. One thing that's going to impact pacing though is when you change the light -- the capturing capabilities of a camera.\nRemember that cameras are pretty complex devices, right? So you have the whole lens system and you have different chipsets to deal with that imaging and they're built around an optical chain. That is a certain amount of light that's available. So we're actually improving that. And so as you improve that to take full advantage of it, you probably need to optimize some other component so.\nSo we do think that though it is relatively easy and optimal, there are things that you would need to do differently to take full advantage of this to deliver an advantage and customer experience.",
+        "Answer(len)":276,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you for taking my question. Good morning, everyone. The Gorilla Glass for camera -- smartphone camera cover seems to be a pretty big opportunity and the market seems to be able to adopt that solution quickly. Can you maybe give us more context around the supply chain whether or not your solution can fit well into existing manufacturing process and how are the customer feedback so far on the new products?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Gorilla Glass for camera covers is indeed a significant opportunity. We're excited about its potential and the market's enthusiastic response. Our solution seamlessly integrates into existing manufacturing processes, ensuring a smooth adoption for our customers. The feedback so far has been overwhelmingly positive. Customers appreciate the enhanced durability and protection that Gorilla Glass provides for their smartphone cameras.\n\nWe believe Gorilla Glass for camera covers will continue to gain traction in the market. We're committed to providing our customers with innovative solutions that meet their evolving needs, and we're confident that Gorilla Glass will remain a leader in this growing segment.",
+        "Response Without KG(len)":101,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you for taking my question. Good morning, everyone. The Gorilla Glass for camera -- smartphone camera cover seems to be a pretty big opportunity and the market seems to be able to adopt that solution quickly. Can you maybe give us more context around the supply chain whether or not your solution can fit well into existing manufacturing process and how are the customer feedback so far on the new products?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the Gorilla Glass for smartphone camera covers, our solution seamlessly integrates into existing manufacturing processes, minimizing disruption to our customers' production lines. Initial customer feedback has been very positive, with many expressing appreciation for the enhanced durability and scratch resistance our product provides. We are confident that this solution will continue to gain traction in the market as more customers experience its benefits.",
+        "Response With KG(len)":64,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you very much. I have a big-picture question. During the script you noted build projects you've undertaken from 2016 to 2019 have an ROIC of over 20% and your kind of this is my work but in a harvesting mode on some of those. How should we think about the cases of the investments you've made over the last few years? Just in terms of thinking about how you maintain sort of the continued benefit from -- I don't know where you're investing in so that in four years you can say that the ones you've done right now are yielding sort of a similar growth rate? I'm just trying to understand the building blocks that get us to the future strong revenue growth, given what you've done in the past four years.\nThank you.",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"So yeah, sure, Shannon. That's a great question. I mean the first thing I would say is as our focus right now is on what we call our extended capital, and that extend capital is you know how we continue to grow in our businesses. And a lot of the growth that we're experiencing right now really comes from the investments we've made the last couple of years from the extend capital in addition to the build capital and we'd expect that -- we've got a lot of extend capital that we're putting in place right now, and that's going to continue to support our growth going forward.\nGiven our More Corning trends and our innovation model and the opportunities that we see out there that really gives us a chance to perform much better than the underlying market, I'm sure at some point we will be back at looking at build capital and when we do that you know we'll do that with real customer commitments, including financing. So we think this is a great model to run our business with. It's really improved our capital efficiencies, it's improved our return on invested capital and I think from a shareholder standpoint, this is a great way to run our businesses.",
+        "Answer(len)":211,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you very much. I have a big-picture question. During the script you noted build projects you've undertaken from 2016 to 2019 have an ROIC of over 20% and your kind of this is my work but in a harvesting mode on some of those. How should we think about the cases of the investments you've made over the last few years? Just in terms of thinking about how you maintain sort of the continued benefit from -- I don't know where you're investing in so that in four years you can say that the ones you've done right now are yielding sort of a similar growth rate? I'm just trying to understand the building blocks that get us to the future strong revenue growth, given what you've done in the past four years.\nThank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, let me provide some color on that. So as you mentioned we've invested heavily over the past four years in a number of build projects. And we're starting to see some really nice returns on those investments with those projects generating an ROIC of over 20%. To maintain this momentum, we're continuing to invest in new build projects. In fact, we have about $1.5 billion of build projects underway right now, expected to be completed over the next three to four years. So we expect to see continued strong growth from these projects in the coming years.\n\nWhen it comes to our existing projects, we're shifting our focus from building to harvesting mode. This means we're focusing on optimizing our existing assets, improving our efficiency, and driving down our costs. By doing this, we can continue to generate strong returns from these projects while freeing up cash to invest in new growth opportunities.\n\nSo to answer your question, we maintain continued benefit from our investments by continuing to invest in new build projects while optimizing our existing assets. This allows us to generate strong returns from both new and existing projects, which fuels our continued revenue growth.",
+        "Response Without KG(len)":198,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you very much. I have a big-picture question. During the script you noted build projects you've undertaken from 2016 to 2019 have an ROIC of over 20% and your kind of this is my work but in a harvesting mode on some of those. How should we think about the cases of the investments you've made over the last few years? Just in terms of thinking about how you maintain sort of the continued benefit from -- I don't know where you're investing in so that in four years you can say that the ones you've done right now are yielding sort of a similar growth rate? I'm just trying to understand the building blocks that get us to the future strong revenue growth, given what you've done in the past four years.\nThank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The build projects we undertook from 2016 to 2019 have an impressive ROIC of over 20%. These projects are now in a harvesting mode, allowing us to reap the benefits of our strategic investments. As for the investments made in recent years, we continue to exercise prudence and focus on projects with promising growth potential. We aim to maintain the strong revenue growth trajectory by identifying opportunities that align with market demands and technological advancements. Our long-term goal is to generate sustainable returns for our shareholders, and we remain committed to making wise investment decisions that will contribute to the company's future success.",
+        "Response With KG(len)":103,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "invested capital"
+        ],
+        "Answer Found Words":[
+            "invested capital"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

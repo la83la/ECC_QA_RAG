@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. Thanks for all the details. And then also on your titanium and titanium-based alloy products, it looked like that revenue stream sequentially declined, which is likely from the widebody frame destocking. But I just want to make sure if that's all it is, because it looks like it went up sequentially in the previous quarter, but it's down this time. So just want to make sure if it's largely still driven by the widebody or if there are other things going on?",
+        "KG":"['price target']",
+        "Answer":"Yes. Good question, Paretosh. There's -- obviously, the widebody issue and I'd say, general destocking in aerospace and airframe. The other thing that's going on, and we talked about it briefly is the armor plate transition. So armor is going to be down a little bit only because of a transition in major programs. We expect it to be back of -- coming back stronger in the second half. And clearly, as we look into the second half, we start to see the signs of the jet engine recovery that are very positive. So we know it's coming. We just can't exactly predict when. But we think, as we mentioned earlier, that the supply chain destocking will make great progress on titanium in 2021. And then the armor should come back in the back half of the year. But it's a combo.",
+        "Answer(len)":142,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thanks for all the details. And then also on your titanium and titanium-based alloy products, it looked like that revenue stream sequentially declined, which is likely from the widebody frame destocking. But I just want to make sure if that's all it is, because it looks like it went up sequentially in the previous quarter, but it's down this time. So just want to make sure if it's largely still driven by the widebody or if there are other things going on?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"empty",
+        "Response Without KG(len)":1,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thanks for all the details. And then also on your titanium and titanium-based alloy products, it looked like that revenue stream sequentially declined, which is likely from the widebody frame destocking. But I just want to make sure if that's all it is, because it looks like it went up sequentially in the previous quarter, but it's down this time. So just want to make sure if it's largely still driven by the widebody or if there are other things going on?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"empyt",
+        "Response With KG(len)":1,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

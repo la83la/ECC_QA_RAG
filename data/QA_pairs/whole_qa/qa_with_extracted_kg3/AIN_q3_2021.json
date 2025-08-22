@@ -1,0 +1,72 @@
+{
+  "AIN_q3_2021.txt": {
+    "0": {
+      "question": "Got it. Helpful. And then just shifting to the F-35. Obviously, you guys articulated the new plan from Lockheed. I mean are you guys going to be dealing with any sort of inventory destock? I mean those original plans, I think called for maybe close to 170 units this year moving to 180. Are you going to have to deal with any excess capacity? Presumably, there is going to be a headwind on revenue as that program flattens out, but anything else on the destock or maybe excess capacity weighing on margins that we should be aware of?",
+      "answer": [
+        "I don't see any destocking challenge anything of that severity. It's more of the revenue pressure and managing the production through the next couple of years and trying to keep it at a level rate so that we can be most effective, most cost-effective in the factory with our suppliers as well."
+      ],
+      "KG_terms": [
+        "gross profit"
+      ],
+      "question_terms": [
+        "excess capacity"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    },
+    "1": {
+      "question": "Okay. Yeah, I mean, I think some of the energy issues in China. So I hear you there. And then I just wanted to switch gears. Lockheed is talking about pretty meaningful supply chain issues on the military side. So not necessarily inflation and logistics per se, it seems like maybe more so shortages, I guess, we'll learn more later. But are you guys seeing any of that on your side, real genuine, we can't get you the parts, supply chain issues on the military side. And do you have any visibility into any inventory building up on the military side for you guys because of that?",
+      "answer": [
+        "Yeah, we don't really see it or I should say, we don't really experience it. We start with raw materials of fiber and resin and we make a lot of our components. We're not buying a lot of manufactured components that we assemble them into subsystems. So the products that we make were earlier in the supply chain and we seem to be doing OK. I will say, the behavior we see out there and includes Albany as well, where we've added a little extra inventory for cushion is probably driving capacity constraints in -- at suppliers in general. So I imagine that's what Lockheed is referring to it in addition to the logistics and shipping challenges from all over the world. So we're not having that same experience though."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "gross profit",
+        "net cash",
+        "net sales",
+        "operating margin",
+        "gross profit margin",
+        "profit margin",
+        "operating income",
+        "purchase price",
+        "operating activities",
+        "adjusted ebitda",
+        "operating profit",
+        "cash flow",
+        "advance payment",
+        "capital expenditure",
+        "holding costs",
+        "non-cash charge",
+        "interest expense",
+        "tax benefit",
+        "days sales outstanding",
+        "capital benefit",
+        "intangible asset",
+        "long-term debt",
+        "capitalized interest",
+        "net of tax",
+        "unit sales"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain",
+        "as well",
+        "raw materials"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": [
+        "as well",
+        "raw materials"
+      ]
+    }
+  }
+}

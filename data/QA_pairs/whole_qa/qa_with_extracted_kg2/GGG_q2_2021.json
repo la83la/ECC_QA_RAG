@@ -1,0 +1,127 @@
+{
+  "GGG_q2_2021.txt": {
+    "0": {
+      "question": "[Speech Overlap] some of the supply chain concerns out there, Mark, are you seeing customer behavior indicative of over-ordering, overstocking, can you maybe speak to that? And then also maybe comment on where exactly you have the largest supply chain-related bottlenecks right now? What your greatest areas of concern might be? Thank you.",
+      "answer": [
+        "Yeah, Matt. It's hard to say that there is none of that happening in terms of people ordering in advance and trying to get ahead of the curve. So, I would speculate that some of that is happening, but we haven't been able to quantify it. I don't think that's a real big concern for us. I think we're experiencing really the same things that all other industrial companies are experiencing. We haven't really seen anything with respect to Graco that's too dissimilar from what we're hearing from our competitors and what we're picking up from the channel partners that we deal with around the globe.\nWe're having supply chain issues across the business. So, I don't want to understate what's happening in terms of like Industrial and Process. But, for sure, in the Contractor business where the demand -- and even out-the-door sales demand has still been very robust. That's an area where I think we've seen the most pressure year-to-date. The channel partners that we deal with, I think, at this point are still hoping to get their inventories up a little bit from where they are at today. And so, as we're able to deliver more product to them, hopefully that situation gets better."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "cash flow",
+        "organic sales",
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "gross profit",
+        "operating expense",
+        "deferred revenue",
+        "pro forma",
+        "organic growth",
+        "profit margin",
+        "production costs",
+        "operating activities",
+        "foreign exchange",
+        "bottom line",
+        "long term",
+        "unit sales",
+        "net sales",
+        "net cash",
+        "run rate",
+        "capital improvement",
+        "aggregate demand"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Yeah. Thanks. Just wanted to stay on the topic of supply chain. So, it certainly seems like you've been building inventory. Obviously you've also been seeing substantial growth in the business. Just curious how you would characterize it. Are you building excess buffer inventory that you expect to monetize later this year or next year? Is that just a function of the higher cost of inventory or is there something else going on there?",
+      "answer": [
+        "I think the inventory increase has been somewhat reflective of the business levels. And obviously as our Industrial and Process businesses picked up compared to where they were at the beginning of the year or, let's say, in Q3 or Q4 when we were actually not seeing a lot of throughput in the factories and now producing goods, I mean the inventory levels have come up from that standpoint. So, it feels to us like it's a natural increase. There isn't anything really funny going on there.\nOf course, we're trying to get ahead of the curve like everyone else when it comes to some of the key components that go into our products. And I think we did a good job of that early on this year, pre-buys and some of the categories that were mentioned to stay ahead of things. And given our cash position and ability to execute on those, I think that those decisions paid out well for us. Obviously, our inventory is high. We all know that, but we have really good levels of customer service and support that's needed. And there isn't really anything strange going on there from my view."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "cash flow",
+        "organic sales",
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "gross profit",
+        "operating expense",
+        "deferred revenue",
+        "pro forma",
+        "organic growth",
+        "profit margin",
+        "production costs",
+        "operating activities",
+        "foreign exchange",
+        "bottom line",
+        "long term",
+        "unit sales",
+        "net sales",
+        "net cash",
+        "run rate",
+        "capital improvement",
+        "aggregate demand"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "customer service"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "customer service"
+      ]
+    },
+    "2": {
+      "question": "Thanks. That's helpful. And then just another question on Contractor. Obviously margins took a step down versus the first quarter. It's pretty inconsistent with normal seasonality. Now it looks like you had some elevated expenses and earnings-based incentives. But could you just provide some color on performance there? And how should we think about margin performance for the remainder of the year, given the more challenging top line comparables in that segment?",
+      "answer": [
+        "Yeah. I think that we tend to look at things maybe on a bit longer-term basis than what our quarterly results might show. So there's always noise and volatility. But when I look at where they're at year-to-date, I feel pretty good about the absolute level of operating profit performance. And I think that they're set up for a good second half as long as the volumes continue to stay where they're at.\nFor sure, when we started the year, none of us really knew, A, how strong the business would be and whether it would be sustained throughout the full year. And so, as we got through Q1 and now into Q2, it became more apparent to us that volumes are strong. We need to make sure that we're reflecting that in our variable costs and expenses, which include incentives and rebates and programs that we do with our key distributors around the world. So, as long as that kind of stays at the current pace, I think that we're in good shape. And we should be setting up for a pretty good second half of the year."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "operating income",
+        "adjusted ebitda",
+        "operating profit",
+        "cash flow",
+        "net sales",
+        "operating leverage",
+        "gross margin",
+        "written premium",
+        "operating ratio",
+        "share repurchase",
+        "organic sales",
+        "tax benefit",
+        "restructuring charge",
+        "bottom line",
+        "balance sheet",
+        "financial performance",
+        "organic growth",
+        "efficiency ratio",
+        "expense ratio",
+        "non-gaap earnings",
+        "gross profit",
+        "ebit margin"
+      ],
+      "question_terms": [
+        "top line"
+      ],
+      "answer_terms": [
+        "operating profit"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "operating profit"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "AGO_q4_2020.txt": {
+    "0": {
+      "question": "Okay, and then just last one. Looking at the outlook for investment income this year, given obviously rates coming down, but potentially getting some offset from yield benefit from allocating some capital to BlueMountain, how do you look at net investment income this year relative to 2019?",
+      "answer": [
+        "Well, we think the opportunity that BlueMountain represents for Assured Investment Management is significant, is timely, it happens right of the perfect opportunity. So as you can see there is going to be pressure in the U.S. without profits income and especially municipal and government markets, we believe having the alternative now and dedicating a percentage of the portfolio to BlueMountain management will be able to not only offset some of that decline but actually show an increase year-over-year in investment income."
+      ],
+      "KG_terms": [
+        "net investment",
+        "operating income",
+        "interest expense",
+        "operating earnings",
+        "business insurance",
+        "non-operating income",
+        "investment income",
+        "after-tax income",
+        "underwriting income",
+        "net expense"
+      ],
+      "question_terms": [
+        "investment income",
+        "net investment"
+      ],
+      "answer_terms": [
+        "investment income"
+      ],
+      "in_A_in_Q": [
+        "investment income"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

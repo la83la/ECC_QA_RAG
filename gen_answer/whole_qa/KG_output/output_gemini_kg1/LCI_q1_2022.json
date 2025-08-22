@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"This is Tim Smith [Phonetic] calling on behalf of Elliott Wilbur. And I'd like to ask a few questions. First, are you facing any potential delays to reaching target gross margin above 30% within your previous target within the next three to five years?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"So the gross margin that we have talked about toward the end of our strategic plan in 2025 are clearly driven by the emergence into our in line from our current pipeline, the bespoke and larger durable assets. To the extent those products are successfully launched, their in-market margins are quite a bit higher than 30s, but we, of course, have -- were expected to be higher -- well higher than the 30s. But we, of course, have margin sharing agreements with those partners, which brings it back down into that sort of range. So while the pressures on our near-term portfolio are being reflected in our near-term results, most of those products would have had lower margin and significantly lower margins by the time we launch. So our overall expectations for 2025 have not changed a great deal from last quarter. It's the near-term results that we're facing those pressures, and we remain optimistic about our pipeline in the out years.",
+        "Answer(len)":162,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThis is Tim Smith [Phonetic] calling on behalf of Elliott Wilbur. And I'd like to ask a few questions. First, are you facing any potential delays to reaching target gross margin above 30% within your previous target within the next three to five years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll address the potential delays to reaching our target gross margin above 30% within the next three to five years. While we remain committed to achieving this goal, it's important to acknowledge that unforeseen challenges may arise. External factors such as economic fluctuations, supply chain disruptions, or shifts in consumer behavior could potentially impact our timeline. We're closely monitoring these factors and remain agile in adapting our strategies to mitigate any potential delays. Internally, we're focused on driving operational efficiencies, optimizing our cost structure, and enhancing our product offerings to maintain a competitive edge. By continuously evaluating our performance and making data-driven decisions, we're confident in our ability to navigate any hurdles and stay on track towards achieving our long-term gross margin target.",
+        "Response Without KG(len)":124,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThis is Tim Smith [Phonetic] calling on behalf of Elliott Wilbur. And I'd like to ask a few questions. First, are you facing any potential delays to reaching target gross margin above 30% within your previous target within the next three to five years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We remain focused on reaching our target gross margin above 30% within the next three to five years. Our strategies to achieve this include expanding our global footprint, optimizing our supply chain, and enhancing our product portfolio. We're confident in our ability to drive profitable growth and deliver long-term value to our shareholders. The company is not facing any potential delays in reaching this target.",
+        "Response With KG(len)":65,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

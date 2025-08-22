@@ -1,0 +1,30 @@
+{
+  "LEG_q2_2021.txt": {
+    "0": {
+      "question": "Okay. That sounds good. And then nice job with the beat and raise. And I guess you've articulated the sales guidance raise, certainly passing through Q2, but then it looks like you've got the acquisitions and the raw material price increases. But when we look at the EPS raise here, arguably, there's much of the Q2 flow-through as well. Are there -- is there anything on the margin front, however, that you're adjusting in your back half of the year outlook that allows for the EPS bump-up?",
+      "answer": [
+        "You're right about what the cause for that increase is. It's largely metal margin. And no, there's not anything that we're adjusting for in the back half. So we would anticipate as we move through the second half of the year, so third quarter, fourth quarter, to see sequential improvement -- quarterly improvement in sales and EBIT margin and in EPS following through with the expectations we've talked about already relative to supply chain constraints and our ability to recover raw material costs and so forth. But no special adjustments."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating margin",
+        "gross margin",
+        "organic growth",
+        "gross profit"
+      ],
+      "question_terms": [
+        "raw material"
+      ],
+      "answer_terms": [
+        "supply chain",
+        "raw material"
+      ],
+      "in_A_in_Q": [
+        "raw material"
+      ],
+      "in_A_not_in_Q": [
+        "supply chain"
+      ]
+    }
+  }
+}

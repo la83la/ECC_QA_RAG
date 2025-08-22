@@ -1,0 +1,88 @@
+[
+    {
+        "Question":"Thanks for taking the question. So just, Dave, to follow up on that so I'm clear. So, you're guiding segment margin overall lower versus, I guess, whatever that, call, 11.8% midpoint for 2021, you're guiding it lower in '22? And then in terms of free cash flow on an absolute basis, is '23 and '24 free cash flow higher than 2021 transaction-adjusted free cash flow just on an absolute basis?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Sure. Let me address both of those, David. On the segment OM rate, you're right to think about the two factors we've described in '22 compared with our increased guidance for 2021. We'll look to offset a portion of the 20 to 30 basis point reduction that we would see from the absence of those rate benefits in '22.\nWe'll look to offset a portion of that 20 to 30 basis points through continued strong operating performance, but not all of the 20 to 30 basis points on the OM rate side. And look, in terms of the '23 and '24 free cash flow, we've got a lot of moving pieces yet to be determined on the tax side, as we mentioned. Things can continue to move as they often do on the pension side. So based on what we know today, I think what's best to say today is we anticipate that healthy growth outlook in '23 and '24 as we get to January and provide more specifics on the '22 level of free cash flow and no more than we could know today in terms of tax legislation and such.\nWe'll provide a bit further detail on the '23 and '24 growth rate in comparison to where we are today also.",
+        "Answer(len)":213,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks for taking the question. So just, Dave, to follow up on that so I'm clear. So, you're guiding segment margin overall lower versus, I guess, whatever that, call, 11.8% midpoint for 2021, you're guiding it lower in '22? And then in terms of free cash flow on an absolute basis, is '23 and '24 free cash flow higher than 2021 transaction-adjusted free cash flow just on an absolute basis?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, we anticipate a modest decrease in our segment margin from the 11.8% midpoint we achieved in 2021. However, we remain confident in our long-term margin profile. Regarding free cash flow, we expect both 2023 and 2024 to surpass the 2021 transaction-adjusted free cash flow in absolute terms. This reflects our commitment to driving operational efficiency and prudent capital allocation. We will continue to focus on generating strong cash flow to support our growth initiatives and reward our shareholders.",
+        "Response Without KG(len)":79,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks for taking the question. So just, Dave, to follow up on that so I'm clear. So, you're guiding segment margin overall lower versus, I guess, whatever that, call, 11.8% midpoint for 2021, you're guiding it lower in '22? And then in terms of free cash flow on an absolute basis, is '23 and '24 free cash flow higher than 2021 transaction-adjusted free cash flow just on an absolute basis?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the context does not contain any information related to the terms you mentioned. Therefore, I cannot generate a response to your query based on the provided context.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes, thank you so much for taking the call. So, by the middle of '22, we'll know about the R&D tax credit. And as you look at '23, '24, you're saying, a, we don't have the payroll tax repayment. We have lower capex.\nWe have better ops. And we have less downside in terms of CAS. So, you're basically saying we're going to have considerably better cash flow. And you also have a strong balance sheet, good, low net debt-to-EBITDA ratio.\nYour major peer, basically in a somewhat similar situation although they have CAS going against them, has taken a more aggressive stance toward their strategic use of share repurchase and dividend hikes to return value to shareholders. Your situation looks actually similar, if not better. Is that something you would consider?",
+        "KG":"['price target', 'equity market', 'unit cost', 'gross margin', 'net debt', 'inflection point', 'net interest income', 'operating profit', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'bottom line', 'tax rate', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield', 'balance sheet', 'credit rating', 'cash flow', 'forward contract']",
+        "Answer":"Cai, it's not just something we would consider, we have been articulating throughout the year that we do see a majority of our free cash flow being returned to shareholders over this period. And it is in part why we increased the dividend again this year. And we have committed to at least $3 billion of share repurchase in 2021. You could expect to see those trends for cash returning to shareholders in the next couple of years as well.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, thank you so much for taking the call. So, by the middle of '22, we'll know about the R&D tax credit. And as you look at '23, '24, you're saying, a, we don't have the payroll tax repayment. We have lower capex.\nWe have better ops. And we have less downside in terms of CAS. So, you're basically saying we're going to have considerably better cash flow. And you also have a strong balance sheet, good, low net debt-to-EBITDA ratio.\nYour major peer, basically in a somewhat similar situation although they have CAS going against them, has taken a more aggressive stance toward their strategic use of share repurchase and dividend hikes to return value to shareholders. Your situation looks actually similar, if not better. Is that something you would consider?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for the insightful question. Regarding the strategic use of share repurchases and dividend hikes, we are continually evaluating opportunities to enhance shareholder returns while maintaining a prudent financial posture. In the past, we've consistently increased our dividends, reflecting our commitment to rewarding our shareholders for their trust and support. However, we recognize that share repurchases can also be an effective tool for returning value to shareholders, and we're open to considering this option in the future. We're committed to carefully balancing our capital allocation priorities, including strategic investments, debt reduction, and shareholder returns, to optimize long-term value creation.\"",
+        "Response Without KG(len)":100,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, thank you so much for taking the call. So, by the middle of '22, we'll know about the R&D tax credit. And as you look at '23, '24, you're saying, a, we don't have the payroll tax repayment. We have lower capex.\nWe have better ops. And we have less downside in terms of CAS. So, you're basically saying we're going to have considerably better cash flow. And you also have a strong balance sheet, good, low net debt-to-EBITDA ratio.\nYour major peer, basically in a somewhat similar situation although they have CAS going against them, has taken a more aggressive stance toward their strategic use of share repurchase and dividend hikes to return value to shareholders. Your situation looks actually similar, if not better. Is that something you would consider?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'equity market', 'unit cost', 'gross margin', 'net debt', 'inflection point', 'net interest income', 'operating profit', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'bottom line', 'tax rate', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield', 'balance sheet', 'credit rating', 'cash flow', 'forward contract']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we're focused on driving operational efficiency and reducing costs, we acknowledge the potential for improved cash flow in the coming years. With the R&D tax credit resolution expected in mid-2022 and the elimination of payroll tax repayment, lower capex, and improved operations, we anticipate a more favorable cash flow situation. Our strong balance sheet and low net debt-to-EBITDA ratio provide further financial flexibility.\n\nRegarding shareholder value, we recognize the approach taken by our peer in utilizing share repurchases and dividend hikes. While we share a similar financial position, our strategic priorities may differ. We continuously evaluate various options to enhance shareholder returns, including potential adjustments to our capital allocation strategy. However, our decisions will be guided by a comprehensive analysis of business needs, market conditions, and long-term value creation for our stakeholders.",
+        "Response With KG(len)":133,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow",
+            "share repurchase"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"But actually, Lockheed is implying that their net debt will go up if you consider all of their numbers. So, they're basically saying they're looking at net debt because EBITDA is going up, that basically increasing the net debt somewhat because of the strength of their balance sheet. Is that something you would consider? Or is it basically just the cash flow that's available?",
+        "KG":"['price target', 'unit cost', 'net debt', 'inflection point', 'net interest income', 'equity market', 'gross margin', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield', 'balance sheet', 'credit rating']",
+        "Answer":"Sure, Cai. I think you noted appropriately at the beginning that we'll know more in the next few quarters than we do today about tax legislation and other factors. We'll know more about the COVID environment, the budget environment. And so, all of these are factors that we think about as we look at our capital allocation plans.\nI think Kathy's point is the important one around the priority for us over the next couple of years will remain, first and foremost, after making critical investments in our business as we've said we will continue to do. The next priority is around returning cash to shareholders over these next couple of years. Whether we choose to change our net debt balance over the next few years or not will, in some ways, be affected by those broader factors, and we'll update you and others as we know more and get into 2022 on that front. This year, we achieved our credit rating targets and feel like we're in a good stable position there.\nSo again, we'll know more and update you all as we do.",
+        "Answer(len)":185,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nBut actually, Lockheed is implying that their net debt will go up if you consider all of their numbers. So, they're basically saying they're looking at net debt because EBITDA is going up, that basically increasing the net debt somewhat because of the strength of their balance sheet. Is that something you would consider? Or is it basically just the cash flow that's available?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our primary focus is on the cash flow available to service debt and fund operations. While looking at net debt can provide some insights, it may not always reflect the true financial health of the company. EBITDA is an important metric, but we believe that cash flow is a more accurate measure of a company's ability to meet its financial obligations. Additionally, considering all of our numbers can sometimes lead to a distorted view of our financial position, especially when EBITDA is increasing, which can potentially result in an increase in net debt. Therefore, we prioritize the cash flow available to ensure we have sufficient liquidity to meet our commitments and support our operations.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nBut actually, Lockheed is implying that their net debt will go up if you consider all of their numbers. So, they're basically saying they're looking at net debt because EBITDA is going up, that basically increasing the net debt somewhat because of the strength of their balance sheet. Is that something you would consider? Or is it basically just the cash flow that's available?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'net debt', 'inflection point', 'net interest income', 'equity market', 'gross margin', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield', 'balance sheet', 'credit rating']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot directly answer your question about Lockheed's net debt strategy, let me assure you that we are closely monitoring our financial performance and are committed to maintaining a strong balance sheet. Our focus remains on generating positive cash flow and utilizing it effectively to support our long-term growth objectives. We will continue to evaluate our capital structure and make adjustments as necessary to optimize our financial position and enhance shareholder value.",
+        "Response With KG(len)":73,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "net debt"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "net debt"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"No, that's great. That's very helpful and you hit everything I was looking for. So shifting to kind of operations and this likely varies by category. But given the supply chain issues, why we talked about, can you discuss your ability to satisfy demand? Are sales constrained in any way by the supply chain?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"I'll let Randy and Jeremy add further color, but there is no question that we could be driving a whole lot more sales, if we had all the inventory we needed, and we continue that's an everyday model to get our fill rates up, and we've materially invested heavily in inventory in the rest of it. But yes, the demand side of the equation remains exceedingly robust, but these inflationary and supply chain challenges are -- I've never seen stuff like this over the last 20 years, it's an exceedingly volatile environment. And that's why I have so much pride in the team for navigating it. But Randy, you want to add some color?",
+        "Answer(len)":114,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nNo, that's great. That's very helpful and you hit everything I was looking for. So shifting to kind of operations and this likely varies by category. But given the supply chain issues, why we talked about, can you discuss your ability to satisfy demand? Are sales constrained in any way by the supply chain?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Although supply chain issues have affected many industries, we have been proactive in addressing these challenges. Our strong relationships with suppliers and logistics partners, along with our diversified sourcing strategy, have enabled us to ensure a steady supply of products. We continue to closely monitor the situation and work with our suppliers to mitigate any potential disruptions.\n\nTo further enhance our supply chain resilience, we have increased our safety stock levels, invested in technology to improve forecasting accuracy, and implemented contingency plans to address potential disruptions. While some categories may experience occasional delays, we are confident in our ability to meet customer demand effectively and fulfill orders in a timely manner. Our focus on customer satisfaction remains paramount, and we are committed to providing our customers with the products they need, when they need them.",
+        "Response Without KG(len)":136,
+        "Prompt With KG":"Below are the questions during the earnings call:\nNo, that's great. That's very helpful and you hit everything I was looking for. So shifting to kind of operations and this likely varies by category. But given the supply chain issues, why we talked about, can you discuss your ability to satisfy demand? Are sales constrained in any way by the supply chain?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm afraid I cannot answer your question as the context does not mention any information about gross margin, price target, market share, operating margin, or public sector.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "top line"
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

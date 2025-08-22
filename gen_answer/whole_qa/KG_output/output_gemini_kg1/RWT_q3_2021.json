@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. And then Brooke, I wanted to touch on financing costs. You guys have really done a great job growing interest income almost 20%, right at 20% from a year ago, and your interest expense is roughly flat. You've been able to lower that. And I think you talked at the investor day about finding ways to turn loans faster. How much more room is there to increase the efficiency of financing and really expand that NIM from a net interest income standpoint?",
+        "KG":"['operating profit', 'share repurchase', 'operating income', 'dividend payout ratio', 'payout ratio', 'prime brokerage', 'operating margin', 'interest income']",
+        "Answer":"Yeah, it's a good question. So, thank you for noticing me and we had guided last quarter that specifically, we thought there was some room particularly in the bridge asset class within our BPO business. We did execute our first securitization of that -- of that asset class this year, or in this quarter particularly, which definitely improved our terms both on a cost and advanced rate basis. In addition to that, we are focused on our warehouse lines and our other facilities. And that, in aggregate lowered our cost of funds, particularly for BPL by 20 basis points as we mentioned. It had about a $2.5 million improvement in our overall name on the quarter. We continue to find and explore innovative financing structures across our business, but in general, looking across our recourse debt, with a 3% cost of funds, we feel pretty good about where our financing stands relative to the health of the capital markets more broadly, and then Dash, do you want to add anything to that?",
+        "Answer(len)":172,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then Brooke, I wanted to touch on financing costs. You guys have really done a great job growing interest income almost 20%, right at 20% from a year ago, and your interest expense is roughly flat. You've been able to lower that. And I think you talked at the investor day about finding ways to turn loans faster. How much more room is there to increase the efficiency of financing and really expand that NIM from a net interest income standpoint?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for highlighting our progress in managing financing costs and growing interest income. Our efforts to lower interest expense while increasing interest income have contributed to the expansion of our net interest margin.\n\nRegarding the efficiency of financing, we believe there's still room for improvement. We're actively exploring strategies to further optimize our loan portfolio, including increasing loan turnover. By doing so, we can potentially generate higher interest income while maintaining a prudent level of risk.\n\nAdditionally, we're evaluating opportunities to enhance our deposit mix and reduce our reliance on higher-cost funding sources. These initiatives aim to improve our overall funding profile and further strengthen our net interest margin.\n\nBy continuing to focus on optimizing our financing operations and driving revenue growth, we're confident in our ability to sustain and expand our net interest income, thereby enhancing shareholder value.",
+        "Response Without KG(len)":140,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then Brooke, I wanted to touch on financing costs. You guys have really done a great job growing interest income almost 20%, right at 20% from a year ago, and your interest expense is roughly flat. You've been able to lower that. And I think you talked at the investor day about finding ways to turn loans faster. How much more room is there to increase the efficiency of financing and really expand that NIM from a net interest income standpoint?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'share repurchase', 'operating income', 'dividend payout ratio', 'payout ratio', 'prime brokerage', 'operating margin', 'interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our financing costs, we're happy to report a 20% increase in interest income compared to the previous year. We've also managed to keep interest expense relatively flat, reducing it slightly. One strategy we're implementing to enhance financing efficiency and expand our net interest margin is accelerating loan turnover. This will allow us to generate more interest income from the same amount of loans. We're confident that there's significant potential for further improvement in our financing operations, which will positively impact our bottom line.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "asset class"
+        ],
+        "Answer Found Words":[
+            "asset class"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

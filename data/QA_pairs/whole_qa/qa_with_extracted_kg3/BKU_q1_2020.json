@@ -1,0 +1,50 @@
+{
+  "BKU_q1_2020.txt": {
+    "0": {
+      "question": "Got it. And then one final housekeeping question, maybe some guidance just in terms of the effective tax rate?",
+      "answer": [
+        "I think it's probably going to be relatively stable with what you saw this quarter. Somewhere around 23%. I don't think I'd see anything unusual coming in the effective tax rate."
+      ],
+      "KG_terms": [
+        "tax rate",
+        "income tax",
+        "tax expense",
+        "tax benefit",
+        "taxable income",
+        "net loss",
+        "deferred tax asset",
+        "tax refund",
+        "income tax expense",
+        "federal income",
+        "gross interest",
+        "noninterest expense",
+        "transaction costs",
+        "one-time charge",
+        "net of tax",
+        "income tax benefit",
+        "lower income",
+        "operating activities",
+        "financial statements",
+        "balance sheet",
+        "operating margin",
+        "cash equivalents",
+        "net operating income",
+        "local tax",
+        "operating income",
+        "interest expense",
+        "corporate tax",
+        "income tax rate"
+      ],
+      "question_terms": [
+        "effective tax rate"
+      ],
+      "answer_terms": [
+        "effective tax rate"
+      ],
+      "in_A_in_Q": [
+        "effective tax rate"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

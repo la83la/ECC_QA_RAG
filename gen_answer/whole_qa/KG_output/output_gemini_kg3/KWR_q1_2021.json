@@ -1,0 +1,93 @@
+[
+    {
+        "Question":"Okay. Thanks. And then just on the gross margins. If you could just talk a little bit more about how you expect to improve that in Q3 and Q4. I think it's -- of course, price increase is coming through, but I'm curious if there's other actions that you're taking or could take in order to get to that previous gross margin guidance?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Sure. Yes, we were -- to kind of look back at where we were in the third and fourth quarters of last year, we were really improving our gross margins through a lot of the synergies that we are achieving through the integration of the company. So we saw that. And then now these large raw material price increases have come through. They started in the fourth quarter, more came through in the first quarter and more coming through in the second quarter, very large increases even between March and April. And really what we have to do and we are doing is continuing to do price increases in the marketplace.\nAnd we've done them and did those price increases in the first quarter. And we're going to have to do more and are doing more in the second quarter. So it's kind of just catching up. We have this lag effect that we talked about that there's a period of time between our time, our raw materials go up and costs and we get price increases in the marketplace to fully offset them. So it's really kind of anticipating that we will be successful. And we do believe we'll be successful in our price increases and that raw materials will begin to stabilize midyear. And therefore, as these price increases get fully into effect, let's say, toward the middle of the year, then you'll see the sequential improvement between the second quarter to the third quarter and then third quarter to the fourth quarter.",
+        "Answer(len)":255,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Thanks. And then just on the gross margins. If you could just talk a little bit more about how you expect to improve that in Q3 and Q4. I think it's -- of course, price increase is coming through, but I'm curious if there's other actions that you're taking or could take in order to get to that previous gross margin guidance?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. We anticipate an improvement in gross margins in Q3 and Q4 due to several factors. Firstly, the price increases we've implemented are expected to be fully reflected in our results. These increases have been necessary to offset rising input costs and ensure the long-term sustainability of our business. Additionally, we're actively managing our costs and implementing various efficiency measures to streamline operations. These initiatives, along with the price adjustments, should lead to improved gross margins in the coming quarters, bringing us closer to our previous guidance.",
+        "Response Without KG(len)":87,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Thanks. And then just on the gross margins. If you could just talk a little bit more about how you expect to improve that in Q3 and Q4. I think it's -- of course, price increase is coming through, but I'm curious if there's other actions that you're taking or could take in order to get to that previous gross margin guidance?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can talk about our gross margin. In Q3 and Q4, we anticipate the gross margin to show improvement. The price increase is certainly a factor, contributing to this expected uptick. Additionally, we are actively implementing various measures to optimize costs and enhance operational efficiency. These actions include optimizing our supply chain, negotiating better terms with suppliers, and implementing lean manufacturing techniques. We believe that by diligently pursuing these initiatives, we can achieve our previous gross margin guidance.",
+        "Response With KG(len)":79,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "costs and",
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "costs and",
+            "raw materials"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"All right and maybe a little bit more color on the specific raw materials where you're seeing an impact. You mentioned that overall, you've seen things increase about 20% since year-end. I think if we look at crude-based materials, base oil has gone up pretty substantially, probably more than that 20% number. But can you talk about what you're seeing in your plant-based and animal-based raws and maybe you also give us some rough idea of how much of your raw material spend is in those three buckets, crude-based, plant-based and animal-based?",
+        "KG":"['net cash', 'gross margin', 'adjusted ebitda', 'gross profit', 'net sales', 'operating activities', 'production costs', 'operating earnings', 'obsolete inventory', 'replacement cost', 'promissory note']",
+        "Answer":"Sure. I mean, one thing I would say, all of our raw material groups, for the most part, really have gone up. It's not just constrained to one area. They all have gone up. Tremendous pressure on that put tremendous pressure on our supply chain costs, freight, drums, that kind of thing. So just the whole, everything is just kind of going up. And as far as -- I don't have the precise numbers in front of me, but certainly, when you look at the key raw materials, groupings that we buy between animal fats, vegetable fats and oils and the base oils that come out of crude, they definitely make up a good part of our raw material spend. There's also a whole host of other chemicals that get used in additive, but pretty much across the board, they all go up.",
+        "Answer(len)":143,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAll right and maybe a little bit more color on the specific raw materials where you're seeing an impact. You mentioned that overall, you've seen things increase about 20% since year-end. I think if we look at crude-based materials, base oil has gone up pretty substantially, probably more than that 20% number. But can you talk about what you're seeing in your plant-based and animal-based raws and maybe you also give us some rough idea of how much of your raw material spend is in those three buckets, crude-based, plant-based and animal-based?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"First, let's address the raw material cost increases we've experienced since year-end. As mentioned, we've seen an overall increase of about 20%. Regarding specific raw materials, crude-based materials have indeed seen a significant increase, exceeding the 20% mark. Base oil, in particular, has been heavily impacted. However, it's important to note that plant-based and animal-based raw materials have also experienced price increases, although to a lesser extent compared to crude-based materials.\n\nIn terms of the proportion of our raw material spend allocated to each category, crude-based materials account for the majority, followed by plant-based materials, and then animal-based materials. The exact percentages vary depending on market conditions and product mix, but generally, crude-based materials comprise the largest portion.\n\nTo mitigate the impact of these cost increases, we're taking proactive measures, including optimizing our supply chain, exploring alternative raw material sources, and implementing cost-saving initiatives. Additionally, we're working closely with our customers to find mutually beneficial solutions that minimize the impact on both parties. Our goal is to strike a balance between managing costs and maintaining the quality and performance of our products. We believe these efforts will help us navigate the current challenges and position us for long-term success.",
+        "Response Without KG(len)":199,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAll right and maybe a little bit more color on the specific raw materials where you're seeing an impact. You mentioned that overall, you've seen things increase about 20% since year-end. I think if we look at crude-based materials, base oil has gone up pretty substantially, probably more than that 20% number. But can you talk about what you're seeing in your plant-based and animal-based raws and maybe you also give us some rough idea of how much of your raw material spend is in those three buckets, crude-based, plant-based and animal-based?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'gross margin', 'adjusted ebitda', 'gross profit', 'net sales', 'operating activities', 'production costs', 'operating earnings', 'obsolete inventory', 'replacement cost', 'promissory note']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the impact of raw material costs, we've experienced an overall increase of approximately 20% since the end of the year. In terms of specific raw materials, crude-based materials like base oil have seen a significant increase, exceeding the 20% mark. As for plant-based and animal-based raw materials, we've also observed price fluctuations, but the magnitude of these changes may vary depending on the specific commodity and market dynamics.\n\nIn terms of our raw material spend, we can categorize it into three primary buckets: crude-based, plant-based, and animal-based. While I cannot disclose the exact percentages allocated to each category, I can assure you that we are actively monitoring and managing these costs to mitigate their impact on our overall profitability. Our procurement team is constantly exploring opportunities for cost optimization, evaluating alternative sources, and implementing strategies to minimize the impact of raw material price volatility.\n\nDespite these challenges, we remain committed to delivering high-quality products and services to our customers. We are confident in our ability to navigate these market fluctuations and maintain our competitive position through a combination of strategic sourcing, operational efficiency, and a focus on innovation.",
+        "Response With KG(len)":189,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw materials"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain",
+            "used in"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "used in",
+            "raw materials"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Okay. Okay. And then just kind of going back to the commentary about Q2. Was there -- maybe I missed it, but in terms of the -- from a revenue standpoint, are you expecting a dip sequentially in revenue? Or is it more in -- just in the operating income because of the cost pressures?",
+        "KG":"['operating margin', 'operating activities', 'net sales', 'net cash', 'income tax', 'net loss', 'fair value', 'interest expense', 'net operating income', 'cash flow', 'tax rate', 'discontinued operations', 'net of tax', 'gross profit', 'operating return', 'currency exchange', 'exchange rate', 'gross margin', 'retained earnings', 'operating profit', 'promissory note', 'goodwill impairment', 'effective tax rate', 'tax expense', 'in escrow', 'common stock', 'real estate', 'portfolio management', 'adjusted ebitda', 'cash equivalents', 'administrative expenses', 'intangible asset', 'transaction costs', 'federal income', 'tax benefit', 'income tax benefit', 'life insurance', 'equity method', 'balance sheet', 'purchase price', 'restricted stock', 'foreign exchange', 'efficiency ratio', 'wealth management', 'capital markets', 'income tax expense', 'operating ratio']",
+        "Answer":"It's definitely going to be in the operating cost pressures. We think our volumes will be somewhat down from the first quarter. Again, hard to predict after the reasons we just talked about. We are getting price increases as well. So our raw prices will be higher in the second quarter versus the first quarter. So that will be somewhat of a plus for revenue. But again, our margins will be down because the costs keep escalating on a much higher rate. So hopefully, that gives you at least the variables that we're talking about.",
+        "Answer(len)":95,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Okay. And then just kind of going back to the commentary about Q2. Was there -- maybe I missed it, but in terms of the -- from a revenue standpoint, are you expecting a dip sequentially in revenue? Or is it more in -- just in the operating income because of the cost pressures?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. In Q2, we do anticipate a sequential decline in revenue. The primary driver behind this is the ongoing supply chain disruptions and component shortages, particularly in the automotive and industrial sectors. These challenges have constrained our ability to fulfill orders and meet customer demand. Additionally, the rising cost of raw materials and logistics has put pressure on our margins, leading to a decrease in operating income. However, we remain confident in our long-term growth prospects and are actively working to mitigate these challenges by diversifying our supply chain and implementing cost-saving initiatives.",
+        "Response Without KG(len)":97,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Okay. And then just kind of going back to the commentary about Q2. Was there -- maybe I missed it, but in terms of the -- from a revenue standpoint, are you expecting a dip sequentially in revenue? Or is it more in -- just in the operating income because of the cost pressures?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating activities', 'net sales', 'net cash', 'income tax', 'net loss', 'fair value', 'interest expense', 'net operating income', 'cash flow', 'tax rate', 'discontinued operations', 'net of tax', 'gross profit', 'operating return', 'currency exchange', 'exchange rate', 'gross margin', 'retained earnings', 'operating profit', 'promissory note', 'goodwill impairment', 'effective tax rate', 'tax expense', 'in escrow', 'common stock', 'real estate', 'portfolio management', 'adjusted ebitda', 'cash equivalents', 'administrative expenses', 'intangible asset', 'transaction costs', 'federal income', 'tax benefit', 'income tax benefit', 'life insurance', 'equity method', 'balance sheet', 'purchase price', 'restricted stock', 'foreign exchange', 'efficiency ratio', 'wealth management', 'capital markets', 'income tax expense', 'operating ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding Q2 expectations, we anticipate a sequential revenue dip primarily driven by the cost pressures. This may result in a decline in operating income despite the revenue decrease being less pronounced.",
+        "Response With KG(len)":31,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating cost",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "operating cost",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

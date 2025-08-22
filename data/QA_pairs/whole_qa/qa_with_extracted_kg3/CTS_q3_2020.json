@@ -1,0 +1,97 @@
+{
+  "CTS_q3_2020.txt": {
+    "0": {
+      "question": "So by the end of 2021, you figure to be on a fully realized run rate of whatever that target is?",
+      "answer": [
+        "We should be most of the way there, John, but not -- there are some things that will stretch into 2022 as well."
+      ],
+      "KG_terms": [
+        "adjusted ebitda",
+        "management fee"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    },
+    "1": {
+      "question": "Thank you, Kieran, for giving us review on your 2025 electric vehicle market opportunity. You did mention about high-temperature center application for EV. Can you help us hear your EV product strategy, including how to build your EV product portfolio? In other words, like how much can we build based on your current core product portfolio? And then how much must come from acquisitions?",
+      "answer": [
+        "Yes. And Hendi, just to give you some color on that. Obviously, we talked about charging circuits and some other things that relate to the battery circuit. There's other things that we wouldn't have in the product portfolio today that we want to add to it going forward to give us much more capability on the EV side. So that's an evolving story at the moment. As you know, we're always a little cautious about getting too bullish until we have our products ready and got some good traction. But you can see some early signs there that we're making progress and part of the longer-term thinking that we had as we move forward with the first steps on that acquisition, too."
+      ],
+      "KG_terms": [
+        "net sales",
+        "obsolete inventory",
+        "gross margin",
+        "promissory note",
+        "purchase price",
+        "administrative expenses"
+      ],
+      "question_terms": [
+        "product portfolio"
+      ],
+      "answer_terms": [
+        "product portfolio"
+      ],
+      "in_A_in_Q": [
+        "product portfolio"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "2": {
+      "question": "Got it. And then let me switch to Ashish. First question for Ashish. Looking back historically, how much gross margin have been -- were caused by lower run rate at Mexico location? And resolving your ceramic foundry issues?",
+      "answer": [
+        "Hendi, we have not talked about specific numbers there, but generally, what I would say to you is we have talked about our gross margin expectation to be in the range of 34% to 37%. And we are working hard to get back -- break back into that range. We used to be there several quarters ago, and that is our first goal to get back there on a sustainable basis and then make further improvements from there as we go forward."
+      ],
+      "KG_terms": [
+        "gross profit",
+        "operating income",
+        "operating margin",
+        "profit margin",
+        "adjusted ebitda",
+        "net sales",
+        "operating profit",
+        "gross profit margin",
+        "operating earnings",
+        "ebitda margin",
+        "unearned income",
+        "pro forma",
+        "accelerated depreciation",
+        "income tax",
+        "cost of revenue",
+        "adjusted ebitda margin",
+        "income margin",
+        "our net",
+        "operating profit margin",
+        "our lifo",
+        "real estate",
+        "operating activities",
+        "financial statements",
+        "discontinued operations",
+        "tax expense",
+        "net cash",
+        "annual report",
+        "foreign exchange",
+        "goodwill impairment",
+        "management fee"
+      ],
+      "question_terms": [
+        "gross margin",
+        "run rate"
+      ],
+      "answer_terms": [
+        "gross margin"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

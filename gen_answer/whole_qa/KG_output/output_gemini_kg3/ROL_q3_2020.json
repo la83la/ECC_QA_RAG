@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Okay. On the margin side, between gross margins and then as a cost, SG&A, so the gross margin came down 100 basis points sequentially, which makes sense if you're bringing back furloughed people. That's -- we flushed out the sort of that returning of people issue. And then on the SG&A side, you clearly have shown a lot of discipline in the management of that in an absolute dollar basis as well as percent of revenue. How much of that is annual accrual things that will come back versus its permanent?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'distribution channel', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"So, I think to the first part of your question, I think we've pretty much moved through all the furlough process that we had, just a very small number that would still be -- that we could be making decisions on. But I think Q2, we saw the majority of that. Q3, it's kind of moved through. On the structural side, on the SG&A, like I was answering earlier, we're leaner than we were when we went into this. We did have some positive impact that impacted through our bad debt, but we also saw very strong improvements in our administrative salaries as well as our personnel-related. So structurally, on the people side, I think Q2 and Q3, we're seeing kind of similar trends there. And we've used technology to be able to make us better and be able to make us more efficient as we're moving forward.",
+        "Answer(len)":148,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. On the margin side, between gross margins and then as a cost, SG&A, so the gross margin came down 100 basis points sequentially, which makes sense if you're bringing back furloughed people. That's -- we flushed out the sort of that returning of people issue. And then on the SG&A side, you clearly have shown a lot of discipline in the management of that in an absolute dollar basis as well as percent of revenue. How much of that is annual accrual things that will come back versus its permanent?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. The gross margin decline was indeed influenced by the return of furloughed employees, which impacted our cost structure. However, it's important to note that this is a temporary situation, and we expect our gross margin to normalize as we move forward. On the SG&A front, we have been proactive in managing our expenses and maintaining discipline. The reduction in SG&A as a percentage of revenue reflects our commitment to cost control and operational efficiency. While some of this decrease may be attributed to annual accrual adjustments, we believe that the majority of the savings are permanent, resulting from our ongoing focus on streamlining operations and improving productivity.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. On the margin side, between gross margins and then as a cost, SG&A, so the gross margin came down 100 basis points sequentially, which makes sense if you're bringing back furloughed people. That's -- we flushed out the sort of that returning of people issue. And then on the SG&A side, you clearly have shown a lot of discipline in the management of that in an absolute dollar basis as well as percent of revenue. How much of that is annual accrual things that will come back versus its permanent?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'distribution channel', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Our gross margin decreased by 100 basis points sequentially. The main reason is the return of furloughed employees. Excluding this factor, our gross margin remained stable. On the SG&A side, we maintained discipline in managing both absolute dollar and percentage of revenue. However, certain annual accrual items may potentially revert, affecting the permanency of the reduction. We will monitor these items closely and adjust our strategies accordingly.",
+        "Response With KG(len)":68,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+            "bad debt"
+        ],
+        "Answer Found Words":[
+            "bad debt",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,198 @@
+{
+  "IBM_q4_2021.txt": {
+    "0": {
+      "question": "Thanks a lot for taking my question, and thanks for the clarity. Jim, I want to go back to this $10 billion to $10.5 billion free cash flow number for calendar '22. I know there's a lot of moving parts here. So, it's more than what I think many had been modeling.\nAnd if I think about the Analyst Day framework we have talked about, it was supposed to be a $10 billion free cash flow in '20, adding $750 million, if I remember correctly, annually. So, I would put this somewhere in $11.5 billion range, I think, is what I would have expected. So, can you just talk about either relative to that, if you want? What is the delta to free cash flow? What are the puts and takes there? That would be really helpful.",
+      "answer": [
+        "Sure, Amit. Thank you very much for the question. First, let's just ground everyone because I want to make sure we have absolute clarity as we're returning to reporting all-in free cash flow to, one, align to our consistency of IBM's post-separation baseline, to your point, the $10 billion in 2020 and, more importantly, to align to our forward-looking guidance, which we talked at Investor Day, with a midterm model of $35 billion cumulatively over 2022 to 2024. For 2022 specifically, as you heard me say, we expect free cash flow to be between $10 billion and $10.5 billion all-in.\nAnd that puts us right on track for the $35 billion, mainly, Amit, because it includes still the remaining structural actions charges of about $0.5 billion in 2022. And when you look at that, because of structural actions, you're not going to have linearity in that $35 billion throughout 2022 to 2023 to 2024. So, let me talk just a little bit so we get clarity around the drivers, to your point, at the heart of your question. First, we do have about $0.5 billion remaining in the cash impacts from the structural charges, as I stated earlier.\nThat means year to year, it's about $1 billion, give or take, benefit. Second, we anticipate about $0.5 billion of working capital efficiency just based on our AR dynamics around volume. And also, we're entering a mainframe cycle late in the first half. Third, very minimal tailwind with regards to cash tax, which basically means the majority of this has to be delivered on our operational profit and invest less, I should say, investments in capital expenditures.\nAnd that's going to come from revenue growth at our model, mid-single-digit, before we add on Kyndryl; operating leverage, which we talked about, about 4 points improvement for the year; a mainframe cycle; and us continuing to address the remaining stranded costs from the separation of Kyndryl as we move forward. So, we feel very comfortable, one, $10 billion to $10.5 billion puts us in position to that $35 billion; and two, more importantly, that this cash provides us with ample financial flexibility to continue to invest in our business, both organically and inorganically, and return significant value to our shareholders with our committed dividend."
+      ],
+      "KG_terms": [
+        "net cash"
+      ],
+      "question_terms": [
+        "free cash"
+      ],
+      "answer_terms": [
+        "operating leverage",
+        "free cash"
+      ],
+      "in_A_in_Q": [
+        "free cash"
+      ],
+      "in_A_not_in_Q": [
+        "operating leverage"
+      ]
+    },
+    "1": {
+      "question": "Yes. Thank you. Arvind, I couldn't agree more with your comments about the structural uplift in IT spending from technology diffusion across all sectors. But as you think about the stock market volatility over the last several weeks, is there any reason to believe that there could be some near-term cyclical impact from that volatility? And then maybe if you can also comment on whether the recent pullback in software valuations increases the likelihood that you might look at doing bigger M&A this year.\nThanks.",
+      "answer": [
+        "Thanks, Katy, for the question, and thank you for also noticing and acknowledging the robust IT spending environment. Look, Katy, I mean, like if I react to every stock market intraday volatility, that's a full-time occupation. I think today showed that, actually, these cycles are hard to predict. And if I back up and look at our clients, I think they are not really reacting to these volatilities.\nWe saw this in the middle of 2020 also, not just in 2021 and 2022. For the first time, despite a down business cycle in 2020, we saw people actually decide to keep up their IT spending. Now, I'll acknowledge in 2020, they did put a break on capital spending within IT, but they all acknowledge that IT spending was critical to how they would come out. And that showed up in 2021 spending, OK? So, I suspect -- look, we are not as much expert on this as many of you on this call, but I would suspect that this volatility we are seeing recently will not have much of an impact.\nNow if it becomes into an overall bear market, correction, that would be different, but I don't think we're anywhere close to that. I think in terms of near-term cyclical impacts, I don't really see them. Our clients tend to be people who are in much more -- what we provide technology for is much more in the critical applications. People need them for doing online payments.\nThey need them for authorizations, reservations, retail banking, healthcare, telecom, within the government for critical applications. So, we don't tend to see much of a short-term cyclical impact. Now, on your last question, valuations. Look, I'm always clear, valuations -- M&A has to have an economic benefit for our company and our shareholders.\nAs valuations come down, certainly, some targets may become more approachable that were not previously approachable. And I've said before, look, we have a little over $20 billion of flexibility over the next three years. So, I'll just leave it at that. That's our total flexibility.\nAs prices come down, certainly, more things come within range."
+      ],
+      "KG_terms": [
+        "market value",
+        "common stock",
+        "par value",
+        "voting shares",
+        "deferred compensation",
+        "market price",
+        "asset management",
+        "net proceeds",
+        "holding company",
+        "currency exchange",
+        "private placement",
+        "fixed annuity",
+        "aggregate market"
+      ],
+      "question_terms": [
+        "stock market"
+      ],
+      "answer_terms": [
+        "retail banking",
+        "stock market"
+      ],
+      "in_A_in_Q": [
+        "stock market"
+      ],
+      "in_A_not_in_Q": [
+        "retail banking"
+      ]
+    },
+    "2": {
+      "question": "Yes. Thank you. Arvind, as you think about the midterm model and layer in some of these puts and takes that you guys highlighted in 2022, you could have up to maybe a couple of points of benefit from M&A and maybe up to a point from mainframe. As you look into 2023, some of these elements will turn into headwinds, particularly maybe up to 2 points from infrastructure.\nWhat are the things that you're looking at that should grow better than 2022 and 2023 to offset some of this to get back to that mid-single trajectory? And, Jim, can you address 2022 seasonality for revenue growth and cash flow given the Kyndryl separation and really very different timing on the Z cycle?",
+      "answer": [
+        "Yeah. So, Wamsi, thanks. Let me address the first part of the question, the mid-single-digit growth in 2022 going to 2023. Let me remind you, when we did our Investor Day in early October, we talked about the mid-single-digit growth comes from -- about 2 points of that for IBM comes from the Consulting growth, about between 1 and 2 points comes from the Red Hat growth and then we would get some from Infrastructure, aka mainframe, but there's more than mainframe.\nThere's storage in there, and there's also power product cycles and then organic software. If you put that all together, you would get more than mid-single-digit in a given year. But we begin to see cycles of that. For example, on mainframe, when we say it comes late in the first half, that means it's really a second-half '22 contribution.\nThat carries on then into the first half of '23, maybe until the third quarter, maybe longer, depending on the cycle. If I look at Red Hat, we fully expect that to carry on. If I look at Consulting, we expect that to carry on. So, if I look at all the underlying components and then as I bake in the acquisitions into software, those will begin to contribute a bit more and a bit more each year.\nYou asked about the overall acquisitions. I think that will give us about a point each year, which is what we had said before. But that is inside what I talked about, the 2 points and the 1 to 2 points and the point and the point. And so, that is the thesis here.\nAnd by the way, so if you look at what I laid out, '22 and '23 look remarkably similar, not that different. Jim, you want to -- the seasonality question?"
+      ],
+      "KG_terms": [
+        "fair value",
+        "comprehensive income",
+        "interest expense",
+        "net cash",
+        "operating activities",
+        "interest rate",
+        "cash equivalents",
+        "discount rate",
+        "interest rate swap",
+        "net of tax",
+        "credit facility",
+        "term loan",
+        "goodwill impairment",
+        "net loss",
+        "income tax",
+        "retained earnings",
+        "revolving credit",
+        "intangible asset",
+        "excess cash flow",
+        "unrealized loss",
+        "foreign exchange",
+        "common stock",
+        "tax expense",
+        "notional value",
+        "product line",
+        "discontinued operations",
+        "purchase price",
+        "working interests",
+        "investment income",
+        "net proceeds",
+        "unrealized gain",
+        "tax benefit",
+        "cash dividend",
+        "ground lease",
+        "balance sheet",
+        "net sales",
+        "net investment",
+        "level 2",
+        "investment securities",
+        "present value",
+        "parent company",
+        "long-term debt",
+        "hedge accounting",
+        "pension plan",
+        "interest rate floor",
+        "restricted account",
+        "life insurance",
+        "noninterest expense",
+        "operating lease",
+        "financial statements",
+        "advance payment",
+        "administrative expenses",
+        "tax rate",
+        "net debt",
+        "fixed interest rate",
+        "short-term investments",
+        "crude oil",
+        "leverage ratio",
+        "restricted cash",
+        "call option",
+        "forward contract",
+        "net interest income",
+        "capital structure",
+        "preferred dividend",
+        "prepayment penalty",
+        "income approach",
+        "corporate income",
+        "fixed-rate payment",
+        "valuation approach",
+        "cash flow swap",
+        "share repurchase",
+        "adjusted ebitda",
+        "equity method",
+        "debt service",
+        "operating margin",
+        "u.s. treasury",
+        "open market",
+        "level 3",
+        "lease payments",
+        "coverage ratio",
+        "market price",
+        "contingent liability",
+        "operating profit",
+        "current assets",
+        "non-cash charge",
+        "risk management",
+        "loan loss provision",
+        "non-interest income",
+        "maturity date",
+        "tax return",
+        "annual return",
+        "pretax earnings",
+        "income statements",
+        "nonoperating expense"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "which is"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    },
+    "3": {
+      "question": "Hi. Thank you. This is a question for Jim. Jim, if we take your revenue growth comments about '22 and the margin comments, it would just seem to yield net income below your free cash flow guide.\nAnd obviously, I'm assuming the new model, given the combination of software and professional services, would yield free cash flow of about one times on a conversion basis. So, if that math is right, can you help reconcile the difference between the implied EPS guide to that $10 billion and $10.5 billion of free cash flow?",
+      "answer": [
+        "Yeah. Well, David, as we've talked, since Arvind has come on and taken over as Chairman and CEO, we have aligned our portfolio. We've aligned our capital investment allocation structure. We've aligned the operating model in this company.\nAnd I'm a very big believer in focus. And that focus is around two measures: revenue growth and free cash flow. So, I am not going to talk about EPS guidance. And by the way, EPS, as you know quite well, there are many ways of getting to an EPS number.\nBut I've given the breakout of the revenue growth overall. We've been very transparent mid-single digit. We said we're going to get an operating leverage improvement of about 4 points. When we broke that out by segment, we're going to get Software, we expect, up to mid-20s on our path to approaching 30 in our midterm model.\nWe said around Consulting at the high end of our high single-digit revenue growth model. We're going to approach about 10% coming off of about 8.5-point margin business in 2021. And then Infrastructure, given we've got a product cycle, we expect above model on revenue, as Arvind answered earlier. It'll be a slight contribution to IBM, and we expect the operating margins in Infrastructure to be in the high teens.\nWhen you take all those components, what I just brought out, and then you do the free cash flow bridge, you get to quite healthy profit contribution to deliver that free cash flow. And I think, David, that is the focus that Arvind has got, 250,000 IBMers mobilized on revenue growth, that operating margin by segment to deliver the product mix and productivity, and that free cash flow. And that's what we're going to continue to guide on as we move forward."
+      ],
+      "KG_terms": [
+        "net cash"
+      ],
+      "question_terms": [
+        "free cash"
+      ],
+      "answer_terms": [
+        "operating margin",
+        "operating leverage",
+        "capital investment",
+        "free cash"
+      ],
+      "in_A_in_Q": [
+        "free cash"
+      ],
+      "in_A_not_in_Q": [
+        "operating leverage",
+        "capital investment",
+        "operating margin"
+      ]
+    }
+  }
+}

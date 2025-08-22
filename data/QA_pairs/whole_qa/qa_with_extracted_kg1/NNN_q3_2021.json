@@ -1,0 +1,59 @@
+{
+  "NNN_q3_2021.txt": {
+    "0": {
+      "question": "Hi. Good morning, guys, Since the pandemic, you guys have been averaging around $250 million of cash on the balance sheet. And you have a strong cash balance in this quarter even pro forma for the preferred redemption. So I guess is that the plan next year, to carry a large cash balance throughout the year?",
+      "answer": [
+        "Yes, thanks, Wes. This is Kevin. No, yes, typically, over the last 30 years, that's not been the case. But you are correct in saying over the last 18 months, that has been correct. And part of that was a matter of timing as we entered 2020 -- early in 2020, we did a debt offering. And so that really gave us a lot of liquidity just on the eve -- literally on the eve of the pandemic. And so we kind of stuck with that without creating any net real usage of that liquidity as we worked our way through the pandemic. And so -- but I think you'll see us revert back more to normal, which historically has involved some modest usage of our bank credit facility. So eliminating the cash balance and then call it a couple of hundred million dollars out on the bank line before we start thinking about longer-term capital. So I think we'll -- you'll see us shifting back to more normal cash profile in the coming quarters."
+      ],
+      "KG_terms": [
+        "net debt",
+        "interest rate",
+        "price target",
+        "net interest income",
+        "dividend yield",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "deferred revenue",
+        "adjusted ebitda"
+      ],
+      "question_terms": [
+        "balance sheet",
+        "pro forma"
+      ],
+      "answer_terms": [
+        "credit facility"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "credit facility"
+      ]
+    },
+    "1": {
+      "question": "Yes. That makes sense. And then when you, I guess, look at this quarter's acquisition activity, you did more than what you did in the first half of the year. Was this, I guess, driven by M&A transactions with your tenants doing the M&A? Or is it more organic growth on their part?",
+      "answer": [
+        "Wes, this is Steve. This quarter wasn't as much about M&A. It was more sale-leaseback funding and then organic growth with the tenants. But there's really a couple of larger transactions, one I mentioned was kind of in the car wash industry, and that was part of an M&A. But the rest of them are all balance sheet reinforcement for the tenants."
+      ],
+      "KG_terms": [
+        "top line",
+        "life insurance",
+        "price target"
+      ],
+      "question_terms": [
+        "organic growth"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "organic growth"
+      ],
+      "in_A_in_Q": [
+        "organic growth"
+      ],
+      "in_A_not_in_Q": [
+        "balance sheet"
+      ]
+    }
+  }
+}

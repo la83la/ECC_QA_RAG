@@ -1,0 +1,88 @@
+[
+    {
+        "Question":"So I know it's early to talk about '22, but maybe just big picture. Given the growth momentum in your businesses. Ex auto, up 11%, and auto potentially reflecting in '22, as you said. At this point, what's your conviction level that ITW can deliver, let's say, continuing above trend levels when we think about our longer-term goal of 3% to 5% organic growth. And maybe dovetailing with that, are any of your businesses actually snapping back faster than expected. Food equipment comes to mind that may continue to lead growth going into '22?",
+        "KG":"['top line', 'life insurance', 'price target']",
+        "Answer":"Well, I think, Andy, like we said, I mean, we certainly have some really good momentum in our businesses in Q3 and Q4, if you kind of set the auto situation aside, those businesses are up 10% organically. And like you said, there's some really positive momentum, particularly in the more capex-oriented businesses. So welding, test and measurement, food equipment, and then I think like we said, once the automotive production challenges get resolved, I think we're set up really well for a strong recovery down the road. We think potentially in 2022, we'll see some positive momentum as well in automotive OEM. So we've not rolled up the plans yet fully embedded the plans fully for 2022 yet. But -- and until we've done that, I don't really want to go comment too much. We'll give you a full update in February, like we always do when we provide guidance. But certainly, in terms of demand the volume leverage that goes with that, the momentum on still on enterprise initiatives nine years in. Our ability to deal with whatever cost and supply chain issues come our way. I think we're really well set up for 2022 and beyond.",
+        "Answer(len)":199,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo I know it's early to talk about '22, but maybe just big picture. Given the growth momentum in your businesses. Ex auto, up 11%, and auto potentially reflecting in '22, as you said. At this point, what's your conviction level that ITW can deliver, let's say, continuing above trend levels when we think about our longer-term goal of 3% to 5% organic growth. And maybe dovetailing with that, are any of your businesses actually snapping back faster than expected. Food equipment comes to mind that may continue to lead growth going into '22?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Based on our robust growth trajectory, we are optimistic about ITW's ability to maintain above-trend growth levels and achieve our long-term organic growth target of 3% to 5%. Our confidence stems from the positive momentum across our businesses, excluding auto, which grew by an impressive 11% and the potential contribution from the automotive segment in 2022.\n\nWhen it comes to specific businesses outperforming expectations, our Food Equipment segment stands out. This segment has been a key driver of growth and we believe it will continue to lead our charge in 2022. The increasing demand for food processing and packaging solutions, coupled with our innovative product offerings, positions us well for further expansion.\n\nMoreover, our Construction Products and Specialty Products segments have also exhibited encouraging signs of growth and recovery. We anticipate that these segments will contribute significantly to our overall performance in the coming year.\n\nWhile it is still early to provide specific guidance for 2022, we are excited about the opportunities that lie ahead. Our focus remains on executing our strategic initiatives, driving operational efficiencies, and meeting the evolving needs of our customers. We are confident that these efforts will enable us to sustain our growth momentum and deliver strong results for our stakeholders.",
+        "Response Without KG(len)":205,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo I know it's early to talk about '22, but maybe just big picture. Given the growth momentum in your businesses. Ex auto, up 11%, and auto potentially reflecting in '22, as you said. At this point, what's your conviction level that ITW can deliver, let's say, continuing above trend levels when we think about our longer-term goal of 3% to 5% organic growth. And maybe dovetailing with that, are any of your businesses actually snapping back faster than expected. Food equipment comes to mind that may continue to lead growth going into '22?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'life insurance', 'price target']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, there isn't any information in the provided context regarding top line, life insurance, or price target, so I'm unable to provide a response for your request.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. Is there anything you can tell us about the accretion from the business? Because we have it kind of sized like roughly $500 million business with like high 20s type gross margin. So any thoughts on potential accretion into 2022 if it closes this year?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"I think in year one, kind of we've said EPS neutral, we think that's still the case. I mean there's going to be a little bit of purchase accounting upfront here. And we didn't buy this business for what it's going to contribute to EPS or not in 2022. This is really much more of a long-term play. In terms of size, you can go back and look pre-COVID. I mean, your numbers are about right, a little over think it was $560 million in '19. The purchase price of $750 million is what we disposed entry margins, 6% EBIT in a space that we know quite well, and I think you're familiar with the Instron business. So we're really excited about getting this over the goal line and welcoming the MTS team to the ITW family and get to work. The one benefit is we've had a lot of time to get ourselves organized around integration planning and everything we've seen has confirmed what we saw in due diligence in terms of the raw material and how well we think this business is going to perform over the next three,five years plus.",
+        "Answer(len)":193,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Is there anything you can tell us about the accretion from the business? Because we have it kind of sized like roughly $500 million business with like high 20s type gross margin. So any thoughts on potential accretion into 2022 if it closes this year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide some insights into the potential accretion from the business we are acquiring. Based on our initial assessment, the business has an annual revenue run rate of approximately $500 million, with gross margins in the high 20s. The acquisition is expected to close later this year, and we anticipate it will be accretive to our earnings per share in 2022. The exact amount of accretion will depend on various factors, including the timing of the closing, integration costs, and overall market conditions. However, we are confident that this acquisition will enhance our product portfolio, expand our customer base, and drive long-term growth for our company. We look forward to sharing more details as the transaction progresses.",
+        "Response Without KG(len)":119,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Is there anything you can tell us about the accretion from the business? Because we have it kind of sized like roughly $500 million business with like high 20s type gross margin. So any thoughts on potential accretion into 2022 if it closes this year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer your question based on the provided context, as it does not contain information on operating profit, operating margin, operating income, top line, net sales, or organic sales. Therefore, I am unable to infer the potential accretion for 2022 should the acquisition close this year.",
+        "Response With KG(len)":48,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "purchase accounting",
+            "purchase price"
+        ],
+        "Answer Found Words":[
+            "purchase accounting",
+            "purchase price"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hi, good morning. Just wanted to follow up on the near-term organic growth outlook. So it looks like, I think, implied volume growth year-on-year is maybe down in Q4 for ITW overall year-on-year. If you've got sort of pricing up mid-single digits. I just wanted to check that that's roughly the right way to think about it on volumes? And is that auto OE-related anything else where the volumes are soft? And how confident you feel in that overall sort of market share recapture effort?",
+        "KG":"['top line', 'life insurance', 'price target', 'gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"But to answer your question, it's all automotive OEM here in Q4 with with revenues down 20%. The other six or seven businesses are performing like we said at a really high level combined. If you just look at the other six segments, organic growth is almost 10% in Q4, or projected to be 10% margins, 25% plus, similar to what they -- these businesses did in Q3. And so it's really this near-term issue in auto OE that's making the numbers look a little different than what we normally do.",
+        "Answer(len)":91,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Just wanted to follow up on the near-term organic growth outlook. So it looks like, I think, implied volume growth year-on-year is maybe down in Q4 for ITW overall year-on-year. If you've got sort of pricing up mid-single digits. I just wanted to check that that's roughly the right way to think about it on volumes? And is that auto OE-related anything else where the volumes are soft? And how confident you feel in that overall sort of market share recapture effort?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Yes, that's roughly the right way to think about it regarding volumes. We expect overall year-on-year volume growth in Q4 to be slightly negative, while pricing is anticipated to increase in the mid-single digits. This dynamic is partially influenced by the automotive original equipment (OE) sector, where volumes have been softer. However, it's important to note that this situation is not solely driven by the automotive industry.\n\nRegarding our market share recapture efforts, we remain confident in our ability to continue making progress. We have a strong focus on innovation, operational excellence, and customer service, which we believe will enable us to gain market share over time.\n\nIn addition, we are actively pursuing strategic acquisitions to complement our organic growth initiatives. These acquisitions will help us expand our product portfolio, enter new markets, and strengthen our customer relationships. We are optimistic about our prospects for continued growth and market share gains in the coming quarters.",
+        "Response Without KG(len)":155,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Just wanted to follow up on the near-term organic growth outlook. So it looks like, I think, implied volume growth year-on-year is maybe down in Q4 for ITW overall year-on-year. If you've got sort of pricing up mid-single digits. I just wanted to check that that's roughly the right way to think about it on volumes? And is that auto OE-related anything else where the volumes are soft? And how confident you feel in that overall sort of market share recapture effort?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'life insurance', 'price target', 'gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I do not have access to the earnings call knowledge graph and am unable to answer your question.",
+        "Response With KG(len)":19,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating profit"
+        ],
+        "Answer Found Words":[
+            "operating profit"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

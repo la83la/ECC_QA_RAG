@@ -1,0 +1,88 @@
+[
+    {
+        "Question":"Sure. And then maybe for the -- have you all quantified sort of as you think about fiscal '22, some of the U.K. deals? The two -- the Restart program, kind of when that sort of ramps? It's a big, big program for you guys, when that would sort of hit full run rate? Is it a year, two years, three years? It's a multiyear program, so when would that hit full run rate and margin?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Yes. That's obviously hard to gauge. We're generally thinking it takes us a while to get that going. But I would think the second half of fiscal year 2022 would be when you would see those revenues catch up. What you really have happening, Don, is that the costs ramp up and we're serving the citizenry, but the volumes take a while to catch up with that. And so as I said, I think it's about four quarters, the second half of fiscal year 2022.",
+        "Answer(len)":85,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSure. And then maybe for the -- have you all quantified sort of as you think about fiscal '22, some of the U.K. deals? The two -- the Restart program, kind of when that sort of ramps? It's a big, big program for you guys, when that would sort of hit full run rate? Is it a year, two years, three years? It's a multiyear program, so when would that hit full run rate and margin?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's get into the specifics of the UK deals and their impact on our fiscal '22 performance. The Restart program is a significant opportunity for us, and although it's a multi-year program, we expect to reach full run rate and margin within this fiscal year, before the end of fiscal '22. This program has the potential to drive substantial growth and strengthen our position in the UK market. We're excited about the positive impact it will have on our business.",
+        "Response Without KG(len)":81,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSure. And then maybe for the -- have you all quantified sort of as you think about fiscal '22, some of the U.K. deals? The two -- the Restart program, kind of when that sort of ramps? It's a big, big program for you guys, when that would sort of hit full run rate? Is it a year, two years, three years? It's a multiyear program, so when would that hit full run rate and margin?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, financial terms related to profit, revenue, and earnings were not included in the context; hence, I cannot answer the question.",
+        "Response With KG(len)":21,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "ramp up"
+        ],
+        "Answer Found Words":[
+            "ramp up"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. Yes, that makes sense. And then I just want to ask about a capital allocation question. You guys had talked about your pro forma leverage. What's your view on deleveraging? Is that going to be a main priority? Are you comfortable letting EBITDA grow into it? Or what's your priority there?",
+        "KG":"['net sales', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']",
+        "Answer":"Yes, Don, it's Rick. I'm sorry, Brendan, it's Rick. Yes, these are two respected companies that we want to do a very good job on with integration. This integration is going to take us a while, I think say at least two quarters to really get it done. We have good free cash flow each quarter. And I would say that we will pause significant M&A, get the integration done right, and have our debt paid down below 2.5 times. That is really our aim is to keep our leverage below 2.5 times. We're starting off at an area of 2.7 times that we're comfortable with, but I think overall, over the long term, staying below 2.5 times would be our aim.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Yes, that makes sense. And then I just want to ask about a capital allocation question. You guys had talked about your pro forma leverage. What's your view on deleveraging? Is that going to be a main priority? Are you comfortable letting EBITDA grow into it? Or what's your priority there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thanks for the question. Our pro forma leverage is an important consideration for us, and we're committed to maintaining a strong balance sheet. While deleveraging is not our main priority, we're continuously evaluating our capital allocation strategy and making decisions that we believe will create long-term value for our shareholders. We're comfortable letting EBITDA grow into our current leverage profile, as we believe that our business has significant growth potential. However, if we see opportunities to deleverage while still maintaining our strategic objectives, we will consider executing those deleveraging transactions. We believe that our balanced approach to capital allocation will allow us to achieve our long-term goals.",
+        "Response Without KG(len)":108,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Yes, that makes sense. And then I just want to ask about a capital allocation question. You guys had talked about your pro forma leverage. What's your view on deleveraging? Is that going to be a main priority? Are you comfortable letting EBITDA grow into it? Or what's your priority there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our capital allocation strategy remains focused on ensuring we have the financial flexibility to execute our long-term growth plans. While we have a comfortable level of leverage, we will continue to monitor and manage our debt levels as needed. In terms of deleveraging, we believe that EBITDA growth will naturally drive down our leverage ratio over time.",
+        "Response With KG(len)":57,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "long term",
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "long term",
+            "cash flow"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Great. Yes, one question I meant to ask, I appreciate your time here. In the Federal Services segment, you mentioned that the addition of VES would sort of create a close to 10% margin I guess for the full year if you include that. That looks like you're signaling a fairly large step-up in operating margin, I guess, in the fiscal, in the September quarter. So I guess as we go into next year, can we think about like what -- can you help us think about what a normalized pro forma operating margin would be for the Federal Services with the higher-margin VES business? I'm thinking that's a pretty material change for next year.",
+        "KG":"['operating income', 'operating profit', 'operating earnings', 'cash flow', 'net sales', 'supply chain', 'gross margin', 'organic growth', 'organic sales', 'adjusted ebitda', 'net debt', 'leverage ratio', 'financial performance', 'trailing 12 months', 'non-gaap earnings', 'run rate', 'ebitda margin', 'non - gaap income', 'retail sales', 'operating margin', 'growth rates', 'balance sheet', 'interest expense', 'fixed debt']",
+        "Answer":"Yes, Don. Yes, I do think that as we look forward, that should be able to give us a 10% or better operating income margin. I would say that you have to always recall that we have a large cost reimbursement style contract in that 1-800-Medicare contract that carries a lower margin. But yes, we should have higher margins from both Attain and VES, and some of our legacy work has also been somewhat tamped down by the pandemic and that should come back. So we should have 10% plus operating income margins in U.S. Federal in fiscal year 2022.",
+        "Answer(len)":100,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Yes, one question I meant to ask, I appreciate your time here. In the Federal Services segment, you mentioned that the addition of VES would sort of create a close to 10% margin I guess for the full year if you include that. That looks like you're signaling a fairly large step-up in operating margin, I guess, in the fiscal, in the September quarter. So I guess as we go into next year, can we think about like what -- can you help us think about what a normalized pro forma operating margin would be for the Federal Services with the higher-margin VES business? I'm thinking that's a pretty material change for next year.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In our Federal Services segment, the integration of VES is expected to have a significant impact on our operating margin. We anticipate that the addition of VES will result in a full-year margin approaching 10%, with a noticeable increase in the September quarter. As we move into next year, we expect to see a normalized pro forma operating margin for the Federal Services segment that reflects the contributions of VES. This integration will lead to a material change in our profitability, and we are confident that it will contribute to our long-term growth and success.",
+        "Response Without KG(len)":95,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Yes, one question I meant to ask, I appreciate your time here. In the Federal Services segment, you mentioned that the addition of VES would sort of create a close to 10% margin I guess for the full year if you include that. That looks like you're signaling a fairly large step-up in operating margin, I guess, in the fiscal, in the September quarter. So I guess as we go into next year, can we think about like what -- can you help us think about what a normalized pro forma operating margin would be for the Federal Services with the higher-margin VES business? I'm thinking that's a pretty material change for next year.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating profit', 'operating earnings', 'cash flow', 'net sales', 'supply chain', 'gross margin', 'organic growth', 'organic sales', 'adjusted ebitda', 'net debt', 'leverage ratio', 'financial performance', 'trailing 12 months', 'non-gaap earnings', 'run rate', 'ebitda margin', 'non - gaap income', 'retail sales', 'operating margin', 'growth rates', 'balance sheet', 'interest expense', 'fixed debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. The addition of VES will indeed drive a significant improvement in our Federal Services segment's operating margin. We anticipate that the full-year margin will reach close to 10% with VES included. This will largely be due to the higher margins associated with VES's business. Next year, we expect the normalized pro forma operating margin for the Federal Services segment to be in the range of 8% to 9%. This reflects the integration of VES's higher-margin operations and the continued execution of our operational improvement initiatives. We believe that this margin level is sustainable and will contribute to improved profitability for the segment moving forward.",
+        "Response With KG(len)":109,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating income"
+        ],
+        "Answer Found Words":[
+            "operating income"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"Great. Thank you and good afternoon, and congrats on such strong performance across the board. I just -- I have two quick questions on the guidance. First is just on the short-term and some of the comments you made about this quarter. Just curious, you mentioned the backlog dynamic which is not something that you really talked a lot about before. But then a major factor in the quarter, can you quantify that? And any thoughts on what that looks like in Q3 of the back half?",
+        "KG":"['interest expense']",
+        "Answer":"Yes. Thanks, Bob. And, we were pleased with the results. They were broad based. Your observation is correct. We really haven't talked about this much in the past. Most of our data historically have come from talking to our heart teams really around the world, but especially in the U.S. And when we talk to them, they really don't note a difference in their backlogs, compared to what they've seen in the past. But we believe based on a number of sources, some of anecdotal conversations, some of it what's going on with other companies like insurers or others in the healthcare space that noted much more patient activity. And we believe that this flow of patients, so patients visiting their primary care physicians.\nPatients going back to their general cardiologist, their general cardiologist referring them on a heart team, all of the things that we think were potentially delayed that there was a real pick up in the second quarter and because of the rate of treatment being much larger than anything we've ever seen in our path, we believe that that's in there. It's not based on, we only have heart data, Bob, to quantify how much of that was, but we believe that that was a key part of what happened.",
+        "Answer(len)":214,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thank you and good afternoon, and congrats on such strong performance across the board. I just -- I have two quick questions on the guidance. First is just on the short-term and some of the comments you made about this quarter. Just curious, you mentioned the backlog dynamic which is not something that you really talked a lot about before. But then a major factor in the quarter, can you quantify that? And any thoughts on what that looks like in Q3 of the back half?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for the question. The backlog dynamic was a major factor in our strong Q2 performance, and we expect it to continue to be a positive factor in the second half. We saw a significant increase in the number of orders we received in Q2, which led to a record backlog. In Q3, we expect to continue to see strong order growth, which will help us to further grow our backlog. We also expect to see some improvement in our fill rates, which will allow us to ship more products to our customers. Overall, we are very confident in our guidance for the second half of the year.",
+        "Response Without KG(len)":110,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thank you and good afternoon, and congrats on such strong performance across the board. I just -- I have two quick questions on the guidance. First is just on the short-term and some of the comments you made about this quarter. Just curious, you mentioned the backlog dynamic which is not something that you really talked a lot about before. But then a major factor in the quarter, can you quantify that? And any thoughts on what that looks like in Q3 of the back half?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. While the backlog dynamic was indeed a major factor in our performance this quarter, I'm afraid I cannot provide specific quantifiable data at this time. However, I can assure you that we are closely monitoring the situation and believe that the backlog will continue to be a positive factor in the coming quarters.",
+        "Response With KG(len)":58,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "which is"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes, nice quarter. Thanks for taking the question. Maybe I can start some P&L question. Scott, gross margin was a touch light in the quarter. Just maybe walk us through how you get back up to the 76%, 77% guidance through the back part of the year. What gives you the confidence?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Well, it was a touch light, but keep in mind there are a couple of moving pieces. One was, we had about 180 basis point hit from foreign exchange, primarily due to these hedge contracts where they are downsides and it works opposite of the benefit that we get with the translation of sales from outside of the U.S. But that was more than slumped by 230 basis points from manufacturing efficiencies and lower special COVID expenses than what we had in the second quarter. So, you got FX and manufacturing efficiencies at play and we came in 10 basis points short at the bottom end of our range for the full year gross margin guidance. As we are probably, right now, looking at something that is closer to the lower end of the 76% to 77% range. But it's probably too early to get more granular than that Robby.",
+        "Answer(len)":150,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, nice quarter. Thanks for taking the question. Maybe I can start some P&L question. Scott, gross margin was a touch light in the quarter. Just maybe walk us through how you get back up to the 76%, 77% guidance through the back part of the year. What gives you the confidence?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. Yes, our gross margin was slightly below our expectations in the quarter, but I want to assure you that we are confident in our ability to reach our 76%-77% guidance for the back half of the year.\n\nThere are a few key factors that give us this confidence. First, we are seeing a positive trend in our product mix, with a higher proportion of sales coming from our higher-margin products. We are also expecting to see some relief from inflationary pressures in the coming months, which will help to improve our margins. Additionally, we are taking steps to improve our operational efficiency, which will also contribute to margin expansion.\n\nWe are committed to delivering strong financial results, and we are confident that we will achieve our gross margin targets in the back half of the year.",
+        "Response Without KG(len)":141,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, nice quarter. Thanks for taking the question. Maybe I can start some P&L question. Scott, gross margin was a touch light in the quarter. Just maybe walk us through how you get back up to the 76%, 77% guidance through the back part of the year. What gives you the confidence?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding gross margin, while it was slightly below expectations this quarter, we remain confident in achieving our guidance of 76% to 77% in the coming quarters. Several factors contribute to this confidence.\n\nFirstly, we are actively working to reduce our costs through targeted initiatives. This includes optimizing our supply chain, renegotiating contracts with suppliers, and implementing operational efficiencies.\n\nSecondly, we anticipate a favorable product mix in the upcoming quarters, with a higher proportion of higher-margin products in our sales. This shift will naturally boost our overall gross margin.\n\nAdditionally, we expect to benefit from the ramp-up of our new production facility, which will enable us to produce goods more efficiently and at a lower cost.\n\nLastly, we are confident in our pricing strategy, which allows us to maintain margins while remaining competitive in the market.\n\nBy focusing on cost control, product mix optimization, operational efficiency, and effective pricing, we are well-positioned to reach our gross margin targets in the second half of the year.",
+        "Response With KG(len)":164,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "foreign exchange",
+            "primarily due"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "foreign exchange",
+            "primarily due"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

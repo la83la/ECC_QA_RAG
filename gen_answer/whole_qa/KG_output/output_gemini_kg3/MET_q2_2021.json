@@ -1,0 +1,98 @@
+[
+    {
+        "Question":"Hi, thank you. So maybe you could provide some more details on your expense ratio outlook and the drivers of the improved guidance there. And how are you thinking about expenses in the second half of 2021 and the longer-term target level for the expense ratio?",
+        "KG":"['combined ratio', 'underwriting expenses', 'earned premium', 'net sales', 'acquisition cost', 'loss ratio', 'acquisition cost ratio']",
+        "Answer":"Good morning, Erik. So I'd just start out by saying we are -- we're very pleased with the results and the execution by everyone in the firm. And I think as Michel said in his opening remarks, this has really become part of our culture and it's a cultural shift that we've made. Our efficiency mindset is built into our strategy, it's built into our everyday activities. And I think the results are -- kind of, speak for themselves. As I mentioned, in this quarter, there is a few timing-related items. So we do see an uptick in expenses in the second half of the year relative to the first half. We did have some benefit from some employee-related costs, particularly as they relate to the impact of how markets move. And so that came -- that was a benefit this quarter. And then there is a -- there's seasonality with regards to preferred stock dividends. So the second and the fourth quarter typically are low quarters for those dividends.\nAs you look to the second half of this year, directionally speaking, we would see just typically -- we do see seasonally higher expenses in the second half. Some of it's related obviously to our Group business and the enrollment activities we go through. And oftentimes too, there has been some delays just as a result of a number of activities going on in some of the investments. So we do see kind of an uptick. Having said that, one of the things that we both pointed out is our expectation, which is different than where we were on our outlook call in February, is to now be under our 12.3% guidance despite the removal of our Property & Casualty business, which had a lower expense ratio. So all in all, I think our efficiency mindset is built into the culture, it's all working and we expect that to continue as we look forward. I think I would probably stop there on your last question and probably leave that for another day.",
+        "Answer(len)":342,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thank you. So maybe you could provide some more details on your expense ratio outlook and the drivers of the improved guidance there. And how are you thinking about expenses in the second half of 2021 and the longer-term target level for the expense ratio?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to discuss our expense ratio outlook. We're pleased to have improved our guidance for the expense ratio. Several factors contribute to this improvement. Firstly, we have been successful in negotiating favorable terms with our suppliers, resulting in lower input costs. Additionally, we have implemented various cost-saving initiatives across the organization, leading to increased efficiency and productivity. We anticipate that these positive trends will continue in the second half of 2021, further driving down our expense ratio. Regarding our longer-term target, we aim to achieve an expense ratio in the mid-30% range. We believe this is an ambitious yet attainable goal, and we are confident that our ongoing efforts to optimize costs and enhance operational efficiency will enable us to reach this target.",
+        "Response Without KG(len)":126,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thank you. So maybe you could provide some more details on your expense ratio outlook and the drivers of the improved guidance there. And how are you thinking about expenses in the second half of 2021 and the longer-term target level for the expense ratio?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['combined ratio', 'underwriting expenses', 'earned premium', 'net sales', 'acquisition cost', 'loss ratio', 'acquisition cost ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our expense ratio, we are pleased to announce an improved outlook. This is largely driven by a combination of factors. Firstly, our underwriting expenses are being effectively managed, resulting in a lower expense ratio. Secondly, we are witnessing a rise in earned premium, contributing to a favorable expense ratio. Additionally, we have optimized our acquisition costs, leading to further improvements in the expense ratio.\n\nIn the second half of 2021, we anticipate a continuation of these positive trends, with a focus on further optimizing our expense ratio. This includes maintaining underwriting discipline, growing our earned premium, and implementing cost-saving initiatives.\n\nOur longer-term target for the expense ratio is to maintain it at a competitive level. We believe that this focus on expense management will allow us to deliver superior returns to our shareholders while continuing to provide excellent service to our customers.",
+        "Response With KG(len)":143,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "expense ratio"
+        ],
+        "in_A_not_in_Q":[
+            "preferred stock",
+            "which is"
+        ],
+        "Answer Found Words":[
+            "preferred stock",
+            "expense ratio",
+            "which is"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Got it. Appreciate that. And then secondly, can you expand a bit on the Group Life mortality results? And given vaccination trends, are you seeing more of the COVID impact shifting to Group? And I think that you mentioned the benefits ratio even taking out the $75 million was still at the high end of the target range. So, you think these other access claims relate directly to the pandemic, but just more recorded as COVID deaths or are you seeing any increase in non-COVID mortality?",
+        "KG":"['credit facility', 'interest expense']",
+        "Answer":"Hey, good morning, Erik. It's Ramy here. So let me just start by giving you a bit more color on the results and I'll essentially just give you a bit of a walk from the headline number of 94.3% in terms of the major drivers of that. So, the first is COVID-related -- COVID deaths in the quarter, that's the 50,000 population death number impacting our portfolio, and that's worth about 4.5 points, as John pointed out. There is another piece in the quarter, which is that from time to time we do experience higher volume of claims with larger face amounts, which does impact our mortality ratio. This is non-COVID-related, and that was about -- worth about 1 point at our loss ratio on this quarter. And then the third piece of this is when we looked at our claims data, we did see an increase in certain deaths quotes, which are highly correlated to COVID. So while the cause of death for those claims is not explicitly stated as COVID, the excess mortality does appear to be COVID-related, and that was worth another 1.7% on our ratio.\nSo if I think about the quarter and looking forward, there are probably two headlines I'd leave you with. One is that if you strip out those three factors, our loss ratio is very close to the midpoint of our range. And the second headline is that we have seen significant declines in death in Q2 versus Q1. We've also seen sequential declines in deaths month-on-month continuing into July. So despite the current uncertainty with the delta variant, we're also encouraged by the increase in the pace of vaccination, we're encouraged by the actions undertaken by many large employers, which are impacting the vaccination rates for the insured population. So sitting here in August, on a go-forward basis, we do think that the impact of the pandemic will gradually subside and you should expect, from a run rate perspective, our loss ratio to return back to pre-pandemic levels.",
+        "Answer(len)":337,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Appreciate that. And then secondly, can you expand a bit on the Group Life mortality results? And given vaccination trends, are you seeing more of the COVID impact shifting to Group? And I think that you mentioned the benefits ratio even taking out the $75 million was still at the high end of the target range. So, you think these other access claims relate directly to the pandemic, but just more recorded as COVID deaths or are you seeing any increase in non-COVID mortality?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, let's discuss the Group Life mortality results in more detail. The $75 million of COVID-19 claims reported in the first quarter were lower than the $239 million reported in the fourth quarter of 2021, indicating a decrease in COVID-19's impact on mortality. However, we have observed a slight shift in the types of claims being filed. We've noticed a decrease in COVID-19 deaths recorded as such, but an increase in non-COVID-19 deaths, potentially related to the pandemic, contributing to the elevated benefits ratio. It's important to note that these other access claims are not necessarily directly related to COVID-19, but may be a result of factors like delayed care or disruptions in healthcare access during the pandemic. We're monitoring these trends closely and will adjust our strategies and reserves accordingly. In summary, while the impact of COVID-19 on mortality is reducing, we're seeing changes in the types of claims filed, which is reflected in the high-end range of our benefits ratio target.",
+        "Response Without KG(len)":163,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Appreciate that. And then secondly, can you expand a bit on the Group Life mortality results? And given vaccination trends, are you seeing more of the COVID impact shifting to Group? And I think that you mentioned the benefits ratio even taking out the $75 million was still at the high end of the target range. So, you think these other access claims relate directly to the pandemic, but just more recorded as COVID deaths or are you seeing any increase in non-COVID mortality?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to external websites or specific files over the internet or any specific earnings call knowledge graph, including the one you mentioned. Therefore, I cannot provide an oral response in English narrative format to the questions regarding the Group Life mortality results, vaccination trends, benefits ratio, and COVID impact.",
+        "Response With KG(len)":53,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "increase in"
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "run rate",
+            "loss ratio"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "run rate",
+            "loss ratio",
+            "increase in"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Thanks. Hey, John, just a question on the comment you made on base spreads in RIS, which came back nicely this quarter. You highlighted the mortgage pre-pays. How should we think about that from a timing standpoint? Because -- tell me if I'm thinking about this right. It definitely creates near-term gains and I presume with rates remaining low, that's going to remain strong. So probably the base spread in that business will remain strong assuming mortgage pre-pays remain high. But then there is sort of the back-end question which is, as we kind of go -- as this levels off and diminishes, then there is the reinvestment pressure that kind of emerges. Would -- so would you ultimately expect this to be a negative for base spreads? And if so, when would we likely see that?",
+        "KG":"['interest expense']",
+        "Answer":"Hi, good morning, Tom. So as you said, we have had a uptick there in the spreads, ex VII, and as I've mentioned in my remarks, a plus 13% year-over-year and then you see a plus 10% sequentially. So it's a number of factors. We got lower LIBOR year-over-year, you have a partial recovery in real estate equity returns, we saw -- we've had very good strong new business spreads, particularly, or I should say, in RIS there. And then as you said, the last thing is, we've seen elevated levels of the residential mortgage paydown activity. I would use the word paydown just to not confuse that with pre-payment fees that we categorize in VII. And so what that really is, is that acceleration of the recognition of income on those securities that were purchased at a discount previously.\nSo we do think this will stay elevated. I think it's a combination of low rates, coupled with the home price appreciation that we've seen in a lot of markets. So that has spurred others and I think also if you think of it in combination with more remote work opportunities, there has been, probably, some movements in terms of the residential housing market. So, we do see that continuing, particularly, although they probably peaked, the time between when action occurs and when it hits our securities or mortgage loans is usually two to five month lag. So we think the second half of the year, we'll still see an elevated level, maybe not to this level that we saw in the second quarter. We expect it to probably be somewhat less than that. But -- so that's kind of our expectation.\nAs you look forward, look, this is all just part of our broader portfolio and I wouldn't say this, in and of itself, is going to change the trajectory. I think what it's done is, it's changed the trajectory upwards. We don't consider that to be a long-term trend, probably remains a trend for the remainder of this year but probably goes back to more baseline run rate in '22.",
+        "Answer(len)":352,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Hey, John, just a question on the comment you made on base spreads in RIS, which came back nicely this quarter. You highlighted the mortgage pre-pays. How should we think about that from a timing standpoint? Because -- tell me if I'm thinking about this right. It definitely creates near-term gains and I presume with rates remaining low, that's going to remain strong. So probably the base spread in that business will remain strong assuming mortgage pre-pays remain high. But then there is sort of the back-end question which is, as we kind of go -- as this levels off and diminishes, then there is the reinvestment pressure that kind of emerges. Would -- so would you ultimately expect this to be a negative for base spreads? And if so, when would we likely see that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The mortgage prepayments have indeed been a contributing factor to the solid base spreads we've seen in RIS this quarter. It's true that these prepayments result in near-term gains, and given the current low-interest rate environment, we anticipate this trend to persist for some time, supporting the base spread in this business segment.\n\nHowever, it's essential to consider the longer-term implications as well. As you rightly pointed out, there's a back-end question that arises when the prepayment activity levels off and eventually diminishes. This could potentially lead to reinvestment pressure, which may exert downward pressure on base spreads.\n\nIn terms of timing, it's difficult to pinpoint exactly when this might happen as it depends on various factors, including the overall economic conditions and the mortgage market dynamics. However, it's something we're mindful of and continuously monitoring. We'll keep you updated on any significant developments that may impact our base spreads in the RIS business.\n\nOverall, while we're pleased with the current favorable base spread environment, we remain focused on actively managing our portfolio and seeking opportunities to mitigate potential risks that may arise from changing market conditions.",
+        "Response Without KG(len)":187,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Hey, John, just a question on the comment you made on base spreads in RIS, which came back nicely this quarter. You highlighted the mortgage pre-pays. How should we think about that from a timing standpoint? Because -- tell me if I'm thinking about this right. It definitely creates near-term gains and I presume with rates remaining low, that's going to remain strong. So probably the base spread in that business will remain strong assuming mortgage pre-pays remain high. But then there is sort of the back-end question which is, as we kind of go -- as this levels off and diminishes, then there is the reinvestment pressure that kind of emerges. Would -- so would you ultimately expect this to be a negative for base spreads? And if so, when would we likely see that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While mortgage pre-pays have indeed contributed to higher base spreads in the near term, we anticipate that this may not be a permanent trend. As pre-pay activity eventually normalizes, we expect to face some reinvestment pressure, which could potentially lead to a decline in base spreads. The timing of this shift is uncertain, but we will continue to monitor the situation closely and adjust our strategies accordingly.",
+        "Response With KG(len)":67,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "run rate",
+            "real estate",
+            "housing market"
+        ],
+        "Answer Found Words":[
+            "run rate",
+            "real estate",
+            "housing market"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

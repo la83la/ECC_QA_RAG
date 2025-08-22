@@ -1,0 +1,87 @@
+[
+    {
+        "Question":"Hi. Thanks for taking my question. Happy New Year to you guys as well. If I can just kind of clarify, I think you said industrial segment you expect growth in 2020. Is that an expectation on the organic sales as well? And if so, kind of, which are the geographies you're seeing improving trends, and what's your latest assessment of the inventory situation there?",
+        "KG":"['top line', 'net sales']",
+        "Answer":"Yeah. So, I think the answer is yes. We expect some modest amount of organic growth in the year in industrial. I think across which segments, it's a little hard to say that in advance, no doubt about it. I mean, we had good momentum in industrial, finishing the year in instrumentation, alternative energy, and medical. I mean those all seem to have continued outlooks of favorability.\nBut it's very hard to forecast which of the many segments of the industrial market are going to ultimately drive the results. Relative to distribution and the sort of stock positions and all of that, I think we did see over the course of the year, in 2019, relatively significant reductions in industrial distribution between the first half and the second half.\nI don't say that we have a big recovery for that embedded into our numbers, I think a lot of distributors are waiting and seeing to see ultimately when is the end demand going to come back in those markets which they serve. All that being said, what we feel very good about in the industrial market beyond just our core position, we've made some outstanding acquisitions over the course of the last year, which have really built our product offering and our penetration into those various segments of the industrial market in a real significant way.\nAnd so, our team is working very hard around the world to leverage those new product offerings to make sure that we can continue to become ever more important to our customers and to the extent those customers ultimately have more demand to fulfill, I think that will be a real top choice for them to work with in 2020 and beyond.",
+        "Answer(len)":288,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Thanks for taking my question. Happy New Year to you guys as well. If I can just kind of clarify, I think you said industrial segment you expect growth in 2020. Is that an expectation on the organic sales as well? And if so, kind of, which are the geographies you're seeing improving trends, and what's your latest assessment of the inventory situation there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly! Based on current market trends, we anticipate organic sales growth in the industrial segment for 2020. This positive outlook is supported by improving trends in several geographic regions. In North America, the manufacturing sector is showing signs of recovery, and we expect this momentum to continue throughout the year. Additionally, Europe is witnessing a gradual increase in industrial activity, which is contributing to our optimistic outlook. Regarding the inventory situation, we have taken proactive measures to optimize our supply chain and ensure that we maintain appropriate inventory levels to meet customer demand effectively. Overall, we are confident in the growth potential of our industrial segment and remain committed to delivering innovative solutions that address the evolving needs of our customers.",
+        "Response Without KG(len)":121,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Thanks for taking my question. Happy New Year to you guys as well. If I can just kind of clarify, I think you said industrial segment you expect growth in 2020. Is that an expectation on the organic sales as well? And if so, kind of, which are the geographies you're seeing improving trends, and what's your latest assessment of the inventory situation there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'net sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. Yes, that is correct. We do expect growth in our industrial segment in 2020, including organic sales growth. We see improving trends in several geographies, including North America, Europe, and Asia. Our latest assessment of the inventory situation is that it is improving, and we are working closely with our customers to ensure that they have the products they need. We believe that our strong brands, broad product portfolio, and global reach position us well for growth in 2020.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "organic growth"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. And if I can just follow-up on the cash flow. Craig, how are you thinking about kind of operating cash flow for 2020, given that you had a sizable improvement here going from 2018 to 2019? Are there more kind of working capital benefits that we should expect in a flat operating profit environment in 2020?",
+        "KG":"['price target', 'unit cost', 'gross margin', 'inflection point', 'equity market', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'profit margin', 'net sales', 'incremental cost', 'operating margin', 'operating profit margin']",
+        "Answer":"Sure. Thanks. No, I mean, the Company certainly has historically been and continues to have a very strong cash flow generation. And I think in years where the organic growth is a little bit lower such as 2019, we would expect to generate stronger-than-average cash flow versus those years that we grow really strongly organically such as 2018 where the cash flow is a little bit lower than the average.\nI guess what I would say about the expectation in 2020 is, I wouldn't expect any significant change from kind of the average cash flow conversion that we typically have. So I would expect that same kind of rough -- you know, within the range of 100% of net income, free cash flow conversion in the 90s, in mid 90s may be in that range and over 100% coming from an operating cash flow perspective, which basically is what we would expect over the longer term from a cash flow generation perspective, but I would tell you that we're extremely happy about the cash flow generation and in 2019, we certainly deploy that given all the acquisitions that we had and certainly the share repurchases. So I think it's really -- really a strategic advantage to the Company, generating this level of cash and I think the 2019 cash flow that we generated was just an example of that and we're really proud of that.",
+        "Answer(len)":235,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And if I can just follow-up on the cash flow. Craig, how are you thinking about kind of operating cash flow for 2020, given that you had a sizable improvement here going from 2018 to 2019? Are there more kind of working capital benefits that we should expect in a flat operating profit environment in 2020?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to discuss our expectations for operating cash flow in 2020. While we anticipate a flat operating profit environment, we believe there are several factors contributing to our positive outlook for operating cash flow. Firstly, we've been implementing various initiatives to optimize our working capital, and we expect these efforts to continue yielding benefits in 2020. We're also focused on improving our inventory management and reducing our days sales outstanding, which should lead to further improvements in cash flow. Additionally, we're exploring opportunities to increase our revenue, which would naturally have a positive impact on cash flow. Overall, we're confident that our strategies will result in steady operating cash flow growth in 2020.",
+        "Response Without KG(len)":116,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And if I can just follow-up on the cash flow. Craig, how are you thinking about kind of operating cash flow for 2020, given that you had a sizable improvement here going from 2018 to 2019? Are there more kind of working capital benefits that we should expect in a flat operating profit environment in 2020?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'gross margin', 'inflection point', 'equity market', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'profit margin', 'net sales', 'incremental cost', 'operating margin', 'operating profit margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm not able to provide an answer to your question on operating cash flow for 2020, since the provided context does not contain information related to these terms: price target, unit cost, gross margin, inflection point, equity market, net debt, market value, payout ratio, pro forma, deficit spending, dry powder, profit margin, net sales, incremental cost, operating margin, or operating profit margin.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "organic growth"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hi, good afternoon. I just had one big picture question, Adam. If I think about the organic sales growth decline you had in the quarter, I would imagine there's a lot of other companies in the fragmented industry getting [Phonetic] in that are doing a lot worse. So on one hand, I guess I'm wondering what you think about some of the small companies, how much they're struggling now, if it's temporary or secular and then on the other hand, given that you're looking for a new [Phonetic] growth again in earnings this year, and I understand the broadband comments and the positive trends they're making in the second half, but like when do we start thinking about this market as being in the market, you have to live with and maybe see a change in strategy? Thanks.",
+        "KG":"['top line', 'net sales']",
+        "Answer":"Yeah, well, look, I mean, how are other companies doing here in the fourth quarter, smaller companies, I can tell you, if you don't have the diversity of Amphenol, if you don't have the reach of Amphenol, the breadth and the balance of Amphenol, the depth of technology, 2019 is not an easy year. There's no doubt about it. So I can imagine that that could have been a tough year for many, much tougher than what we saw.\nI mean, if you look at our whole performance for the year, we were down by 3% organically in the year that is essentially the impact of mobile devices. I mean mobile devices was down 20% for the full year and it was 17% of our sales in 2018. Just the math of it, is that represents just a bit more than 3% organic growth.\nAll the other markets sort of balance themselves out. And I think that's a testament to the diversification of the Company. Now look going into 2020, I can't hear you perfectly, Steve, but what I think you said is that we don't have earnings growth this year, but we have guided to 1% to 3% earnings growth and 0% to 2% US dollar growth this year and I think if we go back a year ago, it's not materially different than the guidance that we had coming into 2019.\nI think it's a prudent guidance, it's a guidance that reflects a still highly uncertain environment and it's one that also reflects great efforts by the team to drive cost improvements, to drive value with our customers and ultimately to drive a strong performance and to the extent that there are opportunities for us to do better than that environment in the year, you can bet for well that everybody around Amphenol, all 74,000 of us are going to jump on those opportunities with full vigor and energy and thereby execute on them.\nSo I think it's actually a very strong outlook from that perspective, given the overall environment that we're in and the strong conversion as Craig talked about.",
+        "Answer(len)":353,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good afternoon. I just had one big picture question, Adam. If I think about the organic sales growth decline you had in the quarter, I would imagine there's a lot of other companies in the fragmented industry getting [Phonetic] in that are doing a lot worse. So on one hand, I guess I'm wondering what you think about some of the small companies, how much they're struggling now, if it's temporary or secular and then on the other hand, given that you're looking for a new [Phonetic] growth again in earnings this year, and I understand the broadband comments and the positive trends they're making in the second half, but like when do we start thinking about this market as being in the market, you have to live with and maybe see a change in strategy? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, and thank you for the question. As you mentioned, we witnessed a decline in organic sales growth during the quarter. However, it's crucial to recognize that the fragmented industry is vast and competitive, and many smaller companies may be facing even greater challenges. While some of these struggles might be temporary, others could be more structural or secular.\n\nRegarding our own company's trajectory, we are aiming for renewed organic sales growth this year. The positive trends in broadband, particularly in the second half, are promising indicators of our potential to gain market share. However, we are also cognizant of the competitive nature of the market.\n\nTo address your final point, we are constantly evaluating the market landscape and our strategy. If necessary, we are open to considering strategic changes to adapt to evolving market conditions. However, at this stage, we believe that our current strategies, including our focus on broadband expansion and customer service improvements, position us well to navigate the market challenges and achieve sustainable growth.",
+        "Response Without KG(len)":168,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good afternoon. I just had one big picture question, Adam. If I think about the organic sales growth decline you had in the quarter, I would imagine there's a lot of other companies in the fragmented industry getting [Phonetic] in that are doing a lot worse. So on one hand, I guess I'm wondering what you think about some of the small companies, how much they're struggling now, if it's temporary or secular and then on the other hand, given that you're looking for a new [Phonetic] growth again in earnings this year, and I understand the broadband comments and the positive trends they're making in the second half, but like when do we start thinking about this market as being in the market, you have to live with and maybe see a change in strategy? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'net sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the organic sales growth decline in the quarter, it's true that several smaller companies in the fragmented industry are likely facing tougher challenges. As an industry leader, we must assess the situation comprehensively. It's crucial to understand whether the struggles faced by these smaller companies are temporary or rooted in secular trends. In the meantime, we remain focused on our long-term growth strategy, with a commitment to regaining top-line momentum.",
+        "Response With KG(len)":71,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "organic growth"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

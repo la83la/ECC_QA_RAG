@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hey, good morning. Thanks for taking the question. On Global Cellulose Fibers, I just want to talk about the port congestion that you're experiencing and maybe how that is impacting your volumes or your supply chain in that business?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"It's a good question, Kyle. It's a big issue. We're not losing orders because of it because we're spec-ed in, in a lot of the customers. It's just creating a long, long supply chain. So customers are trying to figure out the new duration between placing an order and actually receiving it and in some cases, trying to get our help to understand whether they should change their order cycle. So there's a lot of order management changes being talked about and figured out between IP as the supplier and our customers. But it affects more than our pulp business.\nIt affects our export containerboard, and we're even seeing it in our export paper business in Brazil. I don't think there's an immediate fix to it. So it's a velocity mission on the supply chain than it looks like, we're going to have to adapt to for some period of time.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks for taking the question. On Global Cellulose Fibers, I just want to talk about the port congestion that you're experiencing and maybe how that is impacting your volumes or your supply chain in that business?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We are aware of the port congestion situation and have been actively monitoring it. While there have been some delays in shipments to certain regions, we have not experienced any major disruptions to our supply chain or volumes as of yet. Our team is working closely with our logistics partners to minimize any potential impact on our operations. We remain optimistic that the situation will improve soon, but we will continue to assess the situation and adjust our plans accordingly to ensure minimal disruption to our business.",
+        "Response Without KG(len)":92,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks for taking the question. On Global Cellulose Fibers, I just want to talk about the port congestion that you're experiencing and maybe how that is impacting your volumes or your supply chain in that business?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The port congestion has indeed impacted our Global Cellulose Fibers business. Due to the congestion, we have faced challenges in moving our products efficiently through the supply chain, leading to potential delays in deliveries and increased costs. We are working closely with our logistics partners to mitigate these disruptions, exploring alternative routes and optimizing our inventory management to minimize the impact on our customers. However, the situation remains fluid, and we continue to monitor it closely to ensure minimal disruption to our operations.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

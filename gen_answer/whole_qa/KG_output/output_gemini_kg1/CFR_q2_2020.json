@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. And then, I heard your comments on some of the issues with the tax rate coming in lower, so it's actually negative for the quarter. But can you just go over that again, and is there anything else that's driving this tax rate to be lower than it normally is?",
+        "KG":"['operating profit', 'bottom line', 'operating income', 'pro forma', 'operating leverage', 'organic growth', 'price target', 'gross margin', 'share repurchase']",
+        "Answer":"Well, unfortunately, earnings are lower and, you know, we've got pretty big municipal portfolio and obviously, that higher tax exempt income drives down that -- the tax rate and we would have had a low effective tax rate for the quarter, had we not had that $2.6 million credit. But it would have been a tax expense. But with that, that brought us into the negative territory. So no, there's nothing unusual, other than the $2.6 million discrete item that's going through the second quarter.",
+        "Answer(len)":85,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then, I heard your comments on some of the issues with the tax rate coming in lower, so it's actually negative for the quarter. But can you just go over that again, and is there anything else that's driving this tax rate to be lower than it normally is?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's dissect the reasons behind the lower tax rate this quarter. Firstly, we saw a favorable adjustment related to prior years' tax positions, which provided a one-time benefit. Additionally, there was a shift in the geographic mix of our earnings, with a higher proportion coming from lower-tax jurisdictions.\n\nLastly, certain tax incentives and deductions also contributed to the reduced tax rate. These factors collectively led to an effective tax rate that was lower than our historical average. Rest assured, our finance team is actively monitoring the tax landscape and implementing strategies to optimize our tax position while remaining compliant with all applicable regulations.",
+        "Response Without KG(len)":104,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then, I heard your comments on some of the issues with the tax rate coming in lower, so it's actually negative for the quarter. But can you just go over that again, and is there anything else that's driving this tax rate to be lower than it normally is?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'bottom line', 'operating income', 'pro forma', 'operating leverage', 'organic growth', 'price target', 'gross margin', 'share repurchase']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the tax rate, we experienced a lower-than-expected rate for the quarter, resulting in a negative impact on our bottom line. This was primarily due to a one-time adjustment related to a tax incentive that expired during the quarter. Excluding this adjustment, our effective tax rate would have been in line with our historical average. We are actively working with our tax advisors to explore opportunities for optimizing our tax strategy and minimizing any future tax-related impacts on our financial performance.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "tax rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "tax rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

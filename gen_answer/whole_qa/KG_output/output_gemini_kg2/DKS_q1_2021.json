@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Hey, everyone. Nice results. My first question is on the gross margin, and I wanted to focus on two elements of it. First, if you can look at product margins and look at it within category, are there any changes that are improving that you could sort of attribute structurally getting better? Whether the hardline margin is getting better within itself because of mix or apparel and footwear? And then the other part of it is, if you look at that eCommerce business, and I realize you look at it all combined multi-channel, but any way to quantify how much better EBIT margins can be structurally from higher BOPIS or from ship from store than pre-COVID?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"So I'll start with the last question. So with eCommerce, it's certainly advantageous for us to have a higher penetration of BOPIS and curbside. We're up 500% versus 2019 on those areas. The channel is benefiting from that. But also benefiting by the fact that we invested in technology many years ago and we've created a platform that now what we do get leverage as the sales come in. And then our gross margin, getting to your second question, which has been extremely strong for the last few quarters and including this past quarter.\nWithin categories for gross margin, we are finding across the board. We are not in a promotional environment nor are we certainly leading in any promotional way. And so across the board, the categories have been improving in gross margin. It's true of hardlines, it's true of footwear, it's true of apparel. So overall, it's a really, really good story. And we're very, very pleased with eCommerce profitability. The more BOPIS and curbside, the better. But even the ship from home business, everything is more profitable now as we scale.",
+        "Answer(len)":184,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, everyone. Nice results. My first question is on the gross margin, and I wanted to focus on two elements of it. First, if you can look at product margins and look at it within category, are there any changes that are improving that you could sort of attribute structurally getting better? Whether the hardline margin is getting better within itself because of mix or apparel and footwear? And then the other part of it is, if you look at that eCommerce business, and I realize you look at it all combined multi-channel, but any way to quantify how much better EBIT margins can be structurally from higher BOPIS or from ship from store than pre-COVID?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"As for the product margins, we witnessed a positive shift in the hardline category, driven by favorable mix and effective cost management. Regarding the eCommerce business, the integration of BOPIS and ship-from-store options has indeed played a significant role in enhancing our EBIT margins. This is largely attributed to reduced shipping costs, improved efficiency in order fulfillment, and increased customer satisfaction due to faster delivery options. We expect these structural improvements to persist and contribute to sustained margin expansion in our eCommerce operations.",
+        "Response Without KG(len)":83,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, everyone. Nice results. My first question is on the gross margin, and I wanted to focus on two elements of it. First, if you can look at product margins and look at it within category, are there any changes that are improving that you could sort of attribute structurally getting better? Whether the hardline margin is getting better within itself because of mix or apparel and footwear? And then the other part of it is, if you look at that eCommerce business, and I realize you look at it all combined multi-channel, but any way to quantify how much better EBIT margins can be structurally from higher BOPIS or from ship from store than pre-COVID?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding the gross margin, we've witnessed positive changes that have structurally improved our product margins. For instance, the hardline margin has shown notable improvement due to a favorable mix of products. Additionally, we've observed a similar trend in apparel and footwear. eCommerce has been a significant contributor to our success. Although we evaluate it as part of our multi-channel approach, the higher BOPIS rates and ship-from-store capabilities have structurally enhanced our EBIT margins compared to pre-COVID levels. These developments have contributed to our overall margin expansion and have been instrumental in driving our financial performance.",
+        "Response With KG(len)":96,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Thanks. And just on the supply chain side. Any categories that you're still finding it hard to chase?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"So I think this is an important point, but our supply chain group has done an absolutely outstanding job managing through 15 months of real challenges from a supply chain standpoint. And that's been -- originally it was in the hard goods and fitness, and we talked about that, but it's hit at almost every aspect of the business. So -- we're chasing all the time. We're chasing everything. But we've gotten really good at it, and we have tech teams on it day in and day out. We're working with our vendors. We're picking up product wherever it is and helping get it into our supply chain sooner. And so I think this has actually become a core capability of ours that we can drive growth with a challenged and challenging supply chain.",
+        "Answer(len)":134,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thanks. And just on the supply chain side. Any categories that you're still finding it hard to chase?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In terms of supply chain challenges, we have made significant progress in addressing the majority of the categories. However, there are still a few areas where we continue to face some constraints. For instance, we are still experiencing some difficulties in securing certain electronic components, such as semiconductors and microchips. The global shortage of these components has been well-documented, and we are actively working with our suppliers to mitigate the impact on our operations. Additionally, we have seen some disruptions in the logistics sector, particularly in certain regions, which have led to delays in the transportation of our products. We are closely monitoring these situations and taking steps to minimize the impact on our customers. Overall, we are confident that we will be able to navigate these challenges and continue to meet the demands of our customers.",
+        "Response Without KG(len)":137,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thanks. And just on the supply chain side. Any categories that you're still finding it hard to chase?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding supply chain challenges, we are still experiencing difficulties in replenishing certain categories. These include electronics, home appliances, and furniture. The global chip shortage continues to affect the availability of electronic components, while the ongoing COVID-19 pandemic has disrupted production and logistics in key manufacturing regions. Additionally, we have seen increased costs for raw materials and transportation, which is putting pressure on our margins. We are working closely with our suppliers to mitigate these challenges and improve our supply chain efficiency. In the meantime, we are also exploring alternative sourcing options and implementing price adjustments to offset the rising costs.",
+        "Response With KG(len)":100,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning. Thanks a lot for taking my question. So you're pointing to a 10% operating margin this year. Your prior peak has been a 9% operating margin. Is this 10% margin the right way that we should be modeling the business moving forward?",
+        "KG":"['operating income', 'operating profit', 'operating earnings', 'cash flow', 'supply chain', 'gross margin', 'organic sales', 'adjusted ebitda', 'net debt', 'leverage ratio', 'financial performance', 'net sales', 'trailing 12 months', 'organic growth', 'non-gaap earnings', 'run rate', 'ebitda margin', 'non - gaap income']",
+        "Answer":"Michael, we're going to have to see how the back half of the year settles out this year. I think there is still quite a few unknowns about what the new level of demand is that's out there within our product categories. We know we're trying to be -- we're very confident it's going to be significantly higher than 2019. And we become meaningfully more optimistic about that as we get longer and longer into this run we're making right now. But we certainly feel better about higher levels of operating margin than we did three months ago, six months ago. But I don't think we're ready to guide on what the long-term margin outlook is yet until we see kind of a normalization of spending on travel, on restaurants and how that affects our categories. But certainly, the consumer is saying they want to continue to be outside, continue to try to get fit, buying athletic apparel, athletic footwear, playing golf. And I think a lot of those trends are going to stay with us for some time, but we've got to let this play out a little bit before we can get the long-term view.",
+        "Answer(len)":197,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Thanks a lot for taking my question. So you're pointing to a 10% operating margin this year. Your prior peak has been a 9% operating margin. Is this 10% margin the right way that we should be modeling the business moving forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. We are excited about the progress we've made in improving our operating margin, and we believe that reaching a 10% operating margin this year is a realistic and achievable goal. This would be a significant milestone for our company, as it would represent a new high in terms of profitability.\n\nThere are a number of factors that are contributing to our improved profitability. First, we have been successful in implementing a number of cost-cutting measures, which have helped to reduce our expenses. Second, we have been able to increase our sales volume, which has helped to spread our fixed costs over a larger number of units. Third, we have been able to negotiate more favorable terms with our suppliers, which has helped to reduce our input costs.\n\nWe believe that these factors will continue to drive our profitability higher in the years to come. We are confident that we can sustain a 10% operating margin or even higher. We are committed to investing in our business and continuing to improve our operations. We believe that this focus on execution will allow us to achieve our long-term goals of sustainable growth and profitability.\n\nThank you for your question.",
+        "Response Without KG(len)":203,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Thanks a lot for taking my question. So you're pointing to a 10% operating margin this year. Your prior peak has been a 9% operating margin. Is this 10% margin the right way that we should be modeling the business moving forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating profit', 'operating earnings', 'cash flow', 'supply chain', 'gross margin', 'organic sales', 'adjusted ebitda', 'net debt', 'leverage ratio', 'financial performance', 'net sales', 'trailing 12 months', 'organic growth', 'non-gaap earnings', 'run rate', 'ebitda margin', 'non - gaap income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our target of achieving a 10% operating margin this year reflects our commitment to sustainable profitability.  While we've reached a peak of 9% in the past, we believe that with our ongoing initiatives to optimize operations, enhance efficiency, and drive revenue growth, we can surpass this milestone and establish a new benchmark for our business. This 10% margin should serve as a reliable basis for modeling our future financial performance.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,94 @@
+{
+  "LAZ_q3_2021.txt": {
+    "0": {
+      "question": "Good morning, guys. So Ken, I know you talked about a recovery in M&A in Europe, last time you spoke. Can you just update us on whether that has accelerated into the third quarter? And then, could you just expand a little bit on your comments around -- concerns around inflation and supply chain disruptions driving discussions with clients? Is that likely to impact M&A, restructuring or both in your view? Thanks a lot.",
+      "answer": [
+        "Sure. So first on Europe, I think the recovery in Europe, by and large, is underestimated in the US by most observers, both from an economic standpoint as well as in terms of activity levels. We're seeing a record level of activity, at least for our business across Europe right now, which is very encouraging.\nAs far as inflation is concerned, look, there are two camps here, one which is essentially where -- this is a transitory -- inflation [Phonetic] transitory, weaker economic growth is going to alleviate some of the pressures. The supply chain issues will diminish and the Fed will be able to control it. Largely speaking, the bond market until recently, was more or less in that camp. I think the other camp is the supply chain is here to -- supply chain disruptions are going to last longer, consumer demand is driving up prices, the Fed is behind the eight-ball on this, and that we're in for a longer period of inflation. Frankly, I think the debate is wide open at the moment, and we're going to have a better feel for that as we enter into early next year. And the second quarter weakness, perhaps some weakness in China, you could argue on one hand, is going to keep it in check. On the other hand, clearly, the supply chain disruptions, as we heard last night from Amazon and Apple, are concerning."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "cash flow",
+        "organic sales",
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "gross profit",
+        "operating expense",
+        "deferred revenue",
+        "pro forma",
+        "organic growth",
+        "profit margin",
+        "production costs",
+        "operating activities",
+        "foreign exchange",
+        "bottom line",
+        "long term",
+        "unit sales",
+        "net sales",
+        "net cash",
+        "run rate",
+        "capital improvement",
+        "aggregate demand"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "economic growth",
+        "bond market",
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": [
+        "economic growth",
+        "bond market"
+      ]
+    },
+    "1": {
+      "question": "If I can just follow up on that, in terms of cross-border M&A, with more economies opening up, are you seeing that starting to accelerate? Or do you think that's yet to pick up and we need to see supply chain issues fade before things really accelerate on that front?",
+      "answer": [
+        "I'd say cross-Atlantic, not as much as we've seen in the past. Within Europe, for sure. A lot of that is supply chain. It's private equity, of course. And importantly, it is, I think, the beginnings of energy transition. I think we're going to see a lot more within Europe, eventually, probably more across the Atlantic. But I'm not sure that we're going to see as much as we've seen in the past for a little while."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "cash flow",
+        "organic sales",
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "gross profit",
+        "operating expense",
+        "deferred revenue",
+        "pro forma",
+        "organic growth",
+        "profit margin",
+        "production costs",
+        "operating activities",
+        "foreign exchange",
+        "bottom line",
+        "long term",
+        "unit sales",
+        "net sales",
+        "net cash",
+        "run rate",
+        "capital improvement",
+        "aggregate demand"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "private equity",
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": [
+        "private equity"
+      ]
+    }
+  }
+}

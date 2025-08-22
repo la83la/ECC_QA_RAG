@@ -1,0 +1,69 @@
+{
+  "GHL_q4_2019.txt": {
+    "0": {
+      "question": "OK. And you had mentioned kind of capital advisory or the capital markets kind of having a strong quarter. And I know we're kind of used to looking at Cogent and kind of being guided, so it used to be close to $40 million a year of revenues. Can you resize that secondary business at all for us? Is it still kind of similar to the size it was or has become meaningfully bigger?",
+      "answer": [
+        "No, it's definitely become meaningfully bigger. I mean I would say the first, we bought it, again, going back to sort of the way we structured the earnout that we originally put on the deal, we bought it on the basis that it would turn out to be an attractive transaction for us and they would get their earnout payment if they achieved about $40 million a year revenue run rate. For the first two years, they got about as close to that as you can possibly get without quite getting it. In the next two years, it essentially went north of $50 million then north of $60 million and last year sort of settled back to the low 50s again.\nSo certainly, if you look at the last three years, you would say that's no longer a $40 million revenue year business. Of course, all businesses are cyclical and can be impacted in any given year, but the recent data would suggest that we now hope for that to be a comfortably $50 million-plus business for us."
+      ],
+      "KG_terms": [
+        "investment banking",
+        "balance sheet",
+        "commercial real estate",
+        "private equity",
+        "pension plan",
+        "net investment",
+        "long-term debt",
+        "commercial paper",
+        "fixed income",
+        "blended rate",
+        "investment income",
+        "real estate",
+        "market share",
+        "credit facility",
+        "rollover risk",
+        "non-interest income",
+        "maturity date",
+        "marketable securities",
+        "asset allocation",
+        "revolving credit",
+        "private bank",
+        "term debt"
+      ],
+      "question_terms": [
+        "capital markets"
+      ],
+      "answer_terms": [
+        "run rate"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "run rate"
+      ]
+    },
+    "1": {
+      "question": "OK. And then the final cleanup one is, in the past, you've given the interest income number for the quarter. I know it wasn't in this release. Is there any way you could size that for the quarter?",
+      "answer": [
+        "I would just call it trivial, really. We've tried over the years, I mean we used to, many years ago, be in the investment business in a pretty big way. And then for years, we broke out investment income, and then later, we changed it to interest income. I mean we're actually have become, over time, a very simple business.\nAnd in today's very low interest rate world, interest income is really trivial for us. So we decided it was easiest to just have one line of revenue. We don't really have, in some ways, different lines of business. Yes, M&A restructuring and capital advisory are all somewhat different, but they're all advisory and they all overlap with each other in various ways.\nSo we just consolidated on the one simple line."
+      ],
+      "KG_terms": [
+        "net investment",
+        "investment income"
+      ],
+      "question_terms": [
+        "interest income"
+      ],
+      "answer_terms": [
+        "interest income",
+        "interest rate",
+        "investment income"
+      ],
+      "in_A_in_Q": [
+        "interest income"
+      ],
+      "in_A_not_in_Q": [
+        "interest rate",
+        "investment income"
+      ]
+    }
+  }
+}

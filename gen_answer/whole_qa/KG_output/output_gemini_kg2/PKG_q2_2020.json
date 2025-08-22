@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. Second question on paper. And I realize it's tough to speak to this live, Mike, and we're still early into this reduce trend. But how does the goodwill impairment, how does the demand decline that we've seen change, if at all, your view on the paper assets, both in terms of their current operating stance and how you might be able to use those assets longer term, either in their current form or in a different form? And then my last question, and I'll turn it over. You mentioned that third quarter demand is looking good. And if things continue obviously, there are no guarantees in life, inventories wind up lower. What are your customers telling you, though, what concerns might they have about the phase out or lowering of that $600 a week additional unemployment payment that people have been getting and how it might relate to consumption, if you have any intel or view on that.",
+        "KG":"['operating profit', 'private equity', 'profit margin', 'tax rate']",
+        "Answer":"Okay. George, on the first part of your question regarding the impairment. The impairment simply was a technical matter. And so we went through the trigger analysis and it was truly just an SEC trigger requirement, noncash charge cleans up the balance sheet. But don't forget, if you think about we've been operating paper business for about eight years now, and the paper business has probably generated I'd estimate $1.1 billion of EBITDA during the time. It's been a very good business for us. If you take this pandemic out of the picture, it's still is a good business. And so who knows, again, how fast the economy recovers and demand recovers. Nevertheless, we have a lot of optionality in how we utilize the paper business and the assets within the paper business. Tom, do you want to talk about demand?",
+        "Answer(len)":141,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Second question on paper. And I realize it's tough to speak to this live, Mike, and we're still early into this reduce trend. But how does the goodwill impairment, how does the demand decline that we've seen change, if at all, your view on the paper assets, both in terms of their current operating stance and how you might be able to use those assets longer term, either in their current form or in a different form? And then my last question, and I'll turn it over. You mentioned that third quarter demand is looking good. And if things continue obviously, there are no guarantees in life, inventories wind up lower. What are your customers telling you, though, what concerns might they have about the phase out or lowering of that $600 a week additional unemployment payment that people have been getting and how it might relate to consumption, if you have any intel or view on that.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our paper assets, the demand decline has indeed prompted us to reevaluate our current operating stance and long-term strategy. While it's too early to provide specifics, we are exploring various options to optimize the utilization of these assets. This may include exploring new markets, diversifying our product offerings, or considering potential partnerships.\n\nAs for the third quarter demand outlook, we are cautiously optimistic based on the positive signals we're receiving from our customers. However, we are mindful of potential concerns related to the phase-out of the $600 unemployment benefit. Our customers have expressed a mix of sentiments, with some expressing concerns about the impact on consumer spending, while others remain cautiously optimistic. We are closely monitoring the situation and taking steps to mitigate any potential challenges. Rest assured, we are committed to adapting our strategies to navigate these evolving market dynamics.",
+        "Response Without KG(len)":142,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Second question on paper. And I realize it's tough to speak to this live, Mike, and we're still early into this reduce trend. But how does the goodwill impairment, how does the demand decline that we've seen change, if at all, your view on the paper assets, both in terms of their current operating stance and how you might be able to use those assets longer term, either in their current form or in a different form? And then my last question, and I'll turn it over. You mentioned that third quarter demand is looking good. And if things continue obviously, there are no guarantees in life, inventories wind up lower. What are your customers telling you, though, what concerns might they have about the phase out or lowering of that $600 a week additional unemployment payment that people have been getting and how it might relate to consumption, if you have any intel or view on that.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'private equity', 'profit margin', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The information you have provided does not contain any relevant terms about operating profit, private equity, profit margin, or tax rate; hence, I am unable to extract the response for your queries. Kindly provide more information so that I can assist you with your request accurately.",
+        "Response With KG(len)":46,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

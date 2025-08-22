@@ -1,0 +1,28 @@
+{
+  "LCI_q1_2022.txt": {
+    "0": {
+      "question": "This is Tim Smith [Phonetic] calling on behalf of Elliott Wilbur. And I'd like to ask a few questions. First, are you facing any potential delays to reaching target gross margin above 30% within your previous target within the next three to five years?",
+      "answer": [
+        "So the gross margin that we have talked about toward the end of our strategic plan in 2025 are clearly driven by the emergence into our in line from our current pipeline, the bespoke and larger durable assets. To the extent those products are successfully launched, their in-market margins are quite a bit higher than 30s, but we, of course, have -- were expected to be higher -- well higher than the 30s. But we, of course, have margin sharing agreements with those partners, which brings it back down into that sort of range. So while the pressures on our near-term portfolio are being reflected in our near-term results, most of those products would have had lower margin and significantly lower margins by the time we launch. So our overall expectations for 2025 have not changed a great deal from last quarter. It's the near-term results that we're facing those pressures, and we remain optimistic about our pipeline in the out years."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "top line",
+        "net sales",
+        "organic sales"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "gross margin"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

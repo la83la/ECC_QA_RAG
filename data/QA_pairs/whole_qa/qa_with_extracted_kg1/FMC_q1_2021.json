@@ -1,0 +1,27 @@
+{
+  "FMC_q1_2021.txt": {
+    "0": {
+      "question": "Thank you. Good morning, Everyone. Mark, you mentioned that supply constraints -- supply chain constraint is something that lowers industry growth this year. Do you think it follows that maybe the market is somewhat undersupplied versus demand and that could impact growth in 2022 positively?",
+      "answer": [
+        "No. I don't fundamentally think so. I think the supply chains will be writing themselves as we go through this year, so I'm not concerned about significant supply constraints across the broad industry. Do I think there'll be pockets of constraints? Yes, more than likely. But that's what we have today, and we're working through it. So I would hope that next year, it becomes a little easier on the supply chain and procurement groups for all the companies involved."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "price target",
+        "market share",
+        "operating margin",
+        "public sector"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

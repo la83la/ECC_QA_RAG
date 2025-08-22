@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Got it. Thank you. And then I know you also plan to give a more detailed update on capital at the Investor Day, but is it reasonable to assume that you could sustain the level of capital deployment from the past two quarters on a near-term basis just based on your free cash flow and current excess capital?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Sure. So Erik, what I'd say is that relative to revisiting our target capital levels, I think we're landing in a good place there. And again, we'll give you specifics on the Investor Day. What that means for share repurchase, I think I'd prefer to pump that to Investor Day as well when we expect to give sort of more wholesome guidance broadly with respect to capital, as well as across the business.",
+        "Answer(len)":73,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then I know you also plan to give a more detailed update on capital at the Investor Day, but is it reasonable to assume that you could sustain the level of capital deployment from the past two quarters on a near-term basis just based on your free cash flow and current excess capital?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can answer that.\n\nFirstly, we acknowledge the importance of maintaining a consistent level of capital deployment, and we aim to do so within reason. While we expect to sustain a similar level of capital deployment as seen in the past two quarters, it is important to consider that this may vary depending on market conditions and investment opportunities.\n\nOur free cash flow and current excess capital provide a solid foundation for this level of deployment. However, we will continue to evaluate and adjust our capital allocation strategy based on available investment opportunities and our long-term growth objectives.\n\nWe believe this approach allows us to remain flexible, pursue attractive growth opportunities, and maintain a strong financial position. Our commitment to disciplined capital allocation will ensure we continue to create value for our shareholders in the near term and beyond.\n\nThank you for your question.",
+        "Response Without KG(len)":145,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then I know you also plan to give a more detailed update on capital at the Investor Day, but is it reasonable to assume that you could sustain the level of capital deployment from the past two quarters on a near-term basis just based on your free cash flow and current excess capital?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer this question based on the knowledge provided. The question asks about the sustainability of capital deployment based on the company's free cash flow and current excess capital. However, the knowledge graph does not contain information related to free cash flow, excess capital, or capital deployment. Therefore, I cannot infer the answer from the provided knowledge.",
+        "Response With KG(len)":58,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. Maybe as a follow-up on cash flow. I was just interested if you had any thoughts on the -- well, I think the last time you guys gave it was $300 million to $350 million or so. I was wondering if you could provide any color on that? I appreciate that the excess capital part of the conversation and whatever you're going to do on RBC ratios, maybe separate and you don't want to talk about that yet, but just maybe the ongoing business. If there is any color on how that's trending and how much you plan to use behind new business growth in 2020?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Sure. So Alex, I'll first just kind of level set with respect to 2019. As I mentioned in the prepared remarks, for the year, our gross free cash flow was about $340 million net of the capital to support our organic growth, free cash flow about $290 million. I think I'll point to the Investor Day to give forward-looking statements, but I would say now that given that the business is very stable, you wouldn't expect that gross free cash flow number to change materially.",
+        "Answer(len)":85,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Maybe as a follow-up on cash flow. I was just interested if you had any thoughts on the -- well, I think the last time you guys gave it was $300 million to $350 million or so. I was wondering if you could provide any color on that? I appreciate that the excess capital part of the conversation and whatever you're going to do on RBC ratios, maybe separate and you don't want to talk about that yet, but just maybe the ongoing business. If there is any color on how that's trending and how much you plan to use behind new business growth in 2020?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. While I cannot provide specific guidance on cash flow at this time, let me assure you that we remain focused on generating strong cash flow from our ongoing business. We plan to allocate a significant portion of this cash flow to support new business growth in 2020. We believe that investing in these new businesses will enable us to drive long-term growth and profitability. Additionally, we will continue to evaluate opportunities to optimize our capital structure and reduce our net borrowings. As we gain more clarity on our financial position, we will provide further updates during our next earnings call.",
+        "Response Without KG(len)":105,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Maybe as a follow-up on cash flow. I was just interested if you had any thoughts on the -- well, I think the last time you guys gave it was $300 million to $350 million or so. I was wondering if you could provide any color on that? I appreciate that the excess capital part of the conversation and whatever you're going to do on RBC ratios, maybe separate and you don't want to talk about that yet, but just maybe the ongoing business. If there is any color on how that's trending and how much you plan to use behind new business growth in 2020?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I do not have the specific cash flow numbers you are requesting, I can shed some light on the ongoing business trends and our plans for 2020. Our business is trending positively, and we anticipate continued growth in 2020. We plan to use a portion of our cash flow to invest in new business growth initiatives, which we believe will further strengthen our position in the market and drive long-term profitability. The exact amount we will allocate to new business growth will depend on a variety of factors, including market conditions and the specific opportunities that arise. We remain committed to maintaining a strong financial position and generating significant cash flow to support our growth plans.",
+        "Response With KG(len)":117,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "organic growth"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

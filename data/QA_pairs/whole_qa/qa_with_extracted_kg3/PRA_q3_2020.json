@@ -1,0 +1,129 @@
+{
+  "PRA_q3_2020.txt": {
+    "0": {
+      "question": "So just to clarify, you know, I'm looking at your total portfolio you know, of $3.366 billion. You're saying, the -- on a consolidated basis, $55 million, $56 million quarterly number off that asset base is sort of a good run rate to assume, going forward? Again, ex-NORCAL, because obviously, when you bring NORCAL in, there's going to be an adjustment. Okay.",
+      "answer": [
+        "Yes. So in the current quarter, we're at about $16 million. Yes. So in that 60 range is where -- you can sort of start off of that consolidated view of our net investment income and go forward from there, because we're not reallocating, at this point, any portion of the portfolio significantly."
+      ],
+      "KG_terms": [
+        "adjusted ebitda",
+        "management fee"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "investment income",
+        "our net"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "investment income",
+        "our net"
+      ]
+    },
+    "1": {
+      "question": "I guess the final question, and I'm sure there's others who are going to ask questions, would be just around capital. You know, the goodwill charge, obviously, doesn't necessarily affect capital, but it does -- you know, your book value per share did take a hit. So where do you think the company is in terms of excess capital today? And I guess, more important, once NORCAL is done, where do you think the company will be on a pro forma basis in terms of excess capital once on the close of NORCAL?",
+      "answer": [
+        "Greg, it's a good question. One of the challenges, I think, of the environment that we that we are in right now, and all the uncertainty that comes along with it, is a need and a desire to hold more capital and be more conservative in your capital base. So I think that means what we think from kind of a liquidity standpoint, that's really where we're focused in funding for the NORCAL transaction. And we've got, I think, a very solid plan on how we're going to approach that and what we think will close in the first quarter of next year.\nThe transaction with NORCAL is a book value transaction the way it's structured. And so it doesn't erode any capital in the organization, and it allows us, on an operational basis, to operate at a slightly higher leverage ratio, but one that we think is very sustainable for the organization. And so I'm not sure if that's entirely responsive to your question, but that's kind of our view of things."
+      ],
+      "KG_terms": [
+        "credit facility",
+        "net sales",
+        "tax rate",
+        "effective tax rate",
+        "goodwill impairment",
+        "fair value",
+        "purchase price",
+        "financial statements",
+        "leverage ratio",
+        "net of tax",
+        "real estate",
+        "term loan",
+        "coverage ratio",
+        "weighted average",
+        "current assets",
+        "capital stock",
+        "equity method",
+        "adjusted ebitda",
+        "transaction costs",
+        "interest expense",
+        "common stock",
+        "noninterest expense",
+        "deferred revenue",
+        "investment management",
+        "accumulated depreciation",
+        "average life",
+        "administrative expenses",
+        "investment income",
+        "net investment",
+        "unconsolidated subsidiaries",
+        "long-term debt",
+        "other current",
+        "additional paid-in capital",
+        "comprehensive income",
+        "gross profit",
+        "accelerated depreciation",
+        "tax credit",
+        "paid-in capital",
+        "non-cash charge",
+        "non-controlling interest",
+        "tax liability",
+        "deferred tax liability",
+        "unfavorable variance",
+        "operating return",
+        "holding company",
+        "income tax",
+        "intangible asset",
+        "net proceeds",
+        "international finance",
+        "net loss",
+        "revolving credit",
+        "realized gain",
+        "restricted stock",
+        "rule 10b5-1",
+        "non-interest income",
+        "cash surrender value",
+        "licensing expense"
+      ],
+      "question_terms": [
+        "pro forma",
+        "book value"
+      ],
+      "answer_terms": [
+        "leverage ratio",
+        "book value"
+      ],
+      "in_A_in_Q": [
+        "book value"
+      ],
+      "in_A_not_in_Q": [
+        "leverage ratio"
+      ]
+    },
+    "2": {
+      "question": "Yes. Okay. And then, Dana, the income from the equity in unconsolidated subsidiaries, the $5 million this quarter, I think it was much more of a downdraft last quarter. Do you have any early view on how that's going to shake out in the fourth quarter? I think is that another one that's on a one quarter lag. Do we have visibility for that?",
+      "answer": [
+        "So within the equity and earnings, those LPs and LLCs tend to follow the broader equity market. It's just that we were reporting them on a quarter lag. So that's how you see it come through our financial statement. So that's probably the best guidance that I can give you around equity and earnings."
+      ],
+      "KG_terms": [
+        "net interest income",
+        "operating activities",
+        "net cash"
+      ],
+      "question_terms": [
+        "unconsolidated subsidiaries",
+        "income from"
+      ],
+      "answer_terms": [
+        "financial statement",
+        "equity market"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "financial statement",
+        "equity market"
+      ]
+    }
+  }
+}

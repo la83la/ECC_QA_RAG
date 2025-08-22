@@ -1,0 +1,91 @@
+[
+    {
+        "Question":"OK. Great. And secondly, your leverage is in a really good spot even after buying the Canadian asset. So is it in guidance basically to assume that you use the full cash flow of the year to either make the Spanish acquisition coming up now and\/or buybacks, kind of using the full amount of cash? Or would that be upside if you do, do that?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Yes. So Dave, obviously, we're thrilled to be in the position that we're in from a capital structure standpoint. And as we said in our prepared remarks, we do have good capacity to be able to do the kind of strategic things we wanted to do to continue the growth of the business. Obviously, in our guidance, we have kind of capital deployment assumptions around various kind of scenarios.\nAnd so you'll see us throughout the year do a combination of things, kind of like we did in the fourth quarter where there'll be some acquisitions, there'll be some deleveraging, there'll be some share repurchase, and that is kind of baked into the overall guide.",
+        "Answer(len)":115,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. Great. And secondly, your leverage is in a really good spot even after buying the Canadian asset. So is it in guidance basically to assume that you use the full cash flow of the year to either make the Spanish acquisition coming up now and\/or buybacks, kind of using the full amount of cash? Or would that be upside if you do, do that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Assuming the full cash flow of the year will be utilized either for the upcoming Spanish acquisition or share buybacks is a reasonable expectation. This approach aligns with our financial strategy of prudent capital allocation. We aim to strike a balance between investing in growth opportunities, such as the Spanish acquisition, and returning value to our shareholders through share repurchases.\n\nHowever, it's important to note that the actual allocation of cash flow will depend on various factors, including market conditions, the performance of our existing businesses, and the availability of attractive acquisition opportunities. If compelling investment opportunities arise, we may prioritize them over share buybacks. Conversely, if suitable acquisition targets are limited, we may allocate more cash towards share repurchases.\n\nUltimately, our goal is to maximize shareholder value by making judicious decisions regarding capital allocation. We will continue to evaluate all options and make choices that we believe will drive long-term growth and profitability for the company.",
+        "Response Without KG(len)":157,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. Great. And secondly, your leverage is in a really good spot even after buying the Canadian asset. So is it in guidance basically to assume that you use the full cash flow of the year to either make the Spanish acquisition coming up now and\/or buybacks, kind of using the full amount of cash? Or would that be upside if you do, do that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our capital allocation strategy, our strong leverage position and healthy cash flow provide us with flexibility. While we aim to use the full cash flow generated this year, it's important to note that we will assess various opportunities and make decisions that align with our strategic priorities.\n\nThe Spanish acquisition and share buybacks are both potential avenues we're considering, but any decisions will depend on factors such as market conditions, available investment opportunities, and the overall health of our balance sheet.\n\nOur focus remains on maintaining a balanced approach that supports growth, deleveraging, and returns to shareholders. We will continue to evaluate all options carefully to maximize value for our investors.",
+        "Response With KG(len)":112,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital structure",
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "capital structure",
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Great. Thanks. Good quarter, and thanks for taking my questions. Just the first one was just around the $25 million of incremental cost synergies.\nCan you elaborate around like where that's coming from and if there's potential upside? And also a follow-up around for the $125 million of revenue and $350 million of cost synergies, how much of that is embedded within your 2020 guidance? Thanks.",
+        "KG":"['operating income', 'operating margin', 'common stock']",
+        "Answer":"Yes. Steven, it's Cameron. I'll start on the first part and maybe ask Paul to jump in on the specific guide since that's no longer my business. On the first part, I would say, broadly across really operating environments and technology, I think most of the corporate overhead savings and public company expenses that we expected to realize, I think we remain very much on track with our initial estimates there.\nI think as we continue to align operating environments, we continue to work through our technology architecture and make decisions about what we want future-state technology environment to be for the merchant business specifically. Obviously, I think we've been able to find more opportunities to rationalize expenses and improve upon the original estimates that we had for cost synergies from the transaction. So having just upped them today another $25 million, it's a little premature to talk about future upside to that new raised number. But obviously, we're working very hard to make sure that we deliver on the commitments that we've already made, and obviously, to the extent we can do better than that, we will.\nThe last point I would make on that, and I would more call it as a reminder relative to what we talked about when we announced the transactions, our synergies have been designed to ensure that we do a couple of things: one is position the business for success long term; two, realize the value that we saw in the transaction combining the companies; and three, most importantly, not disrupt the momentum in the business. So we've been very careful as we're making these decisions that we don't disrupt the strong momentum and the strong growth we're seeing in the merchant business in particular. So we're very cautious as we think about taking costs out of the business to ensure that we don't do that. We also, lastly, want to position the business for long-term sort of margin expansion.\nSo we're going to take the actions we're going to take over the next three years, but I think even beyond that, we'll have a lot of opportunities to continue to scale the business, drive sustainable margin expansion for the long term, and that's an important part of our thesis as well. Paul, do you want to touch on the second part?",
+        "Answer(len)":389,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks. Good quarter, and thanks for taking my questions. Just the first one was just around the $25 million of incremental cost synergies.\nCan you elaborate around like where that's coming from and if there's potential upside? And also a follow-up around for the $125 million of revenue and $350 million of cost synergies, how much of that is embedded within your 2020 guidance? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. The $25 million of incremental cost synergies are primarily driven by the integration of our newly acquired businesses. We expect to realize these synergies through various initiatives, including procurement optimization, rationalization of our manufacturing footprint, and the implementation of lean manufacturing practices.\n\nAs we continue to execute on our integration plans, we believe there is potential for additional upside to these synergies. We are also confident in achieving the $125 million of revenue and $350 million of cost synergies from our previously announced merger. A significant portion of these synergies is embedded within our 2020 guidance.\n\nWe remain committed to delivering on our synergy targets and believe that these initiatives will enhance our overall profitability and competitiveness in the market. We look forward to updating you on our progress during our next earnings call.",
+        "Response Without KG(len)":139,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks. Good quarter, and thanks for taking my questions. Just the first one was just around the $25 million of incremental cost synergies.\nCan you elaborate around like where that's coming from and if there's potential upside? And also a follow-up around for the $125 million of revenue and $350 million of cost synergies, how much of that is embedded within your 2020 guidance? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating margin', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding the $25 million of incremental cost synergies, a significant portion stems from streamlining operations and consolidating facilities. While we're pleased with this progress, there's indeed potential for further upside as we continue to identify and implement additional cost-saving measures.\n\nAs for the $125 million of revenue and $350 million of cost synergies targeted for 2023, a portion is embedded in our 2020 guidance. However, the majority of these benefits will be realized in 2021 and beyond as we fully integrate the businesses and capture the full potential of the merger. We are confident in our ability to extract these synergies and drive improved profitability and shareholder value.",
+        "Response With KG(len)":109,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "public company",
+            "long term"
+        ],
+        "Answer Found Words":[
+            "public company",
+            "long term"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hey. Thanks for squeezing me in, guys. Appreciate all the color. Maybe just two points of clarification if we look at the fourth quarter '19 performance.\nFirstly, on a year over year pro forma basis, was the growth rate roughly 7% and then you're talking about the 7% accelerating to 8% to 9% in 2020? And then if we sort of disaggregate the Merchant Solutions business, to the extent we can, by legacy Global and TSYS, is the right way to think about it that legacy Global grew in the low double digits and TSYS sort of in the mid-single digits?",
+        "KG":"['net sales', 'operating earnings', 'gross profit', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']",
+        "Answer":"Yes. So I'll start, and then, Cameron, you may want to add as it relates to the overall kind of merchant growth. So as it relates to fourth quarter, yes, George, that's about the right range. That kind of 7%-ish is pretty close on a pure kind of apples-to-apples basis.\nAnd so you would also want to think about that growth rate being somewhat similar, just like we said in our prepared remarks for the first quarter, and then accelerating meaningfully throughout the year. I'd just say that, that is a high single-digit growth rate for the merchant business and then these two kind of headwind growth rates as it relates to the other two businesses. As it relates to kind of margin expansion, also, we did get good margin expansion in the fourth quarter on an apples-to-apples basis. And as said in our prepared remarks, we exceeded our margin expectation substantially in the fourth quarter, and that gives us nice tailwind for the annual margin expansion that we expect on a go-forward basis for 2020.\nCameron, do you want to give color on the legacy merchant side?",
+        "Answer(len)":188,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey. Thanks for squeezing me in, guys. Appreciate all the color. Maybe just two points of clarification if we look at the fourth quarter '19 performance.\nFirstly, on a year over year pro forma basis, was the growth rate roughly 7% and then you're talking about the 7% accelerating to 8% to 9% in 2020? And then if we sort of disaggregate the Merchant Solutions business, to the extent we can, by legacy Global and TSYS, is the right way to think about it that legacy Global grew in the low double digits and TSYS sort of in the mid-single digits?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the questions. Yes, our pro forma growth rate in Q4 2019 was approximately 7%, and we expect this growth to accelerate to 8% to 9% in 2020. Regarding the Merchant Solutions business, Merchant Solutions legacy Global grew in the low double digits, while TSYS grew in the mid-single digits. This reflects the continued strength of our legacy Global business and the ongoing integration of TSYS.",
+        "Response Without KG(len)":68,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey. Thanks for squeezing me in, guys. Appreciate all the color. Maybe just two points of clarification if we look at the fourth quarter '19 performance.\nFirstly, on a year over year pro forma basis, was the growth rate roughly 7% and then you're talking about the 7% accelerating to 8% to 9% in 2020? And then if we sort of disaggregate the Merchant Solutions business, to the extent we can, by legacy Global and TSYS, is the right way to think about it that legacy Global grew in the low double digits and TSYS sort of in the mid-single digits?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'operating earnings', 'gross profit', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I cannot provide financial information about the company's growth rates or the performance of its Merchant Solutions business based on the context you provided. The knowledge graph data you shared does not contain the necessary information to answer these questions.",
+        "Response With KG(len)":43,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "growth rate"
+        ],
+        "in_A_not_in_Q":[
+            "growth rates"
+        ],
+        "Answer Found Words":[
+            "growth rate",
+            "growth rates"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

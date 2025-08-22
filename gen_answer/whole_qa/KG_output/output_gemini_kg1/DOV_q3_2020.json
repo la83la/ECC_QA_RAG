@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"I understand. And anything, Rich, you could remind us on around kind of normal operating leverage that we should expect at Dover assuming next year revenues are up, but not dramatically, let's say?",
+        "KG":"['ebitda margin', 'cash flow', 'operating expense']",
+        "Answer":"Yes, its -- look, we have a wide range of margin profiles between the businesses and depending on what the starting point is, then the leverage is going to be different. So -- and you heard the question before about Pumps & Process Solution, I think it's fair to say that you're not going to get a lot of fixed cost absorption out of that particular segment, but any revenue that we get at current gross margins is going to be highly accretive.\nSo, we look at it that way for that particular business, as opposed to digital textile printing, where you've had a very difficult time this year. We think that the operational leverage, when that comes back, is going to be in excess of gross margin level. So, it's a bit of a mixed bag depending on the current trajectory between 2020 and 2021.",
+        "Answer(len)":146,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI understand. And anything, Rich, you could remind us on around kind of normal operating leverage that we should expect at Dover assuming next year revenues are up, but not dramatically, let's say?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide an overview of Dover's normal operating leverage. Assuming revenue increases in the upcoming year, though not significantly, we can expect a moderate level of operating leverage. Typically, a 1% increase in revenue translates to roughly a 2% increase in operating profit. This is due to the interplay of fixed and variable costs within our business operations. As revenue expands, there are certain costs that remain relatively fixed, such as rent and depreciation. On the other hand, variable costs like raw materials and labor tend to scale with revenue. The net effect of these factors leads to a magnification of profit growth relative to revenue growth, resulting in operating leverage. It's important to note that this leverage can vary depending on the specific circumstances and product mix, but this general relationship has been consistent for Dover.",
+        "Response Without KG(len)":139,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI understand. And anything, Rich, you could remind us on around kind of normal operating leverage that we should expect at Dover assuming next year revenues are up, but not dramatically, let's say?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['ebitda margin', 'cash flow', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can help you with that.\n\nNormal operating leverage at Dover typically results in a 100 basis point improvement in EBITDA margin for every 1% increase in revenue. However, this can vary depending on the specific business segment and the overall economic environment.\n\nIn terms of cash flow, we typically see a conversion of EBITDA to cash flow from operations in the range of 80% to 90%. This can also vary depending on working capital movements and other factors.\n\nRegarding operating expenses, we expect them to increase at a rate that is in line with or slightly below the rate of revenue growth. This is due to our ongoing focus on cost control and efficiency initiatives.\n\nOverall, we believe that Dover is well-positioned to generate strong operating leverage and cash flow in the future. We are confident in our ability to continue to execute our strategic plan and deliver value for our shareholders.",
+        "Response With KG(len)":154,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin",
+            "fixed cost"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "fixed cost"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

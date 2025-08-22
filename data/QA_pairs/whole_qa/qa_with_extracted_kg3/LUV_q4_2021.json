@@ -1,0 +1,59 @@
+{
+  "LUV_q4_2021.txt": {
+    "0": {
+      "question": "Thank you very much, operator. Yes, Gary, I'm going to miss you as well. In fact, I remember our first meeting when you tell me and me were sitting in my office at Lehman Brothers. And it just seems like we're too young to retire, and I wish you the best in whatever you decide to do with your free time going forward, although maybe not so much free time that you'll have.\nThank you actually for everything. And then, separate from that, my question is really, not sure who wants to answer, has to do with the credit card program. Is there a way for Chase to separate out for you the -- the charges that come for travel and the airline versus charges that come for stuff? Because as you think about going forward, the percentage of stuff should decline as people have their pelotons and their computers and all the other stuff they bought during the pandemic, and they should start to shift back to travel. So I'm wondering if Chase can parse that out for you and if you can gain any intelligence from that.",
+      "answer": [
+        "Helane, it's Andrew. Yes, as part of our relationship with Chase, we do receive that on a regular basis, and we review it on a regular basis. And indeed, as you probably would have seen through macroeconomic indicators, charges during the pandemic skewed toward goods and less toward services. And then, the services would also mirror the pandemic, and we could see when restaurants were more active with our card members or flights activity as well.\nAnd so, that is something that I think tracks very well with what you see in the macroeconomics. When you have it sort of in a high-frequency basis like this, when we see it a bit earlier, that does help us with understanding the pace and duration of these waves. So, it's been very useful for us, and we expect a skew toward services going forward, which obviously would be beneficial to our industry."
+      ],
+      "KG_terms": [
+        "cost of revenue",
+        "noninterest expense",
+        "net sales",
+        "delinquency rate",
+        "adjusted ebitda",
+        "coverage ratio",
+        "net interest income",
+        "net cash",
+        "customer service",
+        "operating activities",
+        "fair value",
+        "administrative expenses",
+        "operating income",
+        "net of tax",
+        "non-interest income",
+        "real estate",
+        "operating revenue",
+        "loyalty program",
+        "debit card",
+        "revenue recognition",
+        "third party",
+        "other noninterest",
+        "cost of operations",
+        "distribution channel",
+        "gross margin",
+        "net interest margin",
+        "gross profit",
+        "letter of credit",
+        "long-term debt",
+        "credit facility",
+        "marketable securities",
+        "federal funds",
+        "interest expense",
+        "trade finance",
+        "unfavorable variance",
+        "interest coverage ratio"
+      ],
+      "question_terms": [
+        "credit card",
+        "as well"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [
+        "as well"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

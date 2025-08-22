@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Okay, thank you. And maybe that's a good segue into my next question. I'm just trying to frame up kind of how you guys are seeing market share gains at FSG. If I look at FSG and kind of just the revenue share of total flight activity coming out of previous downturns, HEICO has been able to increase that metric pretty significantly after the '02 and '08 recessions. And if I look through COVID so far, there has been a pretty dramatic increase already, which appears to be a bit ahead of schedule versus previous downturns we would expect to see that as we get into the actual recovery, which still obviously has a long way to go so far. So, I guess, my question would be, are you seeing increased content with your customers already given that the inventory destock has ended, and are now placing orders? And maybe just provide general update on the conversations, I know, you have with your sales team?",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Yeah, I'd be happy to. The answer is, yes. I think that HEICO is picking up market share. We see it as we look into the -- we've got very good visibility into the various products on which we are -- which we supply parts for. And we would anticipate that that will continue to pick up. The -- when you look at the different areas of our business, whether it's parts or repair or distribution, I think we've got very good content in those areas, and we will continue to go ahead and pick up there. With regard to how this time is different from the other time, this time was so precipitous that we would anticipate that they would bounce back quicker because they just -- as we said on the December call, they just couldn't continue to operate at the levels at which they were operating in the December area. I do think that the market share gain is going to be more pronounced for HEICO as compared to other suppliers because of the value that we generate. We were very good to our customers through this whole pandemic. We were very good to our team members. I think we're in a unique position to be able to respond and to take market share, and I think you're going to continue to see a market share shift frankly specifically toward HEICO as compared to other suppliers in the industry.",
+        "Answer(len)":242,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, thank you. And maybe that's a good segue into my next question. I'm just trying to frame up kind of how you guys are seeing market share gains at FSG. If I look at FSG and kind of just the revenue share of total flight activity coming out of previous downturns, HEICO has been able to increase that metric pretty significantly after the '02 and '08 recessions. And if I look through COVID so far, there has been a pretty dramatic increase already, which appears to be a bit ahead of schedule versus previous downturns we would expect to see that as we get into the actual recovery, which still obviously has a long way to go so far. So, I guess, my question would be, are you seeing increased content with your customers already given that the inventory destock has ended, and are now placing orders? And maybe just provide general update on the conversations, I know, you have with your sales team?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. So, with respect to market share gains at FSG, we're seeing a number of factors contributing to our success. Customers are increasingly recognizing the value of our differentiated technologies and innovative solutions. We're also seeing the benefits of our investments in new products and technologies, as well as our focus on customer service. Additionally, our global presence and strong relationships with key customers are also playing a role in our market share gains.\n\nIn terms of increased content with our customers, we are seeing some positive signs. With the inventory destocking phase largely behind us, customers are starting to place orders again. Our sales team reports that conversations with customers are generally positive, and there is a sense of optimism about the future.\n\nHowever, it's important to note that the recovery is still in its early stages, and there are still a number of challenges ahead. We remain focused on executing our strategy and delivering value to our customers. We're confident that our long-term growth prospects are strong.",
+        "Response Without KG(len)":169,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, thank you. And maybe that's a good segue into my next question. I'm just trying to frame up kind of how you guys are seeing market share gains at FSG. If I look at FSG and kind of just the revenue share of total flight activity coming out of previous downturns, HEICO has been able to increase that metric pretty significantly after the '02 and '08 recessions. And if I look through COVID so far, there has been a pretty dramatic increase already, which appears to be a bit ahead of schedule versus previous downturns we would expect to see that as we get into the actual recovery, which still obviously has a long way to go so far. So, I guess, my question would be, are you seeing increased content with your customers already given that the inventory destock has ended, and are now placing orders? And maybe just provide general update on the conversations, I know, you have with your sales team?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to the earnings call knowledge graph, so I cannot provide an oral response based on the relevant terms from it, which include \"gross margin,\" \"bottom line,\" \"net cash,\" \"pro forma,\" and \"operating margin.\"",
+        "Response With KG(len)":37,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yeah, fair enough. Okay and then just last one quickly, Carlos, just on the free cash, your -- in most normal years, your free cash is stronger in the back half than the first half. And even last year with a pandemic, it was about even. And this year, you're recovering through the year. So should we expect your free cash flow to be higher in the second half than the first half of your fiscal '21?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"I expect that, however we have to be careful that as volumes increase, we're going to have some build in working capital that we're going to have to replenish. Things like receivables and inventories will grow up a little bit, but I do expect we'll have stronger free cash flow at the latter half of '21.",
+        "Answer(len)":56,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, fair enough. Okay and then just last one quickly, Carlos, just on the free cash, your -- in most normal years, your free cash is stronger in the back half than the first half. And even last year with a pandemic, it was about even. And this year, you're recovering through the year. So should we expect your free cash flow to be higher in the second half than the first half of your fiscal '21?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Typically, yes, our free cash flow is stronger in the second half of the year compared to the first half, as demonstrated in the past and even during last year's challenging economic circumstances. This year, considering our ongoing recovery, it's reasonable to expect a similar trend - we anticipate free cash flow to be higher in the second half of fiscal '21 compared to the first half. This is driven by a combination of factors, including seasonal sales patterns, better cost management, and continued focus on optimizing working capital. We remain committed to driving profitable growth while maintaining a strong financial position.\"",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, fair enough. Okay and then just last one quickly, Carlos, just on the free cash, your -- in most normal years, your free cash is stronger in the back half than the first half. And even last year with a pandemic, it was about even. And this year, you're recovering through the year. So should we expect your free cash flow to be higher in the second half than the first half of your fiscal '21?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I anticipate our free cash flow to indeed be higher in the second half of fiscal '21 compared to the first half. Historically, our free cash flow tends to be stronger in the latter half of the year, and even during the pandemic last year, it remained relatively balanced. Considering our ongoing recovery throughout this fiscal year, it's reasonable to expect an increase in free cash flow in the second half.",
+        "Response With KG(len)":71,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

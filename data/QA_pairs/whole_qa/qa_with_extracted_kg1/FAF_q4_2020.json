@@ -1,0 +1,27 @@
+{
+  "FAF_q4_2020.txt": {
+    "0": {
+      "question": "Okay. And then with Docutech, looks like they do business with about 175 lenders. I'm curious, what you think their market share is there, if you can share with us? And then secondly, on revenue, is it a subscription model generally or is it volume-driven? Just thinking about the cyclicality of the business.",
+      "answer": [
+        "Yeah. Let me take the second first. It's a transaction business, not a subscription business. On market share, it's tough to answer the question directly, because it's hard to know market share for that segment. We think they're a market leader though."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "bottom line",
+        "net cash",
+        "pro forma",
+        "operating margin"
+      ],
+      "question_terms": [
+        "market share"
+      ],
+      "answer_terms": [
+        "market share"
+      ],
+      "in_A_in_Q": [
+        "market share"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

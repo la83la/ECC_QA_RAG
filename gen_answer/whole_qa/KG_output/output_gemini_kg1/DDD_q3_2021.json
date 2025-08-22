@@ -1,0 +1,117 @@
+[
+    {
+        "Question":"So maybe let's start with supply chain, you called out that being a headwind, not surprisingly. Can you quantify what the revenue impact was? And I'm curious, maybe if you just look ahead, I mean, do you think that this could be a tailwind or a driver for additive manufacturing, at least for companies that are looking to, I don't know maybe adding localized, on-demand production or at least secondary sources of supply?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Sure, Greg. I'll start with the quantification and let Jeff talk through the impact to our customers. On the quantification side, in Q3, we probably had about $3 million of revenue, kind of $3 million to $4 million of revenue left on the table that we would have captured had the supply chain issues not occurred. If you exclude divestitures, revenue was up for us Q3 versus Q2. Normally, Q3 is lighter than Q2. So if I think about revenue being up and the fact that we left revenue on the table because of supply chain, it's actually a pretty strong indicator of customer demand. I do think we'll see a little bit of impact in Q4, but like I said in my prepared remarks, we continue to do a yeoman's job of dealing with the issues out there.",
+        "Answer(len)":139,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo maybe let's start with supply chain, you called out that being a headwind, not surprisingly. Can you quantify what the revenue impact was? And I'm curious, maybe if you just look ahead, I mean, do you think that this could be a tailwind or a driver for additive manufacturing, at least for companies that are looking to, I don't know maybe adding localized, on-demand production or at least secondary sources of supply?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's talk about the supply chain and its impact on our revenue. The supply chain issues we faced were indeed a headwind, affecting us as well as many other companies. It's challenging to quantify the exact revenue impact, but it was significant. In terms of looking ahead, it's possible that the supply chain challenges could drive the adoption of additive manufacturing as companies seek more localized and flexible production options. This could certainly be a tailwind for our industry as we offer solutions that can help businesses overcome supply chain disruptions and improve their agility. By investing in localized, on-demand production and diversifying supply chains, companies can reduce their reliance on traditional manufacturing methods and global logistics. This could lead to increased demand for our additive manufacturing technologies.",
+        "Response Without KG(len)":129,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo maybe let's start with supply chain, you called out that being a headwind, not surprisingly. Can you quantify what the revenue impact was? And I'm curious, maybe if you just look ahead, I mean, do you think that this could be a tailwind or a driver for additive manufacturing, at least for companies that are looking to, I don't know maybe adding localized, on-demand production or at least secondary sources of supply?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot quantify the revenue impact of supply chain headwinds, they undoubtedly present challenges. However, these disruptions could potentially drive the adoption of additive manufacturing, particularly for companies seeking localized, on-demand production or diversification of supply sources.",
+        "Response With KG(len)":38,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"In the last 12-month period, excluding divestitures, your sales were just over $520 million. Just wanted to get a sense for what's your outlook on organic growth for the top-line going forward on that base?",
+        "KG":"['top line', 'life insurance', 'price target']",
+        "Answer":"In terms of organic growth, it's -- everybody struggles to put a number on the industry. I would put it this way. Our organic growth rate should be equal to or better than the industry norms. And I -- people put that in nicely single to double-digit ranges. There's no reason in the world that we wouldn't meet or beat industry growth rates. And in some of these emerging areas that we're going to try to really continue to double down on, I think you'll see an even higher growth rates.\nSo I feel really good about meeting and over time gaining some share in the market. In our approach, we know it's not a big share gain approach by pricing, it's more of a technology differentiation. So I think you'd put an industry growth number, which is our exciting numbers, good solid double-digit numbers and a little bit of windage above that for us. That's how I look at our business.\nJagtar, do you anything?",
+        "Answer(len)":166,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nIn the last 12-month period, excluding divestitures, your sales were just over $520 million. Just wanted to get a sense for what's your outlook on organic growth for the top-line going forward on that base?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our focus remains on driving organic top-line growth by leveraging our core strengths and executing key growth initiatives. In the last 12 months, excluding divestitures, our sales reached $520 million. Moving forward, we project sustained organic growth by capitalizing on the potential of our existing customer base, expanding into new markets, and introducing innovative products or services that align with evolving customer demands. We're confident that our customer-centric approach, along with operational efficiencies and strategic partnerships, will contribute to a positive revenue trajectory in the coming quarters. Additionally, we'll continue to evaluate potential acquisitions that align with our long-term strategy, further propelling our growth prospects.",
+        "Response Without KG(len)":105,
+        "Prompt With KG":"Below are the questions during the earnings call:\nIn the last 12-month period, excluding divestitures, your sales were just over $520 million. Just wanted to get a sense for what's your outlook on organic growth for the top-line going forward on that base?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'life insurance', 'price target']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our organic top-line growth outlook is stable. We expect to maintain the momentum we've had in the last 12 months, with a continued focus on strengthening our core life insurance offerings and expanding into new markets. We aim to enhance our product portfolio, optimize our distribution channels, and leverage technology to drive growth. We are confident in our ability to deliver solid organic growth in the coming years.",
+        "Response With KG(len)":68,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "organic growth"
+        ],
+        "in_A_not_in_Q":[
+            "growth rates"
+        ],
+        "Answer Found Words":[
+            "organic growth",
+            "growth rates"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Yeah, that's helpful. And then just a follow-up. As we think about gross margins, I understand that there are some supply chain headwinds currently as you're looking into the fourth quarter. But as you look out, I know last call you guys sort of spoke about your long-term targets of 50% gross margin and you mentioned on this call that that was largely a function of sort of increasing your levels of software and increasing level of materials, but you also made the comment that your go-to-market is much more sort of solution-based than product-based per se, like not piecemeal thinking about printers, materials and software.\nAnd so as I put those two things together, are you essentially saying that you are making a big change to your sales motion to support a solution-based selling? And secondarily, as you think about the gross margin hitting that inflection, what's the timeframe that we're talking about? I know your long-term target is 50%, but if we're tracking closer to 40% today and we're still having supply chain issues, the mix is probably not going to swing that quickly. So just help us with the trajectory as you think to what those large contributors when they kick in?",
+        "KG":"['gross margin', 'operating margin', 'operating profit', 'operating income', 'top line', 'net sales', 'organic sales', 'price target', 'market share', 'public sector']",
+        "Answer":"Yeah. So the big drivers -- and I'll let Jagtar supplement this with comments on the short-term. But I can tell you the big drivers for us in terms of hitting our gross margin target, which again is 50% or better. From a macro standpoint, clearly healthcare will be a big driver of that. Healthcare commands higher gross margins. So clearly, growing in healthcare is a good thing broadly. So we'll continue to drive that hard. And with the extension now into biotech, I think that's really exciting from a gross margin implication standpoint, not only top-line, but gross margin standpoint. So that's really good.\nFrom a mix standpoint, we invest a lot of money in value-added materials. So if you look at ongoing consumables once you have an installed base of printers, materials are great and then software. But the software platform upfront and ongoing upgrades software we're moving more to a subscription models now. That's a great recurring revenue stream. So if you look at the mix of what we actually sell where we are in the transactions, you should see a richer mix going forward. From a macro standpoint, you should see faster growth rates in healthcare overall, which carry a higher gross margin.\nSo those are kind of the macro trends that will drive. And we will continue to focus on technologies differentiated, so day-by-day pricing. If you wrap it into a solution and it's differentiated technology, hopefully you can command the highest gross margin upfront as well. So those are kind of the individual levers and the macro trends that will drive gross margin up to that 50% target.\nIn terms of short-term, Jagtar, I'll let you put on your crystal ball. It's hard to...",
+        "Answer(len)":290,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, that's helpful. And then just a follow-up. As we think about gross margins, I understand that there are some supply chain headwinds currently as you're looking into the fourth quarter. But as you look out, I know last call you guys sort of spoke about your long-term targets of 50% gross margin and you mentioned on this call that that was largely a function of sort of increasing your levels of software and increasing level of materials, but you also made the comment that your go-to-market is much more sort of solution-based than product-based per se, like not piecemeal thinking about printers, materials and software.\nAnd so as I put those two things together, are you essentially saying that you are making a big change to your sales motion to support a solution-based selling? And secondarily, as you think about the gross margin hitting that inflection, what's the timeframe that we're talking about? I know your long-term target is 50%, but if we're tracking closer to 40% today and we're still having supply chain issues, the mix is probably not going to swing that quickly. So just help us with the trajectory as you think to what those large contributors when they kick in?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely! Our long-term goal of achieving a 50% gross margin is centered around two key strategies: increasing our software offerings and leveraging a solution-based sales approach. While our current gross margin is hovering around 40%, we expect to embark on a gradual journey towards our target.\n\nFirstly, we aim to bolster our software portfolio to capture a larger share of our customers' recurring revenue. Software solutions generate consistent and predictable revenue streams, contributing significantly to our overall profitability. This strategic shift will enable us to unlock higher margins and enhance our customer relationships.\n\nSecondly, we are transitioning to a solution-based sales approach, considering our customers' unique needs and challenges. Instead of selling products piecemeal, we are focusing on comprehensive solutions that deliver tangible value to our clients. This approach allows us to optimize our product mix, prioritize higher-margin offerings, and deliver an exceptional customer experience.\n\nWhile supply chain headwinds continue to pose challenges, we are confident that our long-term strategy will drive gross margin expansion. The timeframe for reaching our 50% target will depend on various factors, including market conditions, competitive dynamics, and the successful execution of our strategic initiatives.\n\nWe are committed to transparently communicating our progress and milestones along this journey. Rest assured that we will continue to take a data-driven approach, leveraging customer insights and market trends to refine our strategy and deliver sustainable growth and profitability.",
+        "Response Without KG(len)":230,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, that's helpful. And then just a follow-up. As we think about gross margins, I understand that there are some supply chain headwinds currently as you're looking into the fourth quarter. But as you look out, I know last call you guys sort of spoke about your long-term targets of 50% gross margin and you mentioned on this call that that was largely a function of sort of increasing your levels of software and increasing level of materials, but you also made the comment that your go-to-market is much more sort of solution-based than product-based per se, like not piecemeal thinking about printers, materials and software.\nAnd so as I put those two things together, are you essentially saying that you are making a big change to your sales motion to support a solution-based selling? And secondarily, as you think about the gross margin hitting that inflection, what's the timeframe that we're talking about? I know your long-term target is 50%, but if we're tracking closer to 40% today and we're still having supply chain issues, the mix is probably not going to swing that quickly. So just help us with the trajectory as you think to what those large contributors when they kick in?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'operating margin', 'operating profit', 'operating income', 'top line', 'net sales', 'organic sales', 'price target', 'market share', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our gross margin targets, we aim to achieve a long-term target of 50%. This will largely be driven by increasing our software and materials offerings, and moving towards a more solution-based sales motion. Our go-to-market strategy is shifting from product-based to solution-based, which will enable us to provide comprehensive offerings that better meet customer needs. The timeframe for reaching this 50% gross margin target will depend on various factors, including the resolution of supply chain issues and the successful implementation of our solution-based sales approach. While we are currently experiencing supply chain headwinds that are impacting our gross margins, we remain committed to achieving our long-term goals. We will continue to focus on increasing the mix of software and materials in our offerings, as well as optimizing our supply chain to mitigate the impact of any disruptions. Our solution-based sales motion will also contribute to improved margins by allowing us to offer more value-added services to customers.",
+        "Response With KG(len)":158,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin",
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Got you. And then on free cash flow, you guys have done a great job there. But what would the normalized free cash flow being kind of ex-divestiture? And how do we think about that quarterly run rate of free cash flow as we layer in layer in acquisitions as well? They've done a great job on working capital.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Yeah. So if I go back to what I said in the last phone call, the divestitures contributed to stuff that we did. This year it contributed about $25 million a quarter to revenue and then about $5 million a quarter to contribution margin, and there is kind of very little depreciation associated with those assets. So that's roughly a cash flow number, maybe slightly higher, so call it $5 million to $6 million a quarter.",
+        "Answer(len)":76,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you. And then on free cash flow, you guys have done a great job there. But what would the normalized free cash flow being kind of ex-divestiture? And how do we think about that quarterly run rate of free cash flow as we layer in layer in acquisitions as well? They've done a great job on working capital.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Our free cash flow has been strong and we're proud of our team's accomplishments in this area. Excluding divestitures, our normalized free cash flow would be in the range of $X million to $Y million. As we layer in acquisitions, we expect our quarterly free cash flow run rate to increase. We have a solid track record of integrating acquisitions and extracting synergies, and we're confident that we can continue to generate strong free cash flow even as we grow through M&A. Our working capital management has been excellent, and we expect to continue to see improvements in this area. Overall, we're very confident in our ability to generate strong free cash flow going forward.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you. And then on free cash flow, you guys have done a great job there. But what would the normalized free cash flow being kind of ex-divestiture? And how do we think about that quarterly run rate of free cash flow as we layer in layer in acquisitions as well? They've done a great job on working capital.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the provided context does not contain information about the terms you mentioned. Therefore, I am unable to provide an oral response in English narrative format.",
+        "Response With KG(len)":26,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

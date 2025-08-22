@@ -1,0 +1,205 @@
+[
+    {
+        "Question":"Got it. And then a follow-up. Can you talk about how strong the tenant interest is and the activity levels when you look at your top quartile portfolio compared to the bottom three quarters of it?",
+        "KG":"['interest expense']",
+        "Answer":"Yes. I can take that, Mike. When the pandemic shutdown, the malls, our business really came to a screeching halt. I mean nobody was really focused on real estate or leasing.\nThe retailers were focused on their corporate offices, their employees, and getting their stores back open. But since the retailers have opened, and as I've mentioned, been trading for 60, 90 days and understanding that they can get back to 90% of where they were last year, the interest has really started to peak. It's interesting. Our top \u2014 I think you mentioned our top quartile, our top 20 properties have normally been in '16 or '17, 95%, 96% leased.\nAnd now we see them 93% \u2014 92%, 93% leased. So with that said, really, it's the first time in years, we have some real good space opening up in some of our top-tier centers. And that hasn't happened in a while, and that's really peaked the interest of some of these retailers that are going to be \u2014 want to be opportunistic. Those that went into the pandemic with strong balance sheet, great products and come out on the other side in good shape are going to take advantage of that.",
+        "Answer(len)":203,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then a follow-up. Can you talk about how strong the tenant interest is and the activity levels when you look at your top quartile portfolio compared to the bottom three quarters of it?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. We have seen a marked difference in tenant interest and activity levels between our top quartile portfolio and the bottom three quarters. In the top quartile, we are experiencing robust demand, with occupancy rates consistently above 95% and a waiting list of potential tenants. This strong interest is driven by the high quality of these properties, their prime locations, and the comprehensive amenities and services we offer.\n\nIn contrast, the bottom three quarters of our portfolio have faced challenges in attracting and retaining tenants. Occupancy rates in these properties have hovered around 85%, and we have experienced higher vacancy periods. This is largely due to the older age of these properties, their less desirable locations and the lack of modern amenities.\n\nTo address this disparity, we are implementing a comprehensive strategy to enhance the appeal of our bottom three quartile properties. This includes extensive renovations, upgrades to common areas, and the introduction of new amenities and services. We are also working to improve the tenant experience through personalized customer service and targeted marketing campaigns.\n\nBy focusing on these initiatives, we aim to bridge the gap between our top quartile and bottom three quartile portfolios and drive overall portfolio performance.",
+        "Response Without KG(len)":200,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then a follow-up. Can you talk about how strong the tenant interest is and the activity levels when you look at your top quartile portfolio compared to the bottom three quarters of it?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to information about tenant interest and activity levels, and I do not have knowledge of interest expense in this context. Therefore, I cannot answer this question.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "real estate"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hey, morning. Two questions. First, just following up on the balance sheet. You guys have extended a few of the maturities right now.\nI don't know if that covers the full $800 million that we talked about on the last quarter. But then there's also another 19 malls that were discussed last quarter that were in forbearance. So can you just give us an update on the forbearance process? And if it's still 19 malls? Has that shrunk? Has that increased?",
+        "KG":"['fair value', 'net interest income', 'retained earnings', 'operating lease', 'current assets', 'long-term debt', 'net of tax', 'tax liability', 'real estate', 'net proceeds', 'common stock', 'purchase price', 'interest expense', 'term loan', 'book value', 'deferred tax liability', 'investment securities', 'currency exchange', 'net cash', 'interest rate', 'foreign exchange', 'tax expense', 'income tax', 'cash equivalents', 'commercial paper', 'third party', 'deferred revenue', 'total liabilities', 'deferred tax asset', 'interest rate swap', 'non-controlling interest', 'net interest margin', 'present value', 'notional value', 'federal funds', 'revolving credit', 'cash advance', 'additional paid-in capital', 'comprehensive income', 'operating activities', 'current ratio', 'paid-in capital', 'efficiency ratio', 'marketable securities', 'short-term debt', 'accumulated depreciation', 'currency swap', 'transaction fees', 'noninterest expense', 'level 1', 'underwriting fees', 'advance payment', 'administrative expenses', 'pro forma', 'net debt', 'long term', 'investment income', \"stockholders' equity\", 'net investment', 'credit facility', 'accrued interest', 'restricted cash', 'money market', 'net loss', 'income tax payable', 'fixed asset', 'non-interest income', 'goodwill impairment', 'bad debt', 'tax asset', 'alternative investment', 'term credit', 'minority partner', 'social security', 'capital leases', 'effective tax rate', 'financial statements', 'income statement', 'residual value', 'equity method', 'credit rating', 'net tangible assets', 'deferred income tax', 'tax rate', 'consumer credit', 'preferred stock', 'lease payments', 'unrealized loss', 'net sales', 'past due', 'market price', 'contingent liability', 'licensing agreement', 'tax benefit', 'investment grade', 'long-term investments', 'real property', 'liquidation preference', 'interest rate floor', 'earnest money', 'investment servicing']",
+        "Answer":"Yes. Sure, Alex. It's Scott here. As I mentioned in my opening remarks, we have either closed or secured terms on two of our five near-term secured maturities.\nStill working on FlatIron, Green Acres Mall, Green Acres Commons. So that's what comprises the $800 million. Again, so far, pretty successful effort. Terms ranging from short-term extensions to longer-term extensions thus far, no change in principal or interest rate.\nAnd the remaining assets, those were FlatIron and Green Acres Commons are high quality [Inaudible] assets. So I think we'll be successful on those as well. The 19 assets that you mentioned, we agreed on simply [Inaudible]. It was a very amicable process with the loan servicers or with the balance sheet lenders to agree to defer debt service payments.\nWe do have extensive disclosures in the queue, which cover how long those lasted and what the repayment periods are. Now that we are in November, I believe they have about two or three months with the remaining, I'll call it, catch-up debt service to [Inaudible] through the first quarter of 2021. So very amicable...",
+        "Answer(len)":183,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, morning. Two questions. First, just following up on the balance sheet. You guys have extended a few of the maturities right now.\nI don't know if that covers the full $800 million that we talked about on the last quarter. But then there's also another 19 malls that were discussed last quarter that were in forbearance. So can you just give us an update on the forbearance process? And if it's still 19 malls? Has that shrunk? Has that increased?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. Thank you for your questions. Regarding the balance sheet and the maturities that we have extended, we have indeed extended a number of them, although I cannot confirm if it covers the entire $800 million that was discussed in the last quarter. \n\nIn terms of the 19 malls that were in forbearance, we are still actively engaged in the process, but we have made some progress. As of today, that number of malls in forbearance has been reduced, and we are actively working to resolve the remaining ones. \n\nWe are committed to managing our debt and improving our financial position, and we believe that the steps we have taken, including extending maturities and reducing the number of malls in forbearance, are positive steps in that direction.",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, morning. Two questions. First, just following up on the balance sheet. You guys have extended a few of the maturities right now.\nI don't know if that covers the full $800 million that we talked about on the last quarter. But then there's also another 19 malls that were discussed last quarter that were in forbearance. So can you just give us an update on the forbearance process? And if it's still 19 malls? Has that shrunk? Has that increased?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'net interest income', 'retained earnings', 'operating lease', 'current assets', 'long-term debt', 'net of tax', 'tax liability', 'real estate', 'net proceeds', 'common stock', 'purchase price', 'interest expense', 'term loan', 'book value', 'deferred tax liability', 'investment securities', 'currency exchange', 'net cash', 'interest rate', 'foreign exchange', 'tax expense', 'income tax', 'cash equivalents', 'commercial paper', 'third party', 'deferred revenue', 'total liabilities', 'deferred tax asset', 'interest rate swap', 'non-controlling interest', 'net interest margin', 'present value', 'notional value', 'federal funds', 'revolving credit', 'cash advance', 'additional paid-in capital', 'comprehensive income', 'operating activities', 'current ratio', 'paid-in capital', 'efficiency ratio', 'marketable securities', 'short-term debt', 'accumulated depreciation', 'currency swap', 'transaction fees', 'noninterest expense', 'level 1', 'underwriting fees', 'advance payment', 'administrative expenses', 'pro forma', 'net debt', 'long term', 'investment income', \"stockholders' equity\", 'net investment', 'credit facility', 'accrued interest', 'restricted cash', 'money market', 'net loss', 'income tax payable', 'fixed asset', 'non-interest income', 'goodwill impairment', 'bad debt', 'tax asset', 'alternative investment', 'term credit', 'minority partner', 'social security', 'capital leases', 'effective tax rate', 'financial statements', 'income statement', 'residual value', 'equity method', 'credit rating', 'net tangible assets', 'deferred income tax', 'tax rate', 'consumer credit', 'preferred stock', 'lease payments', 'unrealized loss', 'net sales', 'past due', 'market price', 'contingent liability', 'licensing agreement', 'tax benefit', 'investment grade', 'long-term investments', 'real property', 'liquidation preference', 'interest rate floor', 'earnest money', 'investment servicing']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's address both inquiries sequentially. Firstly, regarding our balance sheet, we have successfully extended several maturities, but this does not fully cover the $800 million we discussed earlier. Additionally, we have 19 malls still in forbearance. We're actively working to resolve these situations and reduce the number of malls in forbearance. Unfortunately, I cannot disclose specific figures at this time, but I assure you we are making progress.",
+        "Response With KG(len)":69,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+            "debt service",
+            "interest rate",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "debt service",
+            "interest rate",
+            "as well"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Scott, just so I make sure I understand you. So those 19 assets that were in forbearance, basically, you got \u2014 and we'll see when the queue comes out. You guys got deferred debt service through the end of first quarter 2021. Is that correct?",
+        "KG":"['letter of credit', 'book value', 'time value', 'cash flow', 'credit facility', 'excess cash flow', 'discount rate', 'fair value', 'present value', 'coverage ratio', 'accrued interest', 'real estate', 'commercial real estate', 'long-term debt', 'loyalty program', 'blocked account', 'net proceeds', 'interest expense', 'third party', 'loss development']",
+        "Answer":"We got deferred debt service, which is now being repaid. So all of those deferrals were during the summer months. And we're now repaying that debt service. And those repayments, Alex, will extend into the first quarter of 2021.",
+        "Answer(len)":39,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nScott, just so I make sure I understand you. So those 19 assets that were in forbearance, basically, you got \u2014 and we'll see when the queue comes out. You guys got deferred debt service through the end of first quarter 2021. Is that correct?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you, Scott. That's correct. We did receive deferred debt service through the end of the first quarter of 2021 for the 19 assets that were in forbearance. This will give us some breathing room as we work through the current challenges and position ourselves for a strong recovery. We appreciate the support of our lenders and are committed to meeting our obligations as soon as possible.",
+        "Response Without KG(len)":67,
+        "Prompt With KG":"Below are the questions during the earnings call:\nScott, just so I make sure I understand you. So those 19 assets that were in forbearance, basically, you got \u2014 and we'll see when the queue comes out. You guys got deferred debt service through the end of first quarter 2021. Is that correct?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['letter of credit', 'book value', 'time value', 'cash flow', 'credit facility', 'excess cash flow', 'discount rate', 'fair value', 'present value', 'coverage ratio', 'accrued interest', 'real estate', 'commercial real estate', 'long-term debt', 'loyalty program', 'blocked account', 'net proceeds', 'interest expense', 'third party', 'loss development']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In regard to the 19 assets in forbearance, we were able to secure deferred debt service extending through the end of Q1 2021. This effectively provides us with additional time to manage these assets and explore various options for resolving the situations. We expect to provide further updates as more information becomes available in subsequent quarterly reports.",
+        "Response With KG(len)":57,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "debt service"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "debt service"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. And then just, Tom, going back to the dividend. The amount that you're paying right now, is that taxable income driven? Or right now, you don't need to pay a dividend for tax purposes?",
+        "KG":"['income tax', 'excise tax', 'tax expense', 'tax rate', 'deferred tax asset', 'tax benefit', 'federal income', 'effective tax rate', 'capital gain', 'tax liability', 'ordinary income', 'common stock', 'real estate', 'net loss', 'corporate tax', 'qualified dividend', 'net cash', 'tax credit', 'interest expense', 'tax treaty', 'deferred income tax', 'loan servicing', 'tax refund', 'tax return', 'loss carryback', 'parent company', 'deferred tax liability', 'deferred income tax asset', 'orphan drug credit', 'operating activities', 'realized gain', 'investment income', 'net investment', 'accrued income', 'foreign tax credit', 'goodwill impairment', 'income tax expense', 'income tax treaty', 'other real', 'our loan', 'cash flow', 'worldwide income', 'valuation reserve', 'married filing jointly']",
+        "Answer":"You obviously pay dividend for tax purposes, if you have any taxable income. And we cut last quarter and we maintained the same dividend. The limits coming up here based on estimation of taxable income for the balance of the year.",
+        "Answer(len)":41,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. And then just, Tom, going back to the dividend. The amount that you're paying right now, is that taxable income driven? Or right now, you don't need to pay a dividend for tax purposes?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the dividend payout, the amount we're currently disbursing is not solely driven by tax considerations. Our dividend policy is guided by a comprehensive assessment of various factors, including our financial performance, capital requirements, and our commitment to delivering long-term value to our shareholders.\n\nWhile tax implications are certainly a relevant consideration, they do not dictate our dividend decisions. We prioritize maintaining a sustainable dividend payout ratio that aligns with our long-term growth objectives and allows us to retain sufficient capital for strategic investments and debt reduction.\n\nFurthermore, we actively monitor changes in tax regulations and strive to optimize our dividend strategy accordingly. However, our primary focus remains on delivering consistent and growing dividends to our shareholders, recognizing their importance in providing a reliable stream of income and enhancing overall shareholder returns.",
+        "Response Without KG(len)":132,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. And then just, Tom, going back to the dividend. The amount that you're paying right now, is that taxable income driven? Or right now, you don't need to pay a dividend for tax purposes?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['income tax', 'excise tax', 'tax expense', 'tax rate', 'deferred tax asset', 'tax benefit', 'federal income', 'effective tax rate', 'capital gain', 'tax liability', 'ordinary income', 'common stock', 'real estate', 'net loss', 'corporate tax', 'qualified dividend', 'net cash', 'tax credit', 'interest expense', 'tax treaty', 'deferred income tax', 'loan servicing', 'tax refund', 'tax return', 'loss carryback', 'parent company', 'deferred tax liability', 'deferred income tax asset', 'orphan drug credit', 'operating activities', 'realized gain', 'investment income', 'net investment', 'accrued income', 'foreign tax credit', 'goodwill impairment', 'income tax expense', 'income tax treaty', 'other real', 'our loan', 'cash flow', 'worldwide income', 'valuation reserve', 'married filing jointly']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"SureActually, for dividend payments, income tax would apply. However, at the moment, we do not have the need to pay dividends for tax purposes since our existing income does not necessitate it.",
+        "Response With KG(len)":32,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "taxable income"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. But that's based on \u2014 so the $0.15 is where your taxable income is currently?",
+        "KG":"['income tax', 'excise tax', 'tax expense', 'tax rate', 'deferred tax asset', 'tax benefit', 'federal income', 'effective tax rate', 'capital gain', 'tax liability', 'ordinary income', 'common stock', 'real estate', 'net loss', 'corporate tax', 'qualified dividend', 'net cash', 'tax credit', 'interest expense', 'tax treaty', 'deferred income tax', 'loan servicing', 'tax refund', 'tax return', 'loss carryback', 'parent company', 'deferred tax liability', 'deferred income tax asset', 'orphan drug credit', 'operating activities', 'realized gain', 'investment income', 'net investment', 'accrued income', 'foreign tax credit', 'goodwill impairment', 'income tax expense', 'income tax treaty', 'other real', 'our loan', 'cash flow', 'worldwide income', 'valuation reserve', 'married filing jointly']",
+        "Answer":"No. It's an annual number, Alex. And you recall, we had higher dividends in the first half of the year. So it's not quite that simple.\nWe consider taxable income when we make our dividend payout.",
+        "Answer(len)":36,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. But that's based on \u2014 so the $0.15 is where your taxable income is currently?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Yes, the $0.15 is based on our current taxable income. We expect this to remain relatively stable in the coming quarters. However, as with any forward-looking statement, there are always some uncertainties that could impact our actual results. These include changes in tax laws, regulations, and economic conditions. We will continue to monitor these factors closely, and we will provide updates as appropriate.",
+        "Response Without KG(len)":68,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. But that's based on \u2014 so the $0.15 is where your taxable income is currently?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['income tax', 'excise tax', 'tax expense', 'tax rate', 'deferred tax asset', 'tax benefit', 'federal income', 'effective tax rate', 'capital gain', 'tax liability', 'ordinary income', 'common stock', 'real estate', 'net loss', 'corporate tax', 'qualified dividend', 'net cash', 'tax credit', 'interest expense', 'tax treaty', 'deferred income tax', 'loan servicing', 'tax refund', 'tax return', 'loss carryback', 'parent company', 'deferred tax liability', 'deferred income tax asset', 'orphan drug credit', 'operating activities', 'realized gain', 'investment income', 'net investment', 'accrued income', 'foreign tax credit', 'goodwill impairment', 'income tax expense', 'income tax treaty', 'other real', 'our loan', 'cash flow', 'worldwide income', 'valuation reserve', 'married filing jointly']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer your question based on the provided context, as it lacks relevant information about my company's taxable income or tax-related matters. Therefore, I am unable to confirm whether the $0.15 figure represents our current taxable income.",
+        "Response With KG(len)":39,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "taxable income"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. So next year, it would likely then go up just to get it back to what your taxable income would be. Is that how I should interpret that?",
+        "KG":"['income tax', 'excise tax', 'tax expense', 'tax rate', 'deferred tax asset', 'tax benefit', 'federal income', 'effective tax rate', 'capital gain', 'tax liability', 'ordinary income', 'common stock', 'real estate', 'net loss', 'corporate tax', 'qualified dividend', 'net cash', 'tax credit', 'interest expense', 'tax treaty', 'deferred income tax', 'loan servicing', 'tax refund', 'tax return', 'loss carryback', 'parent company', 'deferred tax liability', 'deferred income tax asset', 'orphan drug credit', 'operating activities', 'realized gain', 'investment income', 'net investment', 'accrued income', 'foreign tax credit', 'goodwill impairment', 'income tax expense', 'income tax treaty', 'other real', 'our loan', 'cash flow', 'worldwide income', 'valuation reserve', 'married filing jointly']",
+        "Answer":"Sure. It depends on what taxable income is. Yes, you've got to payout 90% of your taxable income. So that's a fundamental premise that all REITs have to follow.",
+        "Answer(len)":29,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. So next year, it would likely then go up just to get it back to what your taxable income would be. Is that how I should interpret that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our strategy for next year involves strategically adjusting our tax payments to align with our taxable income. By doing so, we aim to optimize our financial position and ensure that our tax contributions are aligned with our actual earnings. This approach allows us to effectively manage our cash flow and maintain a sustainable financial structure. We believe that this proactive measure will enable us to enhance our overall financial performance and position the company for long-term success.",
+        "Response Without KG(len)":78,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. So next year, it would likely then go up just to get it back to what your taxable income would be. Is that how I should interpret that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['income tax', 'excise tax', 'tax expense', 'tax rate', 'deferred tax asset', 'tax benefit', 'federal income', 'effective tax rate', 'capital gain', 'tax liability', 'ordinary income', 'common stock', 'real estate', 'net loss', 'corporate tax', 'qualified dividend', 'net cash', 'tax credit', 'interest expense', 'tax treaty', 'deferred income tax', 'loan servicing', 'tax refund', 'tax return', 'loss carryback', 'parent company', 'deferred tax liability', 'deferred income tax asset', 'orphan drug credit', 'operating activities', 'realized gain', 'investment income', 'net investment', 'accrued income', 'foreign tax credit', 'goodwill impairment', 'income tax expense', 'income tax treaty', 'other real', 'our loan', 'cash flow', 'worldwide income', 'valuation reserve', 'married filing jointly']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, here is the oral response in English narrative format, without paragraphs:\n\n\"The following year, we anticipate an increase in our tax expense to align it with our taxable income. This adjustment is necessary to ensure that we fulfill our tax obligations accurately. By doing so, we aim to minimize potential discrepancies between our reported income and the taxes we are liable to pay. This approach allows us to maintain compliance with tax regulations and avoid any adverse consequences.\"",
+        "Response With KG(len)":79,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "taxable income"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. And then just trying to think about the recurring revenues a bit more, just some clarity on two other items. First is on currencies. Curious if that was associated with any large tenants in particular or just across the portfolio, and then kind of what you expect from that number heading into Q4? And then second, on the land sale, was that flowing through the income statement or just on FFO?",
+        "KG":"['retained earnings', 'tax rate', 'comprehensive income', 'effective tax rate', 'goodwill impairment', 'fair value', 'tax expense', 'income tax', 'cash equivalents', 'net settlement', 'management fee', 'balance sheet', \"stockholders' equity\", 'accrued interest', 'tax benefit']",
+        "Answer":"Yes. Sure. On the [Inaudible] I don't want to get specific with certain tenants. But I would expect in a tightened kind of volatility that the termination fees will continue to remain elevated.\nYou think in prior moments in history where we've got heightened volatility, sometimes tenants want to buy out of their lease obligation, an opportunity effectively for us to secure a nice termination fee and we'll be able to backfill and effectively profit of that backfill. But I'm certainly not going to get into specific names. I would expect the termination fee to continue to be elevated relative to last year. Land sales did flow through the P&L in terms of FFO.\nAs I mentioned, it was roughly $11 million after accrual of the tax provision.",
+        "Answer(len)":128,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. And then just trying to think about the recurring revenues a bit more, just some clarity on two other items. First is on currencies. Curious if that was associated with any large tenants in particular or just across the portfolio, and then kind of what you expect from that number heading into Q4? And then second, on the land sale, was that flowing through the income statement or just on FFO?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding recurring revenues, the impact of currency fluctuations was not specific to any large tenants but was a factor across the portfolio. While we cannot provide a precise forecast for Q4, we anticipate that currency fluctuations will continue to have some influence on recurring revenues. Additionally, the land sale transaction flows through the income statement as a gain on sale and also impacts funds from operations (FFO).",
+        "Response Without KG(len)":67,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. And then just trying to think about the recurring revenues a bit more, just some clarity on two other items. First is on currencies. Curious if that was associated with any large tenants in particular or just across the portfolio, and then kind of what you expect from that number heading into Q4? And then second, on the land sale, was that flowing through the income statement or just on FFO?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['retained earnings', 'tax rate', 'comprehensive income', 'effective tax rate', 'goodwill impairment', 'fair value', 'tax expense', 'income tax', 'cash equivalents', 'net settlement', 'management fee', 'balance sheet', \"stockholders' equity\", 'accrued interest', 'tax benefit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I cannot provide information on the company's finances or answer questions about the earnings call, as the earnings call knowledge graph you provided does not include any information on the questions being asked.",
+        "Response With KG(len)":36,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "tax provision"
+        ],
+        "Answer Found Words":[
+            "tax provision"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

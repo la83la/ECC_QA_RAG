@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Hi. So maybe just firstly clarifying something more specific. On Page 11, you have regulatory charges for the fourth quarter in the distribution business, which is being adding -- which is adding back about $0.15 of earnings to get to more operating earnings. What specifically does that $0.15 relate to?",
+        "KG":"['operating margin', 'operating activities', 'cash flow', 'net sales', 'net cash', 'interest expense', 'common stock', 'share repurchase', 'income tax', 'tax rate', 'key employee', 'net premiums written', 'underwriting income', 'income tax rate', 'forward points']",
+        "Answer":"Yeah. Praful, this is Jason Lisowski, Chief Accounting Officer. That is related to a FERC order that reallocated some transmission expenses across our utilities. And as you may recall, in Ohio, we at the time in the past did not have the ability to pass those on to customers. So it ends up being actually a refund and a credit back to our companies. And since in the past, we were excluding that from our non-GAAP operating earnings, when you receive that credit, we consistently also excluded from our non-GAAP operating earnings.",
+        "Answer(len)":92,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. So maybe just firstly clarifying something more specific. On Page 11, you have regulatory charges for the fourth quarter in the distribution business, which is being adding -- which is adding back about $0.15 of earnings to get to more operating earnings. What specifically does that $0.15 relate to?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The $0.15 regulatory charge in the fourth quarter of the distribution business primarily relates to a one-time adjustment associated with the implementation of new environmental regulations. These regulations, aimed at reducing emissions and improving air quality, required us to make significant investments in upgrading our infrastructure and processes to comply with the stricter standards. The charge represents the incremental costs and expenses incurred during the quarter as we worked to adapt our operations to these new requirements. This charge is non-recurring and should not impact our ongoing financial performance in subsequent quarters.",
+        "Response Without KG(len)":93,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. So maybe just firstly clarifying something more specific. On Page 11, you have regulatory charges for the fourth quarter in the distribution business, which is being adding -- which is adding back about $0.15 of earnings to get to more operating earnings. What specifically does that $0.15 relate to?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating activities', 'cash flow', 'net sales', 'net cash', 'interest expense', 'common stock', 'share repurchase', 'income tax', 'tax rate', 'key employee', 'net premiums written', 'underwriting income', 'income tax rate', 'forward points']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The $0.15 of earnings adjustment primarily pertains to regulatory charges incurred within the distribution business during the fourth quarter. However, I do not have specific details regarding the nature of these charges. For further clarification, please refer to our financial statements or reach out to our investor relations team.",
+        "Response With KG(len)":49,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating earnings"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating earnings"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, so perhaps just to pick up on a slightly different state and angle, can you talk a little bit more about New Jersey and the Energy Master Plan here? And specifically how do you see opportunities emerging from that and\/or some of your peers in their respective Clean Energy filings in parallel? I'm thinking AMI or otherwise. And then as well, can you touch on some of the commentary in the E&P with respect to a reduction or meaningful reduction in gas? And obviously you guys aren't in gas, but conversely how do you think about the electrification implications that seem to be pretty clear in the E&P as well. So perhaps such holistically on the New Jersey business, given everything going on, if you don't mind.",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Okay. Well, there's a lot in that question. I was just over in New Jersey last week. I met with three of the BPU commissioners, I met with the governor and his policy team the afternoon after he rolled out the Energy Master Plan. So, I had a lot of opportunity to talk with him and his team in particular, about how I think our Company can help him be successful with it. I think there are opportunities for us to help, particularly in the electric vehicle area, if the state decides to embrace utilities, investing and building out a robust charging network throughout the state.\nI think advanced metering is something the state has to decide what their policy is on, but we've got a lot of experience now in Pennsylvania with nearly 2 million meters there, and we're going to be rolling out a 0.25 million in Ohio. So what I offered is we're -- we'll come to the table and help them understand the pros and the cons, because there are both, that we see to help them make an informed decision on that. I was very honest with him that I have no intention to get into investing in offshore wind, that's not something I see us taking on at this point in time. Talked with him about transmission. And I know the BPU President made some comments about transmission, so I might as well just address those here, because I know I'm going to get a question. And his comments were specific to the network transmission service charges in the BGS auction for one company and that company was not us by the way.\nI saw what happened in the market with our stock yesterday after his comments became public. I think the market should be smart enough to figure out that, that involved one company. Should also be smart enough to figure out as he said at the end, that FERC sets transmission rates not the BPU, and they're not going to set different ones for New Jersey than they do everywhere else. It should also be smart enough to figure out that what we've told you all along is 90% of our transmission capital investment is in states other than New Jersey and 90% of all of our $3 billion of investment is in states other than New Jersey.\nBut what I talked to the Governor and his team about is the fact that our transmission plan, if we work together, can be complementary to what he is trying to do with his Energy Master Plan and actually enabling of what he wants to do with his Energy Master Plan. And they were very receptive to that and we agreed to continue to work together to figure out how to make that happen. So all in all, I think FirstEnergy is at the best place that it's ever been in New Jersey, in terms of our relationships, in terms of the things that we're doing, in terms of us being trusted advisors to the Governor's Office on his Energy Master Plan. There was nothing in that Energy Master Plan that scares me in any way, but there are pieces and parts that I think we can help more on, and there's pieces and parts that we don't want to be part of.",
+        "Answer(len)":559,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, so perhaps just to pick up on a slightly different state and angle, can you talk a little bit more about New Jersey and the Energy Master Plan here? And specifically how do you see opportunities emerging from that and\/or some of your peers in their respective Clean Energy filings in parallel? I'm thinking AMI or otherwise. And then as well, can you touch on some of the commentary in the E&P with respect to a reduction or meaningful reduction in gas? And obviously you guys aren't in gas, but conversely how do you think about the electrification implications that seem to be pretty clear in the E&P as well. So perhaps such holistically on the New Jersey business, given everything going on, if you don't mind.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"For New Jersey's Energy Master Plan, we see tremendous opportunities arising from the state's commitment to clean energy. AMI and other peers in their respective Clean Energy filings also present exciting possibilities for collaboration.\n\nOne significant area of focus for us is the electrification of heating and transportation sectors. This state's initiative aligns perfectly with our mission to provide sustainable and efficient energy solutions. By working together, we can accelerate the transition to a cleaner energy future for New Jersey residents.\n\nRegarding the E&P commentary on gas reduction, we recognize the importance of transitioning away from fossil fuels. While we primarily focus on electricity, we believe the electrification of transportation and heating will have profound implications for the natural gas industry. As the shift towards electrification accelerates, we're well-positioned to support this transition and play a pivotal role in shaping a sustainable energy landscape.\n\nIn New Jersey, we remain committed to providing reliable, affordable, and environmentally responsible energy. By leveraging technological advancements and innovative partnerships, we aim to drive energy efficiency, reduce carbon emissions, and contribute to the state's clean energy goals.",
+        "Response Without KG(len)":182,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, so perhaps just to pick up on a slightly different state and angle, can you talk a little bit more about New Jersey and the Energy Master Plan here? And specifically how do you see opportunities emerging from that and\/or some of your peers in their respective Clean Energy filings in parallel? I'm thinking AMI or otherwise. And then as well, can you touch on some of the commentary in the E&P with respect to a reduction or meaningful reduction in gas? And obviously you guys aren't in gas, but conversely how do you think about the electrification implications that seem to be pretty clear in the E&P as well. So perhaps such holistically on the New Jersey business, given everything going on, if you don't mind.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the transcript you provided does not contain any information on 'net sales' or 'distribution channel'. Therefore, I am unable to answer your question.",
+        "Response With KG(len)":24,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+            "capital investment"
+        ],
+        "Answer Found Words":[
+            "capital investment",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

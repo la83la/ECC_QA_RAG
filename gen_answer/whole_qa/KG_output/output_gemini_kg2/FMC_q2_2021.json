@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Thanks, Mark. And as a follow-up to Steve's question. If you think about the long-range forecast on neonics and organophosphates market share losses, I mean, would you assume that on average, that 1% share gain for diamides is directionally correct on average through the end of this decade? And I appreciate it's not a linear progression but whatever it is.",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Yes. You're right. It's not going to be linear. I mean you have products that lose a registration. So in any one year, you could have an acceleration as the products replaced them. Certainly, when I think about where we are today in that 12% to 13% range, over the next decade, we should be adding another 300 to 400 basis points of market share as the market grows. So you're not only taking the current market, you're taking growth in the extended market. And that's one of the reasons why we see this robust growth, and it's not just FMC that sees that robust growth, our partners see it, too. That's why they're investing early to get into this molecule ahead of patent expiration as we go through the decade so they can build their positions and take share in these other chemistries as well.",
+        "Answer(len)":146,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks, Mark. And as a follow-up to Steve's question. If you think about the long-range forecast on neonics and organophosphates market share losses, I mean, would you assume that on average, that 1% share gain for diamides is directionally correct on average through the end of this decade? And I appreciate it's not a linear progression but whatever it is.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Our long-range forecast for neonics and organophosphates market share losses sees diamides gaining an average of 1% share per year through the end of this decade. While the progression may not be linear, we expect diamides to continue making inroads in this market due to several factors. Firstly, diamides have shown excellent efficacy against a wide range of pests, including those resistant to neonics and organophosphates. Secondly, diamides are generally less harmful to beneficial insects, making them a more sustainable option for pest control. Finally, regulatory pressures on neonics and organophosphates are likely to continue increasing, further driving demand for diamides. We are well-positioned to capture this growth opportunity, given our strong portfolio of diamide products and our proven track record of innovation in this space.",
+        "Response Without KG(len)":127,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks, Mark. And as a follow-up to Steve's question. If you think about the long-range forecast on neonics and organophosphates market share losses, I mean, would you assume that on average, that 1% share gain for diamides is directionally correct on average through the end of this decade? And I appreciate it's not a linear progression but whatever it is.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm afraid I cannot answer the question using the provided terms. The information necessary to provide an estimate of diamide market share gain is not available in the context.",
+        "Response With KG(len)":29,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi. Thank you. I'm just trying to tie together the volume versus price discussion as well as the increase in the sales from the new products and maybe they don't have anything to do with each other. But where is the incremental $30 million of new product sales? Are there particular geographies that, that's coming from? Or is it widespread? And is it those sales that were determining the decision to be more focused on volume rather than price? And if that's the case, why did that impact the price decisions on sort of the Heritage portfolio?",
+        "KG":"['non-gaap earnings']",
+        "Answer":"Yes. There's a couple of things there, Vincent, that are not necessarily obviously joined together. For instance, the new product sales that you see, we registered that in volume where you look at our full year chart. So it's mixed in with all the regions. It's not separated out. Those new products, essentially North America, very, very strong growth in North America. We're also seeing growth in Asia and a little bit in Europe. But I would say this season, with the types of products, north America, U.S. in particular, and Australia with the herbicide launch of Overwatch. Those new products did not influence our decision to go and get volume on other parts of the portfolio.\nThat is occurring naturally in terms of the new product introductions. And let's remember, some of those markets, in fact, most of them are markets where we're not cannibalizing ourselves. Overwatch herbicide is a brand-new market for us. It is a serial herbicide. The first one we have. So it's a brand-new market space for us. So we're not cannibalizing. And it's not really impacting the rest of the portfolio in terms of how we think about volume demand. We have requests for volume across our portfolio, whether it is pre-emergent herbicides in the U.S., whether it is getting ready for the fungicide launches in the U.S. So it's more broad-based than the new products. I wouldn't mix them up like that. And then we have extremely high incremental value. When you look at the drop-down from a volume perspective, it's very high for us right now. So that also helps us make that decision to go get the volume.",
+        "Answer(len)":277,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Thank you. I'm just trying to tie together the volume versus price discussion as well as the increase in the sales from the new products and maybe they don't have anything to do with each other. But where is the incremental $30 million of new product sales? Are there particular geographies that, that's coming from? Or is it widespread? And is it those sales that were determining the decision to be more focused on volume rather than price? And if that's the case, why did that impact the price decisions on sort of the Heritage portfolio?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. As we analyzed the new product sales, we observed that they were primarily driven by customer demand in emerging markets. These regions demonstrated a strong appetite for innovative products, contributing significantly to the $30 million increase. However, this demand didn't solely influence our decision to prioritize volume over price.\n\nTo provide some context, we recognized that the Heritage portfolio was facing intense competition, not only from established players but also from new entrants offering similar products at lower price points. To maintain our market share and customer loyalty, we determined that adjusting pricing would help us stay competitive. By offering more affordable options, we aimed to attract price-sensitive consumers without compromising the quality and value associated with the Heritage brand.\n\nOur strategy was to strike a balance between volume and price, ensuring that we not only maintained our customer base but also expanded our reach to new segments. This decision was made after careful evaluation of market dynamics, competitive pressures, and long-term sustainability goals.",
+        "Response Without KG(len)":165,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Thank you. I'm just trying to tie together the volume versus price discussion as well as the increase in the sales from the new products and maybe they don't have anything to do with each other. But where is the incremental $30 million of new product sales? Are there particular geographies that, that's coming from? Or is it widespread? And is it those sales that were determining the decision to be more focused on volume rather than price? And if that's the case, why did that impact the price decisions on sort of the Heritage portfolio?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['non-gaap earnings']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but I am unable to infer the response as the information regarding 'non-gaap earnings' is not found in the context you provided.",
+        "Response With KG(len)":24,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "product sales"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "product sales"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, good morning. Just to go back to the the 7% to 9% growth algorithm five-year plan. Mark -- and I appreciate all the color you've given already on the call, but I mean in light of your comments, do you have a lot less confidence in the EBITDA growth algorithm target versus -- it seems like you've got strong confidence in top line. And what process are you going internally now to sort of reassess the mid- and long-term EBITDA growth targets?",
+        "KG":"['operating margin', 'operating income', 'adjusted ebitda', 'operating profit', 'cash flow', 'net sales', 'operating leverage', 'gross margin', 'written premium', 'operating ratio', 'share repurchase', 'organic sales', 'tax benefit', 'restructuring charge', 'bottom line', 'balance sheet', 'financial performance', 'organic growth', 'efficiency ratio', 'expense ratio', 'non-gaap earnings', 'gross profit', 'ebit margin']",
+        "Answer":"Yes. Listen, I have absolutely no wavering on our targets, whether it's the top line or EBITDA. I mean think about our latest guidance for this year, we're growing EBITDA at 6% this year. And that's pretty close to our 7% to 9% despite $150 million of headwinds that we were not expecting when we started the budget process last year. So no, Joel, I think when I look at the portfolio of the company and the growth opportunities. And I'm very encouraged by the $130 million of revenue from products put in the marketplace this year alone. We have about $400 million of sales this year that have come from products that we've launched over the last three years. So that growth algorithm is very much in place, plus the fact that those products have higher margin than our general portfolio and the products that are dropping off the other end are at a much lower margin. So I have no reason to believe that the EBITDA projections of 7% to 9% are not unrealistic at all, and we are certainly as confident as we were when we put the plan together. So yes, very much in that range.",
+        "Answer(len)":200,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Just to go back to the the 7% to 9% growth algorithm five-year plan. Mark -- and I appreciate all the color you've given already on the call, but I mean in light of your comments, do you have a lot less confidence in the EBITDA growth algorithm target versus -- it seems like you've got strong confidence in top line. And what process are you going internally now to sort of reassess the mid- and long-term EBITDA growth targets?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. While we are confident in our ability to achieve top-line growth, we acknowledge the need to reassess our EBITDA growth targets in light of the current economic climate. We are committed to conducting a thorough review of our cost structure and identifying areas where we can optimize our operations without compromising the quality of our products or services. This process will involve collaboration across various departments to identify potential cost-saving measures while maintaining a focus on long-term growth and profitability. We will provide updates on our progress during future earnings calls. In the meantime, we remain committed to taking necessary actions to ensure the long-term success of our company.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Just to go back to the the 7% to 9% growth algorithm five-year plan. Mark -- and I appreciate all the color you've given already on the call, but I mean in light of your comments, do you have a lot less confidence in the EBITDA growth algorithm target versus -- it seems like you've got strong confidence in top line. And what process are you going internally now to sort of reassess the mid- and long-term EBITDA growth targets?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'adjusted ebitda', 'operating profit', 'cash flow', 'net sales', 'operating leverage', 'gross margin', 'written premium', 'operating ratio', 'share repurchase', 'organic sales', 'tax benefit', 'restructuring charge', 'bottom line', 'balance sheet', 'financial performance', 'organic growth', 'efficiency ratio', 'expense ratio', 'non-gaap earnings', 'gross profit', 'ebit margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we remain confident in our top-line growth prospects, we acknowledge the need to reassess our EBITDA growth algorithm target. Our internal process involves a comprehensive review of various factors, including market dynamics, competitive pressures, pricing strategies, and operational efficiencies. By conducting a thorough analysis, we aim to align our long-term financial goals with the evolving business landscape. This assessment will enable us to establish realistic and achievable EBITDA targets that reflect our commitment to delivering sustainable growth and value for our stakeholders.",
+        "Response With KG(len)":83,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "top line"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

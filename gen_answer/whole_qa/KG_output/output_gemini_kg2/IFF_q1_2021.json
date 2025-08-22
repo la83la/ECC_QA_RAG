@@ -1,0 +1,94 @@
+[
+    {
+        "Question":"So, I was hoping to ask about some of the color on raw materials and cost trends. Obviously, a very dynamic kind of raw material environment, the increases in freight are noted. Just trying to make sure I understand kind of the magnitude of how much that has increased relative to your initial look at the year provided a few months ago? How much incremental price you're calling for -- or expecting and a reformulation, and how we think we end the year on that kind of price cost balance?",
+        "KG":"['gross profit', 'operating margin', 'net sales', 'cash flow', 'operating income', 'long term', 'operating profit', 'gross margin', 'organic growth']",
+        "Answer":"Right. Adam, it's Rustom. Let me take that actually. So we started 2021 expecting our inflation to be low-single-digits, OK, with some modest increases, mostly offset by cost declines, right, some cost declines. But since then we've seen some large increases in raw materials, as we kind of talked about them, soy, locust bean kernels, whole bunch of them, right. Also higher freight costs due to sharply increased rates plus higher air freight volume in specific areas, where we have strong demand, coupled with inventory and the supply chain challenges. But in any case, to answer your last part of your question, we do now expect raw material and logistics inflation combined to be in the mid-single-digits this year. And obviously, this requires us to go back to our customers.",
+        "Answer(len)":130,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo, I was hoping to ask about some of the color on raw materials and cost trends. Obviously, a very dynamic kind of raw material environment, the increases in freight are noted. Just trying to make sure I understand kind of the magnitude of how much that has increased relative to your initial look at the year provided a few months ago? How much incremental price you're calling for -- or expecting and a reformulation, and how we think we end the year on that kind of price cost balance?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to provide some color on raw materials, cost trends, and their impact on our financial performance.\n\nFirstly, it's important to acknowledge that we're operating in a highly dynamic raw material environment. We've seen significant increases in freight costs, which have exceeded our initial expectations for the year. These increases have put pressure on our margins and have necessitated adjustments to our pricing strategy.\n\nTo mitigate the impact of rising costs, we've implemented a combination of strategies. We've actively pursued reformulation initiatives to reduce our reliance on expensive raw materials. Additionally, we've engaged in negotiations with suppliers to secure more favorable pricing terms.\n\nWhile these efforts have helped to partially offset the impact of rising costs, we anticipate that inflationary pressures will continue for the remainder of the year. As a result, we're expecting incremental price increases and reformulation to continue.\n\nOur goal is to strike a balance between cost management and maintaining the competitiveness of our products. We're confident that our proactive approach to addressing these challenges will enable us to emerge from this period of volatility in a strong position.",
+        "Response Without KG(len)":185,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo, I was hoping to ask about some of the color on raw materials and cost trends. Obviously, a very dynamic kind of raw material environment, the increases in freight are noted. Just trying to make sure I understand kind of the magnitude of how much that has increased relative to your initial look at the year provided a few months ago? How much incremental price you're calling for -- or expecting and a reformulation, and how we think we end the year on that kind of price cost balance?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating margin', 'net sales', 'cash flow', 'operating income', 'long term', 'operating profit', 'gross margin', 'organic growth']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. As you mentioned, the raw material environment has been very dynamic, and we have seen significant increases in freight costs. Compared to our initial outlook a few months ago, we have experienced incremental price increases that we are addressing through a combination of price adjustments and reformulation efforts. We expect these trends to continue in the near term, but we are working closely with our suppliers to mitigate the impact on our margins. We remain committed to delivering value to our customers while managing our costs effectively.",
+        "Response With KG(len)":88,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw materials",
+            "raw material"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "raw materials",
+            "supply chain",
+            "raw material"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Andreas, as vaccines get deployed and mobility has improved in regions such as the US and China, are you seeing a related increase in new product development at the customer level as they sort of position for perhaps a broader recovery? And then also separately to clarify in the earlier question on raw material cost inflation, what are the positive offsets as it relates to the updated EBITDA guidance, given your cost inflation has been raised from the low-to-mid single-digits? Thanks so much.",
+        "KG":"['operating profit', 'operating margin', 'gross margin', 'organic growth', 'gross profit']",
+        "Answer":"Yeah, let me get started, then I hand it over to Rustom for the raw material part. So, we see more demand coming in from our customers, which is really good. So, new product development is happening and we don't see it just with our big customers. We see it with some of the small customers coming back as well, which is, I think is, a good and excellent sign. And we see it in many of our categories, even on the Fine Fragrance side, which has shown actually very strong development in the first quarter and a good start or excellent start into the second quarter as well. So short answer, yes, we see an uptick. Second part of it, and we see it also with smaller customers as well. Rustom, if you go on to raw materials?",
+        "Answer(len)":139,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAndreas, as vaccines get deployed and mobility has improved in regions such as the US and China, are you seeing a related increase in new product development at the customer level as they sort of position for perhaps a broader recovery? And then also separately to clarify in the earlier question on raw material cost inflation, what are the positive offsets as it relates to the updated EBITDA guidance, given your cost inflation has been raised from the low-to-mid single-digits? Thanks so much.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let me provide some insights into the questions raised during the earnings call:\n\nRegarding the relationship between vaccine deployment, improved mobility, and new product development, we have observed a positive correlation between these factors. As regions like the US and China experience increased vaccination rates and mobility, we are witnessing an uptick in new product development activities at the customer level. This trend aligns with our expectations as companies position themselves for a broader economic recovery and seek to capitalize on emerging opportunities.\n\nTo clarify the earlier question on raw material cost inflation and its impact on our updated EBITDA guidance, there are several positive offsets that have contributed to our revised outlook. First, we have successfully implemented targeted price increases across our product portfolio, allowing us to mitigate a significant portion of the cost inflation. Additionally, we have been diligently focusing on optimizing our manufacturing processes, driving greater efficiency, and securing favorable terms with our suppliers, which have helped reduce the overall impact of cost inflation.\n\nWe remain committed to maintaining our strong financial position and driving sustainable growth. Our revised EBITDA guidance reflects our confidence in our ability to navigate the current inflationary challenges while continuing to support our customers' evolving needs.\n\nThank you for your questions.",
+        "Response Without KG(len)":210,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAndreas, as vaccines get deployed and mobility has improved in regions such as the US and China, are you seeing a related increase in new product development at the customer level as they sort of position for perhaps a broader recovery? And then also separately to clarify in the earlier question on raw material cost inflation, what are the positive offsets as it relates to the updated EBITDA guidance, given your cost inflation has been raised from the low-to-mid single-digits? Thanks so much.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'gross margin', 'organic growth', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding new product development, our customers are showing more activity in regions where vaccines have been widely deployed and mobility has improved. We are encouraged by this sign of positioning for a broader recovery.\n\nOn the topic of raw material cost inflation, despite the increase in our projected inflation from the low-to-mid single-digits, we have taken steps to mitigate its impact on our EBITDA guidance. These positive offsets include operational efficiencies, strategic sourcing, and the timely implementation of price adjustments.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw material"
+        ],
+        "in_A_not_in_Q":[
+            "gross margin",
+            "operating margin"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "operating margin",
+            "raw material"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Hi. Good morning, Andreas, Rustom and Mike. Can I just ask on your organic sales growth outlook, you have in the Slide -- Page 17, 6%, I believe that's reported sales growth. Can you, first of all, split out how much of that is like-for-like, please? And then coming back, Rustom, to the discussions around raw materials, how much of that would be pricing? Because I believe when you last gave guidance still with 12 months, you gave a 3% organic sales growth guidance, but most, if not all of that would have been volumes. Thank you.",
+        "KG":"['net sales', 'operating income', 'gross profit', 'cash flow', 'foreign exchange', 'restructuring charge', 'organic growth', 'profit margin', 'tax rate', 'operating margin', 'long term']",
+        "Answer":"Yeah. Look, maybe I get started and then as you wish, Rustom can comment on the raw materials. The organic sales growth will be 4%, that's what the currency-neutral, that's what we are planning. Rustom?",
+        "Answer(len)":35,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning, Andreas, Rustom and Mike. Can I just ask on your organic sales growth outlook, you have in the Slide -- Page 17, 6%, I believe that's reported sales growth. Can you, first of all, split out how much of that is like-for-like, please? And then coming back, Rustom, to the discussions around raw materials, how much of that would be pricing? Because I believe when you last gave guidance still with 12 months, you gave a 3% organic sales growth guidance, but most, if not all of that would have been volumes. Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. For the organic sales growth outlook, the 6% reported sales growth on Slide 17 includes approximately 4% like-for-like growth. The remaining 2% is primarily driven by positive mix and volume\/distribution gains.\n\nRegarding raw materials, the majority of the impact on our organic sales growth outlook is due to pricing. When we last provided guidance, with a 12-month horizon, we expected 3% organic sales growth, largely driven by volume. However, since then, we have seen significant increases in raw material costs, which have put pressure on our margins. As a result, we now expect pricing to be a larger contributor to our organic sales growth outlook.\n\nWe are actively working with our suppliers to mitigate the impact of these cost increases, and we are also implementing price increases where necessary to protect our margins. We believe that these actions will allow us to continue delivering strong organic sales growth while also maintaining our profitability.",
+        "Response Without KG(len)":154,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning, Andreas, Rustom and Mike. Can I just ask on your organic sales growth outlook, you have in the Slide -- Page 17, 6%, I believe that's reported sales growth. Can you, first of all, split out how much of that is like-for-like, please? And then coming back, Rustom, to the discussions around raw materials, how much of that would be pricing? Because I believe when you last gave guidance still with 12 months, you gave a 3% organic sales growth guidance, but most, if not all of that would have been volumes. Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'operating income', 'gross profit', 'cash flow', 'foreign exchange', 'restructuring charge', 'organic growth', 'profit margin', 'tax rate', 'operating margin', 'long term']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. Our organic sales growth outlook for the reported 6% growth includes approximately 4% like-for-like growth. Regarding the discussions around raw materials, a significant portion of the organic sales growth is attributable to pricing adjustments to offset rising raw material costs.\n\nWhen we previously provided guidance with a 3% organic sales growth target, the majority of that growth was indeed expected to come from volume increases. However, the current market conditions have necessitated a greater reliance on pricing actions to maintain our profit margins.\n\nWe are closely monitoring the raw material situation and will continue to adjust our pricing strategies as needed to balance cost pressures with our commitment to delivering value to our customers.",
+        "Response With KG(len)":119,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "organic sales",
+            "raw materials"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "organic sales",
+            "raw materials"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

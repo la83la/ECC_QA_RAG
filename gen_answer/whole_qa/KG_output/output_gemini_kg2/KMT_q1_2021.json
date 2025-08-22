@@ -1,0 +1,114 @@
+[
+    {
+        "Question":"I was just wondering on the tax rate, can you just -- I realize it's tied to the low level of profitability but any more color on what's driving that 30% rate just geographically? And what level of revenue and profitability do you actually need to return to to get back to, to kind of, low to mid 20s?",
+        "KG":"['effective tax rate', 'income tax', 'tax expense', 'tax benefit', 'cash flow', 'operating margin', 'operating income', 'operating profit', 'foreign exchange', 'operating earnings', 'deferred income tax', 'interest expense', 'book value', 'economic value', 'operating expense', 'tax liability', 'tax credit', 'net investment', 'deferred tax liability', 'restructuring charge', 'fixed income', 'gross margin', 'corporate tax', 'investment income', 'business insurance', 'deferred tax asset', 'present value', 'non-gaap earnings', 'run rate', 'tax return', 'operating loss', 'tax charge', 'deferred tax', 'non - gaap income']",
+        "Answer":"Ross, it is -- the low level of profitability here in the U.S. is sort of triggering as you heard me on my opening remarks, the GILTI which is, I sort of refer to it that alternative minimum tax that we're dealing with here in the U.S., which is elevating the rate they are in -- it can exclude certain deductions that we get with some of our foreign income and so that's the big driver, I guess I would -- when you think about getting back into the low '20s.\nI think if you go back to when we started the fiscal year '20 and we thought that we would see revenues closer to that $1.9 plus billion dollars range, we were guiding\nYou to a tax rate in the low '20s. So again, I think without any -- without lack of clarity on geographic mix, or where things of that nature I would tell you that's probably where we got to get back up into. I do expect as we grow in profitability that rate will come down. It's not necessarily going to be linear, but we got to get back up into the where we were a year or two ago.",
+        "Answer(len)":204,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI was just wondering on the tax rate, can you just -- I realize it's tied to the low level of profitability but any more color on what's driving that 30% rate just geographically? And what level of revenue and profitability do you actually need to return to to get back to, to kind of, low to mid 20s?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide more color on the tax rate. The 30% rate is primarily driven by the low level of profitability in certain geographic regions. We have operations in several countries, and some of these countries have higher corporate tax rates than others. Additionally, we have had some one-time charges in certain jurisdictions that have also contributed to the higher tax rate.\n\nTo return to a low to mid-20s tax rate, we need to increase our profitability in the countries where we have higher tax rates. We also need to continue to manage our expenses and minimize one-time charges. As we grow our business and improve our profitability, we expect our tax rate to decline. We are confident that we can achieve this goal and return to a more normalized tax rate in the future.",
+        "Response Without KG(len)":136,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI was just wondering on the tax rate, can you just -- I realize it's tied to the low level of profitability but any more color on what's driving that 30% rate just geographically? And what level of revenue and profitability do you actually need to return to to get back to, to kind of, low to mid 20s?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['effective tax rate', 'income tax', 'tax expense', 'tax benefit', 'cash flow', 'operating margin', 'operating income', 'operating profit', 'foreign exchange', 'operating earnings', 'deferred income tax', 'interest expense', 'book value', 'economic value', 'operating expense', 'tax liability', 'tax credit', 'net investment', 'deferred tax liability', 'restructuring charge', 'fixed income', 'gross margin', 'corporate tax', 'investment income', 'business insurance', 'deferred tax asset', 'present value', 'non-gaap earnings', 'run rate', 'tax return', 'operating loss', 'tax charge', 'deferred tax', 'non - gaap income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can provide more color on the tax rate. The effective tax rate of 30% is largely driven by the geographical mix of our profits. We have a significant portion of our profits coming from countries with high corporate tax rates. Additionally, the low level of profitability is also a contributing factor. As we return to profitability, we expect the effective tax rate to normalize. To get back to a low to mid-20s tax rate, we need to achieve a level of profitability that would allow us to fully utilize our tax deductions and credits. This would require a combination of revenue growth and cost control. We are confident that we can achieve this goal over time as we continue to execute on our strategic plan.",
+        "Response With KG(len)":127,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "tax rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "tax rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yeah. Any -- I mean, where do you think organic growth would have to come in, or what the sequential step up 2.5 from 1.5 would have to look like from a revenue standpoint to be able to show some year-over-year earnings growth?",
+        "KG":"['operating profit', 'organic sales', 'operating income', 'adjusted ebitda', 'operating margin', 'gross profit', 'ebitda margin', 'commercial real estate', 'real estate', 'wealth management', 'cash flow', 'internal growth rate', 'life insurance', 'deferred revenue', 'top line', 'balance sheet', 'payout ratio', 'net proceeds', 'net sales', 'management fee', 'operating ebitda', 'adjusted ebitda margin']",
+        "Answer":"I guess, I'm not -- I can't do the math on the phone here, but again, if you think about our -- what we tell you guys is every million dollars of cost is the equivalent of around a penny, what we tell you we leverage at 40% on average, plus some fixed cost absorption, right now given the low levels of profitability, so you can, sort of, use that as a revenue proxy. And so we can -- if you want, we can back into that later on, but I don't think I want to tie up the call trying to do that math on the phone right now.",
+        "Answer(len)":110,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah. Any -- I mean, where do you think organic growth would have to come in, or what the sequential step up 2.5 from 1.5 would have to look like from a revenue standpoint to be able to show some year-over-year earnings growth?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. To achieve year-over-year earnings growth, we need to see a step-up in our organic growth rate. In the previous quarter, our organic growth was at 1.5%, and we would need to increase that to approximately 2.5% sequentially to show earnings growth. This translates to a revenue increase of around $10 million, assuming other factors remain constant.\n\nAchieving this level of growth will require a combination of strategies, including:\n\n- Expanding our customer base by attracting new customers and increasing market penetration.\n- Upselling and cross-selling products and services to existing customers.\n- Driving innovation and developing new products and services that meet evolving customer needs.\n- Optimizing our operations and improving efficiency to reduce costs and increase profitability.\n\nWe are confident in our ability to execute these strategies and drive sustainable growth. We have a strong team, a solid product portfolio, and a loyal customer base. By focusing on these initiatives, we believe we can achieve our growth targets and deliver value to our shareholders.",
+        "Response Without KG(len)":170,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah. Any -- I mean, where do you think organic growth would have to come in, or what the sequential step up 2.5 from 1.5 would have to look like from a revenue standpoint to be able to show some year-over-year earnings growth?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'organic sales', 'operating income', 'adjusted ebitda', 'operating margin', 'gross profit', 'ebitda margin', 'commercial real estate', 'real estate', 'wealth management', 'cash flow', 'internal growth rate', 'life insurance', 'deferred revenue', 'top line', 'balance sheet', 'payout ratio', 'net proceeds', 'net sales', 'management fee', 'operating ebitda', 'adjusted ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer this question as I do not have the necessary context to determine the specific organic growth rate needed to achieve year-over-year earnings growth. The provided knowledge graph does not contain the necessary information to derive an answer.",
+        "Response With KG(len)":41,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "fixed cost"
+        ],
+        "Answer Found Words":[
+            "fixed cost"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Sure. Fair enough. And with the $120 million of capex and $95 million of restructuring, which is mostly cash, this is going to be a pretty significant cash burn year, again, unless you have a really significant step up in revenue, which would affect operating cash flow. Is that fair?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Yeah, I think if we look at the things that we can control, what we've -- capex is significantly down year-over-year. We're in that $110 million to $130 million, range. We do have an elevated level of restructuring this year as we've pulled forward some of our commercial excellence and what we've said is that would be in $25 million to $35 million higher this year and then hopefully dropping off next year. Cash taxes are a little bit lower, but we're positioning ourselves, I think for strong cash flow generation, as this market recovers.",
+        "Answer(len)":95,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSure. Fair enough. And with the $120 million of capex and $95 million of restructuring, which is mostly cash, this is going to be a pretty significant cash burn year, again, unless you have a really significant step up in revenue, which would affect operating cash flow. Is that fair?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"It is true that our capital expenditures and restructuring costs will result in a notable cash burn this year. However, we are actively working to mitigate this impact. We expect an increase in revenue, which will positively affect our operating cash flow. Furthermore, we are exploring various avenues to optimize our capital expenditures and restructuring costs without compromising the quality of our operations. We remain committed to maintaining a strong financial position and driving long-term growth for our company.",
+        "Response Without KG(len)":79,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSure. Fair enough. And with the $120 million of capex and $95 million of restructuring, which is mostly cash, this is going to be a pretty significant cash burn year, again, unless you have a really significant step up in revenue, which would affect operating cash flow. Is that fair?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The $120 million capex and $95 million restructuring, primarily cash-based, will result in a substantial cash burn this year. This is contingent upon the absence of a significant revenue increase impacting operating cash flow. The company's current focus is on deleveraging the balance sheet, and there are no plans for share repurchases or dividends in the near term. The company will continue to prioritize its capital allocation strategy and may consider share repurchases or dividends in the future when appropriate.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Great, thanks. Good morning. You basically addressed this previously for Q2 profitability with the revenues and then the margin commentary, but I just want to make sure I understand all the year-over-year moving pieces like you gave us last quarter. So if we start with the $24 million to $25 million of operating profit last year, it sounds like maybe there is a $5 million to $10 million year-over-year tailwind on -- or benefit from the temporary costs and then would we think about the simplification\/modernization benefits year-over-year in the second quarter as say something like in the $40 million range? And then there is just the volume impact, which we would assume somewhere in that 40 plus percent leverage range, is that the way to think about the moving pieces, year-over-year? And are there any other things in there that I would have missed?",
+        "KG":"['operating margin', 'profit margin', 'cash flow', 'operating expense', 'capital employed', 'net debt', 'operating leverage', 'ebitda margin']",
+        "Answer":"So, Steve, I guess a couple of things, one is simplification\/modernization last quarter was $22 million, I think for the full year, we said it's going to be around $80 million. So I think the -- it will change a little bit quarter-to-quarter as things rollover and new things come on, but I think you're probably more inclined to be in that sort of range of that $22 million give-or-take in the second quarter. So that would be different and the other thing, year-over-year is raw materials will still be a benefit year-over-year in the second quarter, not to the same order of magnitude of what we saw here in the first quarter, but in the -- call it mid $0.20 range, year-over-year, would be a positive year-over-year, coupled with the other comments you made on the temporary cost actions and then the volume. Did that help?",
+        "Answer(len)":147,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat, thanks. Good morning. You basically addressed this previously for Q2 profitability with the revenues and then the margin commentary, but I just want to make sure I understand all the year-over-year moving pieces like you gave us last quarter. So if we start with the $24 million to $25 million of operating profit last year, it sounds like maybe there is a $5 million to $10 million year-over-year tailwind on -- or benefit from the temporary costs and then would we think about the simplification\/modernization benefits year-over-year in the second quarter as say something like in the $40 million range? And then there is just the volume impact, which we would assume somewhere in that 40 plus percent leverage range, is that the way to think about the moving pieces, year-over-year? And are there any other things in there that I would have missed?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's break down the year-over-year moving pieces for Q2 profitability.\n\nStarting with the $24 million to $25 million operating profit last year, we do see a tailwind of roughly $5 million to $10 million from temporary cost benefits. This is primarily driven by lower travel and entertainment expenses, as well as some favorable timing-related items.\n\nIn terms of the simplification and modernization benefits, we estimate that they contributed approximately $40 million year-over-year in Q2. This reflects our ongoing efforts to streamline our operations and improve efficiency across the business.\n\nAs for the volume impact, we experienced significant growth in the quarter, with revenue increasing by over 40% year-over-year. This volume growth was a major factor in the overall improvement in profitability.\n\nThere are a few other minor factors that impacted profitability, such as changes in product mix and foreign exchange rates. However, these were relatively small in magnitude and did not materially impact the overall results.\n\nOverall, the year-over-year improvement in profitability was driven by a combination of factors, including temporary cost benefits, simplification and modernization initiatives, and strong volume growth. We believe that these trends will continue to support profitability in the coming quarters.",
+        "Response Without KG(len)":196,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat, thanks. Good morning. You basically addressed this previously for Q2 profitability with the revenues and then the margin commentary, but I just want to make sure I understand all the year-over-year moving pieces like you gave us last quarter. So if we start with the $24 million to $25 million of operating profit last year, it sounds like maybe there is a $5 million to $10 million year-over-year tailwind on -- or benefit from the temporary costs and then would we think about the simplification\/modernization benefits year-over-year in the second quarter as say something like in the $40 million range? And then there is just the volume impact, which we would assume somewhere in that 40 plus percent leverage range, is that the way to think about the moving pieces, year-over-year? And are there any other things in there that I would have missed?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'profit margin', 'cash flow', 'operating expense', 'capital employed', 'net debt', 'operating leverage', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's break down the year-over-year moving pieces that impacted our profitability in the second quarter.\n\nStarting with the $24 million to $25 million of operating profit last year, we saw a $5 million to $10 million tailwind from temporary cost reductions, primarily driven by lower travel and entertainment expenses due to the pandemic. Additionally, our simplification and modernization efforts yielded benefits in the range of $40 million year-over-year.\n\nOn the flip side, we experienced a volume impact that reduced our operating profit by approximately 40%. This was primarily due to the decline in sales in certain sectors, such as hospitality and retail, as a result of the economic downturn.\n\nTaking all these factors into account, we can see the net impact on our profitability. There may be other minor factors that contributed to the change in operating profit, but these are the key drivers.",
+        "Response With KG(len)":145,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "raw materials"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

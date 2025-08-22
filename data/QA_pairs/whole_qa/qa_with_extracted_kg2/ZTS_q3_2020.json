@@ -1,0 +1,63 @@
+{
+  "ZTS_q3_2020.txt": {
+    "0": {
+      "question": "So I have a couple of questions here. One is on the guidance, the step-down in organic growth trajectory in the fourth quarter. I assume that has to do with the underlying [conduct in the end] you were speaking to. But is there any other dynamics we should be thinking about in the fourth quarter and how that month-to-month trend has progressed here? And then lastly on mix dynamics in the gross margin. What were some of the key drivers of the gross margin trend in the quarter? Has anything changed in terms of the underlying profit profile of the companion animal business? Just given the strength there, maybe we thought that would be a little bit higher.",
+      "answer": [
+        "Sure. So I'll take both of those questions, Erin. Thank you. In terms of -- I'll address the mix dynamics first. Nothing has changed really in terms of the underlying dynamics. A couple of factors related to the gross margin: a, foreign exchange was particularly unfavorable in this quarter, so that led to a step-up a little bit to cost of goods so that lowered the overall gross margin percentage; also, we continued to invest in some of the new areas for growth, such as reference labs and some of the acquisitions, which also has a lower gross margin profile than our core business. But in terms of the underlying dynamics for companion animal and continued growth there being faster than livestock, that will continue to be an overall benefit for gross margin. But the FX as well as some of the investments we're making in newer businesses such as reference labs did have a negative impact. In terms of the guidance for Q4 and the implied step-down in revenue, a couple of key factors there. A, U.S. cattle being one of the larger ones. We had a very strong quarter in U.S. cattle in Q3, really driven by two factors: A, the acceleration of the fall cattle run bringing some sales from Q4 into Q3; as well as a normalization of buying patterns in Q3 that resulted in some incremental sales that we did not expect to repeat in Q4. The other thing to consider for U.S. cattle in Q4 is the impact of DRAXXIN LOE in 2021. We do anticipate that some of our customers may change their buying patterns for Q4, which could result in less sales. As I mentioned, there are impacts beyond just revenue for Q4. Really, the adjusted effective tax rate is a big driver from an income growth perspective. We had a very favorable tax rate in Q4 of last year that will not repeat this year and will have a negative impact on our overall income growth."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "operating profit",
+        "operating income",
+        "gross profit",
+        "organic sales",
+        "adjusted ebitda",
+        "operating earnings",
+        "profit margin",
+        "cash flow",
+        "net sales",
+        "ebitda margin",
+        "commercial real estate",
+        "real estate",
+        "wealth management",
+        "operating expense",
+        "operating leverage",
+        "bottom line",
+        "pro forma",
+        "non-gaap earnings",
+        "net loss",
+        "operating loss",
+        "operating overhead",
+        "internal growth rate",
+        "life insurance",
+        "deferred revenue",
+        "top line",
+        "balance sheet",
+        "payout ratio",
+        "net proceeds",
+        "management fee",
+        "operating ebitda",
+        "adjusted ebitda margin"
+      ],
+      "question_terms": [
+        "gross margin",
+        "underlying profit",
+        "organic growth"
+      ],
+      "answer_terms": [
+        "tax rate",
+        "foreign exchange",
+        "gross margin",
+        "effective tax rate"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": [
+        "foreign exchange",
+        "tax rate",
+        "effective tax rate"
+      ]
+    }
+  }
+}

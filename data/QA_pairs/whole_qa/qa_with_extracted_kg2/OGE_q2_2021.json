@@ -1,0 +1,27 @@
+{
+  "OGE_q2_2021.txt": {
+    "0": {
+      "question": "Good morning, I just had a couple of questions. What's the remaining book value on all the coal plants? And if you accelerate the -- Do you have plans to accelerate the retirement? And how do you plan to get recovery if you think?",
+      "answer": [
+        "Yes. Yes. So good question. So our coal plants have a pretty sizable useful life in regulatory terms. But the way we look at this, we look at -- we're looking at all of our assets all the time. But the principal driver of the IRP is really the next five-year action plan. And so it's really focused on these prompt years, and we're always looking at an economic conditions change, but we've made no decisions about future generation. All of those will be, under current plans will be, retired well before 2050. But you'll always look at economic conditions and operating performance and things like that. But where we're focused on right now are the next five years as it relates to the three units at Horseshoe Lake and the units at Tinker Air Force Base."
+      ],
+      "KG_terms": [
+        "unrealized investment",
+        "fair value",
+        "variable annuity"
+      ],
+      "question_terms": [
+        "book value"
+      ],
+      "answer_terms": [
+        "economic conditions",
+        "useful life"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "economic conditions",
+        "useful life"
+      ]
+    }
+  }
+}

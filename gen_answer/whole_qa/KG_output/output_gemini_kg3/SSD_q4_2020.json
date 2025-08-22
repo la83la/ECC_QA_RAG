@@ -1,0 +1,147 @@
+[
+    {
+        "Question":"Wanted to focus, I guess first on gross margin and the outlook. Finished the year of gross margins in the low -- 43.3% somewhere in that ballpark, a little below expectations as you described the guidance as essentially flat to up 100 bps roughly. I'm just wondering why you wouldn't expect to see a little bit more recovery. Are you expecting incremental steel price pressures. Any changes in mix or just kind of simply be conservative as we start the year?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"There's a couple of pieces, Dan. Certainly as we've talked about -- we'll start getting into a little bit better steel and we have seen in the last part of the year, steel prices go down and now we're seeing steel prices go up again. So really we're just basing on what we got from a steel inventory standpoint and what we're looking at from those low single digit housing starts. Those are really the main elements that are impacting that gross margin. Certainly we're very comfortable with labor factory tooling, but those two elements are really the ones that are driving it.",
+        "Answer(len)":103,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nWanted to focus, I guess first on gross margin and the outlook. Finished the year of gross margins in the low -- 43.3% somewhere in that ballpark, a little below expectations as you described the guidance as essentially flat to up 100 bps roughly. I'm just wondering why you wouldn't expect to see a little bit more recovery. Are you expecting incremental steel price pressures. Any changes in mix or just kind of simply be conservative as we start the year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"There are several reasons why we might not see a significant recovery in gross margin in the near term. First, we are still experiencing some inflationary pressures, particularly in the cost of steel. While these pressures have moderated somewhat in recent months, they are still above historical levels. In addition, we are seeing a shift in product mix towards lower-margin products. Finally, we are being conservative in our outlook given the current economic uncertainty.\n\nDespite these challenges, we are taking steps to improve our gross margin. We are working with our suppliers to reduce costs, and we are also looking for opportunities to increase our sales of higher-margin products. We believe that these efforts will help us to improve our gross margin over time.\n\nIn the meantime, we are focused on executing our strategy and delivering value to our customers. We are confident that we can navigate the current challenges and emerge as a stronger company.",
+        "Response Without KG(len)":156,
+        "Prompt With KG":"Below are the questions during the earnings call:\nWanted to focus, I guess first on gross margin and the outlook. Finished the year of gross margins in the low -- 43.3% somewhere in that ballpark, a little below expectations as you described the guidance as essentially flat to up 100 bps roughly. I'm just wondering why you wouldn't expect to see a little bit more recovery. Are you expecting incremental steel price pressures. Any changes in mix or just kind of simply be conservative as we start the year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we achieved a gross margin of approximately 43.3% in the previous year, it fell short of our projected flat to 100 basis point increase. Several factors contribute to this deviation. First, there might be a potential increase in steel prices, impacting our costs. Additionally, shifts in product mix could influence margins. Given the uncertainties at the start of the year, we opted for a conservative approach in our margin outlook.",
+        "Response With KG(len)":71,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "housing starts"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "housing starts"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. Maybe sneak one more in. Obviously return to healthy amounts, over $100 million to shareholders in fiscal '19, including over $60 million of buybacks, if stock stays in and around current levels, would you expect a similar amount of share repurchase activity next year? Just any commentary there would be helpful, thank you.",
+        "KG":"['common stock', 'open market', 'purchase price', 'expiration date', 'weighted average', 'net cash', 'rule 10b-18', 'par value', 'restricted stock', \"stockholders' equity\", 'transaction costs', 'rule 10b5-1', 'net proceeds', 'retained earnings', 'credit facility', 'audit committee', 'cash equivalents', 'book value', 'additional paid-in capital', 'stock option', 'paid-in capital', 'capital stock', 'balance sheet', 'market value', 'short-term investments', 'interest expense', 'forward contract', 'long-term investments', 'stock dividend', 'cash flow', 'holding company', 'preferred stock', 'revolving credit', 'total return', 'transaction fees', 'common share', 'operating activities', 'life insurance', 'financial statements', 'debt service', 'operating margin', 'board of trustees', 'net debt', 'long-term debt', 'market price', 'marketable securities', 'non-cash charge', 'investment banking']",
+        "Answer":"Dan, it's Brian. So we review our capital allocation strategy on a regular basis with our Board. And as of now, we don't have any changes to announce, but we'll be reporting any updates as we go through the year. As we've talked in the past we do have that goal to return 50% of the cash flow from operations to shareholders. However, we've been utilizing a bit of a mix of trying to be opportunistic as well as meeting that 50% number, looking at the current price and the return that we get at various levels and we'll continue those analysis. So don't have -- have much more other than that, but you're right, with the current prices as it is today and that far exceeds the average price that we were able to acquire stock back in 2019, we'll have to look at that, but we are mindful of the return at the current price. And as I mentioned, we'll continue to have those capital allocation discussions with the Board and see if we make any adjustments there, but those are -- those are ongoing.",
+        "Answer(len)":187,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Maybe sneak one more in. Obviously return to healthy amounts, over $100 million to shareholders in fiscal '19, including over $60 million of buybacks, if stock stays in and around current levels, would you expect a similar amount of share repurchase activity next year? Just any commentary there would be helpful, thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Our commitment to returning cash to shareholders remains strong. We've consistently increased our dividend for over a decade and repurchased over $100 million of our shares in fiscal 2019. We believe that our stock is undervalued, and we'll continue to opportunistically repurchase shares when we believe it's in the best interest of our shareholders. The exact amount of share repurchases in fiscal 2020 will depend on a number of factors, including our financial performance, the stock price, and the overall market conditions. However, we expect to continue to be active in returning cash to our shareholders through share repurchases and dividends.",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Maybe sneak one more in. Obviously return to healthy amounts, over $100 million to shareholders in fiscal '19, including over $60 million of buybacks, if stock stays in and around current levels, would you expect a similar amount of share repurchase activity next year? Just any commentary there would be helpful, thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'open market', 'purchase price', 'expiration date', 'weighted average', 'net cash', 'rule 10b-18', 'par value', 'restricted stock', \"stockholders' equity\", 'transaction costs', 'rule 10b5-1', 'net proceeds', 'retained earnings', 'credit facility', 'audit committee', 'cash equivalents', 'book value', 'additional paid-in capital', 'stock option', 'paid-in capital', 'capital stock', 'balance sheet', 'market value', 'short-term investments', 'interest expense', 'forward contract', 'long-term investments', 'stock dividend', 'cash flow', 'holding company', 'preferred stock', 'revolving credit', 'total return', 'transaction fees', 'common share', 'operating activities', 'life insurance', 'financial statements', 'debt service', 'operating margin', 'board of trustees', 'net debt', 'long-term debt', 'market price', 'marketable securities', 'non-cash charge', 'investment banking']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding share repurchase activity next year, although we cannot make any guarantees, we certainly intend to maintain a similar level of commitment to returning value to our shareholders. Share repurchases remain a key component of our capital allocation strategy, and we will continue to assess the market conditions and our overall financial position to determine the appropriate level of buybacks in the future. Rest assured that we remain dedicated to maximizing shareholder value and providing attractive returns.",
+        "Response With KG(len)":77,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital allocation",
+            "cash flow",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "capital allocation",
+            "cash flow",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"So my first question is on the North American segment. So pretty significant lower operating expense year-over-year. Is there may be a more recent reduction you've done there or maybe something unusual you lap from the prior year quarter. You did mention the G&A in that segment was lower by 13%. I mean is there something kind of unusual there and maybe how much more runway for cost reduction in that segment do you kind of foresee going forward?",
+        "KG":"['operating income', 'adjusted ebitda', 'borrowing base', 'operating profit', 'expense ratio', 'net sales', 'real estate', 'operating earnings', 'property management', 'profit margin', 'noninterest expense', 'gross profit', 'tax credit', 'market share', 'goodwill impairment', 'lease extension', 'income margin', 'operating profit margin', 'social security', 'cash flow', 'operating lease', 'tax expense', 'administrative expenses', 'operating revenue', 'intangible asset', 'asset management', 'current assets', 'estate tax', 'third party', 'free cash flow']",
+        "Answer":"Julio, it's Brian. So in '18 we had recorded a settlement for a legal matter. And we also had success based fees for management consultant that didn't -- neither of those repeated in '19 so there is there -- those are the primary drivers that we're seeing in the North America comparisons and we're going to continue to focus on green lighting projects and initiatives that utilize SG&A costs, G&A costs and the like, but I don't know how much more significant reductions we'll be looking at because we did have those 2018 items that I mentioned that did not repeat in 2019.",
+        "Answer(len)":103,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo my first question is on the North American segment. So pretty significant lower operating expense year-over-year. Is there may be a more recent reduction you've done there or maybe something unusual you lap from the prior year quarter. You did mention the G&A in that segment was lower by 13%. I mean is there something kind of unusual there and maybe how much more runway for cost reduction in that segment do you kind of foresee going forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In the North American segment, the notable reduction in operating expenses is a result of several factors. Firstly, there has been a concerted effort to optimize our cost structure, leading to reductions in various expense categories. This includes a 13% decrease in G&A expenses, achieved through a combination of streamlining processes, renegotiating contracts, and implementing cost-effective measures. Additionally, we have realized savings in production and distribution costs due to operational efficiencies and improved supply chain management. While we have made significant progress in cost reduction, there is still room for further optimization. We are continually evaluating our operations to identify additional areas where we can enhance efficiency and reduce expenses. By doing so, we aim to maintain a lean cost structure that supports our long-term profitability and competitiveness.",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo my first question is on the North American segment. So pretty significant lower operating expense year-over-year. Is there may be a more recent reduction you've done there or maybe something unusual you lap from the prior year quarter. You did mention the G&A in that segment was lower by 13%. I mean is there something kind of unusual there and maybe how much more runway for cost reduction in that segment do you kind of foresee going forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'borrowing base', 'operating profit', 'expense ratio', 'net sales', 'real estate', 'operating earnings', 'property management', 'profit margin', 'noninterest expense', 'gross profit', 'tax credit', 'market share', 'goodwill impairment', 'lease extension', 'income margin', 'operating profit margin', 'social security', 'cash flow', 'operating lease', 'tax expense', 'administrative expenses', 'operating revenue', 'intangible asset', 'asset management', 'current assets', 'estate tax', 'third party', 'free cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to address your question regarding the North American segment's operating expense reduction.\n\nThe notable decrease in operating expenses in North America is primarily attributed to diligent cost control efforts and G&A expense reduction. The G&A expense specifically witnessed a significant 13% decrease. This was achieved through various measures, including optimizing our organizational structure, streamlining processes, and leveraging technology to enhance efficiency.\n\nIn terms of runway for further cost reduction, we continually evaluate our operations to identify additional opportunities for optimization. However, it's important to note that our focus is not solely on cost-cutting; we also prioritize investments in strategic initiatives that drive long-term growth and profitability.\n\nWe believe that by maintaining a balanced approach, we can continue to improve our cost structure while simultaneously positioning the company for sustained success.",
+        "Response With KG(len)":134,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "costs and"
+        ],
+        "Answer Found Words":[
+            "costs and"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And you know what is it that could -- I mean push you off, presumably not returning the target 50% of cash flow to shareholders, but I mean presumably you're filtering it through some sort of return on capital lens, what are other items could rise to the front?",
+        "KG":"['fair value', 'comprehensive income', 'interest expense', 'net cash', 'operating activities', 'interest rate', 'cash equivalents', 'discount rate', 'interest rate swap', 'net of tax', 'credit facility', 'term loan', 'goodwill impairment', 'net loss', 'income tax', 'retained earnings', 'revolving credit', 'intangible asset', 'excess cash flow', 'unrealized loss', 'foreign exchange', 'common stock', 'tax expense', 'notional value', 'product line', 'discontinued operations', 'purchase price', 'working interests', 'investment income', 'net proceeds', 'unrealized gain', 'tax benefit', 'cash dividend', 'ground lease', 'balance sheet', 'net sales', 'net investment', 'level 2', 'investment securities', 'present value', 'parent company', 'long-term debt', 'hedge accounting', 'pension plan', 'interest rate floor', 'restricted account', 'life insurance', 'noninterest expense', 'operating lease', 'financial statements', 'advance payment', 'administrative expenses', 'tax rate', 'net debt', 'fixed interest rate', 'short-term investments', 'crude oil', 'leverage ratio', 'restricted cash', 'call option', 'forward contract', 'net interest income', 'capital structure', 'preferred dividend', 'prepayment penalty', 'income approach', 'corporate income', 'fixed-rate payment', 'valuation approach', 'cash flow swap', 'share repurchase', 'adjusted ebitda', 'equity method', 'debt service', 'operating margin', 'u.s. treasury', 'open market', 'level 3', 'lease payments', 'coverage ratio', 'market price', 'contingent liability', 'operating profit', 'current assets', 'non-cash charge', 'risk management', 'loan loss provision', 'non-interest income', 'maturity date', 'tax return', 'annual return', 'pretax earnings', 'income statements', 'nonoperating expense']",
+        "Answer":"I think you touched on it. The current screening, if you will, or the evaluation is the returns at today's price for those -- for that capital and not to say that we're doing this but -- versus looking to reduce share count regardless of price and finding if there is a different balance to those two elements today. We very much utilize the return lens as we're looking at the share repurchase and as you noted it's at a much higher price today than what we saw as an average through the year in 2019. So again -- continuing to evaluate the return obviously the return for the 2019 repurchases would be much better than they would be at today's level and just making sure we're taking that lens into account.",
+        "Answer(len)":132,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd you know what is it that could -- I mean push you off, presumably not returning the target 50% of cash flow to shareholders, but I mean presumably you're filtering it through some sort of return on capital lens, what are other items could rise to the front?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's unpack the factors that could potentially influence our decision to deviate from our target of returning 50% of cash flow to shareholders. While return on capital is a key consideration, there are other variables that could come into play.\n\nOne aspect we evaluate is the availability of attractive investment opportunities. If we identify projects with a compelling return profile, we may allocate a portion of our cash flow towards these initiatives. This aligns with our commitment to drive long-term growth and profitability for our shareholders.\n\nAnother factor we consider is the need to maintain a strong financial position. Preserving a healthy balance sheet allows us to navigate economic headwinds, capitalize on opportunities, and ensure our financial flexibility. This may involve retaining some cash flow to strengthen our financial resilience.\n\nMoreover, we take into account regulatory and market conditions. Changes in regulations or market dynamics may necessitate adjustments to our capital allocation strategy. We continuously monitor these external factors and adapt our approach accordingly.\n\nLastly, we prioritize open communication with our shareholders. We value their feedback and consider their perspectives when making decisions regarding capital allocation. By maintaining a transparent dialogue, we aim to align our actions with the interests of our shareholders.\n\nIn summary, while returning 50% of cash flow to shareholders remains our target, we adopt a holistic approach that encompasses various factors to optimize our capital allocation strategy. This ensures that we strike a balance between rewarding our shareholders, investing in growth opportunities, maintaining financial strength, and responding to changing market conditions. Our ultimate goal is to maximize shareholder value over the long term.",
+        "Response Without KG(len)":268,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd you know what is it that could -- I mean push you off, presumably not returning the target 50% of cash flow to shareholders, but I mean presumably you're filtering it through some sort of return on capital lens, what are other items could rise to the front?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'comprehensive income', 'interest expense', 'net cash', 'operating activities', 'interest rate', 'cash equivalents', 'discount rate', 'interest rate swap', 'net of tax', 'credit facility', 'term loan', 'goodwill impairment', 'net loss', 'income tax', 'retained earnings', 'revolving credit', 'intangible asset', 'excess cash flow', 'unrealized loss', 'foreign exchange', 'common stock', 'tax expense', 'notional value', 'product line', 'discontinued operations', 'purchase price', 'working interests', 'investment income', 'net proceeds', 'unrealized gain', 'tax benefit', 'cash dividend', 'ground lease', 'balance sheet', 'net sales', 'net investment', 'level 2', 'investment securities', 'present value', 'parent company', 'long-term debt', 'hedge accounting', 'pension plan', 'interest rate floor', 'restricted account', 'life insurance', 'noninterest expense', 'operating lease', 'financial statements', 'advance payment', 'administrative expenses', 'tax rate', 'net debt', 'fixed interest rate', 'short-term investments', 'crude oil', 'leverage ratio', 'restricted cash', 'call option', 'forward contract', 'net interest income', 'capital structure', 'preferred dividend', 'prepayment penalty', 'income approach', 'corporate income', 'fixed-rate payment', 'valuation approach', 'cash flow swap', 'share repurchase', 'adjusted ebitda', 'equity method', 'debt service', 'operating margin', 'u.s. treasury', 'open market', 'level 3', 'lease payments', 'coverage ratio', 'market price', 'contingent liability', 'operating profit', 'current assets', 'non-cash charge', 'risk management', 'loan loss provision', 'non-interest income', 'maturity date', 'tax return', 'annual return', 'pretax earnings', 'income statements', 'nonoperating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Good question. Our priority is to generate strong returns on invested capital while maintaining a healthy balance sheet. We aim to return 50% of our cash flow to shareholders but will consider other factors that may impact this target. \n\nIf we identify more profitable investment opportunities or need to strengthen our financial position, we may allocate more cash towards these initiatives. We constantly evaluate our capital allocation strategy to ensure we are making the best decisions for long-term growth and shareholder value creation.",
+        "Response With KG(len)":83,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Perfect. And then the SAP implementation costs, let's say is Q4 a reasonable run rate to think about for the next few quarters?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"That's a really good question. I would say the -- as we shift from North America to focusing on rest of world -- that might be in the ballpark. I mean we continue to refine the plan on who is going where and using local consultants and the like to complement our existing team. So maybe it is a little to early to call on that one right now. I mean, we're really focused on getting that those remaining locations that I referred to just a moment ago, we expect those to be done in the first half of this year. And there's been a lot of focus on prepping and getting ready for those sites. So in Q4, might be a decent run rate quarter.",
+        "Answer(len)":126,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nPerfect. And then the SAP implementation costs, let's say is Q4 a reasonable run rate to think about for the next few quarters?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"For the SAP implementation costs, while Q4 may provide a ballpark estimate, we must consider the long-term perspective. We anticipate incurring costs associated with this implementation beyond the current quarter. It's crucial to recognize that strategic initiatives like these require ongoing investments over an extended period to realize their full potential. Therefore, we should not solely rely on Q4 as a definitive run rate for the upcoming quarters. Instead, let's adopt a comprehensive approach that takes into account the projected trajectory of our implementation efforts, ensuring a realistic assessment of the associated costs.\"",
+        "Response Without KG(len)":93,
+        "Prompt With KG":"Below are the questions during the earnings call:\nPerfect. And then the SAP implementation costs, let's say is Q4 a reasonable run rate to think about for the next few quarters?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer that question based on the provided context since there is no information about SAP implementation costs, run rates, or relevant financial data in the provided text.",
+        "Response With KG(len)":29,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

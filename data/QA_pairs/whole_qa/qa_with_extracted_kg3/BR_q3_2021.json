@@ -1,0 +1,118 @@
+{
+  "BR_q3_2021.txt": {
+    "0": {
+      "question": "Hey. Good morning, guys. On LTX can you speak to what sort of participation you have at this point from some of the largest fixed income dealers?",
+      "answer": [
+        "Yes, Patrick. Thanks, this is Tim. And I'm glad you asked that question actually because it was sort of in the script there, but we have, just in this last quarter, signed -- I'm not sure if it's the largest, but one of the top three in terms of fixed income managers, and so that is not on board yet, but it will be coming on board in the next few months, but that was a real milestone for us. So I think the milestones that we were excited about on LTX, and why we continue to talk about it were the patent we received on the best execution protocol, which really allows aggregation across buyers and sellers.\nThe first execution of an aggregated trade, which is a real milestone and so important because the electronification of trading, as you know, has been a little slower in fixed income and really hasn't penetrated the larger trades, which are the important ones. And so that aggregation capability, we think, really will help unlock the digitization of fixed income. And then the third milestone was really the designing of one of the top -- one of the very top fixed income managers. And so we think that's just another sign and why we're confident, as we go through this year. We're going to continue to see momentum pick up."
+      ],
+      "KG_terms": [
+        "investment income",
+        "net investment",
+        "fair value",
+        "rate of return",
+        "expected return",
+        "net investment income",
+        "operating activities",
+        "yield curve",
+        "investment banking",
+        "pension plan",
+        "cash flow",
+        "book value",
+        "stockholders' equity",
+        "discount rate",
+        "financial statements",
+        "income tax",
+        "asset allocation",
+        "net cash",
+        "interest rate",
+        "operating revenue",
+        "unrestricted cash",
+        "value change",
+        "capital market",
+        "general account",
+        "investment rate of",
+        "equity market",
+        "management fee",
+        "investment securities",
+        "cash equivalents",
+        "deferred income tax",
+        "market value",
+        "short-term investments",
+        "annual report",
+        "weighted average",
+        "revolving loan facility",
+        "federal income",
+        "interest expense",
+        "financial performance",
+        "revolving loan",
+        "gross yield"
+      ],
+      "question_terms": [
+        "fixed income"
+      ],
+      "answer_terms": [
+        "which is",
+        "fixed income"
+      ],
+      "in_A_in_Q": [
+        "fixed income"
+      ],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    },
+    "1": {
+      "question": "Hey. Thanks for taking my question. How do you reconcile strong internal trade volume growth in capital markets with flattish revenue? Even if you adjust for $6 million in license sales, it looks like volume growth was much higher than revenue growth.",
+      "answer": [
+        "Yes. So when you think -- thanks for the question, Puneet. When you think about our GTO business, we show that chart that breaks it up between capital markets and wealth management. And the first thing I'd say is, as we were coming into Q2, remember, we're coming in Q3 off of record trading volume comps, 26% combined equity and fixed income and 28% for equity. And that was primarily -- you saw that benefit come through in the capital markets business, and we said that would be a tough comp. As we came into this quarter, so in the capital markets business, you had sort of a harder comp on trading volume and the license revenue impact that brought it to flattish revenue.\nThe trading volumes that you saw, the continued growth, I mentioned, the fifth consecutive quarter of growth was primarily retail trading, and you saw the 7% growth in the wealth management business is the item that was benefiting from that. So you have this tale of two cities in our GTO business right now with capital markets coming over higher comps, facing the lower license revenue that I'll remind you was a grow over an issue, an uptick in Q3 '20 revenues, but wealth management seeing the benefit of the trade volumes that we saw this quarter."
+      ],
+      "KG_terms": [
+        "common stock",
+        "offering price",
+        "revolving credit",
+        "credit facility",
+        "par value",
+        "preferred stock",
+        "term loan",
+        "net proceeds",
+        "adjusted ebitda",
+        "investment securities",
+        "gross sales",
+        "investment banking",
+        "rate of return",
+        "real estate",
+        "interest rate",
+        "weighted average",
+        "accounts receivable financing",
+        "non-interest income",
+        "fair value",
+        "investment management",
+        "green bond",
+        "private placement",
+        "net investment",
+        "tier 2 capital",
+        "unrestricted cash",
+        "net loss",
+        "book value",
+        "private equity"
+      ],
+      "question_terms": [
+        "capital markets"
+      ],
+      "answer_terms": [
+        "was primarily",
+        "capital markets",
+        "fixed income",
+        "wealth management"
+      ],
+      "in_A_in_Q": [
+        "capital markets"
+      ],
+      "in_A_not_in_Q": [
+        "fixed income",
+        "was primarily",
+        "wealth management"
+      ]
+    }
+  }
+}

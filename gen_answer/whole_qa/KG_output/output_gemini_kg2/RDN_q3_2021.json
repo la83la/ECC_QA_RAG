@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Hi, good morning. Thanks for taking my questions. Looking at the Homegenius segment, I think in 2020, the lowest quarter for revenue was the fourth quarter. Is there any sort of seasonality to the top line there that might make that the case again in 4Q '21? Or do you think there was more isolated data point there?",
+        "KG":"['operating margin', 'operating income', 'adjusted ebitda', 'operating profit', 'cash flow', 'net sales', 'operating leverage', 'gross margin', 'written premium', 'operating ratio', 'share repurchase', 'organic sales', 'tax benefit', 'restructuring charge', 'bottom line', 'balance sheet', 'financial performance', 'organic growth', 'efficiency ratio', 'expense ratio', 'non-gaap earnings', 'gross profit', 'ebit margin']",
+        "Answer":"Yes, Cullen, that's a great question. This is Rick. I think we -- today, we remain committed to our guidance that we provided in terms of total revenue. I think there is seasonality in the mortgage business and real estate business generally, right? So we would look at Homegenius today as being kind of in that market space today where you could see seasonality. I think different factors play than the last year than what we would see this year. And I think we've given guidance around both 2021 and 2022 in terms of revenue, and we continue to remain confident on that. I would say that I couldn't be more proud of the team that's executing our Homegenius plan and really the progress being made. And when you look at kind of from our side we're continuing to see our customer pipelines build, but just as important, not only are we adding new clients, we're penetrating existing clients. So, we're happy about the business that we're doing. But we're in the mortgage real estate cycles, if you will, and we will manage and navigate those through and feel comfortable with the guidance that we've provided.",
+        "Answer(len)":196,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Thanks for taking my questions. Looking at the Homegenius segment, I think in 2020, the lowest quarter for revenue was the fourth quarter. Is there any sort of seasonality to the top line there that might make that the case again in 4Q '21? Or do you think there was more isolated data point there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thank you for your question. While there may be some seasonality to the Homegenius segment's revenue, with the fourth quarter typically being the slowest, we do not anticipate a repeat of the unusually low revenue experienced in Q4 2020. That quarter was heavily impacted by the COVID-19 pandemic, which led to a significant decline in home sales and a corresponding decrease in demand for our services. \n\nWith the housing market rebounding strongly in 2021, we expect Homegenius' revenue to continue to grow in the coming quarters. In addition, we are actively investing in new products and services that will help us capture a larger share of the market. As a result, we are confident that Homegenius will continue to be a significant growth driver for our company.",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Thanks for taking my questions. Looking at the Homegenius segment, I think in 2020, the lowest quarter for revenue was the fourth quarter. Is there any sort of seasonality to the top line there that might make that the case again in 4Q '21? Or do you think there was more isolated data point there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'adjusted ebitda', 'operating profit', 'cash flow', 'net sales', 'operating leverage', 'gross margin', 'written premium', 'operating ratio', 'share repurchase', 'organic sales', 'tax benefit', 'restructuring charge', 'bottom line', 'balance sheet', 'financial performance', 'organic growth', 'efficiency ratio', 'expense ratio', 'non-gaap earnings', 'gross profit', 'ebit margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. While there was some seasonality to the top line in the Homegenius segment in 2020, with the fourth quarter being the lowest quarter for revenue, we do not anticipate a similar trend in 4Q '21. The isolated data point in 2020 was primarily driven by the impact of the COVID-19 pandemic on the real estate market. As the market has recovered, we expect a more consistent performance across all quarters in the Homegenius segment.",
+        "Response With KG(len)":79,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it, that's helpful. And then, just sticking with the Homegenius segment kind of in the presentation, the SaaS contribution to revenue has been lower than the low end of the target. So I was just curious what might cause that to ramp up and get closer to that target here kind of in the intermediate term?",
+        "KG":"['operating income', 'gross margin', 'operating profit', 'operating margin', 'operating expense', 'foreign exchange', 'tax credit']",
+        "Answer":"Yes. I think as we went through -- again, thank you for the question. As we went through at Investor Day, really our focused on kind of the growth in SaaS, it really comes starting in 2022. So anything that you see happening this year is kind of on the early side I would say is from a Homegenius perspective, our title business, as we said and kind of forecast, our title would lead to growth kind of early on here, with kind of our SaaS business following and our other real estate services, providing a very steady and valuable contribution along the way. So we've -- in our SaaS business, we're early in the rollout. I would say from a customer point of view, the feedback on our smart workflow system and our property intelligence platforms have been very positive and very encouraging. And so I think as we roll to in 2022, we would expect to see the contribution start to develop from the SaaS business. I think what we did is, we focused on Investor Day more about the number of users that we grow over a period of time. And so we would look to start to discuss and provide that information as we get into 2022.",
+        "Answer(len)":211,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it, that's helpful. And then, just sticking with the Homegenius segment kind of in the presentation, the SaaS contribution to revenue has been lower than the low end of the target. So I was just curious what might cause that to ramp up and get closer to that target here kind of in the intermediate term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The SaaS contribution to revenue in the Homegenius segment has indeed been below the low end of our target. There are a few factors that have contributed to this, including the impact of the COVID-19 pandemic on the housing market, which has led to a slowdown in home sales and a decrease in demand for our SaaS products. Additionally, we have been investing heavily in our SaaS platform to add new features and functionality, which has resulted in higher costs and lower margins in the near term.\n\nHowever, we are confident that these investments will pay off in the long run and that we will be able to ramp up our SaaS revenue and achieve our target. We are seeing strong demand for our SaaS products from both new and existing customers, and we are confident that we can continue to grow this business.\n\nIn the meantime, we are taking steps to reduce our costs and improve our margins. We are also working to increase our sales and marketing efforts to generate more leads and close more deals. We are confident that these efforts will help us to achieve our target of increasing the SaaS contribution to revenue in the Homegenius segment.",
+        "Response Without KG(len)":207,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it, that's helpful. And then, just sticking with the Homegenius segment kind of in the presentation, the SaaS contribution to revenue has been lower than the low end of the target. So I was just curious what might cause that to ramp up and get closer to that target here kind of in the intermediate term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'gross margin', 'operating profit', 'operating margin', 'operating expense', 'foreign exchange', 'tax credit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I cannot answer your question as the provided context does not contain any information about the SaaS contribution to revenue or any of the terms you listed.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. Yes, I am just curious, I mean your -- I guess, peers with similar insurance in force are kind of in the low-20s. So, do you think there is room to kind of get the expense ratio down a little lower?",
+        "KG":"['profit margin', 'pretax profit margin', 'operating earnings', 'combined ratio']",
+        "Answer":"Yes. I mean we are always -- and Bose, I think you followed this long enough to know this, we are always looking for ways to be more efficient to leverage technology, to create positive operating leverage in the business I would say it is to the point where we wouldn't want to suggest that there are big gaps that we are managing to, but more just do refinements that we will see over time.",
+        "Answer(len)":75,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Yes, I am just curious, I mean your -- I guess, peers with similar insurance in force are kind of in the low-20s. So, do you think there is room to kind of get the expense ratio down a little lower?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Expense ratio optimization is a continuous priority for our company. Our current expense ratio is higher than some of our peers due to several factors. Firstly, we made strategic investments in technology and infrastructure to enhance customer experience and operational efficiency. These investments may have temporarily elevated our expense ratio, but they are essential for long-term growth and sustainability.\n\nSecondly, our commitment to providing excellent customer service has led to higher personnel costs. Our industry-leading customer satisfaction scores reflect the dedication of our employees, but it also impacts our expense ratio.\n\nHowever, we recognize the importance of expense management and are taking proactive steps to address it. We are continuously evaluating our processes and implementing cost-saving initiatives. We believe there is room to optimize our expense ratio without compromising the quality of our services or jeopardizing our long-term growth prospects.\n\nOur goal is to strike a balance between maintaining our high standards of service while identifying areas for cost reduction. We believe that by doing so, we can improve our expense ratio over time and position our company for sustained profitability and success in the competitive insurance market.",
+        "Response Without KG(len)":193,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Yes, I am just curious, I mean your -- I guess, peers with similar insurance in force are kind of in the low-20s. So, do you think there is room to kind of get the expense ratio down a little lower?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['profit margin', 'pretax profit margin', 'operating earnings', 'combined ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While it's true that some of our peers in the insurance industry have expense ratios in the low 20s, we believe that our current expense ratio is appropriate given our focus on providing high-quality service to our customers and maintaining a strong financial position. We are constantly evaluating our expenses to ensure that we are operating as efficiently as possible, but we are not sacrificing the quality of our products or services in order to achieve a lower expense ratio. Our combined ratio, which measures our underwriting profitability, has been consistently strong, and we believe that this is a more important indicator of our financial health than our expense ratio.",
+        "Response With KG(len)":110,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating leverage"
+        ],
+        "Answer Found Words":[
+            "operating leverage"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

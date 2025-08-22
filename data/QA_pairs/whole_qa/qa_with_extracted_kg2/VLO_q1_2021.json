@@ -1,0 +1,64 @@
+{
+  "VLO_q1_2021.txt": {
+    "0": {
+      "question": "OK. Great. Can I just clarify, is the $1 billion tax refund still a 2Q target? Or just latest thoughts on magnitude and timing.",
+      "answer": [
+        "Yes. Well, that is what we were thinking before, to talk a little bit more about that. We filed our tax -- both our return and our refund request back in mid-January. It was a really big accomplishment for our tax department.\nWe've never filed that early before, and I think most people don't. But unfortunately, it looks like the IRS is experiencing significant delays in processing these returns and the refund request. My understanding was that they normally turn around in a 90- to 120-day time frame. But with these COVID impacts, timing is uncertain this year.\nWe certainly still expect to receive the full tax refund, but it may slip from the second quarter."
+      ],
+      "KG_terms": [
+        "cash flow"
+      ],
+      "question_terms": [
+        "tax refund"
+      ],
+      "answer_terms": [
+        "tax refund"
+      ],
+      "in_A_in_Q": [
+        "tax refund"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Yes. Hi. Good morning, everyone. I wanted to ask on the refinery utilization guidance, specifically in the U.S., so excluding North Atlantic.\nAre you essentially running kind of at maximum levels at this point, excluding maintenance? Or are you still operating in this framework where you're trying to control or manage the supply chain? That's the first one. And the second one, just on some of the credit prices that impact renewable diesel. First, just the outlook on RINs. Do you expect prices to come off when RVOs are announced or when the small refinery exemption case is concluded? And then conversely, on LCFS prices, they've weakened recently a bit, just wondering your views on why that is and if you expect them to strengthen.",
+      "answer": [
+        "So this is Lane. I'll speak to the first question about the outlook. It's somewhat commensurate with where we are today and like all in refining capacity is a fairly decent one. I wouldn't say we're running at max rates, but we're running above -- we're running in utilization rates that were more indicative of pre-COVID levels, but they're not completely -- we're not completely running at max because we are still being very careful with our supply chain."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "cash flow",
+        "organic sales",
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "gross profit",
+        "operating expense",
+        "deferred revenue",
+        "pro forma",
+        "organic growth",
+        "profit margin",
+        "production costs",
+        "operating activities",
+        "foreign exchange",
+        "bottom line",
+        "long term",
+        "unit sales",
+        "net sales",
+        "net cash",
+        "run rate",
+        "capital improvement",
+        "aggregate demand"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

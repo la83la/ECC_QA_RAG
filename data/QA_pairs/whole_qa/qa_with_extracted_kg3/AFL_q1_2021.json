@@ -1,0 +1,79 @@
+{
+  "AFL_q1_2021.txt": {
+    "0": {
+      "question": "Great. Thanks and good morning, everyone. So Max, perhaps we can start on capital management. Capital ratios look very strong. Cash balances, obviously very high. Concerns regarding credit are dissipating. In the quarter, you bought back more stock than expected given that, could we perhaps see some upside to your capital management plans? Or should we view the outside in buybacks this quarter as being a little more tactical in the decision to front-end your annual plans?",
+      "answer": [
+        "So Nigel, obviously, as we travel through the pandemic, we're now moving into more, I would call, normal economic conditions in environment, i.e., less impacted over time by the pandemic. That means that obviously, we gain confidence in how we can deploy capital, and you saw that in the quarter. At the same time, we're not fully out of this yet. And we will continue to look at the -- all the different deployment opportunities that we have. In the quarter, $650 million was a step-up from what we've seen previously, and that reflects our confidence in what we see the franchise driving and coming through over time. And going forward, we will continue to make sure that we hold capital in the right places around the company and deploy capital at favorable IRRs."
+      ],
+      "KG_terms": [
+        "cash dividend",
+        "operating activities",
+        "net cash",
+        "preference shares",
+        "net proceeds",
+        "tender offer"
+      ],
+      "question_terms": [
+        "capital management"
+      ],
+      "answer_terms": [
+        "economic conditions"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "economic conditions"
+      ]
+    },
+    "1": {
+      "question": "Good morning, and thank you for taking my questions. I guess my first question is on the US underwriting. So Max, in your prepared remarks, you talked about lower claims incidents in January. Do you -- can you share in terms of like how the number claims submitted in January or in the first quarter in general compared to kind of the second and third quarter of last year?",
+      "answer": [
+        "So I can give you one example. So in the month of January, we had paid claims drop about 28% in the US compared to pre-pandemic conditions. That's a very significant drop. We saw a significant normalization from that level in the month of February and further normalization in the month of March. This, to a large extent, explains the low benefit ratio in the quarter."
+      ],
+      "KG_terms": [
+        "interest expense"
+      ],
+      "question_terms": [
+        "compared to"
+      ],
+      "answer_terms": [
+        "compared to"
+      ],
+      "in_A_in_Q": [
+        "compared to"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "2": {
+      "question": "Thank you. The last time Japan closed proactively selling cancer insurance, the world looked a whole lot different. Can you talk about digital tools? I mean you talked about the new medical product and digital tools that help the distribution there. But can you talk a little bit about the digital tools you're working to bring to Japan post as they work to ramp up proactively starting the product, please?",
+      "answer": [
+        "Currently, digital tools are into both medical insurance and health insurance. The younger generation uses more than digital tools, it is being very much used by your people. Regarding the, we are preparing them to start using the digital tools. And we already have a plan to get started with the test marketing in some part of the JV. And the really has an intention that wanting to emphasize using the digital tool. So I'm sure that they will be fully leveraging the digital tools going forward. And that's it for me."
+      ],
+      "KG_terms": [
+        "net interest income",
+        "net cash",
+        "cash flow",
+        "administrative expenses",
+        "gross margin",
+        "operating activities",
+        "operating margin",
+        "tax expense",
+        "income tax",
+        "realized gain",
+        "operating earnings",
+        "non-cash charge",
+        "tax benefit",
+        "adjusted ebitdar"
+      ],
+      "question_terms": [
+        "ramp up"
+      ],
+      "answer_terms": [
+        "health insurance"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "health insurance"
+      ]
+    }
+  }
+}

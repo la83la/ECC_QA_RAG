@@ -1,0 +1,27 @@
+{
+  "CMA_q3_2021.txt": {
+    "0": {
+      "question": "Good morning. I wanted to follow-up on your interest rate sensitivity commentary to the extent that the Fed proceeds with tapering asset purchases come to an end by the middle of next year and we start to get some hikes, but the short end of the curve rises faster than the long end, such that we get some flattening. Is that scenario consistent with the non-parallel shift in rates that you highlight on slide 18? I just wanted to confirm that.",
+      "answer": [
+        "Yeah. If we look at our modeling, it is an unparalleled shift and we do have long rates going up. They're not going up nearly at the same rate as short term rates, but they are up. So, and our scenario and baked into our interest sensitivity metrics that we quote in the deck. We do have a modest increase in long term rates, but most of the shift in terms of bps and dollar impact, of course, is tied to the short end."
+      ],
+      "KG_terms": [
+        "interest expense",
+        "pro forma",
+        "debt restructuring",
+        "cost of capital",
+        "open interest"
+      ],
+      "question_terms": [
+        "interest rate"
+      ],
+      "answer_terms": [
+        "long term"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "long term"
+      ]
+    }
+  }
+}

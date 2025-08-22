@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"And Mark, coming into this year, you view 2020 as the year of inflection for really all financial metrics. And we certainly saw it in free cash flow, which has been credibly strong this year. But when you think about revenue, EPS and free cash flow growth, do you think that we could see the trifecta in 2021? Obviously, understanding that you're not guiding to specific numbers yet?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Yeah, well, you know, we we've said all along, we thought sort of 19 becomes the bottom across a lot of our metrics, certainly for free cash flow for EPS, given the midpoint of our Q4 guide, that puts our full year at $1.19. Well, ahead of the prior US$5, and that, you know, includes probably $0.07, $0.06, $0.07 cents of FX headwinds compared to the $5 in the prior year, even at the dollar $19. So, yes, we believe we're focused on profitable growth, growing the top line as well as growing the margin profile of the business. And we'll lay that out on our Q4 call.",
+        "Answer(len)":108,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd Mark, coming into this year, you view 2020 as the year of inflection for really all financial metrics. And we certainly saw it in free cash flow, which has been credibly strong this year. But when you think about revenue, EPS and free cash flow growth, do you think that we could see the trifecta in 2021? Obviously, understanding that you're not guiding to specific numbers yet?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, we are thrilled with the progress we made in 2020, particularly with free cash flow. While we're not providing specific guidance for 2021, we're optimistic about the potential for continued growth across revenue, EPS, and free cash flow.\n\nOur focus on operational efficiency and cost discipline, combined with the traction we're gaining in our core markets, positions us well for a strong year ahead. We have several exciting initiatives in the pipeline that we believe will drive growth and profitability.\n\nMoreover, we're confident in our ability to execute on our strategic priorities and deliver sustainable long-term value for our shareholders. Stay tuned for more updates as we progress through the year.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd Mark, coming into this year, you view 2020 as the year of inflection for really all financial metrics. And we certainly saw it in free cash flow, which has been credibly strong this year. But when you think about revenue, EPS and free cash flow growth, do you think that we could see the trifecta in 2021? Obviously, understanding that you're not guiding to specific numbers yet?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In 2020, we saw significant progress toward our goal of becoming a more efficient and profitable company, with free cash flow showing particular strength. We believe this momentum will continue in 2021, with the possibility of achieving growth in revenue, EPS, and free cash flow simultaneously. We remain committed to achieving this trifecta, and while we cannot provide specific guidance at this time, we are confident in our ability to deliver strong financial results in the coming year.",
+        "Response With KG(len)":78,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "top line"
+        ],
+        "Answer Found Words":[
+            "top line",
+            "cash flow"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

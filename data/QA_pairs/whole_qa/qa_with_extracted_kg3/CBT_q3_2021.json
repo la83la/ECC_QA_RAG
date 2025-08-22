@@ -1,0 +1,36 @@
+{
+  "CBT_q3_2021.txt": {
+    "0": {
+      "question": "Hey, just one quick question, you mentioned free cash flow conversion is obviously being hurt by higher oil costs. I was just thinking if you think about over the long-term, what's the goal or how should we think about what free cash flow conversion should be?",
+      "answer": [
+        "Yeah, I mean I think really if you look at the oil movements, those are the single biggest things that or factor that will drive cash flow generation and over a very long period of time that oil price volatility has largely balanced out over a very long period of time. The net change in in dollar investment in working capital has been remarkably close to zero over a very long period of time. And we've got the balance sheet to deal with that inflation, deflation of the flat oil price. So you ought to think about operating cash flow as strong EBITDA minus some increase in working capital that is growth related simply volume and growth related, but that should drive strong operating cash flows if the earnings should flow through and generate strong operating cash flow.\nAnd then with respect to free cash flow, it's a question of where our capex is and we've got a philosophy here of of trying to -- capital allocation philosophy of of roughly reinvesting about half of our discretionary free cash flow and growth and about half returned to shareholders and over time that's been a reasonable way to look at it and so I think that's -- those are the factors but I think the working capital one, Dan, is the thing that can distort in a short period of time but over a very long -- over a longer period of time it's been remarkably not an issue and we've got the balance sheet to deal with that."
+      ],
+      "KG_terms": [
+        "net cash"
+      ],
+      "question_terms": [
+        "free cash"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "net change",
+        "free cash",
+        "capital allocation",
+        "increase in",
+        "cash flow",
+        "operating cash"
+      ],
+      "in_A_in_Q": [
+        "free cash"
+      ],
+      "in_A_not_in_Q": [
+        "balance sheet",
+        "net change",
+        "capital allocation",
+        "increase in",
+        "cash flow",
+        "operating cash"
+      ]
+    }
+  }
+}

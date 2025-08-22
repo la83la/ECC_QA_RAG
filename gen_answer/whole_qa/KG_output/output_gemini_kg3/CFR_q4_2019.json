@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thanks. I just want to drill down on the expenses a little bit, I know you talked about fourth quarter reported expense growth year-over-year, that was around 10.5%. That is kind of a good run rate going into 2020. And so, you're basically guiding to a 10% to 11% year-over-year growth in 2020 expenses. Last quarter you talked about expenses on a reported basis will be north of 8% growth. So what has changed? Why that incremental growth in 2020?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"You know I've said -- somebody threw out the number 8% and I just said, it's going to be north of that. So we didn't really give any specific guidance. What I'll say is really our outlook for expenses really hasn't changed significantly for 2020.\nThe Houston expansion of course has been part of it. You saw a big increase in our technology expenses between the third quarter and the fourth quarter. We had really been projecting that to happen earlier in 2019.\nThose projects actually didn't get closed out until the fourth quarter and so they had a big impact on the fourth quarter. But no, I mean, our outlook for expenses between last quarter and this quarter, as it relates to 2020, hasn't changed significantly.",
+        "Answer(len)":127,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. I just want to drill down on the expenses a little bit, I know you talked about fourth quarter reported expense growth year-over-year, that was around 10.5%. That is kind of a good run rate going into 2020. And so, you're basically guiding to a 10% to 11% year-over-year growth in 2020 expenses. Last quarter you talked about expenses on a reported basis will be north of 8% growth. So what has changed? Why that incremental growth in 2020?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. The change in our expense growth guidance for 2020 is primarily driven by two factors: ongoing investments in our business and a more normalized expense base. Firstly, we are continuing to invest strategically in our operations to support our long-term growth objectives. This includes expanding our global sales and marketing efforts, enhancing our product portfolio, and upgrading our technology infrastructure. These investments are essential for driving future revenue growth and maintaining our competitive advantage. Secondly, last year we experienced certain one-time or non-recurring expenses that artificially depressed our expense growth rate. As we move into 2020, our expense base is expected to normalize, resulting in a higher year-over-year growth rate. Despite this increase, we remain committed to managing our expenses prudently and driving operational efficiency. We believe that our investment strategy is well-balanced and will position us for sustained success in the years to come.",
+        "Response Without KG(len)":150,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. I just want to drill down on the expenses a little bit, I know you talked about fourth quarter reported expense growth year-over-year, that was around 10.5%. That is kind of a good run rate going into 2020. And so, you're basically guiding to a 10% to 11% year-over-year growth in 2020 expenses. Last quarter you talked about expenses on a reported basis will be north of 8% growth. So what has changed? Why that incremental growth in 2020?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The increase in projected expense growth from north of 8% to 10%-11% in 2020 can be attributed to both internal and external factors. Firstly, we have made strategic investments in our technology and infrastructure to improve operational efficiency and enhance the overall customer experience, which will inevitably lead to an increase in technology-related expenses. Secondly, we expect an increase in variable compensation due to our strong financial performance, as we are committed to rewarding the hard work and dedication of our employees. Additionally, we anticipate a rise in marketing and sales expenses as we continue to expand our customer base and enter new markets. However, we remain confident that these investments will drive long-term growth and profitability for our company.",
+        "Response With KG(len)":120,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

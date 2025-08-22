@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Yes, nice quarter. Thanks for taking the question. Maybe I can start some P&L question. Scott, gross margin was a touch light in the quarter. Just maybe walk us through how you get back up to the 76%, 77% guidance through the back part of the year. What gives you the confidence?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Well, it was a touch light, but keep in mind there are a couple of moving pieces. One was, we had about 180 basis point hit from foreign exchange, primarily due to these hedge contracts where they are downsides and it works opposite of the benefit that we get with the translation of sales from outside of the U.S. But that was more than slumped by 230 basis points from manufacturing efficiencies and lower special COVID expenses than what we had in the second quarter. So, you got FX and manufacturing efficiencies at play and we came in 10 basis points short at the bottom end of our range for the full year gross margin guidance. As we are probably, right now, looking at something that is closer to the lower end of the 76% to 77% range. But it's probably too early to get more granular than that Robby.",
+        "Answer(len)":150,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, nice quarter. Thanks for taking the question. Maybe I can start some P&L question. Scott, gross margin was a touch light in the quarter. Just maybe walk us through how you get back up to the 76%, 77% guidance through the back part of the year. What gives you the confidence?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"First off, thank you for the question. While our gross margin was slightly below expectations this quarter, we remain confident in our ability to reach our target of 76%-77% by the end of the year. Several factors contribute to this optimism.\n\nFirstly, we have been implementing various cost-saving initiatives that are starting to bear fruit. For instance, we have streamlined our manufacturing processes, optimized our supply chain, and renegotiated contracts with suppliers. These efforts have resulted in improved efficiency and reduced costs.\n\nSecondly, we expect a favorable product mix in the coming quarters. We anticipate higher sales of our higher-margin products, which will positively impact our overall gross margin. Additionally, we have planned strategic price adjustments to offset any potential cost increases.\n\nLastly, we foresee a gradual easing of inflationary pressures in the second half of the year. This should provide us with some relief in terms of raw material and component costs. We are also closely monitoring the situation and are prepared to take further actions if necessary.\n\nIn summary, we are confident in our ability to achieve our gross margin target through a combination of cost-saving initiatives, product mix optimization, and strategic pricing adjustments. We remain committed to delivering long-term profitability for our shareholders.",
+        "Response Without KG(len)":206,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, nice quarter. Thanks for taking the question. Maybe I can start some P&L question. Scott, gross margin was a touch light in the quarter. Just maybe walk us through how you get back up to the 76%, 77% guidance through the back part of the year. What gives you the confidence?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Thank you for the question. Our gross margin was a bit lower this quarter due to a number of factors, including higher input costs and product mix. However, we expect to see margin improvement in the coming quarters as these factors ease.\n\nWe are confident in our ability to achieve our guidance of 76% to 77% gross margin by the end of the year for a few reasons. First, we have a number of cost-saving initiatives in place that will begin to bear fruit in the coming quarters. Second, we expect to see a more favorable product mix, with a higher proportion of higher-margin products. And third, we are cautiously optimistic that input costs will moderate in the second half of the year.\n\nIn addition to these factors, we are also seeing strong top-line growth, which is helping to offset the impact of higher costs. Organic sales grew by 8% in the quarter, and we expect to see continued growth in the coming quarters. This growth is being driven by strong demand for our products across all of our key markets.\n\nOverall, we are confident in our ability to achieve our margin guidance for the year. We have a number of initiatives in place to improve our profitability, and we are seeing strong top-line growth. We are also cautiously optimistic that input costs will moderate in the second half of the year.",
+        "Response With KG(len)":233,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

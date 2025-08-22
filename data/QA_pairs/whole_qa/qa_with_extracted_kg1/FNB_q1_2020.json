@@ -1,0 +1,32 @@
+{
+  "FNB_q1_2020.txt": {
+    "0": {
+      "question": "Yeah, thanks. Good morning, guys. I guess first question on the second quarter guidance as it relates to the balance sheet. Should we just assume that earning assets track loan growth here because securities book was flattish and deposits were down, just trying to get a sense as to what kind of balance sheet we can expect in the second quarter?",
+      "answer": [
+        "Yeah. It will probably be a little lighter than that because the investment portfolio actually shrank during the quarter just given reinvestment. I think we reduced it almost $200 million, $191 million during the first quarter. So my guess is the cash flow on that -- it's a $1.6 billion over 12 months. So I would expect that to kind of run down a little bit from there. Again, a function of prepayments, I mean, we're doing some investing just not fully reinvesting the cash flow. So the earning assets would be a little bit lower than that."
+      ],
+      "KG_terms": [
+        "net interest income",
+        "price target",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "net debt",
+        "deferred revenue",
+        "dividend yield"
+      ],
+      "question_terms": [
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow"
+      ]
+    }
+  }
+}

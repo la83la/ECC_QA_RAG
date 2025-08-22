@@ -1,0 +1,24 @@
+{
+  "NP_q3_2021.txt": {
+    "0": {
+      "question": "Hi. Thanks for taking the follow-up. I just want to clarify something you said, Julie. You said you expected 5% top-line growth and 10% earnings growth. Was that in reference to 2022 or is that just the long-term goal? And then you also mentioned a 15% plus EBITDA margin. Again, is that a '22 goal or is that a run rate or a long-term goal?",
+      "answer": [
+        "It's our long-term goal. I mean, right now, we're targeting that 5% top-line, 10% bottom line, 15% EBITDA margin. But it's over time and it will be by business over time as well."
+      ],
+      "KG_terms": [
+        "adjusted ebitda",
+        "management fee"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    }
+  }
+}

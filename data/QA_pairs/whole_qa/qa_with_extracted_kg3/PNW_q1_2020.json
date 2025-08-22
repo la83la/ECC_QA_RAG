@@ -1,0 +1,138 @@
+{
+  "PNW_q1_2020.txt": {
+    "0": {
+      "question": "Okay. Do you think the offset from higher residential though would increase in the summer months as with hotter weather and more air conditioning load? Do you think that actually the number of -- offset from residential increases?",
+      "answer": [
+        "It's difficult to predict. Good question. And certainly, on our minds as well, I'd say it's possible. The other aspect that we're thinking about is I know our workforce is contemplating the success we've had at a remote work environment. We would expect that we'll have many employees embrace more flexible work remote work a go-forward basis because we're seeing the benefits of that. And so we think other companies may do the same. Therefore, you may have a long-term persistent change in usage for residential customers as a result of more flexible work environment. So a lot of uncertainties, but I think your point is well taken and certainly something that we're paying attention to as well."
+      ],
+      "KG_terms": [
+        "credit facility",
+        "interest expense"
+      ],
+      "question_terms": [
+        "increase in"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    },
+    "1": {
+      "question": "Hi. On tax rate, notice the I had a power failure, but if my memory serves me, 14%, 13% for this is your guidance for this year, and that didn't change, yet there was some benefit in the CARES Act, correct? Does that not impact the effective tax rate? Or is it just something you've elected not to change at this point after only the first quarter?",
+      "answer": [
+        "No. There's no recent change that impacts our guidance for what you said, correct, 14% effective tax rate."
+      ],
+      "KG_terms": [
+        "income tax",
+        "tax expense",
+        "tax benefit",
+        "effective tax rate",
+        "tax rate",
+        "deferred income tax",
+        "federal income",
+        "income tax expense",
+        "income tax rate",
+        "deferred tax asset",
+        "income tax benefit",
+        "tax liability",
+        "corporate tax",
+        "taxable income",
+        "deferred tax liability",
+        "deferred income tax expense",
+        "net loss",
+        "retained earnings",
+        "investment income",
+        "net investment",
+        "one-time charge",
+        "financial statements",
+        "non-cash charge",
+        "interest expense",
+        "tax credit",
+        "deferred income tax benefit",
+        "tax refund",
+        "qualified dividend",
+        "marginal tax rate",
+        "tax deferred",
+        "deferred income tax liability",
+        "operating income",
+        "operating activities",
+        "comprehensive income",
+        "blended rate",
+        "net change",
+        "excise tax",
+        "balance sheet",
+        "gross interest",
+        "income statement",
+        "net of tax",
+        "asset valuation",
+        "tax planning",
+        "noninterest expense",
+        "net operating income",
+        "transaction costs",
+        "deferred tax asset valuation",
+        "lower income",
+        "stock compensation",
+        "cash flow",
+        "non-gaap earnings",
+        "tax accounting",
+        "parent company",
+        "foreign tax credit",
+        "incremental cash flow",
+        "flat tax",
+        "income tax credit",
+        "non-operating expense",
+        "net interest margin",
+        "investment securities",
+        "operating margin",
+        "stock option",
+        "cash equivalents",
+        "net cash",
+        "health insurance",
+        "realized gain",
+        "long term",
+        "local tax",
+        "unconsolidated subsidiaries",
+        "weighted average",
+        "accrued income",
+        "net tax",
+        "noncash charge",
+        "non - cash",
+        "income tax valuation",
+        "tax accounting memorandum",
+        "nominal yield",
+        "regressive tax",
+        "common stock",
+        "gross margin",
+        "accelerated depreciation",
+        "fair value",
+        "discontinued operations",
+        "sole proprietorship",
+        "operating earnings",
+        "intangible asset",
+        "crude oil",
+        "operating profit",
+        "valuation reserve",
+        "book value",
+        "net interest income",
+        "real property",
+        "net interest",
+        "effective tax",
+        "rate of tax"
+      ],
+      "question_terms": [
+        "tax rate",
+        "effective tax rate"
+      ],
+      "answer_terms": [
+        "effective tax rate"
+      ],
+      "in_A_in_Q": [
+        "effective tax rate"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

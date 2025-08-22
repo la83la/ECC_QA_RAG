@@ -1,0 +1,31 @@
+{
+  "DOV_q3_2021.txt": {
+    "0": {
+      "question": "That's very helpful. And just a last one on this point. So your gross margin, up a lot in the first half, down slightly year-on-year in the third quarter. Should we assume by first quarter next year, as things look today, that it's up year-on-year again?",
+      "answer": [
+        "Year-on-year again, you know what, I don't have the gross margin for Q1 on my head. But I would assume that our projections for the majority of the portfolio are to grow the top line next year. I'm not aware of negative mix -- segmental negative mix. So on absorption alone, we would expect that."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "top line",
+        "net sales",
+        "organic sales"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "top line"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": [
+        "top line"
+      ]
+    }
+  }
+}

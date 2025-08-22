@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. On the margin side, between gross margins and then as a cost, SG&A, so the gross margin came down 100 basis points sequentially, which makes sense if you're bringing back furloughed people. That's -- we flushed out the sort of that returning of people issue. And then on the SG&A side, you clearly have shown a lot of discipline in the management of that in an absolute dollar basis as well as percent of revenue. How much of that is annual accrual things that will come back versus its permanent?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"So, I think to the first part of your question, I think we've pretty much moved through all the furlough process that we had, just a very small number that would still be -- that we could be making decisions on. But I think Q2, we saw the majority of that. Q3, it's kind of moved through. On the structural side, on the SG&A, like I was answering earlier, we're leaner than we were when we went into this. We did have some positive impact that impacted through our bad debt, but we also saw very strong improvements in our administrative salaries as well as our personnel-related. So structurally, on the people side, I think Q2 and Q3, we're seeing kind of similar trends there. And we've used technology to be able to make us better and be able to make us more efficient as we're moving forward.",
+        "Answer(len)":148,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. On the margin side, between gross margins and then as a cost, SG&A, so the gross margin came down 100 basis points sequentially, which makes sense if you're bringing back furloughed people. That's -- we flushed out the sort of that returning of people issue. And then on the SG&A side, you clearly have shown a lot of discipline in the management of that in an absolute dollar basis as well as percent of revenue. How much of that is annual accrual things that will come back versus its permanent?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While our gross margin decreased by 100 basis points, this decline is attributable to the return of furloughed employees. As we brought back our workforce, we experienced an increase in personnel-related costs. However, we are pleased with our disciplined management of SG&A expenses. In absolute terms and as a percentage of revenue, SG&A costs have demonstrated consistency. A portion of these expenses reflects annual accruals that will likely reverse in the future. However, we believe that a significant part of the SG&A cost reduction is permanent. This reflects our ongoing commitment to operational efficiency and cost control.",
+        "Response Without KG(len)":97,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. On the margin side, between gross margins and then as a cost, SG&A, so the gross margin came down 100 basis points sequentially, which makes sense if you're bringing back furloughed people. That's -- we flushed out the sort of that returning of people issue. And then on the SG&A side, you clearly have shown a lot of discipline in the management of that in an absolute dollar basis as well as percent of revenue. How much of that is annual accrual things that will come back versus its permanent?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our gross margin decreased by 100 basis points sequentially due to the return of furloughed staff, a natural result of our business operations. However, we have shown remarkable fiscal discipline in managing SG&A costs, maintaining absolute dollar amounts and revenue percentages. A portion of this discipline reflects annual accrual items that will likely return to previous levels, while some represent permanent changes.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "bad debt"
+        ],
+        "Answer Found Words":[
+            "bad debt"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

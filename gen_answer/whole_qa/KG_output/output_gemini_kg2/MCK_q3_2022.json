@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hey, good afternooon, guys. Congrats on the quarter. I guess, Britt, my question is the medical segment operating income raise was pretty significant even if you back out COVID. Can you just dissect for us that outperformance and how should we be thinking about the sustainability of earnings in that segment past 2022?",
+        "KG":"['operating margin', 'cash flow', 'operating expense', 'net sales', 'operating leverage', 'invested capital', 'interest expense', 'foreign exchange', 'exchange rate', 'ordinary income', 'bottom line', 'balance sheet', 'long term', 'tax rate', 'gross profit', 'foreign exchange rate']",
+        "Answer":"Yeah. Thanks for the question, Brian. Maybe I'll just start. Just to remind you, since fiscal '19, this business has grown at 10% from an adjusted operating profit perspective on the core basis outside of COVID programs.\nSo we've seen strong growth in this business now for a number of years. It's one of our higher-margin segments. We have very strong positions across the primary care segment of the business. And across all alternate sites, our Extended Care business has grown nicely over time as well.\nWe've added a lot of capabilities and investment over time, whether that be acquisitions to position us well in the lab. We've seen private brand be an important component, and we've seen growth in Rx as well. So we've got a lot of capabilities across the entire alternate site. We've invested in these capabilities over time.\nIt's positioned us well not only from a core perspective, but certainly now, as COVID has taken on, we've been in a really good position to handle the kitting and the storage programs as well.",
+        "Answer(len)":177,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good afternooon, guys. Congrats on the quarter. I guess, Britt, my question is the medical segment operating income raise was pretty significant even if you back out COVID. Can you just dissect for us that outperformance and how should we be thinking about the sustainability of earnings in that segment past 2022?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to discuss the Medical segment's performance and our outlook.\n\nThe Medical segment delivered impressive operating income growth in the first quarter, driven by strong demand for our innovative product portfolio and continued execution of our commercial strategies. Even excluding the impact of COVID-related sales, the segment's underlying performance was robust.\n\nOur imaging business continues to lead the industry with innovative technologies like our new MRI systems, which are gaining traction in the market. Our patient monitoring solutions are also performing well, benefiting from our focus on connectivity and data analytics. Additionally, our surgical products continue to gain market share as we expand our offerings and strengthen our customer relationships.\n\nLooking ahead, we expect the Medical segment to sustain its growth trajectory in 2022 and beyond. The demand for advanced medical technologies remains strong, and we are well-positioned to capitalize on this with our innovative products and strong commercial execution. Furthermore, we are investing in expanding our manufacturing capacity to meet the growing demand.\n\nWe believe that by maintaining our focus on innovation, operational excellence, and customer satisfaction, we can drive continued growth and profitability in the Medical segment over the long term. Thank you for your question.",
+        "Response Without KG(len)":201,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good afternooon, guys. Congrats on the quarter. I guess, Britt, my question is the medical segment operating income raise was pretty significant even if you back out COVID. Can you just dissect for us that outperformance and how should we be thinking about the sustainability of earnings in that segment past 2022?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'cash flow', 'operating expense', 'net sales', 'operating leverage', 'invested capital', 'interest expense', 'foreign exchange', 'exchange rate', 'ordinary income', 'bottom line', 'balance sheet', 'long term', 'tax rate', 'gross profit', 'foreign exchange rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our medical segment's operating income increase, excluding COVID-related impacts, was driven by a combination of factors. We witnessed solid growth in our core product lines, coupled with strict cost management initiatives. Our ongoing focus on operational efficiency and productivity enhancements contributed to this impressive performance. Looking ahead, we are optimistic about sustaining this earnings momentum beyond 2022. We have a robust product pipeline and strategic partnerships in place, enabling us to capitalize on market opportunities. Our commitment to innovation and continued cost discipline positions us well for long-term growth and profitability.",
+        "Response With KG(len)":91,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating profit"
+        ],
+        "Answer Found Words":[
+            "operating profit"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

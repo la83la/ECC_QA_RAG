@@ -1,0 +1,31 @@
+{
+  "LTC_q4_2020.txt": {
+    "0": {
+      "question": "So on -- just a couple of questions here. First, from a modeling perspective, you mentioned with Senior Care, you've got all your past due rents. So is there an adjustment, I assume, as a -- to recreate the run rate starting in the first quarter? Do I take sort of $2 million out and start fresh? Is that the right way to handle it?",
+      "answer": [
+        "Of revenue, take $1.2 million, because that was the rent. The rest was reimbursement of some legal costs of that and G&A. But off your revenue run rate, take $1.2 million off, because I don't think we're going to get 13 months of rent in 2020."
+      ],
+      "KG_terms": [
+        "operating income",
+        "organic sales",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "past due",
+        "run rate"
+      ],
+      "answer_terms": [
+        "run rate"
+      ],
+      "in_A_in_Q": [
+        "run rate"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

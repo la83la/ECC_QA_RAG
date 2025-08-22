@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. And is that -- any type of EBITDA color there, or is it kind of more an asset type purchase price number there that we're seeing?",
+        "KG":"['price target', 'gross margin']",
+        "Answer":"That's more the asset purchase price. And as Thomas mentioned in the past here, we get in pretty quickly and we were able to integrate those facilities within the first three months. So, we've already had a team up there on day one, integrating them into our Oracle Business System and moving them into the AZZ way of doing things.",
+        "Answer(len)":60,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And is that -- any type of EBITDA color there, or is it kind of more an asset type purchase price number there that we're seeing?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good question. The purchase price is primarily driven by the value of the assets being acquired. EBITDA is not a primary determinant of the purchase price. We believe the assets we are acquiring are undervalued and have significant upside potential. We expect to generate strong returns on our investment in the long term.",
+        "Response Without KG(len)":53,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And is that -- any type of EBITDA color there, or is it kind of more an asset type purchase price number there that we're seeing?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the information you are seeking cannot be found in the context provided. The earnings call discussion does not mention EBITDA color, asset type purchase price, price target, or gross margin, so I cannot answer your questions.",
+        "Response With KG(len)":39,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "purchase price"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "purchase price"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

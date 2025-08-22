@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Right. So that's where I was getting at and that you expect margins to be down for the segment year-over-year. So then should we expect to sort of ramp up through the year as in the margins are more pressured in Q1 and then Q4 you exit closer, close the gap or how quickly should we expect the gap to be closing now a little bit?",
+        "KG":"['net interest income', 'net cash', 'cash flow', 'administrative expenses', 'gross margin', 'operating activities', 'operating margin', 'tax expense', 'income tax', 'realized gain', 'operating earnings', 'non-cash charge', 'tax benefit', 'adjusted ebitdar']",
+        "Answer":"I think you expect it to go into 2021 in some of the locations, but we expect margin improvement obviously in 2020. But we could even say with confidence, oh gosh, this is going to be an impact in May of 2020 and the other one is going to be in September of 2020. Phoenix will have this -- the sequencing as they're based upon manpower which has turnover, the sequence is based upon the commercial and residential mix as well as what we can pass through pricing as well as getting traction on our internet marketing for residential, there is a lot of permutations. The only thing we can say confidently is we haven't had a failed acquired territory ever since we bought Roto-Rooter in the 1980s, the only question is the timing and how quickly and robustly they start operating at. But we can point to one operation in Nevada, one operation in New York. It actually took us several years until we had the right combination of people, mix pricing commercial, residential before we were comfortable with their operating performances, others we fixed in two quarters.",
+        "Answer(len)":189,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nRight. So that's where I was getting at and that you expect margins to be down for the segment year-over-year. So then should we expect to sort of ramp up through the year as in the margins are more pressured in Q1 and then Q4 you exit closer, close the gap or how quickly should we expect the gap to be closing now a little bit?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. As we mentioned earlier, we do expect segment margins to be lower year-over-year, primarily due to the impact of rising costs and supply chain disruptions. However, we anticipate a gradual improvement in margins throughout the year.\n\nIn Q1, we will likely see the most pressure on margins due to the higher costs and the timing of certain expenses. However, as we move through the year, we expect to see a sequential improvement in margins as we implement cost-saving initiatives and as the supply chain situation eases.\n\nBy Q4, we believe we will be able to close the gap significantly and achieve margins that are more in line with historical levels. We remain confident in our long-term margin targets and believe that the actions we are taking now will position us for sustained profitability in the future.",
+        "Response Without KG(len)":137,
+        "Prompt With KG":"Below are the questions during the earnings call:\nRight. So that's where I was getting at and that you expect margins to be down for the segment year-over-year. So then should we expect to sort of ramp up through the year as in the margins are more pressured in Q1 and then Q4 you exit closer, close the gap or how quickly should we expect the gap to be closing now a little bit?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'net cash', 'cash flow', 'administrative expenses', 'gross margin', 'operating activities', 'operating margin', 'tax expense', 'income tax', 'realized gain', 'operating earnings', 'non-cash charge', 'tax benefit', 'adjusted ebitdar']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We anticipate experiencing margin compression for our segment on a year-over-year basis. However, we expect a gradual improvement in margins throughout the year. Our margins may be under more pressure in Q1, but we aim to close the gap as we progress towards Q4. This means that our margins should show a steady recovery and approach closer to their previous levels by the end of the year.",
+        "Response With KG(len)":67,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

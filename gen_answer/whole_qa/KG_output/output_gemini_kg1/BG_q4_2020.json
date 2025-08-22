@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. That's fair enough. And if I could just ask John a follow-up on working capital. Obviously, it built in the -- toward the end of the year and obviously that was part of why the earnings were better. Should we expect some type of reversal next year holding commodity prices constant just because farmer selling was advanced and so forth? Or how should we be thinking about cash flow in 2020 relative to a roughly flat underlying EPS event?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Yeah. I think our bias right now based on what we look at today, we do -- we would expect it to revert a bit. And so we would expect the change in working capital next year to be a net positive for cash flow at this point. To your point though, all else being equal commodity prices et cetera, I would agree with your comment.",
+        "Answer(len)":66,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. That's fair enough. And if I could just ask John a follow-up on working capital. Obviously, it built in the -- toward the end of the year and obviously that was part of why the earnings were better. Should we expect some type of reversal next year holding commodity prices constant just because farmer selling was advanced and so forth? Or how should we be thinking about cash flow in 2020 relative to a roughly flat underlying EPS event?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While earnings were bolstered by working capital builds at the end of the year, it is unlikely that we will experience reversals in 2020 given flat underlying EPS. We expect cash flow to be relatively stable year-over-year despite advanced farmer selling. Our strategy for 2020 involves focusing on optimizing our inventory levels, strengthening our relationships with suppliers, and continuing to explore opportunities for operational efficiency. We believe these efforts will mitigate any potential impact from working capital fluctuations and support a healthy cash flow position.",
+        "Response Without KG(len)":85,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. That's fair enough. And if I could just ask John a follow-up on working capital. Obviously, it built in the -- toward the end of the year and obviously that was part of why the earnings were better. Should we expect some type of reversal next year holding commodity prices constant just because farmer selling was advanced and so forth? Or how should we be thinking about cash flow in 2020 relative to a roughly flat underlying EPS event?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of working capital, we witnessed a buildup towards the end of the year, which positively impacted our earnings. However, we anticipate some potential reversal in the coming year, assuming commodity prices remain stable. This is primarily due to the fact that farmer selling was advanced, leading to a temporary surge in working capital.\n\nTo provide more clarity, let me explain the expected cash flow dynamics in 2020 relative to a flat underlying EPS scenario. While we anticipate a slight reversal in working capital, which may lead to a reduction in cash flow, we expect this to be offset by ongoing cost-saving initiatives and disciplined inventory management. Therefore, we believe our cash flow performance in 2020 will remain robust, even in the face of relatively flat EPS growth.\n\nOverall, we are confident in our ability to manage working capital and cash flow effectively in the upcoming year. Our focus on cost optimization and operational efficiency will help mitigate the impact of the working capital reversal, ensuring that we continue to generate strong cash flow and create value for our shareholders.",
+        "Response With KG(len)":181,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

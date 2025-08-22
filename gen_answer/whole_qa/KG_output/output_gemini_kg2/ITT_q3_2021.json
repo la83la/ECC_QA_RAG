@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hi. Good morning. A lot of great detail on the -- in the comments, but maybe I'll start with Bartek since he's brand new. What's the mandate? I mean, you have such a broad product portfolio. How do you kind of focus it in and narrow down to what you most care about or whatever you're willing to publicly talk about as far as what you'd like to see Bartek accomplish in his first year or so?",
+        "KG":"['net sales']",
+        "Answer":"Sure. So Scott, let me get this straight. On M&A, we have been slower than we anticipated. We have not been sitting and we deployed our capital with a very strategic deal like asbestos in the last quarter. But now with this behind us, the addition of Bartek Makowiecki, we are accelerating our actions on cultivation and on target. So we are active on rail in the pumps and valves, and we have few things on the CCT front as well. Bartek is also responsible of our venture capital initiative that we initiated in Q1 2021. And the main game on that front is really to boost innovation, to accelerate the growth opportunities to innovation, and invest in some specific technology very adjacent to what we do.",
+        "Answer(len)":127,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning. A lot of great detail on the -- in the comments, but maybe I'll start with Bartek since he's brand new. What's the mandate? I mean, you have such a broad product portfolio. How do you kind of focus it in and narrow down to what you most care about or whatever you're willing to publicly talk about as far as what you'd like to see Bartek accomplish in his first year or so?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. It's an honor to join such a reputable organization and collaborate with a talented team. My top priority in this role is to leverage the company's robust product portfolio. Our focus will be on optimizing our core offerings while exploring strategic partnerships and acquisitions that align with our long-term vision. Simultaneously, we'll allocate resources to accelerate innovation and enhance customer satisfaction. Moreover, fostering a culture of collaboration across teams and departments will be crucial in driving operational efficiency and achieving synergy. By staying attuned to market trends and customer feedback, we can refine our strategic priorities and ensure continued success.\"",
+        "Response Without KG(len)":105,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning. A lot of great detail on the -- in the comments, but maybe I'll start with Bartek since he's brand new. What's the mandate? I mean, you have such a broad product portfolio. How do you kind of focus it in and narrow down to what you most care about or whatever you're willing to publicly talk about as far as what you'd like to see Bartek accomplish in his first year or so?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Bartek, I'd like you to focus on increasing our net sales over the next year. This is a key measure of our company's success, and it's something that we can all work together to achieve. We have a lot of opportunities to grow our sales, and I know that you and your team will be able to identify and capitalize on them.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "venture capital"
+        ],
+        "Answer Found Words":[
+            "venture capital"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Okay. Thank you, Mark. And then can you just talk about cash flow expectations in 2020? I know you just gave a number. Can you give us like water bridges are? You said lower restructuring. What are the other drivers that you see in bridging that 2019 to 2020 cash flows? And also on the growth rate in recurring revenues, there is a slight bit of deceleration in that. So what is baked in your guidance there? What are you interpreting? What's actually driving that deceleration into 2020? I think the expectation a few quarters ago was to be able to drive double digits in 2020. So just curious what the changes are.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Sure. So let's start with the first part of your question on free cash flow. So two things. Obviously, lower net restructuring payments than what we experienced across '19 versus what we experience across '20. And then clearly, growth in our ARR balance, etc., and that cash that will start to come through from a cash collections perspective. It's what's driving that forward in a meaningful way.\nAs it relates to the recurring revenue guide, etc., we're focusing on delivering on what we say. Right. So there is clearly that. Clearly, we've had some of the uncertainty created by not having a CEO that impacted some sales cycles as we expected, which was why we guided Q4 where we're at and we're -- also that's reflected in where we see 2020 at the moment. But again, it's all about delivering on what we say we're going to do.",
+        "Answer(len)":148,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Thank you, Mark. And then can you just talk about cash flow expectations in 2020? I know you just gave a number. Can you give us like water bridges are? You said lower restructuring. What are the other drivers that you see in bridging that 2019 to 2020 cash flows? And also on the growth rate in recurring revenues, there is a slight bit of deceleration in that. So what is baked in your guidance there? What are you interpreting? What's actually driving that deceleration into 2020? I think the expectation a few quarters ago was to be able to drive double digits in 2020. So just curious what the changes are.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address those questions.\n\nFor cash flow expectations in 2020, we anticipate a lower restructuring expense and certain other non-recurring items that contributed to a higher cash flow in 2019. These factors, along with our targeted growth in recurring revenues, will collectively contribute to bridging the difference between 2019 and 2020 cash flows.\n\nRegarding the growth rate in recurring revenues, there is indeed a slight deceleration projected for 2020. This is primarily driven by a few factors. First, we expect some moderation in the growth rate of our subscription revenue, as we believe we have reached a more mature stage in this market. Second, we anticipate a decline in certain one-time revenue streams, such as professional services and consulting.\n\nDespite these factors, we remain confident in our ability to deliver solid growth in recurring revenues in 2020. We are focused on expanding our customer base, upselling additional products and services to existing customers, and driving overall customer retention. We believe these initiatives will help us achieve our targeted growth rate.\n\nThank you for your questions.",
+        "Response Without KG(len)":177,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Thank you, Mark. And then can you just talk about cash flow expectations in 2020? I know you just gave a number. Can you give us like water bridges are? You said lower restructuring. What are the other drivers that you see in bridging that 2019 to 2020 cash flows? And also on the growth rate in recurring revenues, there is a slight bit of deceleration in that. So what is baked in your guidance there? What are you interpreting? What's actually driving that deceleration into 2020? I think the expectation a few quarters ago was to be able to drive double digits in 2020. So just curious what the changes are.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to address your questions.\n\nRegarding cash flow expectations in 2020, the lower restructuring costs are indeed a contributing factor to the bridge between 2019 and 2020 cash flows. Additionally, we expect to see improvements in working capital management and a reduction in capital expenditures.\n\nAs for the growth rate in recurring revenues, the slight deceleration that we are projecting for 2020 is primarily due to a few factors. First, we are lapping a strong growth period in 2019. Second, we are being somewhat conservative in our estimates given the uncertain economic environment. However, we do believe that we can still achieve double-digit growth in recurring revenues in 2020.\n\nWe remain committed to our long-term growth targets, and we continue to invest in our business to drive future success. We believe that our investments in sales and marketing, product development, and customer service will enable us to capture market share and drive sustainable growth.",
+        "Response With KG(len)":157,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "recurring revenue"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "recurring revenue"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Thank you. Good afternoon. I'm trying to work through the margin dynamics in 2020. If I remove perpetual from the business in 2019, that's about 150 basis points of gross margin. If you double consulting margins this year, that's about 150 basis points to total margin. And then just the mix shift to subscription should add another 100 or 150 basis points. So you kind of get 400 to 450 basis points of gross margin expansion from those factors. What am I missing in terms of offsets that land you at the 200 to 300 basis point expansion? Then I have a follow-up.",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Yeah, great question, Katy. The recurring revenue margin, as I said, are going to be relatively consistent with where they were in 2019. And that's a combination of our momentum in the cloud, which carries lower gross margins, which put some near-term margin there, which kind of keeps that flat. And then, yes, we do expect our consulting margins to improve meaningfully, etc. And then, yes, little to no perpetual revenue means we don't -- we don't have that sort of margin impact going, but I think it's really in your recurring revenue margin assumption of that being up 100-plus basis points.",
+        "Answer(len)":102,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good afternoon. I'm trying to work through the margin dynamics in 2020. If I remove perpetual from the business in 2019, that's about 150 basis points of gross margin. If you double consulting margins this year, that's about 150 basis points to total margin. And then just the mix shift to subscription should add another 100 or 150 basis points. So you kind of get 400 to 450 basis points of gross margin expansion from those factors. What am I missing in terms of offsets that land you at the 200 to 300 basis point expansion? Then I have a follow-up.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. There are a few factors that you may be missing that are offsetting some of the gross margin expansion we are expecting in 2020.\n\n**First**, we are seeing some margin pressure from our perpetual license business. While we are still expecting to see growth in this business, the margins are lower than our subscription business.\n\n**Second**, we are investing in some new initiatives that will impact our margins in the short term. For example, we are expanding our sales and marketing team and investing in new product development. These investments will help us to drive growth in the long term, but they will weigh on our margins in the near term.\n\n**Third**, we are expecting to see some inflationary pressures in 2020. This will impact our cost of goods sold and could lead to some margin compression.\n\nOverall, we are still expecting to see a significant improvement in our gross margins in 2020. However, these are some of the factors that are offsetting some of the expansion we would otherwise see.",
+        "Response Without KG(len)":177,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good afternoon. I'm trying to work through the margin dynamics in 2020. If I remove perpetual from the business in 2019, that's about 150 basis points of gross margin. If you double consulting margins this year, that's about 150 basis points to total margin. And then just the mix shift to subscription should add another 100 or 150 basis points. So you kind of get 400 to 450 basis points of gross margin expansion from those factors. What am I missing in terms of offsets that land you at the 200 to 300 basis point expansion? Then I have a follow-up.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Firstly, to clarify, the margin expansion you mentioned primarily pertains to gross margin, not operating margin. Breaking down the factors you stated: removing perpetual licenses from our business accounts for about 150 basis points of gross margin benefit. However, doubling consulting margins this year does not directly translate to a 150 basis point increase in total margin since consulting services have a lower overall margin profile compared to software products. Additionally, while the shift to subscription can drive gross margin expansion, it also comes with increased costs associated with customer support and fulfillment. These factors, along with other dynamics such as potential pricing adjustments or competitive pressures, contribute to the lower end of our gross margin expansion guidance of 200 to 300 basis points.",
+        "Response With KG(len)":124,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

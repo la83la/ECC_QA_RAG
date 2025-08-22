@@ -1,0 +1,56 @@
+{
+  "BIO_q1_2021.txt": {
+    "0": {
+      "question": "Ilan, if we strip out the COVID-related revenues out of Life Sciences, it looks like the base Life Sciences organic growth was up something like 20% in the first quarter. Can you just touch on the primary drivers of that?",
+      "answer": [
+        "Sure. And so you're right, it was almost that number. And actually, we saw nice growth across all the verticals of Life Science. And we indicated those. But when you think about it, Droplet Digital PCR, the antibody, the western blotting, more specifically strong, but the others also had a nice growth as well. Annette, sorry, do you want to add anything?"
+      ],
+      "KG_terms": [
+        "net sales",
+        "net interest income",
+        "wealth management",
+        "operating profit",
+        "risk profile",
+        "real estate",
+        "loan servicing",
+        "commercial real estate",
+        "administrative expenses",
+        "adjusted ebitda",
+        "credit card",
+        "currency exchange",
+        "market value",
+        "cost of revenue",
+        "debit card",
+        "exchange rate",
+        "organic net",
+        "investment data",
+        "unearned income",
+        "gross margin",
+        "wall street",
+        "cash flow",
+        "noninterest expense",
+        "operating margin",
+        "tier 1 capital",
+        "net cash",
+        "efficiency ratio",
+        "total liabilities",
+        "operating income",
+        "investment banking",
+        "financial performance",
+        "liability insurance",
+        "debt placement",
+        "business lending"
+      ],
+      "question_terms": [
+        "organic growth"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    }
+  }
+}

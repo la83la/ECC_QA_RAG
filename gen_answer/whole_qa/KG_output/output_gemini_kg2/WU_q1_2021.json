@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Thanks. Good afternoon. I appreciate the disclosure on the digital. I'm curious about the 9 million active user figure. If I remember, and I could be wrong, I think at some point, you disclosed 150 million active customers in your traditional retail business. So I'm curious how you think about that 9 million today and where it can go, how much of it is new? Anything to -- that you've learned in terms of customer acquisition costs, things like that? Thank you.",
+        "KG":"['cost of revenue']",
+        "Answer":"Sure. Hi, Tien-Tsin, great question. You asked you that earlier. Also I remember, we have about 150 million customers globally. Half of them are -- more than half of them are senders, and then half of them are kind of receivers, right? So our focus with -- obviously, with the financial services additional customer segment at westernunion. com is obviously from the send side, right in the beginning. And -- but also on the receive side, we know that the customers want to get more services. Is it in Romania? Is it in Poland? Or is it Morocco? They tell us we did some customer service here.\nSo there are two ways to go. First of all, we are going directly with our westernunion.com business, which we are the agent directly to our customers acquiring them and we know their usages more often with that. The second thing is that we do have, as you know, some locations we have higher traffic, kind of focus on the groups of -- epic groups saying that, OK, they would like to send money from France to Morocco. They would like to send money from Germany to Turkey. And this kind of customers, we have dedicated locations. And these are also repeat customers. And we are also acquiring them and building to our consumer ecosystem because they tell us also they would like to have additional services.\nOne example is our test with the insurance services with AXA. As you know, AXA is one of the largest insurance companies worldwide. And with time, we are doing a test in France and really expanding our test to the next stages, saying that our customers want additional services. And I see long-term really a revenue opportunity here for the company.",
+        "Answer(len)":295,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Good afternoon. I appreciate the disclosure on the digital. I'm curious about the 9 million active user figure. If I remember, and I could be wrong, I think at some point, you disclosed 150 million active customers in your traditional retail business. So I'm curious how you think about that 9 million today and where it can go, how much of it is new? Anything to -- that you've learned in terms of customer acquisition costs, things like that? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thanks for the question. The 9 million active users is a significant milestone for us. It represents a 20% increase year-over-year, and it's a testament to the strength of our digital platform and the value that our customers find in it.\n\nIn terms of where it can go, we believe that there's a lot of room for growth. We're still in the early stages of our digital transformation, and we're constantly working to improve the customer experience and add new features and services. We're also focused on expanding our reach into new markets and demographics.\n\nAs for how much of the 9 million active users are new, I can't give you a specific number, but I can say that a significant portion of them are new customers. This is encouraging because it shows that we're attracting new customers to our brand through our digital channels.\n\nIn terms of customer acquisition costs, we've seen a decrease in recent quarters. This is due to a number of factors, including our focus on organic growth and our investment in marketing automation. We're also pleased with the retention rate of our digital customers. Once they start using our digital platform, they tend to stick with it.\n\nOverall, we're very excited about the growth of our digital business. We believe that it's a key driver of our future success.",
+        "Response Without KG(len)":225,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Good afternoon. I appreciate the disclosure on the digital. I'm curious about the 9 million active user figure. If I remember, and I could be wrong, I think at some point, you disclosed 150 million active customers in your traditional retail business. So I'm curious how you think about that 9 million today and where it can go, how much of it is new? Anything to -- that you've learned in terms of customer acquisition costs, things like that? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cost of revenue']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm glad you appreciated the disclosure on the digital front. The 9 million active users represent a significant milestone for us, and we're excited about its potential for growth. We recognize that it's a small fraction of our 150 million active customers in traditional retail, but we see it as a great opportunity to expand our reach and connect with new customers.\n\nIn terms of customer acquisition costs, we're still in the early stages of understanding the best approach for digital. We've been experimenting with different channels and strategies to optimize our efforts, and we've seen some promising results.\n\nOverall, we're confident that the digital channel has the potential to be a major driver of growth for our business. We're committed to investing in this area and believe that it will play an increasingly important role in our future success.",
+        "Response With KG(len)":140,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "financial services",
+            "customer service"
+        ],
+        "Answer Found Words":[
+            "financial services",
+            "customer service"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Yeah. Thanks for taking my questions. With the update of the operating target to the pull forward of 2023, I'm not sure how meaningful the three-year cash flow absolute numbers were. And I understand you don't want to guide '23 early.\nBut can you talk a little bit about if you think you have visibility into on either capex or cash taxes, pension funding that would impact whatever profit trend that we assume for 2023 as far as the cash flow drop-down? Thank you.",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Yeah. I think the free cash flow, Bascome, is going to dip by about $1.6 billion, $1.7 billion from '21 to '22. So as you think about what's driving that, we had prefunded some of our service costs in 2020. So if you take that $1.7 billion out, it's relatively flattish.\nAnd I think for the moment, that's a good placeholder. We're throwing off a lot of cash. We're investing in the business to drive operating margin, to improve operating cash flow. I don't see a big spike in capex anytime soon.\nIf we increase capex, it's likely to be for automation to reduce cost, etc. But I don't want to get out ahead of my skis in terms of the '23 guide at this point.",
+        "Answer(len)":126,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah. Thanks for taking my questions. With the update of the operating target to the pull forward of 2023, I'm not sure how meaningful the three-year cash flow absolute numbers were. And I understand you don't want to guide '23 early.\nBut can you talk a little bit about if you think you have visibility into on either capex or cash taxes, pension funding that would impact whatever profit trend that we assume for 2023 as far as the cash flow drop-down? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. While I understand the desire for more specific guidance on our 2023 financials, we're still in the early stages of compiling that information. Providing premature guidance could lead to inaccurate projections. However, I can share some general insights.\n\nWe expect our capital expenditures to remain within the previously communicated range. The exact amount will depend on the timing of certain projects. As for cash taxes, we anticipate a modest increase due to the anticipated profit growth. Pension funding requirements are subject to actuarial assumptions and market conditions, so it's difficult to provide a precise estimate at this time.\n\nOur focus remains on driving profitable growth and generating strong cash flow. We're confident in our ability to execute our strategic initiatives and deliver value for our shareholders. We'll provide a more detailed financial outlook when we release our 2023 guidance later this year. In the meantime, we appreciate your patience and understanding.",
+        "Response Without KG(len)":152,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah. Thanks for taking my questions. With the update of the operating target to the pull forward of 2023, I'm not sure how meaningful the three-year cash flow absolute numbers were. And I understand you don't want to guide '23 early.\nBut can you talk a little bit about if you think you have visibility into on either capex or cash taxes, pension funding that would impact whatever profit trend that we assume for 2023 as far as the cash flow drop-down? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I do not have access to the information requested and cannot provide an oral response to the question.",
+        "Response With KG(len)":19,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "operating margin"
+        ],
+        "Answer Found Words":[
+            "operating margin",
+            "cash flow"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

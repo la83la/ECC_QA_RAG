@@ -1,0 +1,118 @@
+[
+    {
+        "Question":"Got it. And then my second question goes to expenses. And maybe you can help us think through this. You have wage inflation, you have hires -- how do you see that impacting G&A this year as the 13 -- mid-13% G&A target unconsolidated still a reasonable target? And on acquisition costs, do you see the higher ceding commissions ultimately driving acquisition costs upwards in '22?",
+        "KG":"['cost of revenue']",
+        "Answer":"So, Yaron, this is Pete. I'll take that question. Yes, I really do think as we get into '22, as I mentioned, we're looking to actually bring the G&A ratio continue to see it come down and I would expect we can achieve somewhere in the mid-13s. As I look to '21, we ended the year at about 14 flat.\nThat's where I expected us to be. I think I indicated kind of low 14s. So right at 14 even even better than we thought. But I expect us to continue to grow the top line, but also be very judicious and we do have some expense leverage, especially on the insurance side, where we've got a really good base core system there.\nAnd we will add underwriters where appropriate, but there's not really a multiplier effect to that. So I feel good about where the G&A is headed. And with regard to the acquisition costs, as I mentioned last time, I think we are at a full year run rate '21 would be good going into this year. I mean, there could be some puts and takes.\nBut as we're thinking about it on a go forward, I think that's still a pretty good number. And I would note, it is -- we've done a lot of work on that particular ratio also. And it's down materially from where it was in '20. And -- but I think right now, that's a pretty good look going forward.",
+        "Answer(len)":248,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then my second question goes to expenses. And maybe you can help us think through this. You have wage inflation, you have hires -- how do you see that impacting G&A this year as the 13 -- mid-13% G&A target unconsolidated still a reasonable target? And on acquisition costs, do you see the higher ceding commissions ultimately driving acquisition costs upwards in '22?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Regarding expenses, we acknowledge the impact of wage inflation and the increase in hires on our G&A costs. However, we remain committed to our mid-13% G&A target, excluding consolidation effects. We are implementing various cost-saving initiatives and optimizing our operations to mitigate these cost pressures.\n\nRegarding acquisition costs, the higher ceding commissions may indeed lead to an increase in our acquisition costs in 2022. However, we see this as a strategic investment in our long-term growth and profitability. By offering competitive ceding commissions, we can attract high-quality business and expand our market reach. We believe that the potential revenue growth and improved profitability resulting from these investments will offset the higher acquisition costs over time.\n\nWe are continuously evaluating our expenses and exploring opportunities to enhance efficiency and productivity. We remain focused on disciplined expense management while also investing in key areas that will drive sustainable growth and profitability for our company.",
+        "Response Without KG(len)":153,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then my second question goes to expenses. And maybe you can help us think through this. You have wage inflation, you have hires -- how do you see that impacting G&A this year as the 13 -- mid-13% G&A target unconsolidated still a reasonable target? And on acquisition costs, do you see the higher ceding commissions ultimately driving acquisition costs upwards in '22?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cost of revenue']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our expenses, we are certainly experiencing wage inflation and an increase in hires, which will impact our G&A costs. However, we believe that our target of 13% unconsolidated G&A is still reasonable. We are focused on managing our costs effectively and finding ways to offset these increases. As for acquisition costs, the higher ceding commissions are likely to drive them upwards in 2022. However, we are working with our partners to find ways to mitigate this impact.",
+        "Response With KG(len)":78,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "acquisition costs"
+        ],
+        "in_A_not_in_Q":[
+            "run rate",
+            "top line"
+        ],
+        "Answer Found Words":[
+            "acquisition costs",
+            "run rate",
+            "top line"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Great. And then my second question, and maybe this is more for Pete. Taking a look at your paid loss ratio this year in insurance and paid you incurred really kind of popped up versus the last several years. Is there something unusual going on in 2021's results with respect to paid to incurred and paid loss ratios?",
+        "KG":"['operating income']",
+        "Answer":"Yes. Brian, this is Pete Vogt. Looking at our paid overall, one of the things we did have this year is we settled a lot of COVID claims associated with what happened in 2020, in 2021. That's affecting our page this year.\nBut overall, as I look at the overall page, especially when I look at it for the full year, it's not necessarily very out of line. I mean 2019, it was at 105 for insurance, 2020 at 79, and then this year at 87. So it's bumping around a little bit, but I think it's a little bit higher this year because of the cats in 2020, and I'll provide in that cat bucket. If you see some of the FCA reports coming out of London.\nYou can see we've done a very good job settling or cobi claims and getting those claims paid out to people. The only thing I would add is I know you'll see this when the K comes out, but I mean, last year was a really good year for us with regard to cash flow, will generate over $1 billion of positive cash flow in the year. So overall, I'm still feeling good about it even though it looks like the pads are up in '21. Again, that bounces around a little bit on timing, especially with some of the cats in the cove hitting this year.",
+        "Answer(len)":235,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then my second question, and maybe this is more for Pete. Taking a look at your paid loss ratio this year in insurance and paid you incurred really kind of popped up versus the last several years. Is there something unusual going on in 2021's results with respect to paid to incurred and paid loss ratios?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address your question about the paid loss ratio in our insurance business.\n\nYes, we have seen an increase in our paid loss ratio this year compared to the last several years. There are a few factors that have contributed to this change.\n\nFirst, we have seen an increase in the frequency of claims, particularly in the areas of auto physical damage and homeowners' insurance. This is likely due to a number of factors, including more severe weather events and an increase in distracted driving.\n\nSecond, the severity of claims has also increased. This is due in part to the rising cost of repairs and medical care.\n\nThird, we have seen an increase in the cost of reinsurance. This is the insurance that we purchase to protect ourselves against catastrophic losses.\n\nAs a result of these factors, our paid loss ratio has increased this year. However, we are taking steps to mitigate this impact. We are working with our reinsurers to obtain more favorable terms, and we are also implementing a number of initiatives to reduce our claims costs.\n\nWe believe that these actions will help us to improve our paid loss ratio in the future. In the meantime, we remain committed to providing our customers with the high-quality service that they have come to expect from us.\n\nThank you for your question.",
+        "Response Without KG(len)":227,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then my second question, and maybe this is more for Pete. Taking a look at your paid loss ratio this year in insurance and paid you incurred really kind of popped up versus the last several years. Is there something unusual going on in 2021's results with respect to paid to incurred and paid loss ratios?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer your question since the provided context lacks information about the company's operating income.",
+        "Response With KG(len)":17,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got you. And then one -- just one quick one if I can just lob it in here. You implemented the $100 million share repurchase program. I guess given the reductions we continue to see in your cat exposure, I imagine that's freeing up a fair amount of capital.\nCan you just talk about what your kind of expectations are for capital management here in 2022?",
+        "KG":"['weighted average', 'fully diluted shares', 'common stock', 'cash flow', 'tax rate', 'effective tax rate', 'payout ratio', 'capital investment', 'balance sheet', 'net proceeds', 'credit facility', 'purchase price', 'marketable securities', 'revolving credit', 'invested capital', 'cash dividend', 'operating income', 'net debt', 'restricted stock', 'open market', 'holding company', 'top line', 'economic cycle', 'interest expense', 'excess cash flow', 'preferred equity', 'expected return']",
+        "Answer":"Yes. I think we're going to -- right now, we've got that authorization. We'll be opportunistic in to look to use that through the rest of the year. We'll see how the year plays out, Brian.\nI think a lot of it will be dependent on our net operating income, our net income as we earn it through the year. But you got to remember, we're also looking to continue to grow in this particular attractive market on the insurance side. So again, as I look to where to deploy capital, number one would be good profitable growth, and that's something that we continue to expect to see this year. Albert, would you add anything to that?",
+        "Answer(len)":117,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you. And then one -- just one quick one if I can just lob it in here. You implemented the $100 million share repurchase program. I guess given the reductions we continue to see in your cat exposure, I imagine that's freeing up a fair amount of capital.\nCan you just talk about what your kind of expectations are for capital management here in 2022?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Our share repurchase program demonstrates our commitment to returning capital to shareholders and our confidence in the long-term prospects of our company. The reduction in our cat exposure has indeed freed up a significant amount of capital, and we expect to continue to generate strong cash flow in 2022. We will consider a variety of factors in determining how to allocate this capital, including our investment opportunities, the macroeconomic environment, and our overall financial position. We are committed to maintaining a strong balance sheet and preserving our financial flexibility, while also returning capital to shareholders through dividends and share repurchases. We will continue to evaluate our capital management strategy on an ongoing basis and make adjustments as appropriate.",
+        "Response Without KG(len)":119,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you. And then one -- just one quick one if I can just lob it in here. You implemented the $100 million share repurchase program. I guess given the reductions we continue to see in your cat exposure, I imagine that's freeing up a fair amount of capital.\nCan you just talk about what your kind of expectations are for capital management here in 2022?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['weighted average', 'fully diluted shares', 'common stock', 'cash flow', 'tax rate', 'effective tax rate', 'payout ratio', 'capital investment', 'balance sheet', 'net proceeds', 'credit facility', 'purchase price', 'marketable securities', 'revolving credit', 'invested capital', 'cash dividend', 'operating income', 'net debt', 'restricted stock', 'open market', 'holding company', 'top line', 'economic cycle', 'interest expense', 'excess cash flow', 'preferred equity', 'expected return']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to discuss our expectations for capital management in 2022.\n\nWith the reduction in our cat exposure, we expect to free up a significant amount of capital. This will allow us to continue investing in our business, while also returning capital to shareholders through share repurchases and dividends.\n\nWe expect to be able to maintain our current dividend payout ratio while also increasing our share repurchases. We believe that this is a prudent approach to capital management that will allow us to continue growing our business and reward our shareholders.\n\nWe are also considering other uses for our excess capital, such as acquisitions and debt reduction. We will evaluate all of our options and make decisions that we believe are in the best interests of our shareholders.\n\nWe are confident that our strong financial position will allow us to execute our capital management plans and continue to create value for our shareholders.",
+        "Response With KG(len)":155,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating income"
+        ],
+        "Answer Found Words":[
+            "operating income"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you. Pete, maybe a question for you on your investment portfolio. How do you think about where that stands today? And maybe thinking about shuffling some things around there, given what you've done with your liability side and reductions in volatility and obviously also where interest rates are headed this year.",
+        "KG":"['book value']",
+        "Answer":"Right now, as we sit here today, especially given where I call it the risk markets have gone over the last year, we have still about just less than 15% of our assets are in riskier assets. And we still feel pretty good about the balance of that. And on the fixed income side, we're at about a three-year duration. That's down a little bit from where we were at the end of the third quarter.\nBut as rates tick up a little bit, we're just going to look to take advantage of that. I don't see us doing any major changes in the investment portfolio, Mike.",
+        "Answer(len)":107,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Pete, maybe a question for you on your investment portfolio. How do you think about where that stands today? And maybe thinking about shuffling some things around there, given what you've done with your liability side and reductions in volatility and obviously also where interest rates are headed this year.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's dive into our investment portfolio. It's a dynamic landscape, and we are always evaluating opportunities to optimize our holdings. In light of our recent liability management actions and the shifting interest rate environment, we are actively considering strategic adjustments to align with our long-term goals.\n\nWe have witnessed a meaningful reduction in volatility in our portfolio, which is a testament to our prudent risk management practices. This stability provides us with increased flexibility as we navigate potential market fluctuations.\n\nWith interest rates on the rise, we are carefully assessing the impact on our fixed income holdings. Diversification remains a cornerstone of our strategy, and we are exploring opportunities to enhance our portfolio's resilience in this evolving rate environment.\n\nWe are also mindful of the potential impact of geopolitical and economic headwinds on our broader investment strategy. Our team is continuously monitoring global developments and making adjustments where necessary to mitigate risks and seize opportunities.\n\nIn short, we are committed to actively managing our investment portfolio to deliver consistent returns and safeguard our stakeholders' interests in this ever-changing market landscape. We will continue to make informed decisions, guided by in-depth analysis and a forward-looking perspective.",
+        "Response Without KG(len)":196,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Pete, maybe a question for you on your investment portfolio. How do you think about where that stands today? And maybe thinking about shuffling some things around there, given what you've done with your liability side and reductions in volatility and obviously also where interest rates are headed this year.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['book value']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'll address the question about our investment portfolio. As you rightly noted, we've taken significant steps to reduce volatility and optimize our liability structure. In light of this, we're actively reviewing our investment portfolio to ensure it aligns with our evolving risk and return objectives. While we maintain a conservative approach, we're open to strategic adjustments that enhance our overall financial resilience. Our primary goal is to preserve capital, generate stable income, and mitigate potential risks in the current economic environment. We'll continue to monitor market conditions closely and make informed decisions to optimize our investment strategy and protect the book value of our assets.",
+        "Response With KG(len)":106,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "investment portfolio"
+        ],
+        "in_A_not_in_Q":[
+            "fixed income"
+        ],
+        "Answer Found Words":[
+            "fixed income",
+            "investment portfolio"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,46 @@
+{
+  "BBY_q3_2022.txt": {
+    "0": {
+      "question": "Thanks and good morning. So, I guess, focusing a little bit on the gross margin and the adoption of Totaltech. Just curious, on that impact in the third quarter -- as you think about the fourth quarter, down 30 basis points expected, so the Totaltech is a bigger number than that. I was just curious how much of that is sort of diminishment of warranty sales versus more of an accounting phenomenon that you're sort of recognizing the benefit of Totaltech over an extended period of time, you know, versus prior?",
+      "answer": [
+        "Yeah. Good morning. Yeah, the Totaltech impact essentially is due to just the enhanced benefits for that offering versus the Totaltech support offering as we've talked about last quarter. It's really that additional benefit that drives more of the -- more short-term pressure on the gross margin rate.\nThere is a little bit of revenue recognition difference between Total Tech Support and Totaltech. With Total Tech Support a bit more was recognized in the first couple of months. Totaltech is more spread out across the entire year. So, more of that pressure is coming from that.\nBut I'd also note that the whole goal of Totaltech is to actually drive more sales and then drive more product sales. And that will take a little bit of time as we start to ramp up that program. So, that will help offset some of the pressure you see from the cannibalization of the services business."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "operating income",
+        "operating profit",
+        "gross profit",
+        "operating earnings",
+        "profit margin",
+        "adjusted ebitda",
+        "net sales",
+        "operating expense",
+        "operating leverage",
+        "bottom line",
+        "pro forma",
+        "non-gaap earnings",
+        "net loss",
+        "cash flow",
+        "operating loss",
+        "operating overhead"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "revenue recognition",
+        "gross margin",
+        "ramp up",
+        "product sales"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": [
+        "revenue recognition",
+        "ramp up",
+        "product sales"
+      ]
+    }
+  }
+}

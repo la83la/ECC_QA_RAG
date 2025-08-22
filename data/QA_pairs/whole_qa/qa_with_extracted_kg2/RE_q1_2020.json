@@ -1,0 +1,89 @@
+{
+  "RE_q1_2020.txt": {
+    "0": {
+      "question": "Yeah. One, let me just follow up on that one. I noted today that California came out and, I guess, officially expanded presumption of coverage for employees there. So I'm assuming that your estimate actually included the expanded presumption of coverage for workers' compensation?",
+      "answer": [
+        "No, it is not. So that's recent information, right? Look, our point of view on presumption of coverage is that it's something that needs to be taken very seriously obviously. Any broad sweeping presumption measures, frankly, can cause long-lasting harm to the industry and don't make a lot of sense for a number of reasons. Retroactively restructuring the underpinnings of the workers' compensation system to shift the burden of proof of cost to employers and their insurers really undermines the spirit of the workers' compensation system. And that's not something that companies have underwritten or priced for, and thus, it materially weakens the system. And so that is something that needs to be considered. It also violates well-established principles for workers' comp law that the claimant has the burden of proving his or her claim was a workplace injury and is a covered claim. And so that's the way we tend to view this, but our estimate does not include an expansion of presumption at this point in time."
+      ],
+      "KG_terms": [
+        "operating income"
+      ],
+      "question_terms": [
+        "workers' compensation"
+      ],
+      "answer_terms": [
+        "workers' compensation"
+      ],
+      "in_A_in_Q": [
+        "workers' compensation"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Hi, thanks. My first question, going back on the business interruption and COVID discussion and just on the reinsurance side, I recognize I think someone else asked about the commercial versus personal breakdowns as well. Maybe you can give us those percentages. But is there a way for you to give us a high-level view of what policies could be at risk in terms of accounts that have virus exclusions so they don't just as we kind of think about this being an ongoing event and what additional losses would come to Everest on the catastrophe reinsurance side?",
+      "answer": [
+        "Sure, Elyse. And this is Juan, and let me start off with that. Look, I mean this is still obviously a fluid and ongoing event. And we put a pretty thorough process in place in the first quarter that, as I mentioned in my remarks, is ongoing as far as how we're going to be able to continue to refine the estimates as we go forward. On the reinsurance side, that basically involved spending time with clients, brokers, essentially looking at some of the underlying contracts, etc, to be able to get a handle on that. And what we know is that the underlying business that we're protecting, the vast majority of that requires physical damage before providing any cover on the business interruption side of things. And also in the U.S. specifically, most of the underlying policies in those portfolios that we're protecting also will include the virus exclusion. But let me turn it over for John Doucette to give you maybe a bit more additional color on that."
+      ],
+      "KG_terms": [
+        "adjusted ebitda"
+      ],
+      "question_terms": [
+        "business interruption"
+      ],
+      "answer_terms": [
+        "business interruption"
+      ],
+      "in_A_in_Q": [
+        "business interruption"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "2": {
+      "question": "Okay, thank you. I thought maybe I'd move away from COVID questions. I noticed there was a little bit of an uptick in the accident year loss ratio in insurance. Can you maybe talk about what drove that?",
+      "answer": [
+        "Yes. Sure thing, Yaron. This is Juan. I think as Craig mentioned also in his opening comments, when you look at the loss ratio for the quarter, very close or very stable to where we were at the end of the year. There's really a main driver on sort of the uptick, and that really has to do with mix. We saw a bit more growth in A&H, in casualty and in risk management. And those lines of business basically could carry higher loss picks than some of the other lines of business. So I would attribute it basically to the mix and the growth in those specific lines."
+      ],
+      "KG_terms": [
+        "operating income"
+      ],
+      "question_terms": [
+        "loss ratio"
+      ],
+      "answer_terms": [
+        "risk management",
+        "loss ratio"
+      ],
+      "in_A_in_Q": [
+        "loss ratio"
+      ],
+      "in_A_not_in_Q": [
+        "risk management"
+      ]
+    },
+    "3": {
+      "question": "Got it. And is that mix also impacting part of the decline in the expense ratio year-over-year?",
+      "answer": [
+        "The expense ratio exactly, that was primarily on the commission side of things where because we did write some more risk management business, etc, you also had a mitigating effect on that. So that would be correct."
+      ],
+      "KG_terms": [
+        "profit margin",
+        "pretax profit margin",
+        "operating earnings",
+        "combined ratio"
+      ],
+      "question_terms": [
+        "expense ratio"
+      ],
+      "answer_terms": [
+        "expense ratio",
+        "risk management"
+      ],
+      "in_A_in_Q": [
+        "expense ratio"
+      ],
+      "in_A_not_in_Q": [
+        "risk management"
+      ]
+    }
+  }
+}

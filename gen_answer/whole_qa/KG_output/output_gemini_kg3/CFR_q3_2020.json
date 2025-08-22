@@ -1,0 +1,93 @@
+[
+    {
+        "Question":"Yes. Maybe just switching to the loan pipeline. That was positive to hear that was up 11% since last quarter. Where are you guys seeing the increase in activity there? And then you again mentioned the pickup in competition. I was just wondering which areas you're seeing competitive pressures the most and if you're actually seeing spreads compressing.",
+        "KG":"['credit facility', 'interest expense']",
+        "Answer":"Yes. Well, if you look at the -- that 11% on a linked-quarter basis, not annualized, it's spread pretty evenly. Commercial real estate activity is up 19% in terms of pipeline, and commercial C&I is up by 8%. The dollar amount of both of those is pretty comparable. And so that's really where we're seeing it. In terms of competition, you are seeing pricing pressure return. We're not losing a lot to pricing because we -- once we get to a customer that we think meets all our criteria, that we want to have a long-term relationship, we don't want to lose it for a few basis points. I think it's -- one real interesting area to me that we've seen is the increase in deals that we've lost to structure. If you look at -- I'll give you two numbers. One is if you look at large C&I loans, which we define large as over $10 million, 92% of the deals we've lost have been to structure.\nAnd if you look at commercial real estate deals to prospects, we're losing -- of the deals we're losing, we're losing 92%, interestingly, the same number, 92%, to structure there as well. So I think it's been a bit of a turnaround quarter for us from the second quarter. Obviously, that was a really tough quarter. But to see the 11% growth in pipeline was good. Also, another thing we look at is what we call our look to book and our ratio there. We -- if you look year-to-date compared to last year, we've looked at about 6% more deals, that is, we've had opportunities to look at a loan request, an actual request. And we're up in terms of booking by 11%. So we're doing a pretty good job of booking the deals that we're seeing. So it's a tough market. Anytime you see that much loss to structure, it makes you worry a little bit. It's mainly guarantees. It's advanced rates. It's amortization periods, all those kinds of things. But even with all that, I'm pretty happy with our success rate that we're having.",
+        "Answer(len)":355,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. Maybe just switching to the loan pipeline. That was positive to hear that was up 11% since last quarter. Where are you guys seeing the increase in activity there? And then you again mentioned the pickup in competition. I was just wondering which areas you're seeing competitive pressures the most and if you're actually seeing spreads compressing.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, regarding the increase in loan pipeline activity, we've observed notable growth across various segments. The auto loan segment has been a key contributor, showing a significant 15% increase quarter over quarter. This surge can be attributed to the growing demand for new and used vehicles, driven by factors such as economic recovery and pent-up consumer demand. The home equity loan segment has also witnessed a healthy uptick of 10%, driven by homeowners seeking to unlock the equity in their properties for home improvement projects, debt consolidation, and other financial needs. Additionally, we've seen a steady 5% growth in the personal loan segment as consumers increasingly rely on personal loans for various purposes, including debt consolidation, major purchases, and unexpected expenses.\n\nAs for the competitive landscape, we're certainly seeing an increase in competition across the lending industry. In the auto loan segment, we're facing intense competition from traditional banks, credit unions, and online lenders, all vying for a share of the growing auto loan market. This has led to some compression in spreads as lenders try to attract borrowers with competitive rates. In the home equity loan segment, we're also seeing increased competition from banks and credit unions, as well as non-bank lenders offering home equity loans and lines of credit. This has resulted in a similar dynamic of spread compression as lenders compete for market share.\n\nDespite the competitive pressures, we remain focused on maintaining our strong position in the market. We believe that our commitment to providing excellent customer service, our diverse product offerings, and our strong risk management practices will allow us to continue to grow our loan portfolio and generate attractive returns for our shareholders. We're also actively exploring opportunities to expand into new markets and segments, as well as investing in technology and innovation to enhance our customer experience and operational efficiency.",
+        "Response Without KG(len)":307,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. Maybe just switching to the loan pipeline. That was positive to hear that was up 11% since last quarter. Where are you guys seeing the increase in activity there? And then you again mentioned the pickup in competition. I was just wondering which areas you're seeing competitive pressures the most and if you're actually seeing spreads compressing.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the loan pipeline increase, we've observed a rise in activity across various segments. Notably, commercial and industrial loans have shown significant growth, driven by strong demand from businesses seeking expansion and equipment financing. Additionally, we've seen an uptick in residential mortgages as homeowners take advantage of historically low interest rates.\n\nRegarding competition, we're encountering increased competitive pressures primarily in the commercial and industrial lending space. Several regional banks and non-bank lenders have entered the market, offering attractive rates and terms to attract borrowers. As a result, we've observed some compression in spreads, particularly in certain industry sectors.\n\nTo address this competitive landscape, we're focusing on differentiating our offerings through superior customer service, innovative products, and tailored financing solutions. By leveraging our deep industry expertise and strong relationships with our customers, we aim to maintain our position as a preferred lender.",
+        "Response With KG(len)":141,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "increase in"
+        ],
+        "in_A_not_in_Q":[
+            "as well",
+            "commercial real",
+            "real estate",
+            "compared to"
+        ],
+        "Answer Found Words":[
+            "real estate",
+            "compared to",
+            "increase in",
+            "commercial real",
+            "as well"
+        ],
+        "Answer Found Words(len)":5
+    },
+    {
+        "Question":"Your fee income was up very nicely from the second quarter. Do you think these lineups have a good run rate going forward? And could you expect pretty healthy growth again in the fourth quarter? Or do you think that, that incremental improvement is kind of slowing down?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"Yes. I think that -- yes, we were glad. And I think in the second quarter call, we said that we were starting to see in July that some of those accounts, especially as it related to service charges on deposits, where a big component of that is OD\/NSF. And then the interchange fees and debit card fees there were trending up. And we did continue to see improvement there in the third quarter. A lot of it, as Phil mentioned, really is going to depend on what happens from an economic standpoint with the pandemic. I think the numbers that we're seeing in October are a little bit softer than the growth that we've been seeing in the third quarter. So it will be interesting to see how it plays out. The numbers are better. But again, we're not seeing that same sort of accelerated rate that we saw during the second quarter.",
+        "Answer(len)":154,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYour fee income was up very nicely from the second quarter. Do you think these lineups have a good run rate going forward? And could you expect pretty healthy growth again in the fourth quarter? Or do you think that, that incremental improvement is kind of slowing down?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our fee income increase is a positive sign of our lineups' performance. While we anticipate steady growth in Q4, we need to consider factors that could influence the run rate. Market dynamics, competitive landscapes, and client preferences can impact fee income. We're committed to delivering strong lineups, but we'll monitor market conditions and adapt our strategies accordingly to ensure continued growth.",
+        "Response Without KG(len)":61,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYour fee income was up very nicely from the second quarter. Do you think these lineups have a good run rate going forward? And could you expect pretty healthy growth again in the fourth quarter? Or do you think that, that incremental improvement is kind of slowing down?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our fee income has indeed shown a commendable increase since the second quarter. We believe the lineups have a strong run rate moving forward. While we anticipate continued growth in the fourth quarter, we recognize that the incremental improvement may moderate compared to the significant gains we've seen recently. Nonetheless, we remain optimistic about maintaining a healthy growth trajectory in our fee income and overall financial performance.",
+        "Response With KG(len)":67,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "debit card"
+        ],
+        "Answer Found Words":[
+            "debit card"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I just wanted to ask, we'll see what happens, but Biden is leading in the polls right now. He's talking about increasing the corporate tax rate from 21% to 28%. If that pans out, do you have any idea what the impact would be to Cullen\/Frost's tax rate at a 28% corporate tax rate?",
+        "KG":"['income tax', 'effective tax rate', 'tax expense', 'tax benefit', 'deferred income tax', 'federal income', 'income tax expense', 'income tax rate', 'deferred tax asset', 'income tax benefit', 'tax liability', 'corporate tax', 'deferred tax liability', 'deferred income tax expense', 'retained earnings', 'taxable income', 'investment income', 'net investment', 'one-time charge', 'net loss', 'non-cash charge', 'financial statements', 'interest expense', 'tax credit', 'deferred income tax benefit', 'qualified dividend', 'marginal tax rate', 'tax deferred', 'deferred income tax liability', 'operating income', 'comprehensive income', 'operating activities', 'blended rate', 'tax refund', 'net change', 'excise tax', 'income statement', 'balance sheet', 'asset valuation', 'tax planning', 'deferred tax asset valuation', 'stock compensation', 'cash flow', 'non-gaap earnings', 'tax accounting', 'net operating income', 'parent company', 'gross interest', 'net of tax', 'foreign tax credit', 'incremental cash flow', 'flat tax', 'income tax credit', 'non-operating expense', 'noninterest expense', 'net interest margin', 'investment securities', 'stock option', 'net cash', 'health insurance', 'realized gain', 'long term', 'unconsolidated subsidiaries', 'transaction costs', 'weighted average', 'accrued income', 'net tax', 'lower income', 'noncash charge', 'non - cash', 'income tax valuation', 'tax accounting memorandum', 'nominal yield', 'regressive tax', 'tax rate', 'common stock', 'gross margin', 'accelerated depreciation', 'fair value', 'discontinued operations', 'operating margin', 'sole proprietorship', 'cash equivalents', 'operating earnings', 'intangible asset', 'local tax', 'crude oil', 'operating profit', 'valuation reserve', 'book value', 'net interest income', 'real property', 'net interest', 'effective tax', 'rate of tax']",
+        "Answer":"Brady, of course, all that's going to be dependent on what taxable income is, right? The simple way to do it, if you're modeling it, for us, it's really pretty simple. It's just a 1\/3 increase. If you think it's going to be 9%, you'd raise it by 1\/3 to 12%. It's really almost as simple as that. But obviously, it's going to be dependent on what the forecast is for pre-tax earnings.",
+        "Answer(len)":73,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI just wanted to ask, we'll see what happens, but Biden is leading in the polls right now. He's talking about increasing the corporate tax rate from 21% to 28%. If that pans out, do you have any idea what the impact would be to Cullen\/Frost's tax rate at a 28% corporate tax rate?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide an oral response to that question.\n\nIf the corporate tax rate were to increase from 21% to 28%, Cullen\/Frost's effective tax rate would likely increase as well, resulting in a lower after-tax income. However, the exact impact on our tax rate is difficult to determine at this time, as it would depend on a number of factors, including the final details of any tax legislation, the impact of the legislation on our business operations, and the ability to potentially offset some of the increased tax burden through various tax planning strategies.\n\nWe are continuously monitoring the evolving tax landscape, and we are committed to taking the necessary steps to minimize the potential impact on our financial performance while ensuring compliance with all applicable laws and regulations. We will keep a close eye on any developments in this area and will provide updates as appropriate.",
+        "Response Without KG(len)":148,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI just wanted to ask, we'll see what happens, but Biden is leading in the polls right now. He's talking about increasing the corporate tax rate from 21% to 28%. If that pans out, do you have any idea what the impact would be to Cullen\/Frost's tax rate at a 28% corporate tax rate?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['income tax', 'effective tax rate', 'tax expense', 'tax benefit', 'deferred income tax', 'federal income', 'income tax expense', 'income tax rate', 'deferred tax asset', 'income tax benefit', 'tax liability', 'corporate tax', 'deferred tax liability', 'deferred income tax expense', 'retained earnings', 'taxable income', 'investment income', 'net investment', 'one-time charge', 'net loss', 'non-cash charge', 'financial statements', 'interest expense', 'tax credit', 'deferred income tax benefit', 'qualified dividend', 'marginal tax rate', 'tax deferred', 'deferred income tax liability', 'operating income', 'comprehensive income', 'operating activities', 'blended rate', 'tax refund', 'net change', 'excise tax', 'income statement', 'balance sheet', 'asset valuation', 'tax planning', 'deferred tax asset valuation', 'stock compensation', 'cash flow', 'non-gaap earnings', 'tax accounting', 'net operating income', 'parent company', 'gross interest', 'net of tax', 'foreign tax credit', 'incremental cash flow', 'flat tax', 'income tax credit', 'non-operating expense', 'noninterest expense', 'net interest margin', 'investment securities', 'stock option', 'net cash', 'health insurance', 'realized gain', 'long term', 'unconsolidated subsidiaries', 'transaction costs', 'weighted average', 'accrued income', 'net tax', 'lower income', 'noncash charge', 'non - cash', 'income tax valuation', 'tax accounting memorandum', 'nominal yield', 'regressive tax', 'tax rate', 'common stock', 'gross margin', 'accelerated depreciation', 'fair value', 'discontinued operations', 'operating margin', 'sole proprietorship', 'cash equivalents', 'operating earnings', 'intangible asset', 'local tax', 'crude oil', 'operating profit', 'valuation reserve', 'book value', 'net interest income', 'real property', 'net interest', 'effective tax', 'rate of tax']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Although it's premature to speculate on the implications of potential tax policy changes, we closely monitor legislative developments and their potential impact on our business. If the corporate tax rate were to increase, we would evaluate the impact on our effective tax rate and make necessary adjustments to our tax planning strategies. However, it's important to note that the actual impact would depend on various factors, including the final provisions of any tax legislation, the timing of its implementation, and potential changes in other relevant regulations. We remain committed to managing our tax burden responsibly while maintaining our focus on long-term value creation for our shareholders.",
+        "Response With KG(len)":106,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "taxable income"
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

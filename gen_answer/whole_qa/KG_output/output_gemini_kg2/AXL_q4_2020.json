@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thanks. I guess I wanted to try to get at some of the outlook from a little bit of a different perspective. I know you provided the pro forma sales and EBITDA with the sale of castings. But if we also, you also provided the impact from the GM strike.\nSo like on a complete apples-to-apples basis, it looks like you had sales of something a little bit over $6 billion. So that's like the high end of your guidance for this year, but the margins are 60 basis points lower on your guidance versus like a pro forma ex strike 16% to $6 billion in '19. So is that just? I mean I know you talked about some higher R&D. Is there anything else that's driving that lower margin on roughly the same amount of sales?",
+        "KG":"['net sales', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']",
+        "Answer":"Yes, Joe. This is Chris. If you annualize it, if you will, the back half of our 2019 performance, adding back the strike pro forma basis, right, we're slightly over 16%, which I think is where you're starting your point. But if you sort of walk that from a margin perspective then into 2020, annualize that, a couple of things, right, you should get a little better with the removal of the U.S.\ncastings, which you indicated, our overall volumes, if you annualize in the back half, are slightly lower. So you do drop contribution margin there, call anywhere from 25% to 30%. So that kind of erodes slightly around the edge on that 16% margin. You do have the final piece of the General Motors full-size truck conversion.\nAnd we talked about that publicly, that has a slightly higher margin mix than our overall profile. And you've seen that play out in the back half of 2019. Did mention also the R&D step up and the price decreases, which fall dollar for dollar. Now those are offset by several initiatives we have in terms of our synergy step-ups as well as the elimination of some project expense and performance, but a lot of that performance, we are starting to incur and benefit from in the back half of 2019 as well.\nSo those are some of the kind of the main puts and takes to get you to around that 16%.",
+        "Answer(len)":242,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. I guess I wanted to try to get at some of the outlook from a little bit of a different perspective. I know you provided the pro forma sales and EBITDA with the sale of castings. But if we also, you also provided the impact from the GM strike.\nSo like on a complete apples-to-apples basis, it looks like you had sales of something a little bit over $6 billion. So that's like the high end of your guidance for this year, but the margins are 60 basis points lower on your guidance versus like a pro forma ex strike 16% to $6 billion in '19. So is that just? I mean I know you talked about some higher R&D. Is there anything else that's driving that lower margin on roughly the same amount of sales?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The higher R&D investments are indeed a factor in the lower margins. However, it's not the sole reason. We've also seen increases in raw material costs and certain operational expenses. These factors have collectively contributed to the variance in margins, despite the sales being in line with our guidance.\n\nIt's important to note that these investments in R&D are crucial for our long-term growth and competitiveness. They enable us to develop innovative products and solutions that meet the evolving needs of our customers, which ultimately drive future revenue and profitability.\n\nWhile the margins may be slightly lower in the short term, we believe these investments will position us for sustainable success in the years ahead.",
+        "Response Without KG(len)":115,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. I guess I wanted to try to get at some of the outlook from a little bit of a different perspective. I know you provided the pro forma sales and EBITDA with the sale of castings. But if we also, you also provided the impact from the GM strike.\nSo like on a complete apples-to-apples basis, it looks like you had sales of something a little bit over $6 billion. So that's like the high end of your guidance for this year, but the margins are 60 basis points lower on your guidance versus like a pro forma ex strike 16% to $6 billion in '19. So is that just? I mean I know you talked about some higher R&D. Is there anything else that's driving that lower margin on roughly the same amount of sales?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of the margin compression, it's primarily due to the elevated R&D investments we've been making. A portion of that is also due to the impact of the GM strike, which affected our production volumes and resulted in some inefficiencies. However, we believe that these investments are necessary to drive long-term growth and maintain our competitive position.",
+        "Response With KG(len)":58,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "pro forma"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "pro forma"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

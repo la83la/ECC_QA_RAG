@@ -1,0 +1,83 @@
+{
+  "LOW_q1_2021.txt": {
+    "0": {
+      "question": "Great. Thank you. So if sales are running above the robust market scenario, do you think the sales upside could be reinvested into your additional initiatives aimed at gaining market share and deepening the competitive moat? Or should we think about there's potentially being an upside to the 12% operating margin that was discussed in that robust demand scenario?",
+      "answer": [
+        "Hey, Liz, this is Dave. I'll start with that question there. I think what you're looking at here is we have a very specific investment thesis. As we watched it in 2020 and into '21, I think if you look at the thesis that we have and all the priorities that we have, we feel like we're very well-positioned to make the right investments to grow our business long term and improve our operating performance.\nI do think we're also very focused on the fact that we can't really predict the macro in the back half of this year, but we are very committed to doing two things. One, we're going to grow market share this year, and two, we're going to improve our operating margin performance. And we do expect that to be if the market holds up at that robust or above robust, around 12% operating margin. And that's our focus for this year."
+      ],
+      "KG_terms": [
+        "operating income",
+        "gross margin",
+        "tax rate",
+        "operating profit",
+        "bottom line",
+        "net cash",
+        "pro forma",
+        "operating margin"
+      ],
+      "question_terms": [
+        "operating margin",
+        "market share"
+      ],
+      "answer_terms": [
+        "long term",
+        "operating margin",
+        "market share"
+      ],
+      "in_A_in_Q": [
+        "operating margin",
+        "market share"
+      ],
+      "in_A_not_in_Q": [
+        "long term"
+      ]
+    },
+    "1": {
+      "question": "Yeah, sure. OK, that makes sense. And to follow up and not ask a tough question, particularly, you know, on a 25% comp against the 12% last year, it was really, really incredible and strong. But can you talk about market share gains? A simple look at the growth of the market using the NAICS, you know, sales for building materials, garden equipment, and supply source, that did grow a little bit faster than you did this quarter.\nSo I wonder how you think about what market are you looking at or what numbers are you looking out to underpin your market share gain comments for the quarter in the year?",
+      "answer": [
+        "You know, Michael, coming from someone who has worked in a couple of different retail formats, I've always said that home improvement has probably the most suspect market share data on a short-term basis of any retail segment. So to be quite candid, when we look at the amount of growth we delivered in the sales revenue to regenerate it and we look at it on a one-year or two-year comp basis, we can't quibble about losing market share. We really focus on a broader market and we've said consistently that in this COVID environment, and this is on the current and post COVID, the retailers are -- they're most capitalized and can make investments in omnichannel and omnichannel fulfillment and creating different channels for customers to shop and can lean into technology and also leverage the supply base as our merchants and supply chain were able to do over the past quarter. We will win and we will take a broader market share.\nI mean, we believe that we did that and so we feel very, very comfortable in our market share position and performance prospects."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "bottom line",
+        "net cash",
+        "pro forma",
+        "operating margin"
+      ],
+      "question_terms": [
+        "market share"
+      ],
+      "answer_terms": [
+        "supply chain",
+        "market share"
+      ],
+      "in_A_in_Q": [
+        "market share"
+      ],
+      "in_A_not_in_Q": [
+        "supply chain"
+      ]
+    },
+    "2": {
+      "question": "Hi, good morning. Congrats on a nice quarter. The first question I wanted to ask, you've talked a lot about, you know, the various scenarios for 2021 and the operating margin and markets, your opportunities for Lowe's. How do you look at the expense levers? I think you may have talked about this a bit in your prepared comments, but how do we think about the expense levers to the extent that sales prove choppier, you know, through the balance of 2021?",
+      "answer": [
+        "Yeah. Obviously, this is Dave, obviously, the biggest expense lever we have is how we manage operating salaries across our business, and probably labor, a little bit in the supply chain. I think what we've done is we've -- we have invested in tools and processes to really allow us to effectively manage that labor component and really adjust it based on demand that we're seeing from a profile perspective. With that, I'll turn it over to Joe."
+      ],
+      "KG_terms": [
+        "operating income",
+        "tax rate",
+        "operating profit"
+      ],
+      "question_terms": [
+        "operating margin"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "supply chain"
+      ]
+    }
+  }
+}

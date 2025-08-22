@@ -1,0 +1,59 @@
+{
+  "CPK_q1_2021.txt": {
+    "0": {
+      "question": "Okay. No, I'll check my calc -- I thought the operating margin was 27% down slightly from the prior year. Okay. I'll recheck that. And then, organic customer growth -- sorry, if I missed it in the slides, in Delmarva, excluding Elkton, did you put that in there -- can you comment on organic growth, excluding Elkton that you've seen recently?",
+      "answer": [
+        "Sure. So, the organic growth continues to be very strong on a run rate relative to quarter-over-quarter. In total, it's very close to what it was for the first quarter of last year. We did see a little bit of movement among the customer classes, where in Florida, we've actually had a pick up in terms of the residential margin relative to the total margin that's coming from there, but both still very strong, still significantly double, more than what the industry average is and growth remains very strong, and looks -- and appears to be the same for the foreseeable future. We're not seeing any slowing in our service territory."
+      ],
+      "KG_terms": [
+        "operating income",
+        "operating profit",
+        "cash flow",
+        "organic sales",
+        "operating earnings",
+        "adjusted ebitda",
+        "ebitda margin",
+        "supply chain",
+        "operating margin",
+        "gross profit",
+        "gross margin",
+        "net sales",
+        "commercial real estate",
+        "real estate",
+        "wealth management",
+        "net debt",
+        "leverage ratio",
+        "financial performance",
+        "trailing 12 months",
+        "organic growth",
+        "non-gaap earnings",
+        "run rate",
+        "non - gaap income",
+        "internal growth rate",
+        "life insurance",
+        "deferred revenue",
+        "top line",
+        "balance sheet",
+        "payout ratio",
+        "net proceeds",
+        "management fee",
+        "operating ebitda",
+        "adjusted ebitda margin"
+      ],
+      "question_terms": [
+        "operating margin",
+        "organic growth"
+      ],
+      "answer_terms": [
+        "run rate",
+        "organic growth"
+      ],
+      "in_A_in_Q": [
+        "organic growth"
+      ],
+      "in_A_not_in_Q": [
+        "run rate"
+      ]
+    }
+  }
+}

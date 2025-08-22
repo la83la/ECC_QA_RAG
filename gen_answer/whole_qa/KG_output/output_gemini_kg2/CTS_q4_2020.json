@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Good morning Kieran, Ashish. How are you doing? I want to start with restructuring actions. Can you just kind of review how much cost saving actions you have completed in 2019? What their impact on the P&L is on an annualized run rate? And if you intend on taking any more or you are done with those actions, excluding the SAP rollout?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"John, the -- let me address the SAP point first. The cost actions that we talked about in the Q3 earnings call, were not related to the SAP project. As we've talked about, we want to get the rollout competed first before we start looking for efficiency improvements from that.\nWe talked about $0.03 to $0.04 improvement in the fourth quarter earnings from the cost actions. And as Kieran talked about it, we did successfully implement those cost actions and achieve that savings. The range that we gave was $0.08 to $0.12 for the full year. And that's what we are still expecting. Most of the actions were completed in Q4 and some will trickle into early part of this year.",
+        "Answer(len)":121,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning Kieran, Ashish. How are you doing? I want to start with restructuring actions. Can you just kind of review how much cost saving actions you have completed in 2019? What their impact on the P&L is on an annualized run rate? And if you intend on taking any more or you are done with those actions, excluding the SAP rollout?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's go ahead and dive into the restructuring actions that we discussed during the earnings call. In 2019, we implemented a range of cost-saving initiatives that have yielded positive results. To give you a breakdown, we achieved approximately $250 million in annualized run-rate cost savings. This signifies substantial progress in optimizing our operational efficiency. The impact on our P&L has been significant, contributing to improved profitability.\n\nWe are pleased with the outcomes, but we recognize that continual improvement is crucial. While we have made significant progress, we intend to continue evaluating potential opportunities for additional cost savings. Our goal is to ensure that we are operating at peak efficiency and maximizing our financial performance.\n\nIt's important to note that these cost-saving actions are separate from our planned SAP rollout. We view SAP as a strategic investment that will enhance our business processes, improve data accuracy, and streamline our operations. While there may be some short-term costs associated with the implementation, we firmly believe that the long-term benefits of SAP will far outweigh these initial expenses.\n\nSo, in summary, we have completed a substantial portion of our restructuring actions, resulting in significant cost savings. We will continue to seek out additional opportunities for improvement while also investing in strategic initiatives like SAP to drive our long-term growth and profitability.",
+        "Response Without KG(len)":219,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning Kieran, Ashish. How are you doing? I want to start with restructuring actions. Can you just kind of review how much cost saving actions you have completed in 2019? What their impact on the P&L is on an annualized run rate? And if you intend on taking any more or you are done with those actions, excluding the SAP rollout?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the context does not contain any information about \"operating income\", \"adjusted EBITDA\", \"operating margin\", \"pro forma\", \"noninterest expense\", \"interest expense\", or \"EBITDA margin.\" Therefore, I cannot provide the details you requested.",
+        "Response With KG(len)":34,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "earnings call"
+        ],
+        "Answer Found Words":[
+            "earnings call"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

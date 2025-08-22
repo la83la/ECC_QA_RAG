@@ -1,0 +1,40 @@
+{
+  "DHX_q2_2020.txt": {
+    "0": {
+      "question": "Got it. And then, one other question on the credit facility. I guess, just what is the plan there? You guys drew down last quarter, seems like you still have it there, its execution until kind of the clarity of the environment evolves that you're going to keep it that way or is there a plan to pay it back? Just curious on your thoughts?",
+      "answer": [
+        "Yes, this is Kevin, Kara. For at least the near-term, we just envision keeping the cash on our balance sheet where we are today at 1.2 times leverage, that incremental cost of borrowing is very low and we view it as an insurance policy that's worth keeping. We have evaluated whether we pay it back and I think for right now, we just feel comfortable with the cash on the balance sheet."
+      ],
+      "KG_terms": [
+        "balance sheet",
+        "cash equivalents",
+        "commercial paper",
+        "term loan",
+        "interest expense",
+        "coupon rate",
+        "short-term investments",
+        "adjusted ebitda",
+        "restricted cash",
+        "preferred stock",
+        "net proceeds",
+        "marketable securities",
+        "cash flow",
+        "stock option",
+        "revolving credit",
+        "short term"
+      ],
+      "question_terms": [
+        "credit facility"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "incremental cost"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet",
+        "incremental cost"
+      ]
+    }
+  }
+}

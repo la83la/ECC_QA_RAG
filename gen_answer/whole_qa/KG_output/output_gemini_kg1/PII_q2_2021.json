@@ -1,0 +1,87 @@
+[
+    {
+        "Question":"Hi, good morning. I'm hoping you can comment on the composition of owned inventories. Obviously, there's a significant bump up given some of the supply chain constraints that you mentioned, is there any particular segment that maybe has a disproportionate amount of finished goods inventory on the books? And is there a way to quantify the impact of rework for the year?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Sure. So as it relates to finished goods, I mean the primary increase in finished goods is in ORV and motorcycles as we have taken the strategic decision to build products when we can if they're short one or two parts and then put them into rework and rework them and ship them out once the parts come in. So that's driving really the increase in finished goods. Any finished goods we have -- obviously, we're trying to ship out as fast as we can.\nSo the rework is really what's driving that. We've also got some increases in raw materials as we bring in more product both for safety stock and to meet the higher demand that we're seeing in the channel. In terms of quantifying rework, it's -- we're building to rework and it's high double digits for the quarter and for the year of what's going into rework.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. I'm hoping you can comment on the composition of owned inventories. Obviously, there's a significant bump up given some of the supply chain constraints that you mentioned, is there any particular segment that maybe has a disproportionate amount of finished goods inventory on the books? And is there a way to quantify the impact of rework for the year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Regarding the composition of owned inventories, we've seen an increase due to supply chain constraints. There's not a particular segment with a disproportionate amount of finished goods inventory. The increase is relatively consistent across all segments. As for the impact of rework, it's difficult to quantify precisely. We've had to rework some products due to quality issues, but we've also been able to mitigate some of the impact through cost-saving measures. We expect the impact of rework to be relatively minimal for the year.\"",
+        "Response Without KG(len)":84,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. I'm hoping you can comment on the composition of owned inventories. Obviously, there's a significant bump up given some of the supply chain constraints that you mentioned, is there any particular segment that maybe has a disproportionate amount of finished goods inventory on the books? And is there a way to quantify the impact of rework for the year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer questions pertaining to specific segments with disproportionate amounts of finished goods inventory or quantify the impact of rework for the year, as the information provided does not contain relevant data on these matters.",
+        "Response With KG(len)":37,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "raw materials"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks. Hey guys. Good morning. I had a couple of questions on your full-year gross margin outlook, which seems to get better but the second half looks a little bit worse.\nSo I guess first, how much of a benefit is the lack of promotion to gross margin this year? And second, you mentioned a number of headwinds. How much of that might be structural versus temporary? And how should we think about gross margins, I guess, directionally next year, given all the cross currents between pricing surcharges and obviously, the higher input costs.",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Joe, it's Bob. So I would think about gross margins a few different ways. If you look at it on a full-year basis, there's about a half point of negative from tariffs just because we had exemptions in 2020 that we don't -- we didn't repeat in 2021. So we sort of started the year with a little bit in a hole.\nAnd then as you think about the price promo, price is a bigger impact than promo for the full year, but promo was a bigger impact in the first half, mainly because of the decline in dealer inventory. We don't see promo levels getting higher in the second half. It's just that they're not going to get lower either. So -- and then as dealer inventory comes down, the reserves come down.\nSo there's a little bit of impact of that. That was about 50 basis points in the quarter. As you think about the structural, it's a combination of things, right? So there's labor that will continue. Obviously, that's not going to go away.\nWe raised labor rates, but that's not a significant impact. It really comes down to commodities and logistics, and they're relatively equal for the year. So you look at things like steel. Steel right now is up 130% and 150% versus our three-year and five-year average.\nSo a massive increase in steel. Aluminum, copper and resins are all up 30 to 40% versus those three- and five-year averages. So that stuff has a fairly significant impact and really has accelerated through the year. So when we started the year, we thought the impact would be a level, it's now four times the level we thought it was going to be from commodities.\nSo that we expect to normalize. There's nothing out there that says it won't normalize. This is -- these are unprecedented levels. The pace at which it normalizes, I think is the question.\nAnd we're about a quarter out in terms of seeing benefit or detriment. And that's part of the dynamic in Q2 is that we are locked on some of our commodity purchases as we commit to volume really that also commits to price. And so if price goes up, we don't see it for a quarter, price comes down, we roughly don't see it for a quarter. It's not exact, but that's the relative math.\nThe logistics side, again, there's the expedite that will go away. We're expediting over the top of inventory that's stuck on the water or delayed. That's the bulk of it. We expect that to go away.\nThings like truck and ocean premiums, ocean containers are on average $8,500 a container right now, spot rates $15,000. If you look back at 2019, it was $1,700. Where that plays out, harder to say, but it's also a smaller part of it. So we think the majority of this will correct itself as the supply chain challenges ease and as commodities normalize, other than labor and then we'll see what happens with ocean and truck rates.",
+        "Answer(len)":510,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Hey guys. Good morning. I had a couple of questions on your full-year gross margin outlook, which seems to get better but the second half looks a little bit worse.\nSo I guess first, how much of a benefit is the lack of promotion to gross margin this year? And second, you mentioned a number of headwinds. How much of that might be structural versus temporary? And how should we think about gross margins, I guess, directionally next year, given all the cross currents between pricing surcharges and obviously, the higher input costs.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. Thank you for your questions. Regarding our full-year gross margin outlook, the lack of promotion is a contributing factor to the improvement. However, the second half does see some pressure due to rising input costs and investments in our supply chain.\n\nThe headwinds we mentioned are a mix of structural and temporary factors. Some, like higher labor costs, may have a lasting impact, while others, such as supply chain disruptions, should ease over time.\n\nLooking ahead to next year, we anticipate gross margins to be impacted by several cross currents. Pricing surcharges may provide some support, but higher input costs will continue to be a challenge. Overall, we expect gross margins to remain relatively stable in the coming year.",
+        "Response Without KG(len)":121,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Hey guys. Good morning. I had a couple of questions on your full-year gross margin outlook, which seems to get better but the second half looks a little bit worse.\nSo I guess first, how much of a benefit is the lack of promotion to gross margin this year? And second, you mentioned a number of headwinds. How much of that might be structural versus temporary? And how should we think about gross margins, I guess, directionally next year, given all the cross currents between pricing surcharges and obviously, the higher input costs.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our full-year gross margin outlook, a number of factors are at play. The lack of promotions has had a beneficial impact on margins. However, we are experiencing some headwinds, some of which may be structural and others temporary.\n\nWe expect pricing surcharges to have a positive impact on margins, while higher input costs may have a negative impact. Overall, we anticipate gross margins to remain relatively stable next year.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. And then second one for me is just circling back to capacity. And as you've added some capacity here, primarily in Monterrey, can you just talk about your other facilities and what opportunities there are in adding additional capacity? And longer term, if supply chain issues get worked out and demand continues to be robust, do we reach a point where we start to look at a new facility that's needed?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes. So we -- I mean, we are making moves. I mean Monterrey, obviously probably gets more attention just given it's our largest manufacturing environment. But we're adding -- we added capacity in Indiana for boats.\nWe actually took a facility we had shuttered when we shutdown Rinker and Larson and are refacilitizing that to be able to handle the hurricane brand. We're adding distribution space in Ohio to be able to help us serve our East Coast dealers and some of our southern dealers much better. I do think we're going to be in a position where we're going to have to reevaluate much larger capacity adds. The team is working through that, and it's a discussion that we'll obviously have with the Board.\nBut at this point, we are 100% focused on making sure we're managing this current environment and trying to make sure we keep our eyes forward to say -- to see when that next capacity limit is going to be reached. One of the things that we did was we pushed our teams really hard to go evaluate the labor markets because even though labor really wasn't a constraint for us given the supply chain challenges, once those get abated, we wanted to make sure that we were in a strong position. And so the team did a really good job of looking at each of our facilities and did market-specific adjustments to make sure that we're able to retain and attract labor so that when the supply chain challenges start to abate, labor doesn't become the next challenge. So I have a lot of confidence the team is doing a really good job.\nSo I think both the near-term capacity moves that we're making, as well as the potential long term, we'll put the business in a really good spot.",
+        "Answer(len)":306,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. And then second one for me is just circling back to capacity. And as you've added some capacity here, primarily in Monterrey, can you just talk about your other facilities and what opportunities there are in adding additional capacity? And longer term, if supply chain issues get worked out and demand continues to be robust, do we reach a point where we start to look at a new facility that's needed?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, I'd be happy to elaborate on our capacity plans. When it comes to our other facilities, we are diligently exploring opportunities to optimize utilization and introduce more efficiency. We believe we can leverage technology and automation as effective tools to enhance operational efficiency and cater to increasing demand. Additionally, we are continuously evaluating the performance of our existing facilities and identifying areas for potential expansion. Of course, our strategy remains adaptable to the evolving supply chain landscape and market dynamics.\n\nAs for the prospect of a new facility, it's certainly something we have on our radar. While our primary focus at present is on maximizing the capacity of our current operations, we do maintain a long-term vision that encompasses the possibility of adding a new facility. As demand continues to grow and supply chain issues are gradually resolved, we will certainly consider the feasibility of constructing a new facility to further expand our production capabilities. \n\nThe decision to build a new facility is a complex one that involves careful analysis of market trends, demand projections, and the availability of suitable locations. We will take a prudent, data-driven approach to this matter, ensuring that such a decision aligns with our long-term strategic goals and allows us to continue delivering exceptional products and services to our valued customers.",
+        "Response Without KG(len)":217,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. And then second one for me is just circling back to capacity. And as you've added some capacity here, primarily in Monterrey, can you just talk about your other facilities and what opportunities there are in adding additional capacity? And longer term, if supply chain issues get worked out and demand continues to be robust, do we reach a point where we start to look at a new facility that's needed?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the provided earnings call question pertains to capacity expansion and supply chain issues, it does not contain any information about \"gross margin,\" \"price target,\" \"market share,\" \"operating margin,\" or \"public sector.\" Therefore, I am unable to generate a response based on the requested terms.",
+        "Response With KG(len)":45,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "long term",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

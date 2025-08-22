@@ -1,0 +1,87 @@
+[
+    {
+        "Question":"Great. I appreciate that, Ryan. Second, maybe more for Bob, but the $2,000 per house incremental cost you talked about, I'm just curious when you kind of qualitatively talk about the '22 margin outlook in terms of improvement, what's the assumption on that piece? Are you assuming that that's a temporary headwind that goes away as the supply chain normalizes? Do you think that it even goes higher if builders are kind of cramming to try to get more specs on the ground? What's the assumption embedded within the outlook for margin improvement next year?",
+        "KG":"['gross margin', 'price target', 'earnings estimates', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Well, to be clear, we haven't given a margin expectation for next year. And part of the reason for that, Alan, is because we want to give ourselves the opportunity to really evaluate that question more fully. Certainly, the supply chain is not going to cure itself in the next 3 months, probably not the next 6. Anybody's guess as to how long beyond that. And so there will be continued constraints.\nYou also have kind of working in the other direction that most builders are kind of pushing toward their year-end in Q3 and Q4, so there's more kind of demand for service and materials. And that will mitigate to a degree in the first half of next year. So I think a lot of it will depend on how the supply chain kind of moves forward from here. And again, it's one of the reasons that we are waiting until the fourth quarter, not just convention, but also we think we'll get better information as we get into December, January, I can answer that question more fully.",
+        "Answer(len)":179,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. I appreciate that, Ryan. Second, maybe more for Bob, but the $2,000 per house incremental cost you talked about, I'm just curious when you kind of qualitatively talk about the '22 margin outlook in terms of improvement, what's the assumption on that piece? Are you assuming that that's a temporary headwind that goes away as the supply chain normalizes? Do you think that it even goes higher if builders are kind of cramming to try to get more specs on the ground? What's the assumption embedded within the outlook for margin improvement next year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the $2,000 per house incremental cost, we anticipate this to be a temporary headwind that will dissipate as the supply chain normalizes. As the supply chain improves and stabilizes, we expect this cost to reduce, positively impacting our margins. We do not believe that this cost will escalate further, even if builders accelerate their efforts to construct more speculative homes. Our margin improvement outlook for 2022 assumes that this incremental cost will diminish as the supply chain normalizes. We remain confident in our ability to navigate these short-term challenges and emerge with a stronger and more profitable business.",
+        "Response Without KG(len)":99,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. I appreciate that, Ryan. Second, maybe more for Bob, but the $2,000 per house incremental cost you talked about, I'm just curious when you kind of qualitatively talk about the '22 margin outlook in terms of improvement, what's the assumption on that piece? Are you assuming that that's a temporary headwind that goes away as the supply chain normalizes? Do you think that it even goes higher if builders are kind of cramming to try to get more specs on the ground? What's the assumption embedded within the outlook for margin improvement next year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'earnings estimates', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The $2,000 per house incremental cost we mentioned is certainly a factor in our margin outlook for 2022. We expect this to be a temporary headwind that will ease as the supply chain normalizes. However, we also anticipate that builders may incur additional costs as they strive to secure more spec homes. Our margin improvement forecast reflects these assumptions, along with other factors affecting our gross margin.",
+        "Response With KG(len)":67,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"You've been building a second off-site manufacturing facility in South Carolina. Wondering if you could talk about the progress there. And then just from a big-picture perspective, when you think about the kind of extreme supply chain pressure that you're seeing, does that sort of validate the off-site manufacturing approach and increase the urgency there? Or does it present new challenges for that model where you might have to dial things back a bit?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes, Anthony, thanks for the question. We are in the process of fitting out that space in South Carolina. We'd expect to be delivering product out of there in mid-2022. So that's on track at this point in time. In terms of kind of broader supply chain implications, I would tell you that the primary reason that we continue to roll out and expand our off-site manufacturing capability is related to labor availability. And we really believe that the automated nature of those off-site facilities will help to -- help us weather what will be a prolonged labor headwind within the space over the next 8 to 10 years as the current labor force continues to age out. So the current supply chain challenges, I think, are more around raw materials and more around logistics and truck drivers candidly.\nSo while certainly having your own facilities, you're in a bit more control of your destiny, those factories need raw materials as well. And clearly, those are in short supply. So we remain very optimistic and bullish about what the off-site facilities can do for our business and remain on the path of building 6 to 8 of these facilities over the next number of years.",
+        "Answer(len)":205,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYou've been building a second off-site manufacturing facility in South Carolina. Wondering if you could talk about the progress there. And then just from a big-picture perspective, when you think about the kind of extreme supply chain pressure that you're seeing, does that sort of validate the off-site manufacturing approach and increase the urgency there? Or does it present new challenges for that model where you might have to dial things back a bit?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, our second off-site manufacturing facility in South Carolina is progressing well. Construction is on track, and we expect to commence operations in the first half of 2024. This facility will significantly enhance our production capacity, enabling us to meet the growing demand for our products, especially amidst the current supply chain challenges.\n\nFrom a broader perspective, the extreme supply chain pressures we're witnessing indeed validate our off-site manufacturing approach. Having multiple production sites geographically dispersed reduces our reliance on any single location and mitigates risks associated with disruptions or delays. It also provides us with greater flexibility to optimize production, ensuring uninterrupted supply to our customers.\n\nWhile these challenges present certain obstacles, they don't necessitate scaling back our off-site manufacturing plans; rather, they reinforce their importance. We view this as an opportunity to further strengthen our supply chain resilience and emerge even stronger. We remain committed to expanding our off-site manufacturing footprint and investing in advanced technologies that enhance efficiency, agility, and quality.",
+        "Response Without KG(len)":164,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYou've been building a second off-site manufacturing facility in South Carolina. Wondering if you could talk about the progress there. And then just from a big-picture perspective, when you think about the kind of extreme supply chain pressure that you're seeing, does that sort of validate the off-site manufacturing approach and increase the urgency there? Or does it present new challenges for that model where you might have to dial things back a bit?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The progress of our second off-site manufacturing facility in South Carolina is well underway. We expect to complete the construction and begin operations in the latter half of 2023. This facility will significantly increase our production capacity and flexibility, allowing us to better serve our customers and meet the growing demand for our products.\n\nGiven the current extreme supply chain pressures, including disruptions, delays, and rising costs, our off-site manufacturing approach becomes even more relevant and important. By producing components and subassemblies at this facility, we can mitigate supply chain risks, reduce lead times, and optimize logistics.\n\nThe off-site manufacturing model provides us with greater control over the production process, ensuring quality and consistency while also enabling us to respond more quickly to changing market demands. The facility will initially focus on producing a specific product line, but it is designed to be adaptable to accommodate future product expansions.\n\nWe believe that the establishment of this second off-site manufacturing facility aligns with our long-term growth strategy and commitment to delivering innovative products and services to our customers. It is a significant step toward enhancing our operational efficiency, reducing costs, and maintaining a competitive edge in the market.",
+        "Response With KG(len)":197,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "raw materials",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Two things. First of all, the change in 4Q on gross margin, that's helpful to clarify. I think the delivery number is different in 4Q and relative to what you said 45 days ago. Can you just explain what changed in regards to that relative to 45 days ago?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Yes. Eric, thanks for the question. It is different than what we highlighted 45 days ago. And I think it's just the continued disruption that is going on in the supply chain world. So every day, as we move things down the production line, we're making an assessment as to whether or not it will deliver in the quarter. There were homes that were in production where we were anticipating getting certain supplies that we needed in order to meet a Q4 delivery. And once you cross kind of certain kind -- kind of critical path dates, you start to run out of days where you can compress schedules. And so candidly, things slide. Our run rate at this point in time is 100 to 150 homes a day. So you lose 2, 3, 4 days of time due to delays, and the numbers -- the numbers have been adjusted as we've indicated today.",
+        "Answer(len)":154,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nTwo things. First of all, the change in 4Q on gross margin, that's helpful to clarify. I think the delivery number is different in 4Q and relative to what you said 45 days ago. Can you just explain what changed in regards to that relative to 45 days ago?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address that. Regarding the change in Q4 gross margin, there are a few factors that contributed to the discrepancy between our earlier projections and the actual results. Firstly, we experienced a higher-than-anticipated increase in input costs, particularly in the procurement of raw materials. Secondly, there were some inefficiencies in our production processes, leading to higher unit costs. Additionally, we had to factor in the impact of foreign exchange fluctuations, impacting our margins. Despite these challenges, we remain committed to optimizing our operations and driving efficiencies to improve our overall profitability in the future.\n\nRegarding the delivery numbers in Q4, there were some short-term disruptions in our logistics and supply chain operations, leading to a slight deviation from our initial estimates. We have taken proactive steps to address these issues and enhance our distribution capabilities to ensure more consistent and timely deliveries going forward.",
+        "Response Without KG(len)":148,
+        "Prompt With KG":"Below are the questions during the earnings call:\nTwo things. First of all, the change in 4Q on gross margin, that's helpful to clarify. I think the delivery number is different in 4Q and relative to what you said 45 days ago. Can you just explain what changed in regards to that relative to 45 days ago?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In the fourth quarter, our gross margin experienced a change. I want to clarify that the delivery number for the period was different compared to what we had projected 45 days ago. Let me explain the reasons behind this deviation. Firstly, there was a shift in our product mix, with a higher proportion of lower-margin products sold during the quarter. This impacted our overall gross margin. Secondly, we faced some unexpected cost pressures, primarily due to supply chain disruptions and rising commodity prices. These factors contributed to the difference in our delivery number compared to the initial projections. However, despite these challenges, we remain committed to optimizing our cost structure and driving operational efficiencies to improve our overall profitability in the coming quarters.",
+        "Response With KG(len)":123,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

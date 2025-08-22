@@ -1,0 +1,39 @@
+{
+  "FCF_q4_2019.txt": {
+    "0": {
+      "question": "Just thinking about -- it sounded like from your commentary, Mike, that positive operating leverage is important in 2020. And I just want to -- so you guys -- it sounds like you anticipate delivering positive operating leverage. And then to me then given your comments around margin and loan growth and expense, it seems to me that that fee income growth is going to have to be quite or would need to be quite strong in 2020 high-single-digits or so. So just is that doable? And just back on the positive operating leverages is that important to deliver for 2020?",
+      "answer": [
+        "As Jim alluded to that's in our plan. And I think as we think about our plan, similar trajectory 6% or so non-interest income growth as part of that positive operating leverage."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "operating margin",
+        "operating income",
+        "expense ratio",
+        "adjusted ebitda",
+        "administrative expenses",
+        "common stock",
+        "gross profit",
+        "ebitda margin",
+        "gross profit margin",
+        "profit margin",
+        "ebit margin",
+        "contribution margin",
+        "operating profit"
+      ],
+      "question_terms": [
+        "operating leverage"
+      ],
+      "answer_terms": [
+        "operating leverage",
+        "non-interest income"
+      ],
+      "in_A_in_Q": [
+        "operating leverage"
+      ],
+      "in_A_not_in_Q": [
+        "non-interest income"
+      ]
+    }
+  }
+}

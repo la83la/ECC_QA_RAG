@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Yeah, that's helpful. Maybe I'll slip one more in here like on Block A what you guys expect to start? I mean, just given supply chain issues where you guys are on procuring materials?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Yeah, we are -- to refresh your memory, before we start a project we've gone through the full pricing exercise, have negotiated a full GNP that breaks -- that has really predicated upon subcontractor bids and in those bids what their delivery timelines are. So whether it would be a Broadmoor or the experience we have here up at Schuylkill Yards West or 250 which are the active once underway. We don't really anticipate any issues on the supply chain, our major components Craig, is steel, glass, in some cases plumbing, we do early release packages get ourselves in the queue for delivery cycles that meet our critical path. So all the projects we have underway we believe we're in very good shape from a supply chain issue.",
+        "Answer(len)":128,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, that's helpful. Maybe I'll slip one more in here like on Block A what you guys expect to start? I mean, just given supply chain issues where you guys are on procuring materials?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's talk about Block A. As you know, the supply chain has been a challenge for everyone in our industry. We are working diligently to mitigate these issues and secure the materials we need to start production on Block A as soon as possible.\n\nAt this point, we expect to begin procuring materials for Block A in the second half of this year. This will allow us to start production in early 2024. We understand that this is a longer timeline than we originally anticipated, but we are confident that it is the best way to ensure that we can deliver a high-quality product to our customers.\n\nIn the meantime, we are continuing to work with our suppliers to find ways to expedite the delivery of materials. We are also exploring the possibility of using alternative materials that are more readily available.\n\nWe appreciate your patience and understanding as we navigate these challenges. We are committed to providing our customers with the best possible products and services, and we are confident that Block A will be worth the wait.",
+        "Response Without KG(len)":180,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, that's helpful. Maybe I'll slip one more in here like on Block A what you guys expect to start? I mean, just given supply chain issues where you guys are on procuring materials?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's talk about Block A. We're excited about its potential, but we're also mindful of the ongoing supply chain challenges. We anticipate some initial delays in procuring materials, which may impact our ability to ramp up production as quickly as we'd like. We're working closely with our suppliers to mitigate these risks and secure the necessary materials. We'll keep you updated on our progress during future calls.",
+        "Response With KG(len)":68,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

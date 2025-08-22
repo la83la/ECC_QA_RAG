@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. And the final point just on free cash flow conversion rate. Is there any sort of headwinds that we should be concerned about as we think about the conversion rate for 2020? And that's my last question.",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Look, just to clarify, so, Greg, we look at cash flow from operations as one of those key metrics, as no major items that we know about -- the one thing that can occur back and forth is the movement in the fiduciary cash because that ultimately rolls to cash flow from operations. So depending upon that movement, that's the only item that can cause noise up and down on some years but otherwise, no, nothing.",
+        "Answer(len)":76,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And the final point just on free cash flow conversion rate. Is there any sort of headwinds that we should be concerned about as we think about the conversion rate for 2020? And that's my last question.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. With regard to the free cash flow conversion rate for 2020, we are confident that we are well-positioned to maintain a healthy conversion rate. Several factors contribute to this outlook. First, we continue to focus on operational efficiency and cost control measures, which help us generate strong cash flow from operations. Second, we are committed to disciplined capital allocation, prioritizing investments with the highest potential returns and minimizing unnecessary expenditures. Lastly, our solid balance sheet and access to various financing options provide us with the flexibility to manage our liquidity effectively. While economic uncertainties may arise, we are proactively taking steps to mitigate their potential impact on our cash flow. We believe our targeted conversion rate is achievable, and we remain committed to delivering long-term value to our shareholders.",
+        "Response Without KG(len)":130,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And the final point just on free cash flow conversion rate. Is there any sort of headwinds that we should be concerned about as we think about the conversion rate for 2020? And that's my last question.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"For 2020, we anticipate a solid free cash flow conversion rate. However, there are a few potential headwinds to consider. First, our capital investments are projected to increase slightly, primarily to support ongoing growth initiatives. Second, we may see some volatility in our investment income due to the current economic uncertainty. Finally, any changes in our working capital requirements could also impact our conversion rate. Despite these potential headwinds, we remain confident in our ability to generate strong free cash flow in 2020.",
+        "Response With KG(len)":83,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

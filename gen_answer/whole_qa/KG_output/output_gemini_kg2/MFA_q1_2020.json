@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Thanks. Can you just talk about the non-mark-to-market facility? I guess how should we think about the incremental cost to have that added protection of non-mark-to-market?",
+        "KG":"['operating income', 'operating margin', 'common stock']",
+        "Answer":"Sure. Doug, thanks for the question. So without -- yes, it is slightly more expensive, although it's not really that much more expensive. The bigger difference is the advance rate as you can imagine are lower and so hence the reason for more capital and overall -- less leverage overall. But without -- and then we're still in the process of negotiating a fix and flip line. So, it's a little bit too early to give you exact spread levels. We will definitely do that on the second quarter earnings call. But like I say, they're not that much more expensive than what we used to pay.",
+        "Answer(len)":107,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Can you just talk about the non-mark-to-market facility? I guess how should we think about the incremental cost to have that added protection of non-mark-to-market?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The non-mark-to-market facility provides an added layer of protection against potential losses due to market volatility. By entering into this agreement, we effectively lock in a certain price for our assets, irrespective of any short-term fluctuations in the market. While this does come with an incremental cost, we believe it's a worthwhile investment given the current market uncertainty. The cost associated with this facility is typically reflected in the form of a higher interest rate or other fees. However, we view this as a prudent measure to safeguard our financial position and mitigate risks. This added protection allows us to focus on our long-term strategies and objectives without being overly concerned about short-term market movements. The stability and predictability it offers are crucial for our business planning and decision-making processes.",
+        "Response Without KG(len)":131,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Can you just talk about the non-mark-to-market facility? I guess how should we think about the incremental cost to have that added protection of non-mark-to-market?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating margin', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot infer based on the provided terms since the earnings call knowledge graph does not include any information on the non-mark-to-market facility.",
+        "Response With KG(len)":24,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "earnings call"
+        ],
+        "Answer Found Words":[
+            "earnings call"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. That's helpful detail. I'm wondering how you guys are thinking about the shape of the capital structure here. I think the intention when you guys raised the preferred in February was to retire the baby bond and maybe some of the crafts or maybe have that backwards. But I mean, what's the plan here? Is there still some capacity to be able to do that or just your overall thoughts on, I guess, the shape of the capital structure?",
+        "KG":"['balance sheet', 'interest rate', 'cash flow']",
+        "Answer":"So, I think we're pretty happy with the shape of the capital structure. I think the timing of that Series C was such that the world changed very quickly in the course of a few days. And so we did not end up calling the baby bond. So, I think we'll look at that over time. But like I say, we're not unhappy with our capital structure at this point. I don't think it's overly heavily weighted toward preferred certainly. So, we'll just sort of take it quarter-by-quarter and see.",
+        "Answer(len)":90,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. That's helpful detail. I'm wondering how you guys are thinking about the shape of the capital structure here. I think the intention when you guys raised the preferred in February was to retire the baby bond and maybe some of the crafts or maybe have that backwards. But I mean, what's the plan here? Is there still some capacity to be able to do that or just your overall thoughts on, I guess, the shape of the capital structure?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. As you mentioned, our plan when we raised the preferred stock in February was to use the proceeds to retire the baby bonds and some of the convertible debt. We were able to successfully retire the baby bonds earlier this year, and we're in active discussions with the holders of the convertible debt to potentially retire or exchange that debt as well. Our overall goal is to have a capital structure that is flexible and allows us to pursue our growth strategies. We believe that the preferred stock we raised in February provides us with the financial flexibility we need to continue to invest in our business and execute on our long-term plans.",
+        "Response Without KG(len)":118,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. That's helpful detail. I'm wondering how you guys are thinking about the shape of the capital structure here. I think the intention when you guys raised the preferred in February was to retire the baby bond and maybe some of the crafts or maybe have that backwards. But I mean, what's the plan here? Is there still some capacity to be able to do that or just your overall thoughts on, I guess, the shape of the capital structure?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['balance sheet', 'interest rate', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of the capital structure, when we raised the preferred in February, our intention was to retire the baby bond and some of the crafts. However, the overall shape of the capital structure will depend on various factors, including our balance sheet, interest rate environment, and cash flow. We will continue to evaluate and make adjustments as needed to ensure the optimal capital structure for the company.",
+        "Response With KG(len)":68,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "capital structure"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "capital structure"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

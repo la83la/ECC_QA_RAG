@@ -1,0 +1,59 @@
+{
+  "DCI_q4_2020.txt": {
+    "0": {
+      "question": "I was hoping I could dig in a little more on your gross margin performance, up 50 bps for the year despite the top line headwinds but obviously stands out. I was hoping you could parse out the operational lifts from your initiatives. I think you were targeting 50 basis points to 75 basis points there. And then the benefits of favorable mix and lower material cost relative to the clear hit from utilization?",
+      "answer": [
+        "Yeah, so I mean we're pleased with -- in the overall gross margin performance. It's obviously been something we focused on for quite a while. And I think you've covered the main points there. If we look at kind of mix in raw material, we would probably put that in the 100 basis points range. If you look at the loss of leverage -- offset somewhat by all the imperatives that we've had, that probably took us down 80 basis points. And then you have a lot of little puts and takes in that in depreciation and some other things to kind of sum for that overall improvement. So, it's been mix in raw materials on one hand, and then lots of leverage but we've saved or spared quite a bit of that by all the great projects that have been completed. And we look forward to those projects moving to more of an optimization phase this year, which will help our margins next year and into the future."
+      ],
+      "KG_terms": [
+        "organic sales",
+        "operating profit",
+        "net sales",
+        "operating margin",
+        "price target",
+        "operating income",
+        "top line",
+        "tax benefit",
+        "operating expense"
+      ],
+      "question_terms": [
+        "gross margin",
+        "top line"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "raw materials"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": [
+        "raw materials"
+      ]
+    },
+    "1": {
+      "question": "Okay. Okay. And then, just maybe as a -- just kind of leads me into my next question, but lots of commentary around the puts and takes on the gross margin side as you just addressed. And then also, the opex, obviously, we had the incentive coming back in, and then, some other cost actions there. I think the reference was also made to some additional cost optimization, if necessary. But I'm curious when you look at where you exited or finished fiscal '20, I think your operating margins were 13.2%. With the puts and takes in the commentary here around gross margins and opex, under the assumption that maybe sales are flat this year. That'd be my assumption. But under that assumption, would the target be here to have flat operating margins here as well? I mean, I'm trying to figure out how you're maybe looking at the incrementals-decrementals, but if the assumption is flat, flat revenue for the year, is the goal and the target here to hold margins flat as well as a percentage of sales?",
+      "answer": [
+        "Rick this is Tod. So, with all of the moving pieces, we would still expect, even on flat sales to expand our operating margin so very slightly, obviously."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "top line",
+        "net sales",
+        "organic sales"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "operating margin"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "operating margin"
+      ]
+    }
+  }
+}

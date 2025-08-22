@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. And then, anything else you can say about what avoided cost are still left to be brought back? And in the past, you made some comments about expecting '21 margins to be down year-over-year. Do you still expect them to be down relative to the implied margins from the prior guidance or are we now using the baseline of this 18.1% -- or 18.3% margin this year to be down from? And similar question on free cash flow, obviously, as you said, outstanding this year should that step back next year? Thanks.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"So let me get started, then Craig can fill in. So prior to '20, we were going through an investment period where we were investing really to position GBS to have great future growth. And we ended that investment period in 2019. We came into 2020 before the pandemic even hit focused on improving our margins over time. And part of the reason the margins are better in 2020 compared to 2019 are -- is that we were already focusing on, how do we get the return on the investments that we've put in place over the previous three years. We're still going to be focused on that going into the future.\nHaving said that, there are some expenses in 2020 that are lower than it they might be in a normal year. And the biggest example in my mind is travel expenses where we basically have very low travel expenses compared to a normal year. And I can imagine and once the pandemic is over, we can travel again, our travel expenses will be I wouldn't say go back to where it was before. I think we've learned how to work more efficiently, but certainly would be larger than it would be in a year like 2020. And Craig, I don't know if you want to fill in.",
+        "Answer(len)":219,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then, anything else you can say about what avoided cost are still left to be brought back? And in the past, you made some comments about expecting '21 margins to be down year-over-year. Do you still expect them to be down relative to the implied margins from the prior guidance or are we now using the baseline of this 18.1% -- or 18.3% margin this year to be down from? And similar question on free cash flow, obviously, as you said, outstanding this year should that step back next year? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding avoided costs, there is still some opportunities left, but we're not going to quantify them yet. As for margins, we still anticipate them to be down in 2021 compared to the previous guidance. We're using 18.3%  as the baseline for this year's margin and estimating the decline from there. On the free cash flow, we project a strong performance this year, but we'll refine our estimates for next year as we progress. Keep in mind, the free cash flow depends on various factors, and we'll provide updates as we have more clarity.",
+        "Response Without KG(len)":93,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then, anything else you can say about what avoided cost are still left to be brought back? And in the past, you made some comments about expecting '21 margins to be down year-over-year. Do you still expect them to be down relative to the implied margins from the prior guidance or are we now using the baseline of this 18.1% -- or 18.3% margin this year to be down from? And similar question on free cash flow, obviously, as you said, outstanding this year should that step back next year? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding avoided costs, we are still evaluating the situation and cannot provide a specific timeline for bringing them back. However, we expect our margins to be lower in 2021 compared to the implied margins from the previous guidance. This is due to the challenging economic environment and the associated costs. Additionally, we anticipate a decrease in free cash flow next year.",
+        "Response With KG(len)":61,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "top line"
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

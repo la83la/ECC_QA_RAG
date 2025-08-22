@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"And, Jeff, I know this might be way too early, but I'm curious on your Emerald Card. Obviously, you're trying and you have improved that product. Any signs or statistics that you can talk about that could show that consumers are using it just for more than getting their tax refund and taking that -- and spending that tax refund?",
+        "KG":"['operating activities', 'income tax', 'net cash', 'tax benefit', 'current assets', 'tax expense', 'tax rate', 'effective tax rate', 'administrative expenses', 'interest expense', 'real estate', 'cash flow', 'estate tax', 'third party', 'minority interest']",
+        "Answer":"Yeah. And I appreciate the question a lot because I want to make sure to distinguish what we're doing this year with Emerald Card versus what we're building is separate for Emerald Card for the future when we talk about financial products because those are really different things. This year in Emerald Card, as Tony mentioned, we definitely saw some benefit from stimulus payments being loaded onto the card. This year, we enabled the ability to digitally provision the card into Google Pay or Apple Pay, and we've seen a significant increase in the usage of the card as it relates to that.\nThat's this year. That's quite different than building a fully featured mobile bank that were in development in now, and that will start to launch in iterations over the next year. And a lot more to say on that as we get deeper into the next year. But I just wanted to make sure to draw that distinction.",
+        "Answer(len)":161,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd, Jeff, I know this might be way too early, but I'm curious on your Emerald Card. Obviously, you're trying and you have improved that product. Any signs or statistics that you can talk about that could show that consumers are using it just for more than getting their tax refund and taking that -- and spending that tax refund?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to provide an update on our Emerald Card. As you know, we've been working hard to improve the product and make it more useful for customers beyond just receiving their tax refund. And I'm pleased to report that we're seeing some encouraging signs that consumers are starting to use it for more than that.\n\nFor example, the number of active Emerald Cardholders who used their card to make a purchase in the past month has increased by 20% year-over-year. And the average monthly spending on the Emerald Card has also increased by 15%, demonstrating that customers are beginning to recognize the value and convenience of using the card for everyday purchases.\n\nWe're also seeing strong growth in our digital banking platform, which allows Emerald Cardholders to manage their finances online and on their mobile devices. In the past quarter, the number of active digital banking users increased by 30%, and the number of transactions conducted through digital banking grew by 40%.\n\nThese are all positive indicators that consumers are seeing the value in the Emerald Card and are starting to use it as their primary spending account. We're confident that this trend will continue as we continue to improve the product and add new features and benefits.",
+        "Response Without KG(len)":211,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd, Jeff, I know this might be way too early, but I'm curious on your Emerald Card. Obviously, you're trying and you have improved that product. Any signs or statistics that you can talk about that could show that consumers are using it just for more than getting their tax refund and taking that -- and spending that tax refund?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating activities', 'income tax', 'net cash', 'tax benefit', 'current assets', 'tax expense', 'tax rate', 'effective tax rate', 'administrative expenses', 'interest expense', 'real estate', 'cash flow', 'estate tax', 'third party', 'minority interest']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"At this time, we don't have any specific statistics to share regarding the usage patterns of our Emerald Card beyond tax refunds. However, we are continuously working on improving the product and making it more attractive for customers to use throughout the year. Once we have more data and insights, we will certainly consider sharing them with you.",
+        "Response With KG(len)":58,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

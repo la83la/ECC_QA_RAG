@@ -1,0 +1,24 @@
+{
+  "ALE_q3_2021.txt": {
+    "0": {
+      "question": "OK. So that, in theory, could be a nice offset to what is a 18% rate increase in this pending rate filing of $108 million revenue requirement. Is that one way to look at it?",
+      "answer": [
+        "It is a rate mitigation effort on our part. It will take some time to implement. So obviously these -- there's some planning work that needs to be done in connection with these land and the sales process needs to take place and then obviously how it will actually be returned to customers. We'll have a lot of oversight and approval of that of the commission as well, but we're committed.\nWe're really pleased with the approval of the methodology by the MPUC and we're committed to moving forward with the process with their oversight as well."
+      ],
+      "KG_terms": [
+        "credit facility",
+        "interest expense"
+      ],
+      "question_terms": [
+        "increase in"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    }
+  }
+}

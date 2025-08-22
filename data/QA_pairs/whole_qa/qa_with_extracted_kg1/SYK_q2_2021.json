@@ -1,0 +1,25 @@
+{
+  "SYK_q2_2021.txt": {
+    "0": {
+      "question": "Maybe one follow-up for you and Glenn. Just as you're moving toward the anniversary of the Wright acquisition and hopefully, we're all moving toward more normalcy in 2022. You've had an LRP operating margin expansion, kind of range of 30 to 50 basis points. And how should investors be thinking about these cost savings programs that have been playing for the last couple of years and the amount of P&L leverage that Stryker can experience in the future?",
+      "answer": [
+        "Yes. Yes, sure. I think first of all, as a baseline, if you think about the normal operating margin that was acquired through Wright Medical, it was significantly less than, say, Stryker's normal operating margin. So if you think what have we worked on during this integration period, it was really pulling Wright Medical up and trying to look for all the synergies that we had built into our model so that we could drive better operating margins at Wright Medical. I think fast forwarding into next year and looking at where that might look on a combined basis, I think we'll get back to our normalized op margin expansion of 30 to 50 basis points. But at this point, that's a little ways away, and we're not really necessarily guiding for 2022."
+      ],
+      "KG_terms": [
+        "operating income",
+        "tax rate",
+        "operating profit"
+      ],
+      "question_terms": [
+        "operating margin"
+      ],
+      "answer_terms": [
+        "operating margin"
+      ],
+      "in_A_in_Q": [
+        "operating margin"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

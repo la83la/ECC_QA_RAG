@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"A follow up if I may. Thank you for giving us further detail in the release and on the commentary. I'm just curious so given -- [Technical Issues] even before the pandemic -- I'm curious what you're thinking about that business long term?",
+        "KG":"['common stock', 'fair value', 'net cash', 'interest expense', 'deferred revenue', 'asset allocation', 'retained earnings', 'payout ratio', 'net change', 'current ratio', 'restricted stock', 'credit facility', 'revolving credit', 'rate of return', 'net interest margin', 'open market', 'net debt', 'net sales', 'fixed income', 'dividend payout ratio', 'fixed-rate payment', 'investment securities', 'long-term liabilities', 'cash equivalents', 'current liabilities', 'short-term investments', 'long-term debt', 'other long-term liabilities', 'federal funds', 'net loss']",
+        "Answer":"The business that we Alexia, really like it long-term to tell you the truth. Domestically, our clients who generally -- big events, Olympic type of events and very well as established [Technical Issues] to decline once people can actually return to attending activities and also when looking at the domestic market the things that we do with respect to recruiting people for the US government, which will keep us on the road for quite a while. I mean so, positive in the US once movement and schools reopen and people -- increasing number of people are allowed back into long-standing events. And with respect to our international business. That's very exciting. I mean, the big biggest aspects of that business when it returns is China, which has already started -- established clients, big card companies, very well established, very well financed markets in the Middle East and just the biggest markets in Western Europe. So, it's a business that we've held on to and we've kept all the critical people and in some instances our individuals have expertise in certain categories that their clients have continued to pay us, at least something with the promise that we keep them on board and don't lose them because the clients feel that they have great knowledge of their products and what their strategies are. So I mean it's not a huge business, it's big enough to hurt you in downtimes and makes a contribution from a profit EBIT point of view, as well as a revenue point of view when things open up.\nAnd since we are positive about it and probably more positive than other people than some of their competitors there might even be an additional boost to when things do open up because a lot of people had the staying power to continue those businesses during this period of time.",
+        "Answer(len)":311,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nA follow up if I may. Thank you for giving us further detail in the release and on the commentary. I'm just curious so given -- [Technical Issues] even before the pandemic -- I'm curious what you're thinking about that business long term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for the question. Even before the pandemic, our business faced challenges. The industry has been undergoing a transformation, with consumers increasingly shifting towards online shopping. This has led to intense competition and downward pressure on prices. We've been working hard to adapt to these changes, investing in our e-commerce platform and expanding our product offerings. However, the pandemic has further exacerbated these challenges. Store closures and restrictions on movement have significantly impacted our sales. We've had to make difficult decisions to reduce costs and preserve cash. While we remain optimistic about the long-term prospects of our business, we recognize that the road ahead will be challenging. We will continue to focus on our strengths, such as our strong brand, loyal customer base, and wide product range. We believe that by adapting to the changing retail landscape and continuing to innovate, we can emerge from this crisis stronger than ever.\"",
+        "Response Without KG(len)":151,
+        "Prompt With KG":"Below are the questions during the earnings call:\nA follow up if I may. Thank you for giving us further detail in the release and on the commentary. I'm just curious so given -- [Technical Issues] even before the pandemic -- I'm curious what you're thinking about that business long term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'fair value', 'net cash', 'interest expense', 'deferred revenue', 'asset allocation', 'retained earnings', 'payout ratio', 'net change', 'current ratio', 'restricted stock', 'credit facility', 'revolving credit', 'rate of return', 'net interest margin', 'open market', 'net debt', 'net sales', 'fixed income', 'dividend payout ratio', 'fixed-rate payment', 'investment securities', 'long-term liabilities', 'cash equivalents', 'current liabilities', 'short-term investments', 'long-term debt', 'other long-term liabilities', 'federal funds', 'net loss']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As for the long-term prospects of our business, even amidst the challenges posed by the pandemic, we remain optimistic. Our focus has been on strengthening our core operations, optimizing costs, and exploring new growth opportunities. While the current situation has undoubtedly impacted certain aspects of our business, we believe these measures will position us well for sustained success in the long term.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

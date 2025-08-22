@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"I had a couple of questions here. First on your operating expense, this opex guide for 2022. I'm just kind of curious what levers you have to keep that fairly flat or maybe modestly down versus what we've seen in 2021? How should you -- How are you thinking about that?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'operating revenue', 'income statement', 'adjusted ebitda', 'operating leverage', 'operating cost', 'non-gaap earnings', 'run rate', 'profit margin', 'operating ratio']",
+        "Answer":"Yes, I appreciate that Sophie. We're real proud of our customer affordability program and our growing culture of being focused on Lean Sigma. So this is really been a companywide concerted effort to embrace lean, eliminate waste, harvest savings and be able to use this is one of our levers through this recent period. In this last rate case, in fact, we were able to take some of the customer affordability savings and have that as part of our filing and pass that on the customers. Of course, it doesn't just stop with that last rate case filings, we're continuing to focus on cost management and operating a lean organization and that's part of one of the lever that is going to help us during this period. So it's not any one item, it's a variety of initiatives across the entire enterprise, whether it be, being able to consolidate supply and services and leverage our supply chain strategies more efficiently or be able to automate some of our systems and processes and then be able to focus our human hours or more value add work, there is just a tremendous amount of opportunity and ideas that this organization has come forward with and is executing, and we're really inspired by how much the team has stepped up and is taking this is a challenge and an opportunity to deliver efficiencies in this period.",
+        "Answer(len)":233,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI had a couple of questions here. First on your operating expense, this opex guide for 2022. I'm just kind of curious what levers you have to keep that fairly flat or maybe modestly down versus what we've seen in 2021? How should you -- How are you thinking about that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, I can elaborate on our approach to managing operating expenses in 2022. Our guidance for opex to remain relatively flat or modestly lower compared to 2021 is based on several key strategies:\n\n1. Strategic Cost Management: We have implemented a comprehensive cost optimization program that focuses on enhancing operational efficiency and identifying areas where we can streamline expenses without compromising the quality and value of our services.\n\n2. Technology and Automation: We are leveraging technology to automate manual processes, streamline workflows, and improve overall productivity. By doing so, we can reduce costs associated with labor and resources, allowing us to reinvest in other areas that drive growth.\n\n3. Supplier Negotiations: We are proactively negotiating with our suppliers to secure more favorable terms and conditions. This includes renegotiating contracts, exploring volume discounts, and evaluating alternative sourcing options to optimize our procurement costs.\n\n4. Optimizing Workforce: While we remain committed to our talented team, we are continually evaluating our workforce needs and aligning them with our strategic priorities. This may include selective hiring, skill development, and internal restructuring to ensure we operate with maximum efficiency and cost-effectiveness.\n\n5. Streamlined Marketing and Sales Efforts: We are implementing data-driven marketing and sales strategies to enhance our targeting and ROI. By focusing on targeted campaigns and leveraging digital channels, we can optimize our marketing and sales expenses while maintaining a strong customer focus.\n\n6. Real Estate Optimization: We are reviewing our real estate portfolio to identify opportunities for consolidation, downsizing, or renegotiation of leases. By optimizing our physical footprint, we can reduce occupancy costs and improve operational agility.\n\n7. Continuous Performance Monitoring: We have established a rigorous performance monitoring system to track and evaluate the effectiveness of our cost management strategies. Regular reviews and adjustments allow us to identify areas where further improvements can be made to enhance our cost structure.\n\nBy implementing these measures, we aim to maintain a lean and efficient operation while continuing to deliver exceptional value to our customers and stakeholders.",
+        "Response Without KG(len)":331,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI had a couple of questions here. First on your operating expense, this opex guide for 2022. I'm just kind of curious what levers you have to keep that fairly flat or maybe modestly down versus what we've seen in 2021? How should you -- How are you thinking about that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'operating revenue', 'income statement', 'adjusted ebitda', 'operating leverage', 'operating cost', 'non-gaap earnings', 'run rate', 'profit margin', 'operating ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Our operating expense guidance for 2022 is to keep it relatively flat with 2021 or even reduce it slightly. We have a number of key levers that we can utilize to achieve this objective. Firstly, we aim to improve our operating efficiency by streamlining our operations and processes. We also plan to leverage technology to reduce costs and increase productivity. Furthermore, we will be closely monitoring our spending and implementing strict cost control measures to ensure that we are not incurring any unnecessary expenses. Additionally, we will be renegotiating our contracts with suppliers and partners to obtain more favorable terms. By implementing these strategies, we are confident in our ability to maintain a disciplined approach to managing our operating expenses and delivering strong profitability.",
+        "Response With KG(len)":125,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes, hi, thanks. Just somebody asked this question before, but I'm not sure I heard the answer. The 5% to 7% growth rate that you've laid out, is that something you see consistent over this period? Or is there -- is it -- is there some may be lag upfront and then when you get the rate relief it goes higher. Could you just talk a little bit about kind of the year-by-year of that?",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"Yes, Steve, happy to, it's difficult to break down year-by-year, but I think the main point that you're getting at is, it's certainly is dependent upon reasonable regulation in the next rate case. We will continue to have growth based on our organic growth in the service territory, but we believe with reasonable regulation and what we're estimating as a conservative outcome in the next rate case, then that will really propel growth in that long-term earnings range target. So, certainly we'll be looking for the filing that will be coming forward sooner rather than later and the outcome of that next case to project over the long-term, and that's why that range is over the next five years.",
+        "Answer(len)":119,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, hi, thanks. Just somebody asked this question before, but I'm not sure I heard the answer. The 5% to 7% growth rate that you've laid out, is that something you see consistent over this period? Or is there -- is it -- is there some may be lag upfront and then when you get the rate relief it goes higher. Could you just talk a little bit about kind of the year-by-year of that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The growth trajectory we outlined, ranging from 5% to 7% over the upcoming period, is expected to exhibit consistency. We anticipate a steady and gradual progression rather than any significant fluctuations or abrupt changes. The rate relief, when implemented, will provide a positive impetus, potentially leading to an acceleration of growth in the latter stages of the period. However, it's crucial to recognize that external factors and market dynamics may influence the exact trajectory, and we remain adaptable to adjust our strategies as needed to maintain our growth momentum.",
+        "Response Without KG(len)":89,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, hi, thanks. Just somebody asked this question before, but I'm not sure I heard the answer. The 5% to 7% growth rate that you've laid out, is that something you see consistent over this period? Or is there -- is it -- is there some may be lag upfront and then when you get the rate relief it goes higher. Could you just talk a little bit about kind of the year-by-year of that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The 5% to 7% growth rate that we've laid out is something that we see consistent over this period. We expect to see some natural lumpiness in the growth rates just due to the nature and cyclicy of our business, but we believe that we are well-positioned to continue to deliver strong and consistent growth over the medium term. The growth will be a function of our ability to continue to increase our market share while also growing our existing customers. We are well aware of the volume risk in this business, but we believe that our focus on developing our direct sales and distribution channels will help us to mitigate some of this risk. Additionally, as our services become more virtualized and automated, we'll be able to drive operating leverage and continue to improve our margins.",
+        "Response With KG(len)":137,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "organic growth"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

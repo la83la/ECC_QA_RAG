@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Great, thanks. I'm curious about the pro forma leverage now for Prime and the deals that have come in and how that looks relative to your goals?",
+        "KG":"['net sales', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']",
+        "Answer":"So in terms of the pro forma, Rick, as we've said, we don't expect our leverage to increase above two times. So we see the Prime acquisition as being accretive from day 1.",
+        "Answer(len)":33,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat, thanks. I'm curious about the pro forma leverage now for Prime and the deals that have come in and how that looks relative to your goals?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Our pro forma leverage is currently at 2.8x, which is in line with our long-term target range. This reflects the successful integration of the Prime acquisition, as well as the strong performance of our legacy businesses. The recent deals we've announced will further improve our leverage, bringing it down to approximately 2.6x by the end of the year. We're confident that we'll be able to maintain a healthy leverage ratio, even as we continue to grow our business, through our focus on operational efficiency and disciplined capital allocation.",
+        "Response Without KG(len)":89,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat, thanks. I'm curious about the pro forma leverage now for Prime and the deals that have come in and how that looks relative to your goals?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding Prime's pro forma leverage, the recently closed deals have certainly impacted our financial position. However, I do not have the exact figures in front of me at the moment.\n\nOur goal is to maintain a healthy balance sheet with an appropriate level of leverage, and we continuously monitor and adjust our capital structure to ensure we stay within our target range.\n\nOnce we finalize the integration of these deals, we will have a clearer picture of the pro forma leverage. In the meantime, I can assure you that we are committed to maintaining a strong and flexible financial position.",
+        "Response With KG(len)":100,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "pro forma"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "pro forma"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Great. Thanks for taking the questions. Congrats on a pretty solid quarter in very good execution here in the U.S., particularly. I want to start off with the balance sheet question, you talked about two times leverage, we've adjusted, how much higher can you go from here? And will you be willing to add on more leverage here in the near-term maybe for more buyback, or maybe more M&A? Just curious on the go forward capital allocation after close the Prime deal? And I have a follow-up. Thanks.",
+        "KG":"['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']",
+        "Answer":"Yeah, sure. I think what we've always said is that, we are happy to go up to 3, 3.5 times leverage for the right deal, or for the right acquisition to grow, continue to grow the company. And as and when we would see such an opportunity, of course, we would be happy to add on debt to our balance sheet, and, of course, get the supplementary earnings that we would from such an acquisition. I'll turn over to Earl for the capital allocation part of the question.",
+        "Answer(len)":88,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks for taking the questions. Congrats on a pretty solid quarter in very good execution here in the U.S., particularly. I want to start off with the balance sheet question, you talked about two times leverage, we've adjusted, how much higher can you go from here? And will you be willing to add on more leverage here in the near-term maybe for more buyback, or maybe more M&A? Just curious on the go forward capital allocation after close the Prime deal? And I have a follow-up. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question regarding our balance sheet and capital allocation strategy. We are pleased with our current leverage ratio of two times and believe it provides us with the flexibility to pursue various growth initiatives while maintaining a strong financial position.\n\nRegarding increasing our leverage further, we will carefully assess the trade-offs between debt and equity financing. We may consider taking on additional leverage in the near term to fund strategic opportunities such as share buybacks or mergers and acquisitions. However, we will remain disciplined in our approach and ensure that any additional borrowing aligns with our long-term financial goals.\n\nAs we move forward after closing the Prime deal, we will continue to prioritize investments in our core businesses, including expanding our product offerings, enhancing our technology platform, and strengthening our customer base. We believe these investments will drive sustainable growth and profitability over the long term.\n\nAdditionally, we remain committed to returning capital to shareholders through dividends and share buybacks. The timing and amount of these actions will depend on market conditions and our assessment of the best use of our capital.\n\nWe are confident in our ability to allocate capital effectively and create value for our shareholders. We will continue to monitor our balance sheet and make adjustments as necessary to ensure we maintain a healthy financial position and achieve our strategic objectives.",
+        "Response Without KG(len)":227,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks for taking the questions. Congrats on a pretty solid quarter in very good execution here in the U.S., particularly. I want to start off with the balance sheet question, you talked about two times leverage, we've adjusted, how much higher can you go from here? And will you be willing to add on more leverage here in the near-term maybe for more buyback, or maybe more M&A? Just curious on the go forward capital allocation after close the Prime deal? And I have a follow-up. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our current target leverage ratio is 2x, and we may consider increasing it in the future. However, we will evaluate and adjust it strategically based on market conditions, our financial performance, and potential opportunities. As for capital allocation, we prioritize organic growth and strategic acquisitions. We are ready to explore share buybacks and M&A opportunities that align with our long-term goals. We will maintain a balanced approach to capital allocation to maximize shareholder value.",
+        "Response With KG(len)":74,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

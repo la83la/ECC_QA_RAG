@@ -1,0 +1,67 @@
+{
+  "AIZ_q1_2021.txt": {
+    "0": {
+      "question": "All right. Thank you. And one of the other things I noticed that you know as an insurance analyst I'd like to look at book value and I know you -- I see the equity, the book value per share calculation was gone. Can you comment on that change?",
+      "answer": [
+        "Yeah, I think, Alan I'll jump in there. Yeah I think when we -- when we look at the company and we look at the evolution of the company going more toward a capital-light type business, fee-based, service-based business. We look at it and book value is much less important than it used to be in terms of an overall indicator of the company. I mean, you can get there from math we give the balance sheets and the equity and the shares. So it's still a calc out there for you, but things like EBITDA, NOI, ex-cat, net operating income, ex-cats, those are more meaningful to us in terms of the profitability and the ongoing profitability and the growth over time of the business. So there are better value indicators in our minds."
+      ],
+      "KG_terms": [
+        "unrealized investment",
+        "fair value",
+        "variable annuity"
+      ],
+      "question_terms": [
+        "book value"
+      ],
+      "answer_terms": [
+        "book value",
+        "operating income"
+      ],
+      "in_A_in_Q": [
+        "book value"
+      ],
+      "in_A_not_in_Q": [
+        "operating income"
+      ]
+    },
+    "1": {
+      "question": "Yeah, thank you. Just a couple of things. Richard you mentioned maybe some incremental real estate costs. Could you maybe size those and are those going to be broken out separately not included in adjusted earnings?",
+      "answer": [
+        "Yeah, thanks for the question, Mark. In terms of the facilities, it's very early days. What we did want to signal the market today is, we are looking at our facilities footprint geographically across the world globally, and we think as we go back to the workplace, we can be thoughtful about the future at work, and how our staff can work and how we can work more productively over time. So very early days with that, we have attached no numbers to it as of yet. We just wanted to signal that we'll be looking for. And it's one of the reasons why when we look at the first quarter and we look at how strong the first quarter is and we give outlook for rest of the year, we don't want to surprise the market by coming in with a facility expense.\nIn terms of where it will be when we do, if and when we do incur it. We'll obviously call it out to the market. We haven't decided yet depending on what it is and where we go geographically where we go if it really would be a part of operating income or would be something a little bit different than that more of a one-time non-recurring thing. So to come in the future."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "commercial real estate",
+        "operating income",
+        "net investment",
+        "wholesale banking",
+        "investment banking",
+        "investment income",
+        "net loss",
+        "operating revenue",
+        "structured finance",
+        "investment management",
+        "restructuring charge",
+        "net interest income",
+        "balance sheet",
+        "capital markets",
+        "warehouse lending",
+        "net proceeds",
+        "income statement",
+        "run rate",
+        "operating loss",
+        "commercial lending"
+      ],
+      "question_terms": [
+        "real estate"
+      ],
+      "answer_terms": [
+        "operating income"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "operating income"
+      ]
+    }
+  }
+}

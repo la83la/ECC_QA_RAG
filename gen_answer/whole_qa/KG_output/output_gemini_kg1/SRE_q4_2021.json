@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Got it. That's helpful, Jeff. Thank you. Just one quick clarification.\nOn the MOUs at Cameron LNG and the Vista Pacifico, that would be sort of the additional capex there. Are you -- do you -- what's kind of the balance sheet room? Do you need equity for that additional capex? Or do you think you can absorb that within in the context of upside to the capex plan?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Right. Justin talked about this opportunity that we're working on for 10 million tonnes per annum of new capacity. They have a self-funded business model today where they can resource third-party equity at the project level. They can also call on their equity partners.\nAnd one of the things that's really exciting about the Sempra Infrastructure transaction was, we set that business up with an investment-grade balance sheet and a mandate that they self-fund their business, and when they can return capital to the parent to support our share repurchases and our dividend program and our growth in our utilities, they can do that. So I think one of the things that Trevor oftentimes says is that business produces a flywheel of cash and that has been very instrumental to Sempra's success in growing its utility platform, and we'll look to them to help finance their growth on the LNG side.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. That's helpful, Jeff. Thank you. Just one quick clarification.\nOn the MOUs at Cameron LNG and the Vista Pacifico, that would be sort of the additional capex there. Are you -- do you -- what's kind of the balance sheet room? Do you need equity for that additional capex? Or do you think you can absorb that within in the context of upside to the capex plan?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, the MOUs at Cameron LNG and Vista Pacifico will entail additional capex. We're currently evaluating our balance sheet position and assessing whether equity financing is necessary to cover this capex. We may require additional equity if the incremental capex exceeds our internal cash generation and debt capacity. However, we remain committed to maintaining a strong financial position and will make prudent decisions to ensure the long-term sustainability of our operations.",
+        "Response Without KG(len)":71,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. That's helpful, Jeff. Thank you. Just one quick clarification.\nOn the MOUs at Cameron LNG and the Vista Pacifico, that would be sort of the additional capex there. Are you -- do you -- what's kind of the balance sheet room? Do you need equity for that additional capex? Or do you think you can absorb that within in the context of upside to the capex plan?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the information requested cannot be found within the context you provided. Therefore, I'm unable to answer your question on the balance sheet room and whether equity is needed for the additional capex.",
+        "Response With KG(len)":35,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Excellent. I'm curious to see when it becomes more material. Maybe if I can, just on numbers here.\nAs you think about this new CAGR that you've all laid out, can you talk a little bit about the fungibility between buybacks and use of deployment just in share repurchase versus, say, going to an LNG FID or the debottlenecking. Obviously, there's several different scenarios that could play out here. Can you talk about how maybe capital going into an LNG FID could potentially effectively delay some of that earnings recognition into '27, could ultimately be accretive to your CAGR, as best I understand it? So maybe what's assumed in the form of BioMag? And then ultimately, what is that incremental opportunity if you can kind of define it relative to the CAGR?",
+        "KG":"['price target', 'operating profit', 'equity market', 'gross margin', 'cash flow', 'forward contract']",
+        "Answer":"Well, let me take a shot at it. And if I don't answer it accurately, please come back and we'll try to make sure I get a more fulsome answer. But I would start with the fact that you've seen our capital program grow from about $16 billion over five years in 2017 to $36 billion. So the cornerstone of our program going forward is the fact that all three of our platforms have very strong growth.\nAnd against that backdrop, we understand that we're a company where we need to privilege the dividend, right? So our investors expect us to return capital in a very competitive way with our dividend. And what you've seen us do in the summer of 2020, Julien, and now most recently in the last 90 days, is put $1 billion of share repurchases to work. And again, as someone mentioned earlier, flexing the balance sheet a little bit between now and the end of 2023 to put another $1 billion at work. So when we think about that return of capital, it's really a two-pronged opportunity of dividend juxtaposed besides the share repurchases.\nNow to your point, as you go forward in the plan, there are a variety of things that could cause our plan to get bigger. When you think about LNG, I made this comment earlier in my prepared remarks, but we certainly think what's unique about Sempra Infrastructure is we've given them a mandate to be self-funded, right? So they're in a position where with an investment-grade balance sheet, they can source the capital market. They can source debt. They can raise money at the project level.\nThey've demonstrated a willingness to do that. So think about Cameron as an example. We originally owned about 50% of that project and through our sell-down at Sempra Infrastructure to a 70% level today, our look through equity participation at Cameron today is roughly 35%. So we have a lot of flexibility under Faisel's leadership and Justin's leadership to make sure that we're very, very disciplined before we spend dollars on the LNG business, but their job is to risk adjust those cash flows in a way to make sure these are accretive opportunities for the Sempra shareholder.",
+        "Answer(len)":374,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Excellent. I'm curious to see when it becomes more material. Maybe if I can, just on numbers here.\nAs you think about this new CAGR that you've all laid out, can you talk a little bit about the fungibility between buybacks and use of deployment just in share repurchase versus, say, going to an LNG FID or the debottlenecking. Obviously, there's several different scenarios that could play out here. Can you talk about how maybe capital going into an LNG FID could potentially effectively delay some of that earnings recognition into '27, could ultimately be accretive to your CAGR, as best I understand it? So maybe what's assumed in the form of BioMag? And then ultimately, what is that incremental opportunity if you can kind of define it relative to the CAGR?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The fungibility question is very important. We're looking at many different projects, and we want to make sure that we're creating the most value for our shareholders. We're committed to returning cash to shareholders through share repurchases, but we also want to make sure that we're investing in projects that will grow the business and increase our earnings power. We believe that our new CAGR target of 15% to 20% is achievable through the combination of share repurchases and organic growth projects. We believe that our investment in an LNG FID will accelerate our growth and create value for our shareholders. The exact amount of capital that we allocate to share repurchases versus organic growth projects will depend on a number of factors, including the relative value of the opportunities, the market conditions, and our financial position. We believe that we have the right strategy in place to deliver superior returns to our shareholders.\n\nIn terms of BioMag, we're very excited about the potential of this asset. We believe that it has the potential to be a significant source of growth for the company. We're currently working on a number of projects to debottleneck the asset and increase its production capacity, and we expect to bring the asset online in 2027. We believe that this project will be accretive to our CAGR and create value for our shareholders.\n\nThe incremental opportunity that we see is very significant. We believe that we can grow our business by investing in new projects, expanding our existing operations, and returning cash to shareholders through share repurchases. We're confident that we have the right strategy in place to deliver superior returns to our shareholders.",
+        "Response Without KG(len)":280,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Excellent. I'm curious to see when it becomes more material. Maybe if I can, just on numbers here.\nAs you think about this new CAGR that you've all laid out, can you talk a little bit about the fungibility between buybacks and use of deployment just in share repurchase versus, say, going to an LNG FID or the debottlenecking. Obviously, there's several different scenarios that could play out here. Can you talk about how maybe capital going into an LNG FID could potentially effectively delay some of that earnings recognition into '27, could ultimately be accretive to your CAGR, as best I understand it? So maybe what's assumed in the form of BioMag? And then ultimately, what is that incremental opportunity if you can kind of define it relative to the CAGR?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'operating profit', 'equity market', 'gross margin', 'cash flow', 'forward contract']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The fungibility between buybacks and deployment of capital between share repurchase and LNG FID or debottlenecking is a complex issue with several scenarios. Capital going into an LNG FID could potentially delay earnings recognition into '27, but it could also be accretive to the CAGR. The incremental opportunity relative to the CAGR is difficult to define, as it depends on several factors, including the BioMag assumption and the overall market conditions.",
+        "Response With KG(len)":71,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, team. Hey, long time no talk. I guess just on the California utilities and in terms of what's assumed in the broader 6% to 8% CAGR here. I know we talked about the GRC cycle coming up.\nYou also have cost of capital coming. Are you just kind of assuming status quo through '25, '26? Or how should we think about that?",
+        "KG":"['discount rate']",
+        "Answer":"Yeah. A couple of things for you in terms of the five-year plan. Two of those years are under the old rate case. And then three of the forward five years will be covered by the rate case that goes into effect on January 1, 2024.\nIn terms of cost of capital, we're obviously following the proceeding very closely. I think in our current range for 2022, it's contemplated whether the trigger mechanism applies or doesn't apply, it's contemplated in the range. We view it as having between a $0.05 and $0.10 impact either way. And then in terms of the GRC assumption, as we think about forecasting these future periods, you'll recall, Nicholas, our convention has been to use substantially similar attrition mechanisms from the past.\nSo if you look at the attrition mechanisms that PG&E and Edison recently got, and our average attrition mechanism across both utilities over the last five years, that's a good proxy for our expectation and the plan going forward.",
+        "Answer(len)":166,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, team. Hey, long time no talk. I guess just on the California utilities and in terms of what's assumed in the broader 6% to 8% CAGR here. I know we talked about the GRC cycle coming up.\nYou also have cost of capital coming. Are you just kind of assuming status quo through '25, '26? Or how should we think about that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. Regarding the 6% to 8% CAGR assumption for California utilities, we are considering various factors. The upcoming GRC cycle and the cost of capital are essential aspects that we are closely monitoring. However, we are assuming a status quo situation through 2025 and 2026 for planning purposes. This assumption allows us to maintain a conservative approach while considering potential changes in regulatory outcomes and economic conditions.\n\nWe recognize the importance of staying agile and responsive to evolving circumstances. Our team is actively engaging with stakeholders and regulatory bodies to advocate for fair and reasonable outcomes in the GRC process. We are also exploring opportunities to enhance operational efficiency and optimize our cost structure to mitigate the impact of any potential headwinds.\n\nRest assured, we are committed to delivering sustainable growth and value for our shareholders. We will continue to monitor the regulatory landscape, economic trends, and customer needs to ensure our strategies remain aligned with our long-term goals. We appreciate your continued interest in our company, and we look forward to providing further updates as we navigate these dynamic market conditions.",
+        "Response Without KG(len)":186,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, team. Hey, long time no talk. I guess just on the California utilities and in terms of what's assumed in the broader 6% to 8% CAGR here. I know we talked about the GRC cycle coming up.\nYou also have cost of capital coming. Are you just kind of assuming status quo through '25, '26? Or how should we think about that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['discount rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the 6% to 8% CAGR assumption for California utilities, we anticipate the GRC cycle and cost of capital to remain steady through 2025 and 2026. We are maintaining the status quo in these aspects for the time being.",
+        "Response With KG(len)":39,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cost of capital"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cost of capital"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

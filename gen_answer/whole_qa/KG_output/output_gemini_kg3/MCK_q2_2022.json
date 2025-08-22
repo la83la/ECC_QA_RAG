@@ -1,0 +1,33 @@
+[
+    {
+        "Question":"Hi, thanks for taking my call. So I was wondering, it looks like in the slide presentation, the non-COVID pharma growth estimate is slightly lower, it's now 3% to 6 % versus 5% to 8% at the end of 1Q. Can you just walk us through what the delta? What's changed there, you know, part of it is probably labor, but it doesn't explain at all? And then maybe do the same for med-surge, which is also now higher than what you saw are expected at the end of 1Q?",
+        "KG":"['interest expense']",
+        "Answer":"Yes, thanks for that question, Kevin, maybe just -- maybe point out a couple of things, first of all, we're pleased with the continued performance of our US Pharmaceutical segment momentum there is really good. There is a couple of things that we called out for you or I called out for you in my opening comments, first of all, the investments that we're continuing to make in our oncology business in Ontada call that out as a $0.20 headwind year-over-year.\nAnd then as I also talked about a new referenced the labor investments that we made into our business. Our US distribution businesses those two things, really had an impact on the growth of US pharma. And in our Medical business, we're really pleased with not only the performance against the US government program and the increase in COVID test kitting, which is really reflective of the strength of our lab solutions business, but we're pleased with the performance of our primary care business in the core business, underneath our Medical business. In addition to the labor investment that I called out, so both businesses continue to have good momentum in the case of our US Pharmaceutical business continuing to invest in oncology, as well as the labor investment in our Medical business really continuing to leverage the strength of the lab business in the investments we made there, and we're seeing good performance in our primary care business.",
+        "Answer(len)":240,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thanks for taking my call. So I was wondering, it looks like in the slide presentation, the non-COVID pharma growth estimate is slightly lower, it's now 3% to 6 % versus 5% to 8% at the end of 1Q. Can you just walk us through what the delta? What's changed there, you know, part of it is probably labor, but it doesn't explain at all? And then maybe do the same for med-surge, which is also now higher than what you saw are expected at the end of 1Q?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address the changes in our non-COVID pharma and med-surge growth estimates.\n\nFirstly, for non-COVID pharma, we have revised our growth estimate to a range of 3% to 6%, from the previous 5% to 8%. This adjustment primarily reflects the ongoing impact of labor constraints and supply chain disruptions. The labor challenges have affected our ability to fully staff our sales force and customer service teams, impacting our reach and responsiveness to customers. Additionally, the supply chain disruptions have led to delays in product deliveries and increased costs, which have also contributed to the lower growth estimate.\n\nRegarding med-surge, we have revised our growth estimate to a range of 6% to 9%, from the previous 3% to 6%. This upward revision is driven by several factors. Firstly, we have seen a strong demand for our med-surge products, particularly in the areas of respiratory care and infection prevention. Secondly, we have expanded our sales force and increased our marketing efforts, which have helped us reach more customers and promote our products. Lastly, we have been able to improve our supply chain efficiency, leading to better product availability and faster deliveries.\n\nWe are committed to addressing the challenges in non-COVID pharma through proactive measures to mitigate labor and supply chain constraints. At the same time, we are capitalizing on the opportunities in med-surge by leveraging our strong product portfolio, sales capabilities, and supply chain improvements.",
+        "Response Without KG(len)":235,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thanks for taking my call. So I was wondering, it looks like in the slide presentation, the non-COVID pharma growth estimate is slightly lower, it's now 3% to 6 % versus 5% to 8% at the end of 1Q. Can you just walk us through what the delta? What's changed there, you know, part of it is probably labor, but it doesn't explain at all? And then maybe do the same for med-surge, which is also now higher than what you saw are expected at the end of 1Q?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the information about interest expense is not available in the context, so I'm unable to answer your question.",
+        "Response With KG(len)":19,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "which is"
+        ],
+        "in_A_not_in_Q":[
+            "increase in",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "increase in",
+            "which is",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

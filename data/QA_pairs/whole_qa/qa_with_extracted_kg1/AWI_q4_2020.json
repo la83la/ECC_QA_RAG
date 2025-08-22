@@ -1,0 +1,49 @@
+{
+  "AWI_q4_2020.txt": {
+    "0": {
+      "question": "Hi, thank you for taking my questions today. The first is really on supply chain and want to triple check to ensure that your supply chain has not seen any impact mostly from raw materials related to China and coronavirus? And really sure as to there wasn't any potential trickle down effect to your supply chain. Thank you.",
+      "answer": [
+        "Virtually, Kathryn virtually no impact or no effect from the coronavirus on our supply chain."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "price target",
+        "market share",
+        "operating margin",
+        "public sector"
+      ],
+      "question_terms": [
+        "raw materials",
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Okay. And then in terms of -- just in terms of thinking about the nature of the growth going forward, you mentioned some difficult comparisons from transportation-related projects. I guess, maybe help us understand when those fell into your model and why -- because I don't see organic growth being a big issue in terms of year-over-year comparison in the first half from last year? But maybe help us get a sense for maybe the timing of some of the work as you think about phasing it in, and ultimately, what you are thinking organic growth when excluding acquisitions, when excluding MRK, any other acquisitions, what organic growth looks like for 2020?",
+      "answer": [
+        "Yeah. Sure. So first of all, on MRK, I just want to be clear, there is no sales contribution really to MRK. They were pretty much a captive supplier for us, as we talked about last quarter and they have unique capabilities that we wanted in-house. So there's not a lot of new customers or new sales coming with that acquisition. So margin enhancement but not topline, so just to be clear and level set on that.\nLast year in the first quarter, we had two really large projects, they are both transportation projects. The Grand Central Station and in New York City, as well as LAX out west, and we were shipping both of those in the same quarter. Again, two large projects like that can kind of skew the base period, if you don't repeat two more large projects which we won't be repeating in the first quarter. We have some nice large projects that we will ship later in the year, but they won't be in the same base period.\nSo that's the headwind we are talking about. They got feathered in second quarter and third quarter last year, so we -- it will be just different and I think in this first quarter where we had the bulk of the shipments going in the first quarter. Our organic growth outlook continues to be double-digit for next year, in spite of that, I would say, a slower start to the year because of the base period comparison."
+      ],
+      "KG_terms": [
+        "top line",
+        "life insurance",
+        "price target"
+      ],
+      "question_terms": [
+        "organic growth"
+      ],
+      "answer_terms": [
+        "organic growth"
+      ],
+      "in_A_in_Q": [
+        "organic growth"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

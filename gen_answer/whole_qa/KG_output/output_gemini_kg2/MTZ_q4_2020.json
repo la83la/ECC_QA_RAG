@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. That's great. And I got to ask, I guess just given the cash flow this last year, expectations this next year, leverage is down, how are you thinking about buybacks today versus M&A and other opportunities for capital allocation?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Look, the same way we always have, right. I think we've been very opportunistic relative to our stock. We've made significant purchases in points where we've thought that the stock is undervalued. Obviously, with the performance of the stock here especially in the last week, we believe the stock is very undervalued. We were hit before the slowdown already. We got to the point where we thought we were significantly under-valued. Now we think we're ridiculously undervalued. So obviously something we'll be looking at, we're in a great position to take advantage of these opportunities as they arise. We think they create a lot of shareholder value, so it's absolutely something that we'll be considering and focused on.",
+        "Answer(len)":118,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. That's great. And I got to ask, I guess just given the cash flow this last year, expectations this next year, leverage is down, how are you thinking about buybacks today versus M&A and other opportunities for capital allocation?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address the topic of capital allocation. As you mentioned, we've made significant progress in reducing our leverage, and our cash flow has been strong. We are committed to maintaining a disciplined approach to capital allocation that maximizes shareholder value. \n\nRegarding buybacks, we believe they can be an effective way to return capital to shareholders, especially when our shares are trading at a discount to their intrinsic value. \n\nRegarding M&A, we are continuously evaluating potential targets that align with our strategic objectives. We are particularly interested in acquisitions that expand our product offerings, increase our geographic reach, or enhance our technological capabilities. \n\nWe also recognize the importance of investing in our existing operations to drive organic growth. We are committed to investing in research and development, sales and marketing, and operational efficiency initiatives. \n\nWe believe that by carefully considering all of these factors, we can optimize our capital allocation and create long-term value for our shareholders.",
+        "Response Without KG(len)":160,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. That's great. And I got to ask, I guess just given the cash flow this last year, expectations this next year, leverage is down, how are you thinking about buybacks today versus M&A and other opportunities for capital allocation?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Our focus on deleveraging has allowed us to improve our financial flexibility and position ourselves for long-term growth. While share repurchases can be an effective way to utilize excess cash, we'll be evaluating all capital allocation options, including M&A, based on their potential to create value for shareholders. Our goal is to create a balanced approach that maintains financial strength, rewards shareholders, and supports our strategic objectives. We will consider factors such as the availability of attractive investment opportunities, our cash flow generation, and overall market conditions when making decisions about capital allocation.",
+        "Response With KG(len)":94,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "shareholder value"
+        ],
+        "Answer Found Words":[
+            "shareholder value"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

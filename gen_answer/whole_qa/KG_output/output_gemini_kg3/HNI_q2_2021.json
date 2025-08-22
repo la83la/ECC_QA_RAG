@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Good morning. In relation to the 4 to 6 points of growth due to some of the staffing and supply chain challenges, can you just talk about where that is in the business? Is that mainly in the Workplace Furnishings or is it across segments? And also how much of a margin impact are those constraints contributing?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Yes, for the third quarter, Greg, the constraints are mostly in Workplace Furnishings. And in terms of the margin impact, it's not a material driver right now. Of course inflation, which is hand-in-hand with these factors is a big headwind for us in the third quarter.",
+        "Answer(len)":46,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. In relation to the 4 to 6 points of growth due to some of the staffing and supply chain challenges, can you just talk about where that is in the business? Is that mainly in the Workplace Furnishings or is it across segments? And also how much of a margin impact are those constraints contributing?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. The 4 to 6 points of growth headwinds due to staffing and supply chain challenges are spread across our business segments. Workplace Furnishings is impacted, but we are also seeing constraints in our other segments, such as Education and Healthcare. The margin impact of these constraints is significant, and we expect it to continue in the near term.\n\nIn terms of the specifics, we are seeing higher costs for raw materials, transportation, and labor. We are also experiencing delays in getting products to our customers. These challenges are putting pressure on our margins, and we are working hard to mitigate them.\n\nWe are taking a number of steps to address these challenges. We are working with our suppliers to secure raw materials and transportation capacity. We are also investing in automation and other technologies to improve our efficiency. We are also working with our customers to manage their expectations and help them find alternative solutions.\n\nDespite these challenges, we remain confident in our long-term growth prospects. We believe that the demand for our products and services is strong, and we are well-positioned to capitalize on this demand as the economy recovers.",
+        "Response Without KG(len)":193,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. In relation to the 4 to 6 points of growth due to some of the staffing and supply chain challenges, can you just talk about where that is in the business? Is that mainly in the Workplace Furnishings or is it across segments? And also how much of a margin impact are those constraints contributing?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Concerning the 4 to 6 points of growth affected by staffing and supply chain challenges, the impact is not segment-specific. It's a company-wide issue. As for the margin impact, these constraints have significantly contributed to the decline in our gross profit margin.",
+        "Response With KG(len)":42,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you. Good morning, everybody. Apologies if I repeat anything. I got kicked off the call briefly earlier, but maybe just to follow-up on Greg's first question to start. Marshall, can you clarify what is the -- labor constraints are not causing the year-over-year margin pressure. Is it entirely price cost that is leading to the near term margin drag and that will normalize as your price increase comes through as we move into the fourth quarter?",
+        "KG":"['fair value', 'tax expense', 'income tax', 'net cash', 'credit facility', 'revolving credit', 'open market', 'intangible asset', 'federal funds rate', 'federal funds', 'interest expense']",
+        "Answer":"Yes, Reuben, that's certainly a major factor. So in the second quarter, we had a price cost gap about $11 million. We expect that to be $10 million to $15 million in the third quarter of negative price cost gap. As we move into the fourth quarter, we expect our price increases to ramp up and catch up with the inflation and be roughly neutral. So that's about a 200 basis point headwind, that's going to abate as we progress into the fourth quarter. And that's the major driver, but we also have the impact of some of the costs that are coming back from temporary actions we took last year. We're investing in growth and we've got some impact from the normalization of the variable comp and insurance programs, all of which impact the second and third quarter more than the fourth.",
+        "Answer(len)":143,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning, everybody. Apologies if I repeat anything. I got kicked off the call briefly earlier, but maybe just to follow-up on Greg's first question to start. Marshall, can you clarify what is the -- labor constraints are not causing the year-over-year margin pressure. Is it entirely price cost that is leading to the near term margin drag and that will normalize as your price increase comes through as we move into the fourth quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The year-over-year margin pressure is primarily driven by price-cost dynamics, not labor constraints. Specifically, cost increases, including raw materials and other input costs, have outpaced our ability to pass these costs through to customers through price increases. We expect this margin pressure to normalize as our price increases take effect, particularly as we move into the fourth quarter.",
+        "Response Without KG(len)":58,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning, everybody. Apologies if I repeat anything. I got kicked off the call briefly earlier, but maybe just to follow-up on Greg's first question to start. Marshall, can you clarify what is the -- labor constraints are not causing the year-over-year margin pressure. Is it entirely price cost that is leading to the near term margin drag and that will normalize as your price increase comes through as we move into the fourth quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'tax expense', 'income tax', 'net cash', 'credit facility', 'revolving credit', 'open market', 'intangible asset', 'federal funds rate', 'federal funds', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer your question as the context does not provide any information about labor constraints, margin pressure, price costs, or price increases.",
+        "Response With KG(len)":23,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "ramp up"
+        ],
+        "Answer Found Words":[
+            "ramp up"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

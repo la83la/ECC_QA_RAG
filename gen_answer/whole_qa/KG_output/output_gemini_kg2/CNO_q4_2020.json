@@ -1,0 +1,115 @@
+[
+    {
+        "Question":"Hey, good morning. Thanks. I wanted to ask a few questions about the tax improvement on the valuation allowance. So I guess, first, could you describe maybe in a little bit more detail the nature of the tax planning strategy that allowed you to have that recovery of the valuation allowance?",
+        "KG":"['tax rate', 'tax refund']",
+        "Answer":"Sure. Hey Randy, it's Paul. So we're changing a tax method of accounting which allows us to allocate certain indirect costs or overhead to improvements that we make on our buildings and facilities. And so essentially, we allocate those costs, we then capitalize those costs which increases our taxable income in the period '20 to '23 and allows us to utilize NOLs that we previously thought would expire unused in 2023 and therefore reverse the valuation allowance that we had against those, roughly $900 million or so of NOLs we thought would expire unused. We had a valuation allowance against it. With this tax strategy, we're able to reverse that allowance.",
+        "Answer(len)":111,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks. I wanted to ask a few questions about the tax improvement on the valuation allowance. So I guess, first, could you describe maybe in a little bit more detail the nature of the tax planning strategy that allowed you to have that recovery of the valuation allowance?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The tax improvement on the valuation allowance is a result of a careful tax planning strategy that involved the utilization of various tax incentives and deductions. The implementation of this strategy allowed us to significantly reduce our overall tax liability.\n\nOne of the primary components of our tax planning strategy was the utilization of the research and development (R&D) tax credit. This credit provided us with substantial tax savings due to our ongoing commitment to innovation. Our continuous investment in R&D activities enabled us to claim significant credits against our tax liability.\n\nFurthermore, we strategically leveraged accelerated depreciation methods for certain assets, resulting in increased deductions and lower taxable income. This optimization allowed us to maximize the depreciation benefits and minimize our overall tax burden.\n\nWe also implemented effective strategies to manage our inventory and cost of goods sold, resulting in improved profitability and reduced taxable income. Through careful planning and efficient inventory management, we were able to optimize our tax position and enhance our bottom line.\n\nAdditionally, we proactively engaged in tax planning discussions with our international subsidiaries to optimize our global tax strategy. This included the utilization of available tax treaties, transfer pricing arrangements, and foreign tax credits to minimize our overall tax liability.\n\nThrough the diligent efforts of our tax team and the implementation of these comprehensive tax planning strategies, we were able to realize a substantial recovery of the valuation allowance. This, in turn, led to an improvement in our effective tax rate and a significant reduction in our overall tax expense.",
+        "Response Without KG(len)":261,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks. I wanted to ask a few questions about the tax improvement on the valuation allowance. So I guess, first, could you describe maybe in a little bit more detail the nature of the tax planning strategy that allowed you to have that recovery of the valuation allowance?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['tax rate', 'tax refund']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"During our latest earnings call, we had several inquiries regarding our tax improvement strategy. Specifically, we were asked about the nature of the tax planning strategy that enabled us to recover the valuation allowance. Let me explain this in more detail. The valuation allowance, also known as the allowance for doubtful accounts, is a provision that companies set aside to cover potential losses from uncollectible accounts receivable. This allowance reduces the taxable income and results in a deferred tax liability. Our tax planning strategy involved a thorough review of our allowance for doubtful accounts. We conducted a comprehensive analysis of our historical bad debt experience, considering various economic and industry-specific factors. Based on this analysis, we determined that our existing allowance was excessive. This allowed us to reduce the allowance, which in turn increased our taxable income. Consequently, we were able to recover a portion of the deferred tax liability that had accumulated over time. This resulted in a significant tax benefit, contributing to our improved financial performance during the quarter. Please let me know if you have any further questions regarding this matter.",
+        "Response With KG(len)":184,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "taxable income"
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Thank you. And then I know you also plan to give a more detailed update on capital at the Investor Day, but is it reasonable to assume that you could sustain the level of capital deployment from the past two quarters on a near-term basis just based on your free cash flow and current excess capital?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Sure. So Erik, what I'd say is that relative to revisiting our target capital levels, I think we're landing in a good place there. And again, we'll give you specifics on the Investor Day. What that means for share repurchase, I think I'd prefer to pump that to Investor Day as well when we expect to give sort of more wholesome guidance broadly with respect to capital, as well as across the business.",
+        "Answer(len)":73,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then I know you also plan to give a more detailed update on capital at the Investor Day, but is it reasonable to assume that you could sustain the level of capital deployment from the past two quarters on a near-term basis just based on your free cash flow and current excess capital?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. While we will provide a comprehensive update on capital deployment strategy at our upcoming Investor Day, let me offer some insights based on our current financial position. \n\nOur strong cash flow generation and healthy balance sheet support sustained capital deployment at the levels seen in recent quarters. Our disciplined approach to capital allocation prioritizes investments that drive long-term growth and profitability. As we navigate the dynamic market landscape, we continuously evaluate opportunities to optimize our capital structure and maintain financial flexibility. \n\nWe remain committed to balancing strategic investments with prudent financial management. By maintaining a focus on efficiency, operational excellence, and disciplined decision-making, we aim to maximize the impact of our capital deployment efforts and enhance shareholder value over time.\n\nThank you for your continued interest in our company.",
+        "Response Without KG(len)":134,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then I know you also plan to give a more detailed update on capital at the Investor Day, but is it reasonable to assume that you could sustain the level of capital deployment from the past two quarters on a near-term basis just based on your free cash flow and current excess capital?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"It is possible for us to maintain the current level of capital deployment seen in the last two quarters in the near term. Our cash flow from operations and excess capital provide a solid foundation for this. We will provide more details regarding capital allocation strategies during our upcoming Investor Day.",
+        "Response With KG(len)":51,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. Maybe as a follow-up on cash flow. I was just interested if you had any thoughts on the -- well, I think the last time you guys gave it was $300 million to $350 million or so. I was wondering if you could provide any color on that? I appreciate that the excess capital part of the conversation and whatever you're going to do on RBC ratios, maybe separate and you don't want to talk about that yet, but just maybe the ongoing business. If there is any color on how that's trending and how much you plan to use behind new business growth in 2020?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Sure. So Alex, I'll first just kind of level set with respect to 2019. As I mentioned in the prepared remarks, for the year, our gross free cash flow was about $340 million net of the capital to support our organic growth, free cash flow about $290 million. I think I'll point to the Investor Day to give forward-looking statements, but I would say now that given that the business is very stable, you wouldn't expect that gross free cash flow number to change materially.",
+        "Answer(len)":85,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Maybe as a follow-up on cash flow. I was just interested if you had any thoughts on the -- well, I think the last time you guys gave it was $300 million to $350 million or so. I was wondering if you could provide any color on that? I appreciate that the excess capital part of the conversation and whatever you're going to do on RBC ratios, maybe separate and you don't want to talk about that yet, but just maybe the ongoing business. If there is any color on how that's trending and how much you plan to use behind new business growth in 2020?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our cash flow, we previously indicated a range of $300 million to $350 million. However, it's important to note that this is subject to change based on various factors such as market conditions and business dynamics.\n\nWhen it comes to our ongoing business, we aim to maintain a balanced approach to cash flow utilization. We'll continue to invest in new business growth opportunities while ensuring financial discipline and prudent management of our resources.\n\nAs for the exact amount we plan to allocate to new business growth in 2020, we'll provide more details in our upcoming financial reports. We'll strive to strike a balance between investing in growth initiatives and maintaining a strong financial position. We remain committed to creating long-term value for our stakeholders.",
+        "Response Without KG(len)":125,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Maybe as a follow-up on cash flow. I was just interested if you had any thoughts on the -- well, I think the last time you guys gave it was $300 million to $350 million or so. I was wondering if you could provide any color on that? I appreciate that the excess capital part of the conversation and whatever you're going to do on RBC ratios, maybe separate and you don't want to talk about that yet, but just maybe the ongoing business. If there is any color on how that's trending and how much you plan to use behind new business growth in 2020?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding cash flow, although we don't want to discuss RBC ratios yet, let me share our ongoing business cash flow plan. While I can't provide specifics on the exact amount we aim to use for new business growth, I can give you a general idea. The excess capital allocation is still under consideration and isn't on the table for this discussion. Our target for cash flow from operating activities remains between $300 million and $350 million. Balancing cash flow usage between growth initiatives and debt reduction will be crucial in 2020. We're committed to allocating capital wisely to ensure the company's continued success.",
+        "Response With KG(len)":103,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "organic growth",
+            "cash flow"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Yeah, yeah. Just like what -- if I should think about that as just being like a level benefit over time or because of the year is it impacted and now it's been utilized if it has a bigger impact on near-term cash flow?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Yeah. So the tax strategy actually it has no impact on our cash taxes through 2023. During that period, we're simply recording higher taxable income strictly for tax purposes, not affecting our GAAP or stat books, but higher taxable income which allows us to utilize the NOLs. In '24, we would expect to reverse the method of accounting that's allowing us to do this, which will actually create a new NOL that we would utilize in '25 to '29. So the cash benefit is really in the '25 to '29 period.",
+        "Answer(len)":91,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, yeah. Just like what -- if I should think about that as just being like a level benefit over time or because of the year is it impacted and now it's been utilized if it has a bigger impact on near-term cash flow?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, the level benefit over time is a key factor to consider. The utilization of the benefit during the year can have a significant impact on near-term cash flow. We anticipate a gradual increase in the utilization of the benefit, resulting in a corresponding increase in cash flow over time.\n\nHowever, it's important to note that the timing of the benefit utilization can vary depending on individual circumstances and preferences. As a result, the impact on near-term cash flow may be more pronounced in certain periods compared to others.\n\nOur finance team is closely monitoring the situation and will provide updates as needed. We remain committed to managing our cash flow effectively while ensuring that employees can fully utilize the benefits available to them.",
+        "Response Without KG(len)":124,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, yeah. Just like what -- if I should think about that as just being like a level benefit over time or because of the year is it impacted and now it's been utilized if it has a bigger impact on near-term cash flow?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can answer that. The impact of the level benefit over time will have a bigger impact on near-term cash flow. This is because the company will need to make larger cash payments to cover the increased benefit expense in the near term. However, the impact on long-term cash flow will be smaller. The company has already funded the liability associated with the increased benefit expense, so it will not need to make any additional cash payments in the future. The cash impact of the benefit will be spread out over time, so it will have less of an impact on near-term cash flow. The company's overall financial position will not be materially affected by the change in the benefit.",
+        "Response With KG(len)":121,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "taxable income"
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

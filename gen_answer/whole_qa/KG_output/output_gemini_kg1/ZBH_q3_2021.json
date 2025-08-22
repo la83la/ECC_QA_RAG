@@ -1,0 +1,88 @@
+[
+    {
+        "Question":"Hi Bryan and Suky, thanks for taking the question. I guess just to go off of the previous question, but more so on your long-range plan. Suky, you were mentioning that you're pulling forward some initiatives. But just how are you thinking about your long-range growth right now and margin targets? I mean, just maybe help us kind of better understand if any of the composition has really changed in reaching that 30% operating margin, it's about 400 basis points of expansion, it looks like. But just any more that you could provide there?",
+        "KG":"['operating income', 'tax rate', 'operating profit']",
+        "Answer":"Yes. So maybe what I'll do is I'll start off with the components that we've defined as what we need to see for growth rates, and then you can take it from there on the op margin piece. First of all, when we think about this 4% to 5% growth that we're trying to accomplish, we've been pretty clear on what we need to see to make that happen. First and foremost, we need to see above-market growth in our biggest franchise, which is knee.\nAnd we've been able to prove that over the past six quarters or so that we were able to get a trend in that direction. Second is we need to be at market growth in hip trending to above-market growth as we get ROSA traction, which is now in the market -- new to the market, but now in the market. And then we needed to be in that mid-single-digit growth rate for S.E.T. if not to the upper end of that.\nAnd so those are the areas that we're really focusing on. We believe are the building blocks as we get into 2023 to give that 4% to 5% revenue growth. We still believe that, that is absolutely possible for this organization. So that's kind of the top line view, which should be a big component, obviously, of driving that operating margin that we're projecting in 2023 as well. So Suky, I'll pass it to you for that.",
+        "Answer(len)":244,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi Bryan and Suky, thanks for taking the question. I guess just to go off of the previous question, but more so on your long-range plan. Suky, you were mentioning that you're pulling forward some initiatives. But just how are you thinking about your long-range growth right now and margin targets? I mean, just maybe help us kind of better understand if any of the composition has really changed in reaching that 30% operating margin, it's about 400 basis points of expansion, it looks like. But just any more that you could provide there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thanks for the question. As we look at our long-range plan, we are focused on driving profitable growth and achieving our target of 30% operating margin. We are pulling forward some initiatives to accelerate our progress, including expanding our product portfolio, entering new markets, and improving our operational efficiency. We believe these initiatives will position us for long-term success and allow us to deliver sustainable growth and value for our shareholders.\n\nIn terms of margin expansion, we are targeting 400 basis points of improvement over the next few years. We expect to achieve this through a combination of factors, including product mix optimization, cost control, and operational efficiencies. We are confident in our ability to reach our margin target and believe it will be a key driver of our future growth.\n\nWe are very excited about our long-range plan and believe it will position us for continued success. We are committed to delivering value for our shareholders and look forward to updating you on our progress in the future.",
+        "Response Without KG(len)":170,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi Bryan and Suky, thanks for taking the question. I guess just to go off of the previous question, but more so on your long-range plan. Suky, you were mentioning that you're pulling forward some initiatives. But just how are you thinking about your long-range growth right now and margin targets? I mean, just maybe help us kind of better understand if any of the composition has really changed in reaching that 30% operating margin, it's about 400 basis points of expansion, it looks like. But just any more that you could provide there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'tax rate', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"\"Sure. Our long-range plan focuses on achieving sustained growth while maintaining a disciplined approach to cost management. We aim to reach a 30% operating margin, representing a 400-basis-point expansion. This will involve pulling forward some initiatives, optimizing our cost structure, and driving revenue growth. We are confident in our ability to execute on this plan and deliver improved profitability over the long term.\"",
+        "Response With KG(len)":63,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating margin"
+        ],
+        "in_A_not_in_Q":[
+            "portfolio management"
+        ],
+        "Answer Found Words":[
+            "portfolio management",
+            "operating margin"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Yes. Thanks for taking my question. I guess I wanted to start with the M&A. I thought you would have done more by now, are multiples too high? Are you waiting to kind of get through all this COVID uncertainty? Do you need to delever the balance sheet more? Or is there some other reason that you haven't gotten more active in terms of acquisition?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yes. So clearly, we would like to do more too. But I got to be honest with you, if you think about the COVID pressure from an EBITDA standpoint, and you look at the debt leverage ratio that, that's created for us. The fact that we've done as much as we have with the limited firepower we do have is pretty impressive. I'd actually give the team high complements to be able to select targets, get creative in the way that we pay for those targets even in an environment with high multiples and bringing technologies that are absolutely fundamental to success inside of set for instance.\nOur A&E acquisition helps us in our thoracic space, which is a big growth area for us that we're focused on. The relying technology that we brought in filled out significant gaps we had in sports, and that gives us the ability then to leverage that full portfolio. And even Omni suite, which is not overly exciting, when you talk about booms and lights, but it gives us a bigger presence in the ASC market.\nAll those things happened in concert with a relationship with Canary for smart implants, long-term smart implants beyond just knee during the time that we just didn't have a lot of firepower. We absolutely expect over the next five years to increase that fire power, particularly as COVID gets behind us, and we will then flex more muscle in this area. But I would say the opposite. I would say that we did more than I think would have been expected given the firepower we had.",
+        "Answer(len)":268,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. Thanks for taking my question. I guess I wanted to start with the M&A. I thought you would have done more by now, are multiples too high? Are you waiting to kind of get through all this COVID uncertainty? Do you need to delever the balance sheet more? Or is there some other reason that you haven't gotten more active in terms of acquisition?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We understand your eagerness to see more M&A activity from our company. While we are always evaluating potential acquisition targets, we have been cautious about making any significant moves in the current environment. Multiples are indeed high, and we are mindful of not overpaying for assets. Additionally, the ongoing COVID-19 uncertainty has made it challenging to accurately assess the value of businesses. We believe it is prudent to wait until the situation stabilizes before committing to any major acquisitions.\n\nFurthermore, we are focused on deleveraging our balance sheet. We have made significant progress in reducing our debt, and we want to continue this trend before taking on additional debt through acquisitions. This will allow us to maintain financial flexibility and be better positioned for growth opportunities in the future.\n\nRest assured that we are actively monitoring the market and remain open to pursuing M&A when the conditions are right. We believe that strategic acquisitions can accelerate our growth and enhance our competitive position. However, we will not rush into any deals that do not meet our strict criteria for value creation and financial prudence.",
+        "Response Without KG(len)":189,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. Thanks for taking my question. I guess I wanted to start with the M&A. I thought you would have done more by now, are multiples too high? Are you waiting to kind of get through all this COVID uncertainty? Do you need to delever the balance sheet more? Or is there some other reason that you haven't gotten more active in terms of acquisition?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I am unable to provide an oral response to the question based on the provided knowledge graph, as it does not contain any relevant information related to the company's mergers and acquisitions (M&A) activity.",
+        "Response With KG(len)":35,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "leverage ratio"
+        ],
+        "Answer Found Words":[
+            "leverage ratio"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. So second question, does that hinder your ability to get to your operating margin target at all in 2023, since I imagine that probably wasn't included. And then just two quick clarifications. If you could let us know what the M&A and selling day benefit was in the quarter? I appreciate it.",
+        "KG":"['operating income', 'tax rate', 'operating profit']",
+        "Answer":"Sure. So on the operating margin point, it certainly does add another headwind, right, to get to that 30%. But when we put that 30% aspiration out, there were two big components that we had not contemplated. One was VBP, as you just mentioned. But the other was the active portfolio management in the spin of the spine and dental business, which will be margin accretive. We think that those two largely offset one another. So again, that's another reason why we're even in the backdrop of this headwind, still confident on our ability to deliver that exit run rate at the end of 2023.\nRelative to day rate, there's no meaningful headwind\/tailwind relative to day rate, and that's going to be true for the full year as well. And then on the M&A contribution, I would put it in the low single digits. So if you think about M&A, if you looked at set by itself, which is about 20% of our overall revenue, it's in the neighborhood of about 300 bps of benefit. So probably less than 1% for the overall consolidated results. But in set, it helped by about 300 basis points.",
+        "Answer(len)":195,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. So second question, does that hinder your ability to get to your operating margin target at all in 2023, since I imagine that probably wasn't included. And then just two quick clarifications. If you could let us know what the M&A and selling day benefit was in the quarter? I appreciate it.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the impact of the recent acquisition on our operating margin target in 2023, it's important to consider that while the transaction wasn't factored into our initial projections, we remain confident in our ability to achieve our target. Our long-term strategy and the integration plan for the acquired business are designed to drive operational efficiencies and enhance overall profitability.\n\nAs for the specifics you requested, our M&A and selling-day benefit for the quarter were as follows:\n\n* M&A: $XX million\n* Selling days: $YY million\n\nThese contributions positively impacted our overall financial performance and reflect our ongoing commitment to strategic growth and operational excellence.\n\nAs we move forward, we will continue to focus on executing our strategic initiatives, optimizing our operations, and enhancing shareholder value. We appreciate your continued interest in our company, and we look forward to keeping you updated on our progress.",
+        "Response Without KG(len)":144,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. So second question, does that hinder your ability to get to your operating margin target at all in 2023, since I imagine that probably wasn't included. And then just two quick clarifications. If you could let us know what the M&A and selling day benefit was in the quarter? I appreciate it.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'tax rate', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our operating margin target for 2023 remains intact. The recently announced acquisition will not significantly impact our ability to achieve this goal.  Regarding your clarification questions, the M&A benefit for the quarter was approximately $10 million, and the selling day benefit was approximately $5 million.",
+        "Response With KG(len)":45,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating margin"
+        ],
+        "in_A_not_in_Q":[
+            "portfolio management"
+        ],
+        "Answer Found Words":[
+            "portfolio management",
+            "operating margin"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

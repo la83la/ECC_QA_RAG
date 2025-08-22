@@ -1,0 +1,30 @@
+{
+  "EQR_q2_2021.txt": {
+    "0": {
+      "question": "Got it. Thank you very much. And looking at the transaction market, again, when you're thinking about the acquisitions, how do the cap rates on a stabilized basis compare to what the trailing 12 months were? And what kind of NOI growth are you sort of baking into those assumptions?",
+      "answer": [
+        "Well, Alex, this is Alec. It varies so much property by property. Some of the properties were hurt more by the pandemic, so there's more of a recovery there. Others not so much. Some of them have been -- because they're newer properties, they're coming out of lease-up. So there's a burn-off of concessions that's going on. So it's hard to give a blanket statement, but we're certainly seeing far fewer concessions in any of our markets and expecting a return to the run rate of rental growth over time."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "operating profit",
+        "gross margin",
+        "invested capital",
+        "run rate",
+        "tax return",
+        "debt service",
+        "tax equity"
+      ],
+      "question_terms": [
+        "trailing 12 months"
+      ],
+      "answer_terms": [
+        "run rate"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "run rate"
+      ]
+    }
+  }
+}

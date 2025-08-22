@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Okay. And then just one last one for me on the cash flow. Glenn, you were kind enough to give us free cash flow guidance last year. Any color on how we should think about 2020, some of the big moving pieces, whether it's working capital, capex? And then just given your balance sheet is in really good shape and cash flow still quite strong, are you guys open to buying back more stock?",
+        "KG":"['price target', 'unit cost', 'net debt', 'inflection point', 'net interest income', 'equity market', 'gross margin', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield']",
+        "Answer":"Let me speak to the first part of that and I'll just say that we had a great cash flow year and we expect cash flow to remain strong into next year and the ability to improve our balance sheet is apparent.",
+        "Answer(len)":42,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then just one last one for me on the cash flow. Glenn, you were kind enough to give us free cash flow guidance last year. Any color on how we should think about 2020, some of the big moving pieces, whether it's working capital, capex? And then just given your balance sheet is in really good shape and cash flow still quite strong, are you guys open to buying back more stock?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our cash flow was quite strong in the past year, and I'm happy to share some insights on what to expect in 2020. We anticipate certain fluctuations in our cash flow patterns due to a few key factors. First, we expect a moderate increase in working capital requirements. This is primarily driven by our continued focus on inventory management and improving customer service levels. Additionally, we plan to strategically invest in capacity expansion and technology upgrades, which will impact our capital expenditures. Despite these factors, we remain confident in our ability to generate strong cash flow from operations.\n\nRegarding our balance sheet, we are pleased with its current strength. We have effectively managed our debt and maintained a healthy cash position. As a result, we have the flexibility to consider various opportunities, including share buybacks. While we don't have any immediate plans for share repurchases, we continually evaluate the best use of our resources to maximize shareholder value. Our focus remains on executing our growth strategy, which includes organic initiatives and potential acquisitions. We believe this approach will drive long-term success and enhance shareholder returns.",
+        "Response Without KG(len)":185,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then just one last one for me on the cash flow. Glenn, you were kind enough to give us free cash flow guidance last year. Any color on how we should think about 2020, some of the big moving pieces, whether it's working capital, capex? And then just given your balance sheet is in really good shape and cash flow still quite strong, are you guys open to buying back more stock?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'net debt', 'inflection point', 'net interest income', 'equity market', 'gross margin', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of cash flow for 2020, we're still in the process of finalizing our plans. Working capital and capex will be key factors, but I don't have any specific guidance to share at this time. Regarding share repurchases, we're always evaluating our capital allocation options. Our balance sheet is strong and cash flow is robust, so we're open to buying back more stock if it makes sense for our shareholders.",
+        "Response With KG(len)":71,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow",
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

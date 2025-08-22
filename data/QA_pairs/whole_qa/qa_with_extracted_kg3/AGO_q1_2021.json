@@ -1,0 +1,95 @@
+{
+  "AGO_q1_2021.txt": {
+    "0": {
+      "question": "Just whether you could structure anything using capital at the operating company level rather than at HoldCo?",
+      "answer": [
+        "Yeah. So our goal is to use in every case we can trapped capital from the operating companies, because that obviously makes the most sense. As you're well aware, free capital at the holding company gives us a lot of flexibility for a multitude of purposes, including our dedication to capital management. So where possible, we will definitely use existing operating income -- existing operating capital that's trapped in the operating companies."
+      ],
+      "KG_terms": [
+        "net proceeds"
+      ],
+      "question_terms": [
+        "operating company"
+      ],
+      "answer_terms": [
+        "operating income",
+        "holding company",
+        "capital management"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "operating income",
+        "holding company",
+        "capital management"
+      ]
+    },
+    "1": {
+      "question": "Okay. Thank you. And just to sum it up, if you can kind of rank order your interest in terms of capital allocation between buybacks and consolidating the run-off businesses and perhaps growing the asset management business, how would you rank those?",
+      "answer": [
+        "Well, I think it's like which of your children do you like the most, but at the end of the day I'd still say the most attractive of the three is capital management, because it's got the biggest return. I mean, we obviously [Phonetic] still trade at the discounts we are at is just spectacular opportunity for us to continue to retire that stock."
+      ],
+      "KG_terms": [
+        "common stock",
+        "purchase price",
+        "management fee",
+        "income statement",
+        "realized loss",
+        "parent company",
+        "restricted stock",
+        "comprehensive income",
+        "gross profit",
+        "fair value",
+        "realized gain",
+        "preferred stock",
+        "trust company",
+        "intangible asset",
+        "efficiency ratio",
+        "wholly owned subsidiary",
+        "net proceeds",
+        "net loss",
+        "wealth management",
+        "issued shares",
+        "pension plan",
+        "goodwill impairment",
+        "financial advice",
+        "real estate",
+        "investment management",
+        "administrative expenses",
+        "par value",
+        "non-interest income",
+        "fixed income"
+      ],
+      "question_terms": [
+        "capital allocation",
+        "asset management"
+      ],
+      "answer_terms": [
+        "capital management"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "capital management"
+      ]
+    },
+    "2": {
+      "question": "With respect to both the GO PBA as well as the HTA CCDA transport agreements, I think I -- am I right that unlike past deals here the recovery is solely the new bond and the CVIs, there is no other bond insurer considerations that we should be factoring into the ultimate estimate recovers?",
+      "answer": [
+        "But you're leaving out one little piece, which is called cash. Remember cash is king. So, at the end of the day, there is a cash component to these settlement. Now, I think what you're referring to is opportunities that we have to basically make the settlement better by wrapping the bonds, you get a higher value from them, and at this point in time, we've not consider that fully at all. So, we're just allowing the settlement and the estimates of recoveries to take place based on what's actually at current in the documents that's available to everyone to read."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "which is"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    }
+  }
+}

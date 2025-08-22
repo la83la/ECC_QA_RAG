@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"No, that's great. That's very helpful and you hit everything I was looking for. So shifting to kind of operations and this likely varies by category. But given the supply chain issues, why we talked about, can you discuss your ability to satisfy demand? Are sales constrained in any way by the supply chain?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"I'll let Randy and Jeremy add further color, but there is no question that we could be driving a whole lot more sales, if we had all the inventory we needed, and we continue that's an everyday model to get our fill rates up, and we've materially invested heavily in inventory in the rest of it. But yes, the demand side of the equation remains exceedingly robust, but these inflationary and supply chain challenges are -- I've never seen stuff like this over the last 20 years, it's an exceedingly volatile environment. And that's why I have so much pride in the team for navigating it. But Randy, you want to add some color?",
+        "Answer(len)":114,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nNo, that's great. That's very helpful and you hit everything I was looking for. So shifting to kind of operations and this likely varies by category. But given the supply chain issues, why we talked about, can you discuss your ability to satisfy demand? Are sales constrained in any way by the supply chain?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. Let's dive into the topic of supply chain constraints and their impact on our ability to meet demand. It's true that the ongoing supply chain issues have presented challenges across various categories. However, our team has been working diligently to mitigate these disruptions and ensure we fulfill customer needs to the best of our abilities.\n\nWhile we have experienced some constraints in meeting demand due to supply chain disruptions, I can confidently say that our sales have not been significantly hampered. Our proactive measures, such as diversifying our supplier base, implementing flexible manufacturing processes, and maintaining strong relationships with logistics providers, have helped us navigate these challenges effectively.\n\nBy adopting innovative strategies and leveraging our global network, we've been able to secure the necessary materials and components to continue production and deliver products to our customers. Additionally, we've been actively engaging with our customers to manage expectations and provide transparent updates on order fulfillment timelines.\n\nOur commitment to operational efficiency and customer satisfaction remains unwavering. We're constantly monitoring the supply chain landscape and adjusting our strategies to adapt to changing circumstances. We're confident that our ongoing efforts will enable us to navigate these challenges and maintain a strong supply chain that can meet the evolving demands of our customers.",
+        "Response Without KG(len)":210,
+        "Prompt With KG":"Below are the questions during the earnings call:\nNo, that's great. That's very helpful and you hit everything I was looking for. So shifting to kind of operations and this likely varies by category. But given the supply chain issues, why we talked about, can you discuss your ability to satisfy demand? Are sales constrained in any way by the supply chain?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we've observed supply chain disruptions, our ability to meet demand has remained strong. Our supply chain team has done an exceptional job in navigating these challenges, ensuring minimal constraints on our sales. We have been proactive in securing essential components and exploring alternative sourcing options to mitigate any potential disruptions. As a result, we can confidently say that supply chain issues have not significantly constrained our sales.",
+        "Response With KG(len)":68,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "top line"
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

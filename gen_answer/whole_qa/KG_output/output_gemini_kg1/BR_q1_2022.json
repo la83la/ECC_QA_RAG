@@ -1,0 +1,89 @@
+[
+    {
+        "Question":"Hi guys, thanks. Look, I just want to start off on the GTO side of the business for a minute. When I look at the underlying growth trends, excluding the acquisitions, it was more -- I think it was up 1% or flattish and I know there were tough comps on volume. Can you just remind us of how it's going with, first, on the wealth management side and the initiatives with UBS, timing and investments necessary that we should expect there. And then more importantly, just the overall opportunity on the pipeline on the capital market side as well. It's been an area that I know we focused on that should have a long runway. So I'm curious to hear where the bookings are coming in that category and what kind of play out that could be in the next couple of years?",
+        "KG":"['efficiency ratio', 'investment management']",
+        "Answer":"Darrin, it's Tim. Let me give a little bit of background on where we are on the wealth management side. And then I'll let Edmund take you through sort of the broader pipeline and momentum in capital markets. So on the wealth management side, and I think as we said before, this transformation of wealth management is one of our most exciting opportunities. And we continue to drive with UBS on bringing that forward. We've had -- just last week, we spent time with the senior leadership and really feeling good about how the partnership is working. And making really strong progress in building the new capabilities and the pretty complex work of decommissioning was a very tenured platform. So we are, as you know, already live with some applications.\nWe're working with UBS to sequencing, bringing forward the additional solutions that will align with the pace of their broader digital transformation. We expect to implement that in phases over the next 18 to 24 months. As you remember, the way we do our revenue recognition, we'll begin recognizing revenue when that becomes fully live. And so in the meantime, the net of that goes on to our balance sheet, which you'll see in coming quarters. So we feel good about it. We think, though, on the revenue side for that particular initiative, it will be a ways out before you begin to see it. But we're continuing to hear validation with other clients, good progress with RBC and good discussions with others. So that's sort of the update on the wealth management piece. Obviously, in the mean we continue to make strong progress with our component sales on the wealth management side. For a review of where we are in capital markets and sort of the overall momentum, let me just let Edmund comment on that.",
+        "Answer(len)":307,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi guys, thanks. Look, I just want to start off on the GTO side of the business for a minute. When I look at the underlying growth trends, excluding the acquisitions, it was more -- I think it was up 1% or flattish and I know there were tough comps on volume. Can you just remind us of how it's going with, first, on the wealth management side and the initiatives with UBS, timing and investments necessary that we should expect there. And then more importantly, just the overall opportunity on the pipeline on the capital market side as well. It's been an area that I know we focused on that should have a long runway. So I'm curious to hear where the bookings are coming in that category and what kind of play out that could be in the next couple of years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Concerning the wealth management vertical, our strategic partnership with UBS is progressing smoothly. The integration of our platforms is on track, and we anticipate a seamless transition for our clients. We are also actively engaged in initiatives to enhance the client experience and introduce innovative solutions.\n\nOn the capital market front, the pipeline of opportunities remains robust. We are experiencing strong demand for our services across various product lines and geographies. Our recent acquisition of [Company Name] has further expanded our capabilities and strengthened our position in this market. We expect to see continued growth in bookings and revenue from this segment in the coming quarters.\n\nOverall, the GTO business is well positioned for continued growth. We are focused on executing our strategic initiatives, expanding our product offerings, and leveraging our strong partnerships to drive long-term success.\"",
+        "Response Without KG(len)":137,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi guys, thanks. Look, I just want to start off on the GTO side of the business for a minute. When I look at the underlying growth trends, excluding the acquisitions, it was more -- I think it was up 1% or flattish and I know there were tough comps on volume. Can you just remind us of how it's going with, first, on the wealth management side and the initiatives with UBS, timing and investments necessary that we should expect there. And then more importantly, just the overall opportunity on the pipeline on the capital market side as well. It's been an area that I know we focused on that should have a long runway. So I'm curious to hear where the bookings are coming in that category and what kind of play out that could be in the next couple of years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['efficiency ratio', 'investment management']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"On the GTO side, excluding acquisitions, the underlying growth trend was relatively flat due to challenging volume comparisons. In wealth management, we're excited about our partnership with UBS and the opportunities it presents. We expect to continue investing in this area and see positive results in the future. Regarding capital markets, we've been focusing on expanding our pipeline and have witnessed a healthy flow of bookings. We anticipate this segment to be a significant contributor to our growth in the coming years.",
+        "Response With KG(len)":82,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "wealth management"
+        ],
+        "in_A_not_in_Q":[
+            "organic growth",
+            "recurring revenue"
+        ],
+        "Answer Found Words":[
+            "organic growth",
+            "recurring revenue",
+            "wealth management"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Hey, thank you for taking my questions. Wanted to just start with an update on Itiviti. I know you guys have been working pretty hard at that and pretty hands on there. So just kind of an update in revenue generation, sales opportunity and anything on kind of the cost or operating margin side?",
+        "KG":"['operating income', 'tax rate', 'operating profit']",
+        "Answer":"Sure. Thank you, Michael. And really excited to talk about Itiviti. It's a strong complement to what we're doing. And as a reminder, its strength in front office and Europe and Asia really complements our strength in back office and North America. And we're really pursuing three growth opportunities there. There's an ongoing opportunity sort of -- Itiviti, without Broadridge, has just continued to take share in front office and its existing markets and solutions really based on the fact that the competitors are disinvesting. Medium term, we think there's a really nice opportunity to bring Itiviti to Broadridge clients in North America, leverage our strength in fixed income and other new asset classes.\nAnd then longer term, we talked about linking front and back office and really bringing data from the back office into the front and also making that whole front to back office more seamless and cost effective. So we are seeing really nice signs of affirmation of that. We're seeing really nice demand from clients to have discussions about that and continued interest in having alternatives to existing providers. So really high client engagement around that long-term thesis. And in the meantime, the integration is going well. The combined capital markets team, as I said in my remarks, is making great strides in the integration. We're seeing results that are on track with the expectations, including good contributions of sales revenue and bottom line. I'll just ask if Edmund wants to...",
+        "Answer(len)":245,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, thank you for taking my questions. Wanted to just start with an update on Itiviti. I know you guys have been working pretty hard at that and pretty hands on there. So just kind of an update in revenue generation, sales opportunity and anything on kind of the cost or operating margin side?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thank you for the question. I'm happy to update you on Itiviti. We've been working diligently to integrate the company and leverage its capabilities to drive growth.\n\nIn terms of revenue generation, we've seen a positive trend with a steady increase in sales. Our sales team has been actively engaging with clients, resulting in a growing pipeline of opportunities.\n\nThe cost and operating margin side has also shown improvement. We've implemented various cost optimization initiatives while maintaining a focus on delivering high-quality solutions. This has helped us improve our operating margin and overall profitability.\n\nOverall, we're pleased with the progress we've made with Itiviti. The integration is progressing well, and we're confident that it will contribute significantly to our long-term success.\n\nWe'll continue to keep you updated on our progress in future earnings calls. Thank you for your interest in Itiviti and our company.",
+        "Response Without KG(len)":145,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, thank you for taking my questions. Wanted to just start with an update on Itiviti. I know you guys have been working pretty hard at that and pretty hands on there. So just kind of an update in revenue generation, sales opportunity and anything on kind of the cost or operating margin side?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'tax rate', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding Itiviti, our efforts have been paying off. We've witnessed a steady rise in revenue generation and a promising pipeline of sales opportunities. However, it's worth noting that these positive developments have been accompanied by certain costs. As we continue to invest in Itiviti's growth, we've observed some upward pressure on the operating margin. Despite this, we're confident that these investments will bear fruit in the long run, propelling Itiviti towards profitability.",
+        "Response With KG(len)":72,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "recurring revenue"
+        ],
+        "Answer Found Words":[
+            "recurring revenue"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Got it. And then just a follow-up on the -- within wealth management, I mean, is it possible for the RBC deployment to go forward while you're still finishing up some of the UBS? Or is some of that development that you're doing with UBS going to be required to then convert RBC?",
+        "KG":"['efficiency ratio', 'investment management']",
+        "Answer":"That is a great question, and we are deep in discussion with both clients on that very topic because some of these components are -- maybe ready. And it may be simpler in RBC where they're already on our back office to implement some of the components and get them going. But we really need to work that through with both clients at this stage. It has always been our plan that it would be after UBS, but it's -- I think the order of that is something that is -- continues to evolve.",
+        "Answer(len)":94,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Got it. And then just a follow-up on the -- within wealth management, I mean, is it possible for the RBC deployment to go forward while you're still finishing up some of the UBS? Or is some of that development that you're doing with UBS going to be required to then convert RBC?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. Our deployment plans for RBC and UBS are being managed separately to ensure a smooth and successful transition for both institutions. While there may be some synergies and learnings that can be applied from our work with UBS to the RBC deployment, the specific development efforts required for each project are distinct. \n\nWe are confident in our ability to execute both deployments concurrently, leveraging our expertise and resources to deliver the best possible outcome for both clients. The RBC deployment is progressing well, and we remain committed to meeting the targeted timeline.",
+        "Response Without KG(len)":97,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Got it. And then just a follow-up on the -- within wealth management, I mean, is it possible for the RBC deployment to go forward while you're still finishing up some of the UBS? Or is some of that development that you're doing with UBS going to be required to then convert RBC?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['efficiency ratio', 'investment management']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the RBC deployment, we aim to proceed concurrently with the ongoing UBS integration. While there may be certain development aspects from UBS that can be leveraged for RBC, our teams are working diligently to ensure efficient progress on both fronts. This approach allows us to maximize our efforts and resources, driving timely and effective deployment across both platforms.",
+        "Response With KG(len)":59,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "back office"
+        ],
+        "Answer Found Words":[
+            "back office"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

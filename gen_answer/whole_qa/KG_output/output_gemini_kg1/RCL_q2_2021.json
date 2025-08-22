@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"OK. Understood. And then let me ask this maybe a little bit of a different way. But if you stay on the path that you are right now, and let's say the variant stuff doesn't take you guys down at all, but then you get, let's say, 80% of your capacity back in service by the end of year, I mean, is there any way you can help us think about when the overall company might be able to get to that very important breakeven level, whether that's in terms of EBITDA or free cash flow? Just because I think investors are -- continue to be concerned about potential raises down the road if something doesn't go right.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Sure, sure. That is a very fair question. And of course, it is very kind of early. But based on what we're seeing, the ramp-up of our business, I think we see ourselves being at cash flow positive in about six months as we ramp up the business.\nAnd keep in mind, when we say 80% of the fleet is back up and running at the end of the year, some of those ships are just going to be returning into service and there's a ramp-up period for those. But more or less, we kind of see ourselves about six months out from that breakeven point on a cash flow standpoint.",
+        "Answer(len)":111,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. Understood. And then let me ask this maybe a little bit of a different way. But if you stay on the path that you are right now, and let's say the variant stuff doesn't take you guys down at all, but then you get, let's say, 80% of your capacity back in service by the end of year, I mean, is there any way you can help us think about when the overall company might be able to get to that very important breakeven level, whether that's in terms of EBITDA or free cash flow? Just because I think investors are -- continue to be concerned about potential raises down the road if something doesn't go right.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. While we cannot provide specific guidance on the timeline to reach breakeven, we remain committed to achieving this milestone. We are confident that our focus on cost control, operational efficiency, and strategic initiatives will help us navigate the current challenges and position the company for long-term success. We are proactively managing our costs and expenses, implementing innovative revenue-generating initiatives, and optimizing our operations to improve margins. Additionally, we have taken steps to strengthen our balance sheet and secure additional sources of liquidity. We believe these efforts, combined with the expected recovery in demand, will enable us to overcome the near-term headwinds and drive the company toward profitability.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. Understood. And then let me ask this maybe a little bit of a different way. But if you stay on the path that you are right now, and let's say the variant stuff doesn't take you guys down at all, but then you get, let's say, 80% of your capacity back in service by the end of year, I mean, is there any way you can help us think about when the overall company might be able to get to that very important breakeven level, whether that's in terms of EBITDA or free cash flow? Just because I think investors are -- continue to be concerned about potential raises down the road if something doesn't go right.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. While it's certainly challenging to predict the exact timing of our breakeven point, I can provide some insights into potential scenarios based on our current trajectory and assumptions.\n\nIf we continue on our current path and successfully navigate the variant-related challenges, while simultaneously achieving 80% capacity restoration by year-end, we believe there's a possibility of reaching breakeven in terms of both EBITDA and free cash flow. However, it's important to note that this is contingent upon several factors, including the overall economic environment, industry dynamics, and any unforeseen circumstances.\n\nIn terms of EBITDA breakeven, we anticipate that we may be able to achieve this milestone sooner than free cash flow breakeven. This is primarily influenced by the timing of certain costs and investments, as well as the ramp-up in revenue as capacity increases.\n\nAs we progress towards breakeven, we remain focused on prudent cost management, optimizing our operations, and driving revenue growth. We are committed to achieving sustainable profitability and generating positive cash flow in the long term.\n\nWe understand the concerns of investors regarding potential raises down the road, and we are committed to maintaining a strong financial position. We will continue to monitor the situation closely and take appropriate actions to ensure the long-term success of our business.",
+        "Response With KG(len)":215,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "ramp up"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "ramp up"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

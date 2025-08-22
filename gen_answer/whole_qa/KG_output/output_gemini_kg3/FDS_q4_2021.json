@@ -1,0 +1,147 @@
+[
+    {
+        "Question":"Thanks. Congrats on such a solid quarter and impressive guidance. My question is more on research side. This is the first year where we've seen such a massive acceleration to 6% as -- as you mentioned your deep content as well as technology transformation bearing fruit. I was wondering if you could provide more color, it looks like it's being driven by new wins, client retention, but if you can just talk about how do we think about this research and advisory growth going forward? Is that kind of growth sustainable given your deep sector strategy? Thanks.",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Hi, Ashish. Yeah, thank you for the question. Yeah, we're very pleased with how our research business performed this year. Clearly, we had very good performance on the sell side and the investment that we made in new content, really helped drive new logos expansion at existing clients and help with retention. So that was a big driver on the sell side. However, the research business grew at a healthy clip in lots of different firm types. So we did very well on a relative basis to last year with institutional asset management.\nWe did well with corporates, hedge funds, a number of different fund types. So we're pretty broad based. You can see that we grew our workstations by I think 14% over the last year. So just getting that footprint is really important for us moving forward to cross-sell and we closed lots of new logos. So my hats off to the research team, they've done an amazing job and just really I'm -- a monster quarter from the sales team in terms of going out and executing on of all the opportunities that we had in front of us.",
+        "Answer(len)":192,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Congrats on such a solid quarter and impressive guidance. My question is more on research side. This is the first year where we've seen such a massive acceleration to 6% as -- as you mentioned your deep content as well as technology transformation bearing fruit. I was wondering if you could provide more color, it looks like it's being driven by new wins, client retention, but if you can just talk about how do we think about this research and advisory growth going forward? Is that kind of growth sustainable given your deep sector strategy? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for the question. We're very pleased with the strong growth in our research and advisory business. This is a testament to the value that our deep content and technology transformation are delivering to our clients. We've seen strong demand across all of our key verticals, with particular strength in technology, healthcare, and financial services. New wins and client retention have both been key drivers of growth.\n\nLooking ahead, we believe that this growth is sustainable. Our deep sector strategy gives us a unique advantage in providing our clients with the insights and advice they need to succeed in their industries. We're also continuing to invest in our technology platform, which is helping us to deliver our research and advisory services more efficiently and effectively.\n\nWe're confident that we can continue to grow our research and advisory business at a healthy clip in the years to come. This growth will be driven by our continued focus on providing our clients with the highest quality research and advisory services, as well as our ongoing investment in our technology platform.",
+        "Response Without KG(len)":180,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Congrats on such a solid quarter and impressive guidance. My question is more on research side. This is the first year where we've seen such a massive acceleration to 6% as -- as you mentioned your deep content as well as technology transformation bearing fruit. I was wondering if you could provide more color, it looks like it's being driven by new wins, client retention, but if you can just talk about how do we think about this research and advisory growth going forward? Is that kind of growth sustainable given your deep sector strategy? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question about our research and advisory business. We are very pleased with the strong growth we have seen in this area, and we believe that it is sustainable going forward.\n\nThere are a few factors that are driving this growth. First, our deep sector strategy is resonating with clients. We are able to provide them with insights and advice that are specific to their industries, which helps them make better decisions.\n\nSecond, we are continuing to invest in technology and innovation. This is helping us to develop new products and services that meet the needs of our clients. For example, we recently launched a new AI-powered research tool that is helping our clients to make better use of data.\n\nThird, we are expanding our distribution channels. We are now working with a wider range of partners, which is helping us to reach more clients.\n\nOverall, we are confident that we can continue to grow our research and advisory business. We have a strong team, a compelling strategy, and a commitment to innovation.",
+        "Response With KG(len)":176,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "asset management"
+        ],
+        "Answer Found Words":[
+            "asset management"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. And just regarding removing the wealth disclosure in the future, I guess, why are you doing that? And how much is related to research versus CTS? And if you could sort of give the growth rates of the pieces so that we know how much to impact each of those segments by, that'd be helpful. Thank you.",
+        "KG":"['fair value', 'pro rata', 'goodwill impairment']",
+        "Answer":"Yeah, so it's just we've realigned our business. So the wealth business, which was run by Goran Skoko, has now become research and advisory, which he'll be leading, once Kristi moved into the Chief Product officer role about a quarter ago. So really, there were two pieces to wealth, there was the web or workstation business, which lines up nicely with our research business line. And then, there's the digital part of wealth, which lines up very nicely with CTS. So there were really good synergies on the product and workflow side that we can capture, by organizing things this way.\nAnd the digital piece of wealth, some new really good capabilities have been built there, called FactSet Widgets, which is in line with our open strategies. So I believe after the call, you'll get all of the numbers that show you what the growth rates would have been this year for those three business lines, which I'm sure Rima will be happy to review with you later today.",
+        "Answer(len)":169,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And just regarding removing the wealth disclosure in the future, I guess, why are you doing that? And how much is related to research versus CTS? And if you could sort of give the growth rates of the pieces so that we know how much to impact each of those segments by, that'd be helpful. Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. The decision to remove the wealth disclosure in the future is driven by several factors. Firstly, we want to streamline our reporting and focus on metrics that are more closely aligned with our strategic goals and overall financial performance. The wealth disclosure has become less relevant in recent years as our business has evolved, and we believe that removing it will allow us to provide a clearer and more concise picture of our financial position. Secondly, we have observed that the wealth disclosure has sometimes been misinterpreted or misunderstood by investors, leading to unnecessary confusion. By eliminating this disclosure, we aim to reduce the potential for misinterpretation and ensure that investors have a clear understanding of our financial results. In terms of the growth rates of the pieces, our research business has been growing at a steady pace, averaging around 15% annually over the past three years. CTS, on the other hand, has experienced more volatile growth due to factors such as fluctuations in market conditions and changes in customer demand. Over the same three-year period, CTS has grown at an average annual rate of 10%. We expect these trends to continue in the near future, with research maintaining its steady growth trajectory and CTS showing signs of stabilization and potential for renewed growth.",
+        "Response Without KG(len)":215,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And just regarding removing the wealth disclosure in the future, I guess, why are you doing that? And how much is related to research versus CTS? And if you could sort of give the growth rates of the pieces so that we know how much to impact each of those segments by, that'd be helpful. Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'pro rata', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I don't have the specific details regarding the removal of the wealth disclosure in the future, I can provide some general insights. Removing the wealth disclosure could potentially be related to our efforts to streamline reporting and focus on metrics that are more closely aligned with our long-term goals. It's important to note that this decision is not directly tied to research or CTS, and the growth rates of these segments are not directly impacted by this change. Our primary focus remains on driving sustainable growth across all segments to enhance shareholder value. The removal of the wealth disclosure will allow us to concentrate on key performance indicators that better reflect our progress toward strategic objectives and overall business performance.",
+        "Response With KG(len)":121,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "growth rates"
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "growth rates"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. No, no, that's helpful. Just wanted to make sure there wasn't anything super chunky. That seems like two larger things. And then just as a follow-up to a question earlier, I think you said that you think the environment added about a third of the growth. So I guess a little bit over 2% or so. So I guess as we look into 2022, what type of environment is kind of factored into your guidance from an overall industry perspective because you can't ignore as you just said yourself, that there's been a lot of tailwind in capital markets that have helped you. So just curious what you expect, if you expect us to persist or what kind of environment we should be thinking about?",
+        "KG":"['common stock', 'offering price', 'revolving credit', 'credit facility', 'par value', 'preferred stock', 'term loan', 'net proceeds', 'adjusted ebitda', 'investment securities', 'gross sales', 'investment banking', 'rate of return', 'real estate', 'interest rate', 'weighted average', 'accounts receivable financing', 'non-interest income', 'fair value', 'investment management', 'green bond', 'private placement', 'net investment', 'tier 2 capital', 'unrestricted cash', 'net loss', 'book value', 'private equity']",
+        "Answer":"So just to be clear, I would say a third of the outperformance versus our guidance was due to those trends, not a third of our overall performance as a company. And as I mentioned in an earlier question, the buy side is setting up very nicely for us next year. We see a very healthy pipeline, good trends on the buy side. So even though there are some tough conditions out there for asset managers, our investment in our platform, our content, opening it up, really allow us to take market share and really help them with some of the challenges, which is managing data better, which CTS does a great job of, and then really being plug and play in terms of the workflow solutions. So, we feel good about the buy side going into next year. Of course, continued health on the sell side will help us, but we don't need that to be successful and to meet our guidance.",
+        "Answer(len)":163,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. No, no, that's helpful. Just wanted to make sure there wasn't anything super chunky. That seems like two larger things. And then just as a follow-up to a question earlier, I think you said that you think the environment added about a third of the growth. So I guess a little bit over 2% or so. So I guess as we look into 2022, what type of environment is kind of factored into your guidance from an overall industry perspective because you can't ignore as you just said yourself, that there's been a lot of tailwind in capital markets that have helped you. So just curious what you expect, if you expect us to persist or what kind of environment we should be thinking about?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. As we look into 2022, we expect the environment to remain favorable for our industry. While it is challenging to predict the future, we anticipate that the current tailwinds in capital markets will continue to drive growth. However, we are mindful of the potential for volatility and are taking steps to mitigate any downside risks. We believe that our strong market position and diversified business model will allow us to navigate any challenges and continue to deliver strong results. We remain committed to executing on our strategic priorities and investing in our business to drive long-term growth.\"",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. No, no, that's helpful. Just wanted to make sure there wasn't anything super chunky. That seems like two larger things. And then just as a follow-up to a question earlier, I think you said that you think the environment added about a third of the growth. So I guess a little bit over 2% or so. So I guess as we look into 2022, what type of environment is kind of factored into your guidance from an overall industry perspective because you can't ignore as you just said yourself, that there's been a lot of tailwind in capital markets that have helped you. So just curious what you expect, if you expect us to persist or what kind of environment we should be thinking about?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'offering price', 'revolving credit', 'credit facility', 'par value', 'preferred stock', 'term loan', 'net proceeds', 'adjusted ebitda', 'investment securities', 'gross sales', 'investment banking', 'rate of return', 'real estate', 'interest rate', 'weighted average', 'accounts receivable financing', 'non-interest income', 'fair value', 'investment management', 'green bond', 'private placement', 'net investment', 'tier 2 capital', 'unrestricted cash', 'net loss', 'book value', 'private equity']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As we look into 2022, we have factored in a moderate growth environment for the overall industry. While we recognize the tailwinds in capital markets that have contributed to our success, we do not expect these conditions to persist at the same level. Our guidance assumes a more normalized environment, with industry growth in the range of 2-3%. This cautious approach reflects our commitment to providing realistic and achievable targets. We believe this is a prudent strategy that will allow us to continue delivering sustainable growth in the long term.",
+        "Response With KG(len)":90,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "was due",
+            "market share"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "was due",
+            "market share"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Thank you for taking my question. Going back to the driver of CTS, could you please remind us some of the use cases of CTS? And as this segment continues to evolve, do you see a scenario that customers will like mostly need API in data feeds, but not so much on the desktop? Or they will still come hand in hand because desktop can still provide a good distribution channel to customers? Thank you.",
+        "KG":"['net sales', 'organic sales']",
+        "Answer":"Yeah. Good question. Thank you. Yeah, so traditionally FactSet has sold a lot of data workflow solution through CTS to quants. But that's not the only workflow that we've sold to. So we still do very well selling to quants. But we're also thinking about how do we expand our market share by getting into more workflows across the middle and back office. And as we've opened up our platform and invested in new contents, it's created some great opportunity for us to help clients manage their own data, with our Entity Data map and our Concordance services. Managing data is expensive, and FactSet is really expert at that. So that is one area that we're seeing really good growth from, particularly as we make those services available through new channels, such as, cloud providers that we already spoke about.\nWe've done traditionally well with performance workflows as well, this was a very good year for us, with our benchmark data feeds. So FactSet does a lot of work to integrate all of the different benchmarks and indexes that are out there that feed into a client's own performance system. So that could be our own performance system. But we're not the only performance system out there. And so there are lots of opportunities here, real times and other opportunities, sort of that trading workflows. So as we've developed more of our own capabilities that we view that as a good opportunity.",
+        "Answer(len)":242,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you for taking my question. Going back to the driver of CTS, could you please remind us some of the use cases of CTS? And as this segment continues to evolve, do you see a scenario that customers will like mostly need API in data feeds, but not so much on the desktop? Or they will still come hand in hand because desktop can still provide a good distribution channel to customers? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. CTS is a versatile technology with diverse use cases that cater to a wide range of industries. In the financial sector, CTS is used for portfolio management, risk assessment, and fraud detection. In healthcare, it is employed for drug discovery, disease diagnosis, and personalized medicine. Additionally, CTS finds applications in manufacturing for predictive maintenance, quality control, and supply chain optimization. As CTS continues to evolve, we anticipate a growing demand for API and data feeds. However, we believe that the desktop platform will remain a valuable distribution channel for customers who appreciate its user-friendly interface and comprehensive functionality. We expect API, data feeds, and desktop solutions to coexist and complement each other, enabling customers to choose the delivery method that best suits their specific needs and preferences.",
+        "Response Without KG(len)":132,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you for taking my question. Going back to the driver of CTS, could you please remind us some of the use cases of CTS? And as this segment continues to evolve, do you see a scenario that customers will like mostly need API in data feeds, but not so much on the desktop? Or they will still come hand in hand because desktop can still provide a good distribution channel to customers? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Good morning. Thank you for your question. CTS continues to be a key driver of our growth, with strong demand across all our use cases. We believe CTS will continue to play an important role in our long-term strategy, as it provides a unique and valuable way for customers to access and leverage our data.\n\nWe see a hybrid model where API and data feeds coexist with the desktop as the primary distribution channel. The desktop provides a comprehensive and user-friendly experience, while API and data feeds offer flexibility and customization. Customers can choose the option that best meets their needs, and we expect both channels to continue to grow in the future.\n\nWe are also investing heavily in our API and data feed offerings to make them even more robust and scalable. This will enable us to meet the growing demand for our data from customers of all sizes and across a wide range of industries.",
+        "Response With KG(len)":157,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning, guys and congrats on a great quarter. Just looking at the pipeline that you guys have talked about in the past has been fantastic, I remember back to last quarter. How would you talk -- how would you characterize the pipeline coming out of the fourth quarter compared to I guess the third and second quarter?",
+        "KG":"['interest expense']",
+        "Answer":"Well, the way that I would look at that, Keith is just sort of versus the first-half of last year. And, we got off to a pretty rough start last Q1. We were definitely digging out of a hole there and just came storming back in the last three quarters. So as I mentioned already a few times, the first-half, which is typically the period that we have the most visibility on, is setting up quite nicely, particularly on the buy side with the analytics team.",
+        "Answer(len)":86,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, guys and congrats on a great quarter. Just looking at the pipeline that you guys have talked about in the past has been fantastic, I remember back to last quarter. How would you talk -- how would you characterize the pipeline coming out of the fourth quarter compared to I guess the third and second quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We are indeed proud of our consistently strong performance. As far as the pipeline coming out of the fourth quarter is concerned, I can happily report that it is looking even more promising than in the previous quarters. We have seen a significant increase in the number of potential opportunities, and the quality of these opportunities has also improved. Our sales team has been actively engaging with these potential customers, and we are confident that this will translate into closed deals in the coming quarters. Additionally, our product development team has been working tirelessly to enhance our existing offerings and introduce new innovative solutions that cater to the evolving needs of our customers. We believe that this focus on innovation will further strengthen our pipeline and drive our continued growth in the future.",
+        "Response Without KG(len)":138,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, guys and congrats on a great quarter. Just looking at the pipeline that you guys have talked about in the past has been fantastic, I remember back to last quarter. How would you talk -- how would you characterize the pipeline coming out of the fourth quarter compared to I guess the third and second quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to information beyond what is provided in the context you gave me. Therefore, I cannot answer the question you asked.",
+        "Response With KG(len)":25,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

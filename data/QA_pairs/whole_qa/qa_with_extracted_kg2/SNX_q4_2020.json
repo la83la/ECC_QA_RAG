@@ -1,0 +1,110 @@
+{
+  "SNX_q4_2020.txt": {
+    "0": {
+      "question": "Got it, OK. Thank you. And then on the revenue recognition change with the HIVE [Phonetic] customer. I understand the lower revenue, how does that impact your gross profit dollars and operating profit dollars because I imagine there were some margin that you made on some of the pass-through of those components. I know there is a carrying cost [indecipherable] recently and you did mention that earlier, but could you just quantify that any impact on the operating margin or operating profits?",
+      "answer": [
+        "Hey Matt, this is Marshall, yes, our expectations are that operating profit dollars are anticipated to grow. Operating margin will improve and don't lose sight what Dennis had mentioned to you that we will see overall working capital needs go down, which will help our debt level and lower our interest expense."
+      ],
+      "KG_terms": [
+        "operating income",
+        "operating margin",
+        "gross margin",
+        "operating profit",
+        "cash flow",
+        "profit margin",
+        "operating earnings",
+        "adjusted ebitda",
+        "organic growth",
+        "supply chain",
+        "operating expense",
+        "operating leverage",
+        "net debt",
+        "ebitda margin",
+        "risk management",
+        "organic sales",
+        "leverage ratio",
+        "financial performance",
+        "net sales",
+        "trailing 12 months",
+        "non-gaap earnings",
+        "run rate",
+        "non - gaap income",
+        "capital employed"
+      ],
+      "question_terms": [
+        "revenue recognition",
+        "gross profit",
+        "operating margin",
+        "operating profit"
+      ],
+      "answer_terms": [
+        "interest expense",
+        "operating profit"
+      ],
+      "in_A_in_Q": [
+        "operating profit"
+      ],
+      "in_A_not_in_Q": [
+        "interest expense"
+      ]
+    },
+    "1": {
+      "question": "Good afternoon, this is Madison on for Adam and thanks for taking my questions. Marshall, I know it's early, but I was hoping you could help us better understand some of the balance sheet dynamics between the two businesses, maybe anything related to cash conversion cycle and how can we think about the allocation of debt between the businesses post spin?",
+      "answer": [
+        "Yeah, we expect it to be about 50-50. In our prepared remarks and in what I had said, we absolutely believe given where we're projecting in terms of strong balance sheets for both entities, additional improvement in operating performance and cash flow. So that will only bolster that comment."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "marketable securities",
+        "net interest income",
+        "net debt",
+        "book value",
+        "cash equivalents",
+        "short-term investments",
+        "operating activities",
+        "capital markets",
+        "credit facility",
+        "net cash",
+        "interest expense",
+        "share repurchase",
+        "deferred revenue",
+        "pro forma",
+        "debt-to-capital ratio",
+        "net interest margin",
+        "unrestricted cash",
+        "net debt-to-ebitda ratio",
+        "adjusted ebitda",
+        "foreign exchange",
+        "tax credit",
+        "credit rating",
+        "first mortgage",
+        "long-term debt",
+        "corporate finance",
+        "top line",
+        "unsecured debt",
+        "efficiency ratio",
+        "run rate",
+        "interest rate",
+        "tier 1 capital",
+        "funded debt",
+        "liquidity ratio",
+        "purchase price",
+        "level 3 assets",
+        "net premiums written",
+        "level 3",
+        "revolving credit",
+        "net interest revenue"
+      ],
+      "question_terms": [
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow"
+      ]
+    }
+  }
+}

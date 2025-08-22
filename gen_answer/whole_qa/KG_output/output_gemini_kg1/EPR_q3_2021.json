@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hi. This is Ki Bin. A quick question first. will your leverage ratio be debt plus preferred to EBITDA by end of the year on a kind of normalized basis?",
+        "KG":"['cash flow', 'balance sheet']",
+        "Answer":"Yeah. The good news is our leverage should be back in our range of five to five-six, so call it will be -- should be in the mid-fives in fourth quarter and our AFFO payout ratio will be in the low 70. So we're kind of going to get back to normal as far as our leverage. And, of course, as we further annualize next year, investments aside, that will go down further.",
+        "Answer(len)":73,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. This is Ki Bin. A quick question first. will your leverage ratio be debt plus preferred to EBITDA by end of the year on a kind of normalized basis?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. Our goal is to achieve a normalized leverage ratio of debt plus preferred to EBITDA by the end of the year. We recognize the importance of maintaining a healthy balance sheet and are committed to reducing our debt levels. We have been taking steps to improve our operating efficiency and profitability. Additionally, we are exploring strategic opportunities, such as potential divestitures, to further strengthen our financial position. We believe that these efforts will enable us to reach our target leverage ratio and position the company for long-term success.\"",
+        "Response Without KG(len)":93,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. This is Ki Bin. A quick question first. will your leverage ratio be debt plus preferred to EBITDA by end of the year on a kind of normalized basis?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'balance sheet']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I am unable to answer your question based on the provided knowledge graph, as it does not contain information on the leverage ratio, debt, preferred EBITDA, cash flow, or balance sheet.",
+        "Response With KG(len)":32,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "payout ratio"
+        ],
+        "Answer Found Words":[
+            "payout ratio"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

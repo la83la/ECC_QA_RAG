@@ -1,0 +1,74 @@
+{
+  "EW_q4_2021.txt": {
+    "0": {
+      "question": "Hi. Good afternoon, everyone. Thanks for taking the question. Just a question on PASCAL and how to think about the go-to-market strategy here in the U.S.\nIn Europe, you guys have obviously been getting a price premium the trial powered for noninferiority. So I'm curious if you could might comment a little bit more on how you expect to get a premium here as well in the U.S.? Or if we should be thinking about that a little bit differently? Are there things that we could look for in the data when we do see it, that could give us a little bit more comfort that you will be able to successfully get that premium? And I have one follow-up. Thanks.",
+      "answer": [
+        "Thanks, Danielle. I mean, first and foremost, when we come to the U.S. we're going to do -- we're going to run some of the exact same playbook that we have in Europe, which is to really focus on physician training, getting great real-world results, making sure that we get patient -- excellent patient outcomes every time we do this. We're going to probably tend to be staying in the places where people have real experience.\nI don't know that we have a pricing policy that's been established for the U.S. launch at this point. And so we'll tell you about that once it's clear. But our focus is going to be on doing great cases for a while."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "which is"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    },
+    "1": {
+      "question": "OK. And maybe just quickly for Scott. Scott, in describing the factors impacting gross margin, you didn't mention inflationary pressures. And just wondering, are you not seeing it? Or is it just not material to the business right now?",
+      "answer": [
+        "Thanks for the question. We are seeing inflationary pressures in a couple of areas. One is just wage rates around the world. There's upward pressure and then, of course, materials and supplies.\nAnd so we're managing through those. Our biggest priority has been making sure that we can deliver our finished goods, our life-saving therapies to hospitals around the world. And we're really proud of our global supply chain team that's been able to navigate the challenges from shortages to logistics and still continue to be able to meet demand. And so we'll deal with the inflation.\nIt's in our 78 to 79% gross margin guidance for the year, but we're feeling like we know what needs to get done."
+      ],
+      "KG_terms": [
+        "gross profit",
+        "operating income",
+        "operating margin",
+        "profit margin",
+        "net sales",
+        "operating profit",
+        "adjusted ebitda",
+        "gross profit margin",
+        "operating earnings",
+        "ebitda margin",
+        "unearned income",
+        "pro forma",
+        "accelerated depreciation",
+        "income tax",
+        "cost of revenue",
+        "adjusted ebitda margin",
+        "income margin",
+        "our net",
+        "operating profit margin",
+        "our lifo",
+        "real estate",
+        "operating activities",
+        "financial statements",
+        "discontinued operations",
+        "tax expense",
+        "net cash",
+        "annual report",
+        "foreign exchange",
+        "goodwill impairment"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": [
+        "supply chain"
+      ]
+    }
+  }
+}

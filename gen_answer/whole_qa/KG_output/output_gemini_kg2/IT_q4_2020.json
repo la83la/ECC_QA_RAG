@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Hey, guys. Good morning. So the -- I just -- I'm having a hard time understanding 9.5% Research revenue growth in the guidance relative to the Q4 contract value of 11.7%. I think, Craig, in your preamble to the guidance, you even said that, and I quote ending CV is the good leading indicator of the trend in that business. So why 9.5% versus 11.7% and sort of what's going on there? I think we need more color.",
+        "KG":"['real estate']",
+        "Answer":"Yeah, sure, of course. Good morning, Gary. So I guess two things I know. One is there is often, if you look back historically, a little bit of a gap between the kind of point, contract value endpoint and where Research revenue growth ends up. And there's a couple of things driving that. First is really the timing of when contract value growth comes in over the course of the upcoming year in 2020. And so we've modeled in our best estimate of where we think that revenue and NCVI is going to come and when it's going to come and that has an impact on the overall growth rates.\nThe second thing I'd note is, within that Research revenue number is a decent amount of non-subscription revenue in our revenue disclosures. It's the kind of point in time Revenue as opposed to the overtime revenue. And so we have certain product lines in there that are growing fast and help with the overall growth rates. We have other product lines that we are managing down or flat to declining over time. That also impacts the Research revenue growth rate. So I guess what I'd say is, where we stand today based on everything we're seeing and the way we've modeled in, our NCVI by quarter and modeled in new business and renewal rates, 9.5% is our best point estimate of where Research revenue is going to end up.",
+        "Answer(len)":239,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, guys. Good morning. So the -- I just -- I'm having a hard time understanding 9.5% Research revenue growth in the guidance relative to the Q4 contract value of 11.7%. I think, Craig, in your preamble to the guidance, you even said that, and I quote ending CV is the good leading indicator of the trend in that business. So why 9.5% versus 11.7% and sort of what's going on there? I think we need more color.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. I recognize the disparity between the 9.5% Research revenue growth in the guidance and the Q4 contract value of 11.7%. While ending contract value is a good leading indicator of the trend in our business, it doesn't solely determine revenue growth. There are several contributing factors to this difference:\n\n1. Contract Timing: The timing of contract execution and revenue recognition can impact the alignment between ending contract value and revenue growth. Not all contracts signed in Q4 will have immediate revenue impact in the following quarters due to varying project schedules and milestones.\n\n2. Project Mix: The composition of our Research projects can influence revenue growth. Certain projects may have longer implementation cycles, while others may have more immediate revenue recognition. The mix of projects in Q4 may have skewed towards those with longer timelines.\n\n3. Revenue Recognition Policies: Our revenue recognition policies, which comply with GAAP, dictate the timing and conditions under which revenue can be recognized. These policies may result in revenue being recognized over multiple periods, not necessarily coinciding with the timing of contract signings.\n\n4. Customer-Specific Factors: Some of our customers may have unique requirements or circumstances that affect the pace of project execution and revenue recognition. Delays or changes in project scope can impact the alignment between contract value and revenue growth.\n\n5. External Factors: Economic conditions, industry trends, and regulatory changes can also influence the pace of Research revenue growth. These factors can impact customer spending patterns and project timelines.\n\nOverall, the 9.5% Research revenue growth in the guidance is a result of the combined effect of these factors. While ending contract value provides valuable insights, it's important to consider the broader context and dynamics that shape revenue growth. Our focus remains on executing our strategy, delivering value to our customers, and driving long-term growth.",
+        "Response Without KG(len)":306,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, guys. Good morning. So the -- I just -- I'm having a hard time understanding 9.5% Research revenue growth in the guidance relative to the Q4 contract value of 11.7%. I think, Craig, in your preamble to the guidance, you even said that, and I quote ending CV is the good leading indicator of the trend in that business. So why 9.5% versus 11.7% and sort of what's going on there? I think we need more color.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['real estate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the question refers to Research revenue growth, the provided context does not contain information pertaining to real estate, so I am unable to provide an answer.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "growth rate",
+            "growth rates"
+        ],
+        "Answer Found Words":[
+            "growth rate",
+            "growth rates"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

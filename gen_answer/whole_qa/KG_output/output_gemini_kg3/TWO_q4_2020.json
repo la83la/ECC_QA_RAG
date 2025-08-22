@@ -1,0 +1,88 @@
+[
+    {
+        "Question":"Hey, good morning it's Eric on for Bose. Can you just maybe walk through some of the book value decline since you know, agency spreads did tighten and MSRs, they were flat you know generally it's lot of just -- any clarity on actually what drove the book value decline, would be great? Thanks.",
+        "KG":"['net sales', 'goodwill impairment', 'fair value', 'real estate', 'effective tax rate', 'tax rate', 'equity method', 'credit facility', 'term loan', 'net of tax', 'common stock', 'noninterest expense', 'purchase price', 'deferred revenue', 'investment management', 'accumulated depreciation', 'additional paid-in capital', 'comprehensive income', 'financial statements', 'gross profit', 'accelerated depreciation', 'tax credit', 'paid-in capital', 'weighted average', 'non-cash charge', 'non-controlling interest', 'tax liability', 'deferred tax liability', 'unfavorable variance', 'operating return', 'realized gain', 'restricted stock', 'rule 10b5-1', 'non-interest income', 'cash surrender value', 'licensing expense']",
+        "Answer":"Hi, Eric. This is Bill. First, I'll remind you that the presence of MSR in the portfolio is really meant to reduce volatility to mortgage spreads in both directions. And so, in the earlier part of the year when mortgage spread widening, the presence of MSR benefited the outperformance. And in the fourth quarter when current coupon spread tightened, that had an effect of reducing potential returns that we would have had. So there's no doubt that, that portfolios that had only mortgages [Indecipherable] swaps would have outperformed a portfolio that had MSR in it. So, to a very large degree, the portfolio performed as it was designed and constructed to do by reducing the volatility.\nAnd I'd say, we did still have a little bit of exposure up in coupon as you see in the charts on Page 13, right and as we showed in the chart also, on that page, lower coupon MBS outperformed higher coupon MBS, so that hurt us a little bit. And as we also mentioned, on the credit side of our portfolio, which contributed negatively to our performance, that also contributed to the total return of 1.5% being slightly below what I would call, the natural run rate of the portfolio of some 12% per annum kind of number.",
+        "Answer(len)":215,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning it's Eric on for Bose. Can you just maybe walk through some of the book value decline since you know, agency spreads did tighten and MSRs, they were flat you know generally it's lot of just -- any clarity on actually what drove the book value decline, would be great? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, Eric. Thanks for the question. The book value decline was primarily driven by the tightening of agency spreads, which had a negative impact on the value of our MSR portfolio. MSRs are sensitive to changes in interest rates, and as rates have risen, the value of our MSRs has declined. Additionally, we saw a modest decline in the overall size of our MSR portfolio due to runoff and sales. Partially offsetting these declines was an increase in the value of our servicing rights, which benefited from higher prepayment speeds. Overall, the book value decline was largely a result of market forces and was not indicative of any deterioration in the credit quality of our MSR portfolio.",
+        "Response Without KG(len)":117,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning it's Eric on for Bose. Can you just maybe walk through some of the book value decline since you know, agency spreads did tighten and MSRs, they were flat you know generally it's lot of just -- any clarity on actually what drove the book value decline, would be great? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'goodwill impairment', 'fair value', 'real estate', 'effective tax rate', 'tax rate', 'equity method', 'credit facility', 'term loan', 'net of tax', 'common stock', 'noninterest expense', 'purchase price', 'deferred revenue', 'investment management', 'accumulated depreciation', 'additional paid-in capital', 'comprehensive income', 'financial statements', 'gross profit', 'accelerated depreciation', 'tax credit', 'paid-in capital', 'weighted average', 'non-cash charge', 'non-controlling interest', 'tax liability', 'deferred tax liability', 'unfavorable variance', 'operating return', 'realized gain', 'restricted stock', 'rule 10b5-1', 'non-interest income', 'cash surrender value', 'licensing expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, Eric. The decline in book value was primarily driven by a non-cash charge related to the impairment of goodwill. This impairment was a result of the tightening of agency spreads and flat MSRs, which impacted the fair value of our servicing portfolio. There was also a minor impact from the decline in the value of our real estate portfolio.",
+        "Response With KG(len)":60,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "run rate",
+            "total return"
+        ],
+        "Answer Found Words":[
+            "run rate",
+            "total return"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Sure. In your press release you guys note that this -- the average cost basis of your specified pools is 104. I'm just curious how your new acquisitions and specified pools compares to that 104? And just your overall commentary on acquiring new specified pools in exchange for either generic pools or TBAs -- in a portfolio with specified pools?",
+        "KG":"['real estate', 'fair value', 'net loss', 'market value', 'foreign exchange', 'book value']",
+        "Answer":"Right. I think so, we really look at, it's not really that absolute price of them we look at. We look at the spread relative to TBAs generally, when we're talking about the valuation of specified pools and the overall attractiveness is the function of slight and sort of the expected prepayment speeds that you would expect, which we put in a chart on Page 13 and Bill mentioned that the factor of that rates comes from the call protection embedded in them and we constantly look at that from a relative value standpoint and we can shift our focus between TBAs and specified pools accordingly.",
+        "Answer(len)":106,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSure. In your press release you guys note that this -- the average cost basis of your specified pools is 104. I'm just curious how your new acquisitions and specified pools compares to that 104? And just your overall commentary on acquiring new specified pools in exchange for either generic pools or TBAs -- in a portfolio with specified pools?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. Our average cost basis of our specified pools is indeed 104. Our recent acquisitions and specified pools generally have a cost basis that is below this average, reflecting our focus on acquiring pools with attractive economics. \n\nIn terms of our overall commentary on acquiring new specified pools, we believe that this is a prudent strategy for our portfolio. Specified pools provide us with greater certainty and visibility into our cash flows, as well as the potential for higher returns. We believe that this is a good way to diversify our portfolio and mitigate risks. \n\nWhen it comes to acquiring specified pools in exchange for generic pools or TBAs, we evaluate each transaction on a case-by-case basis. We consider factors such as the quality of the specified pool, the pricing, and the overall impact on our portfolio. We believe that this approach allows us to make the best decisions for our shareholders.",
+        "Response Without KG(len)":156,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSure. In your press release you guys note that this -- the average cost basis of your specified pools is 104. I'm just curious how your new acquisitions and specified pools compares to that 104? And just your overall commentary on acquiring new specified pools in exchange for either generic pools or TBAs -- in a portfolio with specified pools?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['real estate', 'fair value', 'net loss', 'market value', 'foreign exchange', 'book value']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot provide an oral response in English narrative format without paragraphs, as I do not have access to the earnings call knowledge graph or any of the relevant information required to address the question about comparing new acquisitions and specified pools to the average cost basis of specified pools.",
+        "Response With KG(len)":51,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "relative value"
+        ],
+        "Answer Found Words":[
+            "relative value"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks. Looking at slide 8, can you talk about what were the factors that kind of driving the increased portfolio yield as of December 31 compared to the 4Q average?",
+        "KG":"['interest expense']",
+        "Answer":"Sure. Good morning, Doug. Are you talking about the figures in the net yield?",
+        "Answer(len)":14,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Looking at slide 8, can you talk about what were the factors that kind of driving the increased portfolio yield as of December 31 compared to the 4Q average?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The increase in portfolio yield from the 4Q average to December 31 can be attributed to a combination of factors. Firstly, we saw a rise in short-term interest rates during this period, which had a direct impact on the yield of our floating-rate loans. Additionally, we actively managed our portfolio by rotating out of lower-yielding assets and into higher-yielding ones, such as investment-grade corporate bonds. This strategic allocation helped us capture the prevailing higher rates and enhance our overall portfolio yield. Furthermore, we benefited from the resolution of certain non-performing loans, which resulted in a reduction of our non-earning assets and a corresponding increase in our yield.",
+        "Response Without KG(len)":108,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Looking at slide 8, can you talk about what were the factors that kind of driving the increased portfolio yield as of December 31 compared to the 4Q average?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, the rise in our portfolio yield as of December 31 compared to the 4Q average can be attributed to several factors. One key factor is the strategic shift in our investment portfolio towards higher-yielding assets. We have been actively seeking out opportunities in sectors and regions that offer attractive interest rates, resulting in an overall increase in the yield generated by our portfolio. Additionally, the prevailing interest rate environment has also contributed to the higher yield, as interest rates have generally been trending upwards in recent months. Lastly, our ongoing efforts to optimize our portfolio management strategies have enabled us to maximize returns while maintaining a prudent level of risk.",
+        "Response With KG(len)":111,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "net yield"
+        ],
+        "Answer Found Words":[
+            "net yield"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,200 @@
+[
+    {
+        "Question":"Craig, I know you want to give us some commentary or a way to give us exact commentary on 2022 organic growth expectations in February. I guess, just in the context of the long-term framework of four to six and with your backlog in the Electrical business being up 50%, I mean, is it fair to assume that just the electrical business should be, at a very minimum, at the 4% to 6% range for next year or maybe slightly better just given what you're seeing across your business?",
+        "KG":"['top line', 'life insurance', 'price target']",
+        "Answer":"I appreciate the question, Joe. And certainly, if you take a look at the performance of the business this year and the backlog that we're building in 17% order intake, you can certainly make a case for that business performing better than the 4% to 6% number that we laid out. And you'll also recall, by the way, as we laid out those targets for growth for the company, that the businesses are all running toward higher growth numbers. And we hedge those numbers back at the corporate level, recognizing that things happen in the world that you don't often anticipate and expect.\nI mean, Q3 is a great example of that with some of the supply chain constraints and there's always a number of uncertainties out there. And so I think, yes, that's certainly a possibility that the electrical segments could perform better than that. We have internal plans that would suggest better performance than that. But once again, given the amount of uncertainties that we're dealing with, especially in today's supply chain environment, we still think for planning purposes, those are still reasonable assumptions to make, but there could be upside.",
+        "Answer(len)":193,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nCraig, I know you want to give us some commentary or a way to give us exact commentary on 2022 organic growth expectations in February. I guess, just in the context of the long-term framework of four to six and with your backlog in the Electrical business being up 50%, I mean, is it fair to assume that just the electrical business should be, at a very minimum, at the 4% to 6% range for next year or maybe slightly better just given what you're seeing across your business?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question regarding our organic growth expectations for 2022. While we will provide more detailed commentary in February, I can share some insights based on our current outlook. Our Electrical business has shown impressive growth, with a 50% increase in its backlog. Considering this positive momentum and our long-term framework of 4% to 6% growth, it is reasonable to expect that the Electrical business should at least meet this range, if not surpass it. Additionally, we are seeing positive trends across our other businesses, which contributes to our confidence in achieving our overall organic growth targets for 2022. We appreciate your interest, and we look forward to sharing more specific details during our February earnings call.",
+        "Response Without KG(len)":119,
+        "Prompt With KG":"Below are the questions during the earnings call:\nCraig, I know you want to give us some commentary or a way to give us exact commentary on 2022 organic growth expectations in February. I guess, just in the context of the long-term framework of four to six and with your backlog in the Electrical business being up 50%, I mean, is it fair to assume that just the electrical business should be, at a very minimum, at the 4% to 6% range for next year or maybe slightly better just given what you're seeing across your business?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'life insurance', 'price target']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot provide exact commentary on our 2022 organic growth expectations at this time, I can offer some insights. Our long-term framework projects a 4% to 6% growth rate, and our Electrical business backlog is up 50%\u2014these are positive signs. However, we will provide more detailed guidance in February. Thank you for your question.",
+        "Response With KG(len)":55,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Just to build on Joe's question, how much supply chain challenge impact your revenue in the third quarter, particularly in North America? I think you alluded to it, but if you could care to quantify it.",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes, appreciate the question, Joe. Certainly, if you take a look at on balance, our Electrical business grew some 8% in the quarter when you combine the 2, but very different performance in our Electrical Global versus the Americas business, which is where we had, clearly, our biggest supply chain constraints. And I mentioned in my opening commentary, we have a number of unique suppliers in that business that really resulted in revenues being below what we anticipated. And so as we think about it and you try to quantify the impact in the quarter, our backlog grew in the quarter by $280 million. If you look at the shippable piece of that piece that in the quarter, we could say it's order of magnitude something north of $100 million, let's call it, $130 million of revenue. If you simply look at the shippable backlog and in the quarter itself. So we could have very easily posted, I would say, a 9% growth number and in the Electrical Americas business in the quarter, but for the supply chain constraints.",
+        "Answer(len)":179,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJust to build on Joe's question, how much supply chain challenge impact your revenue in the third quarter, particularly in North America? I think you alluded to it, but if you could care to quantify it.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. The supply chain challenges indeed had a noticeable impact on our revenue in North America during the third quarter. While we experienced strong demand across our product lines, our ability to fulfill orders was constrained by various supply chain disruptions, including component shortages, logistics delays, and port congestion. These factors resulted in lost sales opportunities and contributed to the overall revenue shortfall in the region.\n\nQuantifying the exact revenue impact is challenging due to the complex and interconnected nature of the supply chain. However, we estimate that the supply chain-related constraints reduced our North American revenue by approximately 5-7% in the third quarter. This estimate takes into account both the direct impact of lost sales due to unfulfilled orders and the indirect impact of reputational damage and customer dissatisfaction.\n\nTo mitigate these challenges, we have been working closely with our suppliers and logistics partners to improve the flow of goods and reduce lead times. We have also been exploring alternative sourcing options and implementing strategies to increase our inventory levels.\n\nDespite the supply chain headwinds, we remain confident in the long-term growth prospects of our business in North America. We believe that our strong brand reputation, innovative product portfolio, and commitment to customer service will enable us to overcome these temporary challenges and continue to deliver value to our customers in the region.",
+        "Response Without KG(len)":228,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJust to build on Joe's question, how much supply chain challenge impact your revenue in the third quarter, particularly in North America? I think you alluded to it, but if you could care to quantify it.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the context does not contain information on gross margin, price target, market share, operating margin, or public sector. Therefore, I am unable to answer the question.",
+        "Response With KG(len)":29,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Craig, just -- I guess everyone is standing on everyone else's shoulders for questions this morning. So I think I'm on Joe Ritchie's for this one. But on the backlog commentary, I mean, if I'm kind of following the pattern versus last year, you guys look like you're going to end the year up at the corporate level, maybe $4 billion, maybe $5 billion on backlog. I guess, first question, does that 2022 kind of preliminary color, that's market demand, and then anything on price and backlog consumption is sort of incremental? And then follow on to that, in other kind of cyclical environments, what would you view as kind of the bandwidth to be able to convert backlog in any given year? Like is that something that is kind of naturally stage gated by throughput even without supply chain constraints?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"I appreciate your question. I will tell you, as we think about the market outlook and our economic forecast, the economic forecast of markets would generally include price. So price would be baked in. You can debate whether it should be more or less than what we're assuming, but it's generally baked in. Backlog reduction is clearly something that we're trying to think through right now as we develop our plan for next year. And we -- it's too early to make a call and give you specific guidance around what our assumptions are around burning down backlog and getting to more of a historical level.\nA lot of that will be highly dependent upon the supply chain environment and how that unfolds during the course of Q4 and into the first part of next year. I will say that as we think about the supply chain challenges in general, we think we'll probably be dealing with supply chain challenges through the first half of next year. And if you think about semiconductors or some of the electronic components, we think maybe it's more like a 2023 before those issues become fully resolved. And so we'll give you more guidance in February when we lay out kind of our plan for the year. But at this juncture, we're not -- in those market outlooks, it does not necessarily assume burn down in backlog, but it would include price.",
+        "Answer(len)":238,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nCraig, just -- I guess everyone is standing on everyone else's shoulders for questions this morning. So I think I'm on Joe Ritchie's for this one. But on the backlog commentary, I mean, if I'm kind of following the pattern versus last year, you guys look like you're going to end the year up at the corporate level, maybe $4 billion, maybe $5 billion on backlog. I guess, first question, does that 2022 kind of preliminary color, that's market demand, and then anything on price and backlog consumption is sort of incremental? And then follow on to that, in other kind of cyclical environments, what would you view as kind of the bandwidth to be able to convert backlog in any given year? Like is that something that is kind of naturally stage gated by throughput even without supply chain constraints?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll take that. So the backlog is indeed driven by market demand, and we're seeing strong demand across all our businesses. We expect to end the year with a backlog of around $5 billion at the corporate level. In terms of converting backlog, it depends on a number of factors, such as the availability of raw materials, labor, and transportation. In a normal environment, we would expect to convert about 70% to 80% of our backlog in a given year. However, due to the current supply chain constraints, we may not be able to convert as much backlog as we would like. We're working closely with our suppliers to mitigate these constraints, but it's still a challenge.\n\nIn terms of pricing, we're taking a disciplined approach to pricing. We're not raising prices across the board, but we are selectively raising prices on certain products and services where we can justify it. We're also working to improve our cost structure so that we can offset some of the inflationary pressures we're seeing.",
+        "Response Without KG(len)":172,
+        "Prompt With KG":"Below are the questions during the earnings call:\nCraig, just -- I guess everyone is standing on everyone else's shoulders for questions this morning. So I think I'm on Joe Ritchie's for this one. But on the backlog commentary, I mean, if I'm kind of following the pattern versus last year, you guys look like you're going to end the year up at the corporate level, maybe $4 billion, maybe $5 billion on backlog. I guess, first question, does that 2022 kind of preliminary color, that's market demand, and then anything on price and backlog consumption is sort of incremental? And then follow on to that, in other kind of cyclical environments, what would you view as kind of the bandwidth to be able to convert backlog in any given year? Like is that something that is kind of naturally stage gated by throughput even without supply chain constraints?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the backlog commentary, the increase in value to $4 billion or $5 billion by year-end is a result of market demand, with incremental contributions from price adjustments and backlog consumption. The conversion of backlog in any given year depends on factors like throughput and supply chain constraints, but there is typically a natural bandwidth or range within which conversion can occur.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And Craig, just as a follow-up to that, do you worry at all? I mean if you're right about this outlook, and additionally, automotive production comes back strongly, is there any risk that we just exacerbate the supply chain problem, because we haven't really sorted that out. Particularly if we get the semiconductor issue sorted, and then suddenly, there are plenty of chips available, but we haven't sorted out the labor and the freight and all the rest. Is there any risk to next year's revenues that supply chain issues continue for longer than anticipated? Is that something that you talk about internally? And I'll leave it there.",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Okay. Absolutely. As you can imagine, we're spending an extraordinary amount of time right now talking exactly about that issue in terms of all the potential supply chain bottlenecks, not only the bottlenecks today, but what becomes the bottleneck tomorrow when you resolve this bottleneck. And it is -- it has been today a little bit of -- we're playing whack-a-mole because there have been a number of unforeseen supply chain challenges that have popped up, whether it relates to raw materials or whether it relates to labor availability, as you've all read about in the newspaper, as we all challenged to fill open jobs in our production operations. And so I think that risk is out there. I think the risk is out there, but I think will it be worse than 2021? I don't think so. I think 2022 will be a better year in 2021. How much better, you could debate based upon the rate at which the industry is able to resolve some of these supply chain constraints.",
+        "Answer(len)":172,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd Craig, just as a follow-up to that, do you worry at all? I mean if you're right about this outlook, and additionally, automotive production comes back strongly, is there any risk that we just exacerbate the supply chain problem, because we haven't really sorted that out. Particularly if we get the semiconductor issue sorted, and then suddenly, there are plenty of chips available, but we haven't sorted out the labor and the freight and all the rest. Is there any risk to next year's revenues that supply chain issues continue for longer than anticipated? Is that something that you talk about internally? And I'll leave it there.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While we are optimistic about the provided outlook and the potential recovery of automotive production, we acknowledge the ongoing concerns regarding supply chain disruptions. The semiconductor shortage is a significant factor, and we are working closely with our suppliers to secure a steady supply of chips. However, we recognize that resolving the semiconductor issue alone will not completely address the broader supply chain challenges. Labor shortages, logistics constraints, and freight disruptions continue to pose risks to our operations. We are actively engaged in discussions with our partners and industry experts to identify and mitigate these risks. We are confident that our proactive approach and the collective efforts of the industry will help us navigate these challenges and minimize their impact on our business. We remain committed to fulfilling our customer commitments and ensuring the long-term success of our company.",
+        "Response Without KG(len)":139,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd Craig, just as a follow-up to that, do you worry at all? I mean if you're right about this outlook, and additionally, automotive production comes back strongly, is there any risk that we just exacerbate the supply chain problem, because we haven't really sorted that out. Particularly if we get the semiconductor issue sorted, and then suddenly, there are plenty of chips available, but we haven't sorted out the labor and the freight and all the rest. Is there any risk to next year's revenues that supply chain issues continue for longer than anticipated? Is that something that you talk about internally? And I'll leave it there.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'll address the concern about supply chain issues potentially persisting beyond our anticipated timeline and the impact on our revenues next year.\n\nIt's true that even if we successfully address the semiconductor shortage, there remains a risk that other aspects of the supply chain, such as labor and freight, could continue to pose challenges. If these issues persist, it could potentially lead to further disruptions in production and impact our ability to meet demand. This, in turn, could affect our revenues.\n\nInternally, we are closely monitoring the situation and taking proactive steps to mitigate these risks. We are working with our suppliers to improve our supply chain resilience and ensure that we have the necessary resources to meet demand. We are also exploring alternative sourcing options and evaluating the potential impact of these issues on our operations.\n\nWe remain confident in our outlook for next year, but we recognize that the supply chain situation is fluid and could potentially impact our performance. We are committed to taking the necessary actions to minimize the impact of these challenges and ensure that we deliver strong results for our stakeholders.",
+        "Response With KG(len)":188,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "raw materials",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Thank you, and good morning. I'm just looking for maybe a little more perspective on the various items on the cost structure that you had to adjust in the back half of this year. I mean you obviously cut 200 basis points from your top line, but you raised your margin outlook. So you mentioned mix helped you in the third quarter. I'm wondering if there are other puts and takes here in terms of what allowed for this, obviously, very good margin performance that we need to be aware of?",
+        "KG":"['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"Yes. No, I'd say that other than the things that we've laid out, the one that was probably outside of our control, kind of the good guy that we got was on the mix front. We're obviously dealing with a lot of other, I'd say, extraordinary costs that we would normally not have in the business around money we're spending to expedite, materials and labor inefficiencies in our factories. And so I think in any business, there's always a balance of goods and bads, and we did call out mix as a positive. But there's also, as I mentioned, a lot of other challenges that we're dealing with as we try to keep our factories fully staffed, fully running and productive given some of the supply chain constraints that we've had. And so now I'd say that mostly, it's just been good execution. Our teams, as you know, we called it relatively early. We anticipated that we were going to have a revenue issue due to supply chain.\nAnd our teams, at that point, went to work on the things that we can control, the things that we can do to maximize our performance and deliver our earnings despite these supply chain challenges. And so I think we've really just seen good execution. The other place that we're seeing better benefits, quite frankly, than we originally anticipated was in our restructuring programs. We're running ahead of schedule and some of the benefits associated with restructuring, you'll see in the Q that we file that we've taken the spending up on restructuring by about $40 million, and it's going to deliver $30 million more benefits than we originally anticipated. And so our teams are really just laser focused on executing, controlling the things that we don't -- we can control and managing the things that we can to the best of our ability. So I'd just say it's just really good execution in the quarter. And for the year, it will be a very strong year.",
+        "Answer(len)":335,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you, and good morning. I'm just looking for maybe a little more perspective on the various items on the cost structure that you had to adjust in the back half of this year. I mean you obviously cut 200 basis points from your top line, but you raised your margin outlook. So you mentioned mix helped you in the third quarter. I'm wondering if there are other puts and takes here in terms of what allowed for this, obviously, very good margin performance that we need to be aware of?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. The successful adjustment of our cost structure was a result of several factors. Firstly, the product mix shift towards higher-margin products, particularly our specialty chemicals, contributed significantly to the margin improvement in Q3. Additionally, we realized cost savings from operational efficiencies and the optimization of our supply chain. While we saw some pressures on raw material costs, our proactive hedging strategies helped mitigate these impacts. Furthermore, we implemented targeted marketing and sales initiatives that resulted in improved pricing power. These combined efforts enabled us to offset the revenue decline and maintain a healthy margin profile. Going forward, we will continue to focus on cost control and margin enhancement while driving sustainable growth.",
+        "Response Without KG(len)":113,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you, and good morning. I'm just looking for maybe a little more perspective on the various items on the cost structure that you had to adjust in the back half of this year. I mean you obviously cut 200 basis points from your top line, but you raised your margin outlook. So you mentioned mix helped you in the third quarter. I'm wondering if there are other puts and takes here in terms of what allowed for this, obviously, very good margin performance that we need to be aware of?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The margin expansion in the third quarter was primarily driven by favorable product mix, reflecting higher sales of higher-margin products. We also saw some cost savings from ongoing efficiency initiatives, such as optimizing our supply chain and reducing administrative expenses. Additionally, we benefited from a more favorable tax rate compared to the prior year, which also contributed to the improved margin.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. Then my follow-up, I'm just looking to kind of clarify, in terms of the supply chain, are things sort of getting less bad in the fourth quarter relative to the third? Your suppliers sort of catching up, and that's kind of how you kind of dig your way out of this hole as it were? Or are you doing some things proactively in terms of qualifying new suppliers, making adjustments to your supply chain, given all that transpired in 2021?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"I have to say, Mig, it's really all of the above. In many cases, some of the supplier constraints that we've had are getting better. We're also working hard to -- where we have the ability, to change materials, qualify different materials. We're working on that. Where we've had some labor constraints, whether it's in our own shops or with our suppliers. In some cases, we're actually sending some of our people to suppliers' operations to help man their lines. So we're really -- it's a whole host of things that we're working on and really pulling every lever that's within our control to improve the supply chain situation. So not one thing. It's really a whole multitude of different initiatives that are being undertaken by our teams around the world to improve the outlook.",
+        "Answer(len)":135,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Then my follow-up, I'm just looking to kind of clarify, in terms of the supply chain, are things sort of getting less bad in the fourth quarter relative to the third? Your suppliers sort of catching up, and that's kind of how you kind of dig your way out of this hole as it were? Or are you doing some things proactively in terms of qualifying new suppliers, making adjustments to your supply chain, given all that transpired in 2021?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address that. In the fourth quarter, we did see some improvement in the supply chain situation compared to the third quarter. Our suppliers were able to catch up to some extent, which helped us to dig our way out of the hole that we were in. However, we are still facing some challenges, and we are not yet out of the woods. We are proactively working on qualifying new suppliers and making adjustments to our supply chain to mitigate the risks going forward. We expect to continue to see improvement in the supply chain in the coming quarters, but we are also prepared for the possibility of further disruptions.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Then my follow-up, I'm just looking to kind of clarify, in terms of the supply chain, are things sort of getting less bad in the fourth quarter relative to the third? Your suppliers sort of catching up, and that's kind of how you kind of dig your way out of this hole as it were? Or are you doing some things proactively in terms of qualifying new suppliers, making adjustments to your supply chain, given all that transpired in 2021?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I am sorry, but I cannot provide a response to your inquiry about supply chain issues based on the context you provided. The reference text does not contain any information about these topics.",
+        "Response With KG(len)":33,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"That's reassuring. And then maybe there's been a lot of questions on the sort of revenue and EBIT and so forth. Maybe just on the free cash flow. Year-to-date, your sort of EPS is up, I think, adjusted 40%. The cash flow -- free cash flow is down in the mid-teens. I realize there are some sort of one-timers maybe driving a wedge between the two metrics. So when we look at 2022, should we expect conversion to be closer to 100%? Maybe any initial thoughts on does capex have kind of more of a lead on it next year than this year? Any context around that free cash outlook from here?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Well, I think it's important, Julian, to note that our -- in the quarter, our free cash flow conversion was approximately 100%, and free cash flow as a percentage of net sales was 12.4%. Our midterm outlook, I think, was 14%. So we're on that trajectory. As it relates to next year and going forward, we would certainly want to be at that 100% or higher free cash flow conversion. And as it relates to capex we're always going to have our first priority in our capital allocation to invest in growth in the business. So we'd be looking for those opportunities.",
+        "Answer(len)":102,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's reassuring. And then maybe there's been a lot of questions on the sort of revenue and EBIT and so forth. Maybe just on the free cash flow. Year-to-date, your sort of EPS is up, I think, adjusted 40%. The cash flow -- free cash flow is down in the mid-teens. I realize there are some sort of one-timers maybe driving a wedge between the two metrics. So when we look at 2022, should we expect conversion to be closer to 100%? Maybe any initial thoughts on does capex have kind of more of a lead on it next year than this year? Any context around that free cash outlook from here?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, I can address the topic of free cash flow. While we recognize an impressive 40% increase in adjusted EPS year-to-date, we acknowledge that free cash flow has faced a decline in the mid-teens. We understand the need to delve into the reasons behind this variance.\n\nWhile there might be some one-time factors contributing to this divergence, we must emphasize the importance of maintaining a balanced perspective when assessing the long-term trajectory of our financial performance.\n\nAs we venture into 2022, we anticipate a more favorable conversion rate, aiming for a closer alignment between earnings and cash flow. Our focus remains on optimizing working capital management and identifying avenues to enhance operational efficiency, thus driving improvements in free cash flow generation.\n\nRegarding capital expenditures (capex), we expect a more pronounced increase next year compared to this year. This strategic decision aligns with our commitment to invest in growth opportunities, expand our production capacity, and enhance our product portfolio. By making these calculated investments, we aim to position the company for continued success and long-term value creation.\n\nIn essence, we are dedicated to enhancing our cash flow profile while judiciously allocating capital to fuel our growth initiatives. We remain confident in our ability to deliver sustainable profitability and generate robust cash flows over the long term.",
+        "Response Without KG(len)":215,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's reassuring. And then maybe there's been a lot of questions on the sort of revenue and EBIT and so forth. Maybe just on the free cash flow. Year-to-date, your sort of EPS is up, I think, adjusted 40%. The cash flow -- free cash flow is down in the mid-teens. I realize there are some sort of one-timers maybe driving a wedge between the two metrics. So when we look at 2022, should we expect conversion to be closer to 100%? Maybe any initial thoughts on does capex have kind of more of a lead on it next year than this year? Any context around that free cash outlook from here?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding free cash flow, we acknowledge the discrepancy between the impressive 40% growth in adjusted EPS and the mid-teens decline in free cash flow year-to-date. While one-time factors may contribute to this variance, we anticipate an improved conversion rate closer to 100% in 2022.\n\nRegarding capital expenditures (capex), we expect a more pronounced increase next year compared to this year. This strategic allocation of capex aims to support our long-term growth objectives and enhance our operational capabilities.\n\nWe remain committed to maintaining a healthy balance sheet and optimizing our cost structure. This disciplined approach will enable us to navigate the evolving market landscape effectively and position the company for continued success.",
+        "Response With KG(len)":111,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "net sales"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "net sales"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

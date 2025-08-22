@@ -1,0 +1,81 @@
+{
+  "PEG_q1_2021.txt": {
+    "0": {
+      "question": "Hey, good morning. Thank you. Well, first off, if you don't mind, there was an article this morning here in Reuters, I believe, around federal support for production tax credits. Obviously, you all just received your own state level support here on ZECs. Can you talk about how those two might match together, understanding that, obviously, it's very early days on any federal effort here? And then related to that, on the Nuclear front, as you think about your cost reduction efforts and offsetting the dissynergies, how should we think about the cost structure above -- sitting above the nuclear plant sort of once everything's said and done after this year, if you think about that, too?",
+      "answer": [
+        "Hi Julien, thanks for your question. So in the New Jersey statute -- for 2018 statute, there's an explicit offset that would reduce the ZEC payment if there's a federal payment for the carbon-free attributes of the plants. And we have always maintained that whether it's nuclear or wind or solar that reducing the nation's carbon emissions should be governed by a nationwide program. So we are actively pursuing these federal remedies. And yes, they would be, as I just said a moment ago, offset the ZEC. I don't know that I fully understand your question about the cost structure on top of the plants."
+      ],
+      "KG_terms": [
+        "long term"
+      ],
+      "question_terms": [
+        "cost structure"
+      ],
+      "answer_terms": [
+        "cost structure"
+      ],
+      "in_A_in_Q": [
+        "cost structure"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Great, thank you. And then just one -- just to clean up issue on the Power and the balance sheet. And Dan, you mentioned your comments about use of proceeds. Is there an amount of debt that you indicated that you would continue to carry on Power? Just trying to sort of gauge how we should think about some of these -- sort of coming up? And what the go-forward balance sheet might look like?",
+      "answer": [
+        "There's not a number that we put out, Jonathan. I think the way to think about it is that there's cash flows that come off of Power. And certainly, those cash flows are financeable to the extent that there's a, for instance, a longer-term solution for Nuclear, then you've got a longer-term understanding of what that could be and it could carry an incremental amount of debt for a longer period of time, depending upon where all that lands. And separate and apart, I'm sorry, Power the offshore wind proposal, as Ralph talked about, it escalates for 20 years, and that price is fixed. So yes, the construction risk is on the developer. But what you see from a revenue stream standpoint is not market oriented, you get paid the OREC and then you provide back the market revenues that would come from that. So there's some stability there as well. So I have put a number on that, but there is a financeable cash flow stream in both of those instances."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "marketable securities",
+        "net interest income",
+        "net debt",
+        "book value",
+        "cash equivalents",
+        "short-term investments",
+        "operating activities",
+        "capital markets",
+        "credit facility",
+        "net cash",
+        "interest expense",
+        "share repurchase",
+        "deferred revenue",
+        "pro forma",
+        "debt-to-capital ratio",
+        "net interest margin",
+        "unrestricted cash",
+        "net debt-to-ebitda ratio",
+        "adjusted ebitda",
+        "foreign exchange",
+        "tax credit",
+        "credit rating",
+        "first mortgage",
+        "long-term debt",
+        "corporate finance",
+        "top line",
+        "unsecured debt",
+        "efficiency ratio",
+        "run rate",
+        "interest rate",
+        "tier 1 capital",
+        "funded debt",
+        "liquidity ratio",
+        "purchase price",
+        "level 3 assets",
+        "net premiums written",
+        "level 3",
+        "revolving credit",
+        "net interest revenue"
+      ],
+      "question_terms": [
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"So I know you don't like to get into specifics in talking about guiding gross margin, but just given the pressure seems to be continuing and when you look at the expectations for growth by end market, it does suggest some continued mix pressure on gross margin this year. Just is it fair to assume, though, that in that 4.1% to 4.4% op margin outlook that you have contemplated I know there's some decent amount of gross margin pressure in there?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Hey, Rob, it's Dave Schulz. Yes, we have that included in how we think about 2020 and the progression of the gross margin in 2020. So very clearly, looking at the outlook for 2020 with a midpoint of 2% on sales, plus inflation on the SG&A, in order for us to get that margin improvement at the midpoint, we do have gross margin improvement. That's what we've been working on. We've talked about being able to recover that price\/cost lag as we progress through 2020. So again, we do have the gross margin improvement built into our expectations for this year.",
+        "Answer(len)":101,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo I know you don't like to get into specifics in talking about guiding gross margin, but just given the pressure seems to be continuing and when you look at the expectations for growth by end market, it does suggest some continued mix pressure on gross margin this year. Just is it fair to assume, though, that in that 4.1% to 4.4% op margin outlook that you have contemplated I know there's some decent amount of gross margin pressure in there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can answer that. While we typically refrain from discussing specific gross margin guidance, I can provide some insights into the factors influencing our margin dynamics. Considering the ongoing pressures in the market and the expected growth trajectory across end markets, we anticipate some continued mix pressure on gross margin this year. However, it's important to note that our guidance for operating margin of 4.1% to 4.4% incorporates this anticipated pressure. We remain committed to actively managing our cost structure and optimizing our product mix to mitigate the impact on profitability.",
+        "Response Without KG(len)":92,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo I know you don't like to get into specifics in talking about guiding gross margin, but just given the pressure seems to be continuing and when you look at the expectations for growth by end market, it does suggest some continued mix pressure on gross margin this year. Just is it fair to assume, though, that in that 4.1% to 4.4% op margin outlook that you have contemplated I know there's some decent amount of gross margin pressure in there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Yes, it's fair to acknowledge that our projected operating margin is influenced by anticipated gross margin pressure. The 4.1% to 4.4% operating margin outlook does indeed factor in this potential decline. However, we're also focusing on managing costs and optimizing our supply chain to mitigate the impact. Our aim is to balance top-line growth with profitability, and we believe this margin outlook reflects our commitment to both objectives.",
+        "Response With KG(len)":68,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

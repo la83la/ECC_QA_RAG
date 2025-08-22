@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Great. And so in -- Sherry, can you help me think about the gross margin going forward? I mean, obviously there were a lot of cost savings come out with it, and it was much better than we thought. Kind of -- how do we -- we should think about that as some of the costs come in -- come back in?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Yes. Hi, Derik. So, yeah, if you think about gross margins in the second half, and as you noted there, and in my prepared remarks, we did get a lot of benefit from the cost action. So while we still do have some remaining cost actions, they won't be as significantly impacted on the second half and gross margin really becomes more of a factor of our volume mix, FX and fixed cost absorption. So just maybe to look at our first half performance, our gross margins in Q1 were about 55%, largely that was a pretty depressed gross margin from at the end of a small quarter. We had some fixed cost absorption and kind of a one-time FX translation. Our Q2 was at 59% and was probably higher, just driven by the benefit of our temporary cost actions. So if I were to look at our full-year gross margin, I would book it in between kind of that high and low of our Q1 and Q2.",
+        "Answer(len)":168,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And so in -- Sherry, can you help me think about the gross margin going forward? I mean, obviously there were a lot of cost savings come out with it, and it was much better than we thought. Kind of -- how do we -- we should think about that as some of the costs come in -- come back in?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. In the most recent quarter, we saw a significant increase in gross margin compared to previous quarters. This was primarily due to a combination of strategic cost management initiatives, including optimizing our supply chain and streamlining our operations, as well as favorable product mix and pricing adjustments. As we move forward, we expect some of the cost pressures that we've seen to moderate, which may impact our gross margin. However, we remain committed to maintaining a disciplined approach to cost management and driving operational efficiencies. We also expect to continue to focus on delivering innovative products and services that meet the evolving needs of our customers. By doing so, we believe we can mitigate the impact of cost pressures and continue to deliver strong gross margins over the long term.",
+        "Response Without KG(len)":135,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And so in -- Sherry, can you help me think about the gross margin going forward? I mean, obviously there were a lot of cost savings come out with it, and it was much better than we thought. Kind of -- how do we -- we should think about that as some of the costs come in -- come back in?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our gross margin should be considered in light of potential cost increases in the future. Although we achieved significant cost reductions and surpassed expectations, it's essential to remain mindful of potential cost increases that may arise as we resume certain expenditures. It's difficult to provide a precise forecast, but we'll continue monitoring and adjusting our strategies to maintain a healthy gross margin.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "fixed cost"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "fixed cost"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

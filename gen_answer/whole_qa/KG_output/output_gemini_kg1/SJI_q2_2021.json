@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Understood, Mike. And maybe just a quick follow-up there. The supply chain issues, can you just speak a little bit more to that? And if these are just kind of temporary impacts to the current development projects or something on your radar for the 2022 activities as well?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"I think, Rich, it's in part the increased demand for anaerobic digesters. And I mean RNG is -- it's pretty hot right now. So there are a lot of I think projects in the development queue across the country. Most of the manufacturing is done in Europe. So it was a matter for us of getting in and securing those long lead items, which we've done. So I think that's how we've mitigated the potential supply chain issues, is getting in early and locking in those delivery dates.",
+        "Answer(len)":88,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood, Mike. And maybe just a quick follow-up there. The supply chain issues, can you just speak a little bit more to that? And if these are just kind of temporary impacts to the current development projects or something on your radar for the 2022 activities as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Regarding the supply chain issues that have been brought up, let me shed some light on the situation. These challenges are predominantly centered around the global semiconductor shortage, which has been impacting various industries across the board. This has posed difficulties in procuring certain components needed for our development projects, leading to delays in project timelines.\n\nAs a company, we are diligently working with our suppliers to mitigate these challenges and explore alternative sourcing options whenever possible. Our aim is to minimize the impact of these supply chain disruptions on our ongoing projects, ensuring that we meet our targets while maintaining the quality and integrity of our developments.\n\nWhile the supply chain issues are a concern in the current climate, we anticipate that they will be temporary in nature. We are actively monitoring the situation and taking proactive steps to circumvent any potential disruptions in our 2022 activities. By diversifying our supplier base, implementing risk management strategies, and staying agile in our approach, we aim to navigate these challenges effectively.\n\nOur commitment to delivering innovative and high-quality projects remains unwavering amidst these supply chain constraints. We appreciate your understanding during these unprecedented times, and we remain confident in our ability to overcome these hurdles and continue delivering value to our stakeholders.\"",
+        "Response Without KG(len)":211,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood, Mike. And maybe just a quick follow-up there. The supply chain issues, can you just speak a little bit more to that? And if these are just kind of temporary impacts to the current development projects or something on your radar for the 2022 activities as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's delve into the supply chain challenges we've been encountering. As you know, these hurdles are not unique to our industry and have affected a wide range of sectors. The global pandemic has disrupted production and logistics networks worldwide, leading to shortages of key raw materials and components. Our development projects have experienced some temporary impacts due to these supply chain constraints. We've been working diligently to mitigate these challenges by diversifying our supplier base and exploring alternative sourcing options. While we anticipate these supply chain issues to persist in the short term, we remain confident in our ability to navigate these challenges effectively. As for our 2022 activities, we are closely monitoring the situation and taking the necessary steps to minimize any potential disruptions. Our focus remains on ensuring the timely completion of our projects while maintaining our high standards of quality and efficiency.",
+        "Response With KG(len)":146,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

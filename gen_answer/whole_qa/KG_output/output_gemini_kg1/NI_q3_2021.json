@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. That's good color. And my second question is on the dividend policy. I think over the past -- or at this time around and then the past couple of years, I think the growth in the dividend has been a little bit more modest versus history and as we get back into this more robust EPS growth cycle and I think you had a 60% to 70% payout ratio target as of the last disclosure. How should we think about some of the future dividend growth trends that you could see over the next few years?",
+        "KG":"['price target', 'peer group']",
+        "Answer":"Hi, good morning. For the 60% to 70% payout ratio that is still our guidance at this point. We will revisit our dividend on our -- in January as we normally do with the Board, but when you look at our long-term plan in the 7% to 9% EPS CAGR that we've indicated, you certainly would expect to see growth in that range, saying growth along annually because of the earnings growth in that range of 60% to 70%. But again, we'll provide an update in January.",
+        "Answer(len)":87,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. That's good color. And my second question is on the dividend policy. I think over the past -- or at this time around and then the past couple of years, I think the growth in the dividend has been a little bit more modest versus history and as we get back into this more robust EPS growth cycle and I think you had a 60% to 70% payout ratio target as of the last disclosure. How should we think about some of the future dividend growth trends that you could see over the next few years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question on our dividend policy. As you've noted, our dividend growth has been modest in recent years due to a combination of factors, including the economic downturn and our focus on investing in the business. However, as we return to a period of more robust EPS growth, we expect to resume our historical dividend growth trend. Our target payout ratio of 60% to 70% remains in place, and we believe this provides us with the flexibility to maintain a healthy balance between returning cash to shareholders and reinvesting in the business to drive future growth. We remain committed to providing our shareholders with a consistent and growing dividend, and we believe that our current dividend policy is sustainable and appropriate in the context of our long-term financial goals.",
+        "Response Without KG(len)":132,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. That's good color. And my second question is on the dividend policy. I think over the past -- or at this time around and then the past couple of years, I think the growth in the dividend has been a little bit more modest versus history and as we get back into this more robust EPS growth cycle and I think you had a 60% to 70% payout ratio target as of the last disclosure. How should we think about some of the future dividend growth trends that you could see over the next few years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'peer group']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Concerning our dividend policy, our growth in dividends has been moderate in recent times compared to our historical trends. However, as we foresee a period of robust EPS growth, we aim to get back to a payout ratio target of 60% to 70%. This reflects our commitment to rewarding our shareholders for their continued support while maintaining the health and sustainability of our business.",
+        "Response With KG(len)":64,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "payout ratio"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "payout ratio"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

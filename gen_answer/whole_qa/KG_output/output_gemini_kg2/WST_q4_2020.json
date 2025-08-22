@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"OK, great. And then just on the margin expansion. Obviously, you had, I think, 160 bps you mentioned for the year, a little more than 100 on the growth side. As we look out and with the restructuring, do you see in 2020, I assume you're still sort of targeting that 100 bps plus overall margin expansion.\nDo you see it favoring the gross profit line more than operating expense line or any color on that?",
+        "KG":"['operating income', 'operating margin', 'gross margin', 'operating profit', 'operating leverage', 'profit margin', 'operating revenue', 'income statement', 'operating expense', 'risk management', 'adjusted ebitda', 'operating cost', 'non-gaap earnings', 'run rate', 'operating ratio']",
+        "Answer":"Yeah. So we -- again, a lot of it is just driven by mix and high-value products. And then that's supported with improvements and efficiencies. So we would look at probably 70% to 80% of the growth coming on the gross margin line and then the balance coming from leveraging opex.",
+        "Answer(len)":51,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK, great. And then just on the margin expansion. Obviously, you had, I think, 160 bps you mentioned for the year, a little more than 100 on the growth side. As we look out and with the restructuring, do you see in 2020, I assume you're still sort of targeting that 100 bps plus overall margin expansion.\nDo you see it favoring the gross profit line more than operating expense line or any color on that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In 2020, we aim to continue our trajectory of margin expansion, targeting an overall improvement of 100 basis points. We anticipate a balanced contribution from both gross profit and operating expenses.\n\nOn the gross profit front, we will focus on optimizing our product mix, driving sales of higher-margin products, and implementing cost-saving initiatives in our supply chain. We believe these efforts will help us enhance our margins while maintaining the quality and competitiveness of our offerings.\n\nRegarding operating expenses, we will maintain our disciplined approach to cost management while continuing to invest in strategic growth initiatives. We aim to streamline our operations, improve efficiency, and leverage technology to reduce costs. This will allow us to reinvest in areas that drive long-term growth and profitability.\n\nOverall, we are confident that our ongoing focus on margin expansion will enable us to deliver sustainable profitability and enhance shareholder value in the coming year.",
+        "Response Without KG(len)":150,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK, great. And then just on the margin expansion. Obviously, you had, I think, 160 bps you mentioned for the year, a little more than 100 on the growth side. As we look out and with the restructuring, do you see in 2020, I assume you're still sort of targeting that 100 bps plus overall margin expansion.\nDo you see it favoring the gross profit line more than operating expense line or any color on that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating margin', 'gross margin', 'operating profit', 'operating leverage', 'profit margin', 'operating revenue', 'income statement', 'operating expense', 'risk management', 'adjusted ebitda', 'operating cost', 'non-gaap earnings', 'run rate', 'operating ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In 2020, we're still targeting an overall margin expansion of 100 basis points. We see the gross profit line as a significant contributor to this expansion. Our restructuring efforts have enabled us to optimize our cost structure, while the growth in our core businesses is driving revenue expansion. This combination positions us well to achieve our margin targets and drive long-term profitability.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin"
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

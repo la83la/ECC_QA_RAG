@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"So I was wondering if we could talk a little bit more about workers' comp. The core loss ratio was a little bit higher than the past couple of quarters. So I was just wondering how loss costs are progressing as reopening progresses? And where you see loss cost going from here and also pricing?",
+        "KG":"['combined ratio', 'net loss', 'net of tax', 'expense ratio', 'health insurance', 'net loss ratio']",
+        "Answer":"Yes. This is Jack, Grace. Thanks for that question. I'll get us started, and I'm sure my colleagues will jump in. Overall, we are definitely seeing some frequency move back to more normal levels as expected. And we're certainly also seeing pricing flatten off -- flatten, and we've been kind of in the black, if you will, on pricing. What's still moving through the loss cost, I think, at this time is kind of the change in types of losses. What you saw over the last six or seven years is that we had a meaningful change in terms of the types of losses that we experienced and how much of that was really about work change and automation and new ways in which risk management was being applied. We think that's worked through the system, and it will start to move back in a more positive way. But the last thing I would say on this is that we still -- I think our -- we see this as more of an opportunity than a challenge given our relatively low percentage of workers' comp in our total portfolio. So if those trends start to become more normal, they'll impact us little less severely. But it will also drive, I think, a different pricing dynamic, which we look forward to. Because as we see some enhanced pricing come into the workers' comp line, we believe we can take advantage of that, grow that line of business that is very profitable for us and become even more total account or account centric, particularly in the middle market space. So we're kind of on our toes waiting for the pricing trends to catch up eventually to what the longer-term trends and the loss trends will be, and be we'll be ready to step up.",
+        "Answer(len)":302,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo I was wondering if we could talk a little bit more about workers' comp. The core loss ratio was a little bit higher than the past couple of quarters. So I was just wondering how loss costs are progressing as reopening progresses? And where you see loss cost going from here and also pricing?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our workers' compensation core loss ratio has indeed shown a slight increase compared to the past few quarters. This is primarily attributed to the evolving landscape of reopening post-pandemic. As businesses resume their operations, we have observed an increase in work-related injuries and illnesses. This, in turn, has impacted the frequency and severity of claims. \n\nRegarding loss costs, we anticipate a gradual stabilization as the economy continues to recover and businesses implement enhanced safety measures. We are closely monitoring the situation and working with our clients to ensure appropriate risk management strategies are in place. \n\nOn the pricing front, we are taking a balanced approach. While we recognize the need to address the rising costs, we remain committed to providing competitive rates to our policyholders. We believe this approach will enable us to maintain a profitable portfolio while supporting our clients during these challenging times.",
+        "Response Without KG(len)":146,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo I was wondering if we could talk a little bit more about workers' comp. The core loss ratio was a little bit higher than the past couple of quarters. So I was just wondering how loss costs are progressing as reopening progresses? And where you see loss cost going from here and also pricing?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['combined ratio', 'net loss', 'net of tax', 'expense ratio', 'health insurance', 'net loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding workers' comp, the core loss ratio did show a slight increase compared to the last few quarters. As reopening progresses, we are closely monitoring loss cost trends. Pricing remains competitive, and we expect loss costs to stabilize as the situation normalizes. Our focus remains on providing excellent customer service and managing claims effectively.",
+        "Response With KG(len)":54,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "risk management"
+        ],
+        "Answer Found Words":[
+            "risk management"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay, Thank you. And then switching to Personal Auto. You had mentioned more consistent pricing over the past year relative to some competitors. So I was just wondering, as you look forward, where you see pricing going, trying to balance a potential longer-term frequency benefit versus industrywide severity challenges. And to the extent that you are able to take lower pricing than peers, how -- to what extent do you think that, that might impact your growth rates in Personal Lines?",
+        "KG":"['fair value', 'pro rata', 'goodwill impairment']",
+        "Answer":"Grace, we're feeling really good about Personal Auto and being in that business in Personal Lines in general. You heard Jack talk earlier about our position and Dick amplified that a little bit. Right now, what's happening, we're seeing some lingering benefit in terms of frequency. In the marketplace, the level of competition is starting to return to essentially a normal opportunity. Many of the major players have talked about needing to get rate. You're starting to see some rate filings there. So we're feeling really optimistic. And the last point, I guess I would make is we also were quite conservative in how we set loss picks throughout 2020 and into 2021. To the extent there is a temporary bit of margin pressure, I think the balance sheet has been prepared for -- prudently for sort of a worst-case scenario. So I'm feeling very good about our ability to grow, our retention, the actions that our team has made in the late third quarter and fourth quarter.",
+        "Answer(len)":168,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, Thank you. And then switching to Personal Auto. You had mentioned more consistent pricing over the past year relative to some competitors. So I was just wondering, as you look forward, where you see pricing going, trying to balance a potential longer-term frequency benefit versus industrywide severity challenges. And to the extent that you are able to take lower pricing than peers, how -- to what extent do you think that, that might impact your growth rates in Personal Lines?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. In terms of Personal Auto pricing, we expect the current trend of more consistent pricing relative to competitors to continue. We believe this is the right approach to balance a potential longer-term frequency benefit with industrywide severity challenges.\n\nWe recognize that pricing is a key factor in customers' decisions, and we are committed to offering competitive rates while maintaining the financial strength of our company. We believe that our disciplined approach to pricing will help us maintain a healthy balance of growth and profitability in the Personal Lines business.\n\nRegarding the impact of potentially lower pricing on growth rates, we do not expect this to have a significant effect. We believe our focus on providing excellent customer service, offering a wide range of products, and maintaining a strong brand will continue to drive growth in our Personal Lines business.\n\nFurthermore, we are confident in our ability to adjust our pricing strategy if necessary to respond to market conditions and ensure the sustainability of our business. Our goal is to strike a balance between providing competitive rates, maintaining profitability, and delivering long-term value to our customers.",
+        "Response Without KG(len)":190,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, Thank you. And then switching to Personal Auto. You had mentioned more consistent pricing over the past year relative to some competitors. So I was just wondering, as you look forward, where you see pricing going, trying to balance a potential longer-term frequency benefit versus industrywide severity challenges. And to the extent that you are able to take lower pricing than peers, how -- to what extent do you think that, that might impact your growth rates in Personal Lines?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'pro rata', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot provide an oral response to this question, as the context does not contain any information relevant to \"fair value\", \"pro rata\", or \"goodwill impairment\". Therefore, I am unable to generate an appropriate response.",
+        "Response With KG(len)":36,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey there, Good morning. I've got a couple of questions on the TAP sales platform. And the first one is, I understand the benefits you're going to be getting from the top line as the agents direct more business your way. But I was curious whether there is an underwriting component to that as well, maybe more granular in terms of, are you expecting a bottom line improvement as well? And two is, I imagine you've got some tech savvy competitors that have similar products in the agencies. So how does the Hanover's product differentiate itself?",
+        "KG":"['net sales', 'distribution channel', 'loss ratio']",
+        "Answer":"Yes. Thanks, Bob. This is Jack. I'm just going to kind of really address the latter part of your question there and then ask Dick to talk to you about to really answer the first part of your question, which is in absolute, yes. But I would tell you that our small commercial offering, in addition to the overall enterprise approach that we use with agents is very distinctive, right? We are -- we have an underwriting risk appetite for BOP accounts, as well as package accounts. We are -- we have a kind of world-class service center. We have great proprietary pricing, but we've been able to make sure that it's not so volatile that the agency managers and CSRs are constantly happen to deal with pricing volatility coming out of the -- particularly the BOP business that they see from some other carriers. We're really one of the best prepared markets to help agents when they consolidate markets, which oftentimes they're doing in this day and age. So I think it's important to say that we are really excited about the new TAP sales platform and experience that we're creating that is multifaceted, but in the context of all the other things we do that we think make us distinctive in the small commercial space.",
+        "Answer(len)":217,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey there, Good morning. I've got a couple of questions on the TAP sales platform. And the first one is, I understand the benefits you're going to be getting from the top line as the agents direct more business your way. But I was curious whether there is an underwriting component to that as well, maybe more granular in terms of, are you expecting a bottom line improvement as well? And two is, I imagine you've got some tech savvy competitors that have similar products in the agencies. So how does the Hanover's product differentiate itself?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, no problem. Thank you for your questions about our TAP sales platform.\n\nYes, in addition to the top-line benefits, we also expect to see an improvement in our underwriting results as a result of the TAP sales platform. The platform provides our agents with more information and tools to help them assess the risk of their clients, which should lead to a reduction in our claims costs.\n\nWe believe that the Hanover's TAP sales platform differentiates itself from those of our competitors in a number of ways. First, our platform is fully integrated with our underwriting and policy administration systems, which allows us to provide our agents with a seamless and efficient experience. Second, our platform is highly configurable, which allows us to tailor it to the specific needs of our agents and their clients. Third, our platform is backed by our team of experienced underwriting and technology experts, who are available to provide support to our agents when needed.\n\nWe believe that these factors make the Hanover's TAP sales platform the best choice for our agents and their clients. We are confident that the platform will help us to grow our business and improve our profitability in the years to come.",
+        "Response Without KG(len)":203,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey there, Good morning. I've got a couple of questions on the TAP sales platform. And the first one is, I understand the benefits you're going to be getting from the top line as the agents direct more business your way. But I was curious whether there is an underwriting component to that as well, maybe more granular in terms of, are you expecting a bottom line improvement as well? And two is, I imagine you've got some tech savvy competitors that have similar products in the agencies. So how does the Hanover's product differentiate itself?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel', 'loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The TAP sales platform is expected to have a positive impact on both the top line and bottom line. By providing a seamless and efficient experience for agents, we expect to see an increase in the volume of business directed our way. This will lead to higher net sales and improved profitability.\n\nFurthermore, the TAP platform includes underwriting capabilities that allow agents to quickly and easily assess the risk associated with a particular policy. This can help to reduce the loss ratio and further improve profitability.\n\nOur product stands out from competitors' offerings due to its ease of use, comprehensive features, and seamless integration with our underwriting systems. We've also made significant investments in training and support to ensure that agents are able to get the most out of the platform.\n\nIn short, we believe that the TAP sales platform is a game-changer that will help us to grow our business and improve our profitability. We are excited about the opportunities that lie ahead and look forward to sharing our progress with you in the future.",
+        "Response With KG(len)":177,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "loss ratio"
+        ],
+        "Answer Found Words":[
+            "loss ratio"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Very good. And then circling back, Bruce, on capital or capital return, I should say. Obviously, you guys had a nice increase in the dividend today. It looks like it's about a $1.56 annualized now, which is about, I guess, between 35% and 40% of 2020 earnings estimates. Is that the long term kind of dividend payout ratio we should think about 35% to 40%? Or would you consider similar to some of your peers that are now talking about 40% to 50% dividend payout ratios over the longer term?",
+        "KG":"['cash flow', 'payout ratio', 'operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'dividend yield', 'deferred balance']",
+        "Answer":"Look, I think it's important to have a good yield on the bank stock and so have a good dividend payout ratio. So we've always aspired to do that when we took the Company public and I think we're getting it up to around 40% and for now I think that's a good level to be at. We still have significant organic growth opportunities, and I want to make sure we're balanced in terms of how much we pay out and how much we retain to support growth. So that's where I'd see it for now.",
+        "Answer(len)":96,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nVery good. And then circling back, Bruce, on capital or capital return, I should say. Obviously, you guys had a nice increase in the dividend today. It looks like it's about a $1.56 annualized now, which is about, I guess, between 35% and 40% of 2020 earnings estimates. Is that the long term kind of dividend payout ratio we should think about 35% to 40%? Or would you consider similar to some of your peers that are now talking about 40% to 50% dividend payout ratios over the longer term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. We are pleased to announce an increase in our dividend, reflecting our commitment to returning capital to our shareholders. The annualized dividend of $1.56 represents approximately 35% to 40% of our estimated 2020 earnings. While we believe this is a sustainable payout ratio, we will continue to evaluate our capital allocation strategy and consider adjusting the dividend in the future. We are aware that some of our peers are targeting dividend payout ratios of 40% to 50%, and we will certainly take this into account as we make decisions about our own dividend policy. Ultimately, our goal is to strike a balance between returning capital to shareholders and retaining sufficient resources to invest in our business and drive future growth. We appreciate your continued support, and we look forward to providing you with updates on our capital allocation strategy in the future.",
+        "Response Without KG(len)":147,
+        "Prompt With KG":"Below are the questions during the earnings call:\nVery good. And then circling back, Bruce, on capital or capital return, I should say. Obviously, you guys had a nice increase in the dividend today. It looks like it's about a $1.56 annualized now, which is about, I guess, between 35% and 40% of 2020 earnings estimates. Is that the long term kind of dividend payout ratio we should think about 35% to 40%? Or would you consider similar to some of your peers that are now talking about 40% to 50% dividend payout ratios over the longer term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'payout ratio', 'operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'dividend yield', 'deferred balance']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our dividend payout ratio, we recognize the importance of balancing shareholder returns with the need to reinvest in the business and maintain a strong financial position. While our current dividend payout ratio is around 35% to 40% of estimated 2020 earnings, we don't have a specific long-term target in mind. \n\nWe continually assess our capital allocation strategy, considering factors such as our growth opportunities, cash flow generation, and overall financial health. Our goal is to strike an appropriate balance between returning cash to shareholders and investing in our business to drive future growth and profitability.",
+        "Response With KG(len)":96,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "dividend payout ratio"
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "dividend payout ratio",
+            "organic growth"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

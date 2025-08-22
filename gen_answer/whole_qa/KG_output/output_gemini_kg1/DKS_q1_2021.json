@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Hey, everyone. Nice results. My first question is on the gross margin, and I wanted to focus on two elements of it. First, if you can look at product margins and look at it within category, are there any changes that are improving that you could sort of attribute structurally getting better? Whether the hardline margin is getting better within itself because of mix or apparel and footwear? And then the other part of it is, if you look at that eCommerce business, and I realize you look at it all combined multi-channel, but any way to quantify how much better EBIT margins can be structurally from higher BOPIS or from ship from store than pre-COVID?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"So I'll start with the last question. So with eCommerce, it's certainly advantageous for us to have a higher penetration of BOPIS and curbside. We're up 500% versus 2019 on those areas. The channel is benefiting from that. But also benefiting by the fact that we invested in technology many years ago and we've created a platform that now what we do get leverage as the sales come in. And then our gross margin, getting to your second question, which has been extremely strong for the last few quarters and including this past quarter.\nWithin categories for gross margin, we are finding across the board. We are not in a promotional environment nor are we certainly leading in any promotional way. And so across the board, the categories have been improving in gross margin. It's true of hardlines, it's true of footwear, it's true of apparel. So overall, it's a really, really good story. And we're very, very pleased with eCommerce profitability. The more BOPIS and curbside, the better. But even the ship from home business, everything is more profitable now as we scale.",
+        "Answer(len)":184,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, everyone. Nice results. My first question is on the gross margin, and I wanted to focus on two elements of it. First, if you can look at product margins and look at it within category, are there any changes that are improving that you could sort of attribute structurally getting better? Whether the hardline margin is getting better within itself because of mix or apparel and footwear? And then the other part of it is, if you look at that eCommerce business, and I realize you look at it all combined multi-channel, but any way to quantify how much better EBIT margins can be structurally from higher BOPIS or from ship from store than pre-COVID?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. Regarding product margins, we've seen some positive changes within categories. In hardlines, mix has improved with a greater focus on higher-margin products. In apparel and footwear, we've seen some benefits from our ongoing efforts to optimize pricing and promotions. Additionally, we've been working to reduce costs throughout our supply chain, which has also contributed to improved margins.\n\nOn the eCommerce side, we've seen a significant improvement in EBIT margins due to higher BOPIS and ship-from-store volumes. Pre-COVID, these channels were less profitable due to higher shipping and fulfillment costs. However, we've been able to leverage our store network to fulfill online orders more efficiently, leading to lower costs and improved margins. We expect this trend to continue as we further optimize our omnichannel operations.",
+        "Response Without KG(len)":129,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, everyone. Nice results. My first question is on the gross margin, and I wanted to focus on two elements of it. First, if you can look at product margins and look at it within category, are there any changes that are improving that you could sort of attribute structurally getting better? Whether the hardline margin is getting better within itself because of mix or apparel and footwear? And then the other part of it is, if you look at that eCommerce business, and I realize you look at it all combined multi-channel, but any way to quantify how much better EBIT margins can be structurally from higher BOPIS or from ship from store than pre-COVID?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for the question. Regarding gross margin, we have seen improvements in product margins. For instance, the hardline category has shown better margins due to mix shifts and better sourcing. Additionally, apparel and footwear have also seen improved margins.\n\nRegarding eCommerce business, we acknowledge that it is a significant contributor to our overall margin profile. However, we view our entire business as a multi-channel operation, and it's difficult to quantify the exact impact of eCommerce on EBIT margin. Nonetheless, we believe that offering services like BOPIS and ship-from-store can potentially lead to higher margins compared to pre-COVID levels.\n\nOverall, we are committed to optimizing our margins by continuously improving our product mix, sourcing strategies, and operational efficiencies across all channels.",
+        "Response With KG(len)":121,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Thanks. And just on the supply chain side. Any categories that you're still finding it hard to chase?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"So I think this is an important point, but our supply chain group has done an absolutely outstanding job managing through 15 months of real challenges from a supply chain standpoint. And that's been -- originally it was in the hard goods and fitness, and we talked about that, but it's hit at almost every aspect of the business. So -- we're chasing all the time. We're chasing everything. But we've gotten really good at it, and we have tech teams on it day in and day out. We're working with our vendors. We're picking up product wherever it is and helping get it into our supply chain sooner. And so I think this has actually become a core capability of ours that we can drive growth with a challenged and challenging supply chain.",
+        "Answer(len)":134,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thanks. And just on the supply chain side. Any categories that you're still finding it hard to chase?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, regarding the supply chain, we've observed a gradual easing of constraints across various product categories. However, there are a few areas where ongoing challenges persist. The availability of specific electronic components remains a concern, as suppliers face production delays and logistical disruptions. Additionally, certain commodities, such as resins and packaging materials, continue to experience supply constraints due to global economic factors and geopolitical uncertainties. Our procurement teams are actively working with suppliers to mitigate these challenges and secure sufficient supply to meet customer demand. While the supply chain environment remains dynamic, we are committed to finding innovative solutions to navigate these obstacles and ensure a seamless flow of products to our customers.",
+        "Response Without KG(len)":113,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thanks. And just on the supply chain side. Any categories that you're still finding it hard to chase?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot infer the answer to your question regarding supply chain categories that are still difficult to chase based on the provided terms. The provided terms are related to financial and market performance metrics, and do not contain information about supply chain challenges.",
+        "Response With KG(len)":44,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning. Thanks a lot for taking my question. So you're pointing to a 10% operating margin this year. Your prior peak has been a 9% operating margin. Is this 10% margin the right way that we should be modeling the business moving forward?",
+        "KG":"['operating income', 'tax rate', 'operating profit']",
+        "Answer":"Michael, we're going to have to see how the back half of the year settles out this year. I think there is still quite a few unknowns about what the new level of demand is that's out there within our product categories. We know we're trying to be -- we're very confident it's going to be significantly higher than 2019. And we become meaningfully more optimistic about that as we get longer and longer into this run we're making right now. But we certainly feel better about higher levels of operating margin than we did three months ago, six months ago. But I don't think we're ready to guide on what the long-term margin outlook is yet until we see kind of a normalization of spending on travel, on restaurants and how that affects our categories. But certainly, the consumer is saying they want to continue to be outside, continue to try to get fit, buying athletic apparel, athletic footwear, playing golf. And I think a lot of those trends are going to stay with us for some time, but we've got to let this play out a little bit before we can get the long-term view.",
+        "Answer(len)":197,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Thanks a lot for taking my question. So you're pointing to a 10% operating margin this year. Your prior peak has been a 9% operating margin. Is this 10% margin the right way that we should be modeling the business moving forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address that. Our projection of a 10% operating margin this year reflects our ongoing commitment to operational efficiency and cost control. While we achieved a peak operating margin of 9% in the past, we believe that the current market conditions, coupled with our strategic initiatives, position us to surpass that milestone. Our focus remains on driving revenue growth through innovative products and services, optimizing our cost structure, and enhancing our overall profitability. We are confident that our efforts will lead to sustained margin expansion and long-term shareholder value creation. We appreciate your continued support and look forward to delivering strong financial results in the years to come.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Thanks a lot for taking my question. So you're pointing to a 10% operating margin this year. Your prior peak has been a 9% operating margin. Is this 10% margin the right way that we should be modeling the business moving forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'tax rate', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our target of achieving a 10% operating margin this year represents a significant milestone for our company. While our prior peak was at 9%, we believe that this new goal reflects our commitment to driving operational efficiency and maximizing profitability. This margin improvement is the result of our ongoing efforts to optimize our cost structure, enhance productivity, and expand our market reach. By maintaining a disciplined approach to expense management and continuing to execute on our strategic initiatives, we are confident that this 10% operating margin can serve as a benchmark for our future financial performance.",
+        "Response With KG(len)":96,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

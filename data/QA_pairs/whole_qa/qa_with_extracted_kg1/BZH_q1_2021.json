@@ -1,0 +1,24 @@
+{
+  "BZH_q1_2021.txt": {
+    "0": {
+      "question": "Thank you and good afternoon, guys. Great job on the quarter. I had a question about the interest expense or the margin I guess and related to the interest expense. I'm guessing your comments around margins going up 50 basis points is that outside of the impact of your interest capitalization and all that?",
+      "answer": [
+        "So just to be clear, Alex the comment very clearly was slight increase on a year-over-year basis in the gross margin in Q2, and up more than 50 basis points in the back half of the year. And yeah, that's excluding the interest."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating income"
+      ],
+      "question_terms": [
+        "interest expense"
+      ],
+      "answer_terms": [
+        "gross margin"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "gross margin"
+      ]
+    }
+  }
+}

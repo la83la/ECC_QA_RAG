@@ -1,0 +1,87 @@
+[
+    {
+        "Question":"Great, that's really helpful. If I could just sneak one more in, Leslie, I know expenses has always been a little bit volatile, especially with comp and other moving pieces. Outside of technology spend which I get that is an important investment for the bank. Is this kind of one 18.5% a good run rate? Or should we expect something a little bit higher going forward?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"I would say, overtime, that's probably going to creep up a little bit. Tom and Raj both refer to, hiring we're doing of some producers. Do I think that's going to materially move the needle on that run rate in the near-term? No. But we are seeing that. However, on the flipside, that should also lead to more than that much.\nThese people, if they're under keeper, they're not going to be here long so that should lead to an increase in revenue offsetting it. But I would say there is going to be a little bit of upward pressure on comp because we are actively hiring.\nAnd I think the other thing that's going on in the comp number right now. Our variable compensation accruals have been increased over the prior year, again, in anticipation of a strong second half and a pickup in revenue. So that's actually great news.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat, that's really helpful. If I could just sneak one more in, Leslie, I know expenses has always been a little bit volatile, especially with comp and other moving pieces. Outside of technology spend which I get that is an important investment for the bank. Is this kind of one 18.5% a good run rate? Or should we expect something a little bit higher going forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Our expenses have been volatile, and technology spend is a significant investment for us. The 18.5% run rate is not necessarily a good indicator for the future. We may see some fluctuations in expenses going forward. However, we are committed to managing our expenses prudently and will continue to invest in technology and other areas that will drive long-term growth and profitability. We will also continue to focus on cost discipline and efficiency to mitigate the impact of any potential expense increases. We believe that our focus on innovation and operational excellence will allow us to deliver sustainable growth and profitability for our shareholders.",
+        "Response Without KG(len)":109,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat, that's really helpful. If I could just sneak one more in, Leslie, I know expenses has always been a little bit volatile, especially with comp and other moving pieces. Outside of technology spend which I get that is an important investment for the bank. Is this kind of one 18.5% a good run rate? Or should we expect something a little bit higher going forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the volatility of expenses, particularly compensation and other variable costs, the 18.5% expense run rate may not be a reliable indicator for the future. While technology investments are a strategic priority, other factors can also influence expense levels. Given the dynamic nature of our business, it's challenging to provide a precise estimate of future expenses. However, we remain committed to managing costs effectively while continuing to invest in key areas that drive growth and long-term value for our stakeholders.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in",
+            "run rate"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Great. And then maybe just switching to your -- the securities investment strategy. How are you thinking about growing the book now just given the newer, lower rate environment that we're in at this point if you end up getting more excess deposits in the back half of the year?",
+        "KG":"['fixed income', 'common stock', 'asset allocation', 'rate of return', 'expected return', 'comprehensive income', 'par value', 'pension plan', 'real estate', 'commercial real estate', 'investment management', 'long term', 'unit sales']",
+        "Answer":"So obviously, we see stronger loan growth on the horizon. And it would be our desire that we would not be growing the securities book from here, but the growth on the balance sheet would be -- we'd be seeing growth in the loan book instead of the securities book.\nAnd as Raj mentioned earlier, we are also in the process of actively incentivizing depositors who we believe will be rate-sensitive in a different rate environment to take their deposits elsewhere. So we would not be disappointed if we didn't see total deposits grow next quarter. We want to see NIDDA grow. So I would -- my desire would be that we don't see the securities book grow materially next quarter. However, to be honest, if we find ourselves in the same position we're in this quarter where we have a lot of excess liquidity there, that's where we'll put it.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then maybe just switching to your -- the securities investment strategy. How are you thinking about growing the book now just given the newer, lower rate environment that we're in at this point if you end up getting more excess deposits in the back half of the year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"As we navigate the current low interest rate environment, we are focused on optimizing our securities investment strategy to ensure prudent and profitable management of our excess deposits. Our primary goal is to generate stable returns while preserving capital and maintaining a strong liquidity position.\n\nTo achieve this, we are actively evaluating various investment opportunities across different asset classes and sectors, with a focus on instruments that offer attractive yields and manageable risk profiles. We are also exploring opportunities to diversify our portfolio by investing in asset-backed securities, commercial paper, and municipal bonds.\n\nOur investment decisions will be guided by a thorough analysis of market conditions, economic trends, and potential interest rate movements. We will continue to monitor the evolving regulatory landscape to ensure compliance with all applicable guidelines and regulations.\n\nBy leveraging our expertise and disciplined approach, we aim to maximize the potential of our securities investment portfolio while ensuring the long-term financial stability and growth of our organization.\"",
+        "Response Without KG(len)":160,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then maybe just switching to your -- the securities investment strategy. How are you thinking about growing the book now just given the newer, lower rate environment that we're in at this point if you end up getting more excess deposits in the back half of the year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fixed income', 'common stock', 'asset allocation', 'rate of return', 'expected return', 'comprehensive income', 'par value', 'pension plan', 'real estate', 'commercial real estate', 'investment management', 'long term', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of our securities investment strategy, we're navigating the current lower rate environment by focusing on asset allocation and diversification. We're increasing our allocation to fixed income, particularly high-quality corporates and municipals, to capture the attractive yields available. To mitigate interest rate risk, we're considering extending duration while maintaining a prudent approach.\n\nWe're also exploring opportunities in alternative investments like real estate and commercial real estate. These investments provide diversification and have historically generated attractive returns. Additionally, we're evaluating common stocks with strong fundamentals and attractive valuations. We believe this comprehensive approach will help us generate consistent returns and mitigate risk in the current environment.",
+        "Response With KG(len)":106,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. And then Raj, in terms of maybe a high-level commentary, you mentioned that the runoff I guess in the New York multifamily is probably nearing an end point here. A broader view of that as an asset class here or do you think that will eventually begin to grow again? And maybe just your view of just New York multifamily in general at this point.",
+        "KG":"['rate of return', 'discount rate', 'intangible asset', 'expected return']",
+        "Answer":"I mean it's a very wholesale lease asset class. And it's very hard to generate deposits. And you would think it will be easier than it really is. And we just saw it compete with some banks that for them, that's the only asset class, which makes it hard to compete with. It is -- overall, the New York market obviously has suffered more in this downturn than, let's say, Florida, which also applies to this asset class. So I'm still not very bullish on New York multifamily as a class in class. I would not want it to grow, but at least not very meaningfully.\nWhat we will be left with are core relationships where we have deposits, we have the entire relationship and it's not just loans that we bought from our broker. So if we can grow that business, of course, we would want to grow it. But it is such a wholesale broker-driven industry that to have real sort of substantive growth measured in billions of dollars, you really have to go through the broker channel and really think of this as almost buying bonds. That's the only way you can really get a lot of growth. So I don't suspect that we will end up with a lot of growth in the New York multifamily, but I think it will always happen as an asset class and stable in kind of the form that it is in right now.",
+        "Answer(len)":244,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then Raj, in terms of maybe a high-level commentary, you mentioned that the runoff I guess in the New York multifamily is probably nearing an end point here. A broader view of that as an asset class here or do you think that will eventually begin to grow again? And maybe just your view of just New York multifamily in general at this point.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. The runoff in the New York multifamily market is indeed nearing an end point. We have seen a significant slowdown in new development and a corresponding increase in absorption, which has led to a tightening of the market. This has been driven by a number of factors, including rising construction costs, a lack of affordable housing, and changing demographics.\n\nWe believe that the New York multifamily market is still a very attractive investment opportunity. The city is a global hub for business, finance, and culture, and it continues to attract new residents and businesses. However, we do expect the market to remain tight in the near term. As a result, we are being selective in our investment decisions and focusing on properties that are well-located and have strong cash flow.\n\nWe are confident that the New York multifamily market will eventually begin to grow again. The city's long-term fundamentals are strong, and there is a large and growing demand for housing. We believe that the current slowdown is a temporary phenomenon, and that the market will rebound in the years to come.",
+        "Response Without KG(len)":187,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then Raj, in terms of maybe a high-level commentary, you mentioned that the runoff I guess in the New York multifamily is probably nearing an end point here. A broader view of that as an asset class here or do you think that will eventually begin to grow again? And maybe just your view of just New York multifamily in general at this point.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['rate of return', 'discount rate', 'intangible asset', 'expected return']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The New York multifamily market has been experiencing a period of decline, but we believe that it is nearing an endpoint. The market has been impacted by several factors, including rent regulations, high taxes, and the exodus of residents from the city during the pandemic. However, we believe that the market is now starting to stabilize, and we expect to see a gradual recovery in the coming years. We are optimistic about the long-term prospects of the New York multifamily market. The city is a global financial and cultural center, and it continues to attract people from all over the world. We believe that the demand for housing in New York City will remain strong, and that the market will eventually begin to grow again.",
+        "Response With KG(len)":126,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "asset class"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "asset class"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

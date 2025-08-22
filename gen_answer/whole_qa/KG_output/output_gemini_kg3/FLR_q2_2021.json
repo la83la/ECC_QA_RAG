@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. Okay. Fair enough. And I just wanted to ask on Mission Solutions. A lot of moving parts there as well, just with LOGCAP transition, some projects completing, I feel like we've seen maybe one or two DOE prospects go to competitors, I could be wrong there. But is there kind of an air pocket over the next couple of quarters here? What's the revenue growth trajectory like in Mission Solutions?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes. We're excited about Mission Solutions and moving up the value chain at Mission Solutions and doing management and operation contracts. And I think some of the prospects -- we do have a dip, as I talked about coming off LOGCAP IV in Afghanistan, obviously. That was a huge program to fill that bucket back up. And that's what the team is focused on by moving up the value chain. When I say that Q3 has already reached full Q2 new award levels. It's due in large part to very large Mission Solutions awards that you'll be hearing about very soon. And we're also chasing massive progress for the DOD here that could really put Mission Solutions way, way up on the revenue burn curve.\nAnd so we're pretty excited about the trajectory of Mission Solutions revenue and earnings through the planning period. I think that's how you should look at it. You also saw that we had a nice award with the Navy on a multi-contract award, they're going to be spending $5 billion a year here for the next several years that we'll be able to participate in. That also is more of a value adding up technical solutions program, engineering program, management that we can help support the Navy as well. So I'm pretty bullish on Mission Solutions right now.",
+        "Answer(len)":223,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Okay. Fair enough. And I just wanted to ask on Mission Solutions. A lot of moving parts there as well, just with LOGCAP transition, some projects completing, I feel like we've seen maybe one or two DOE prospects go to competitors, I could be wrong there. But is there kind of an air pocket over the next couple of quarters here? What's the revenue growth trajectory like in Mission Solutions?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In terms of Mission Solutions, we acknowledge the transitionary phase we're in. LOGCAP transition and project completions are factors we're actively navigating. While it's true that we've seen some DOE prospects go to competitors, it's important to note that we remain committed to securing new opportunities in this domain. Over the next couple of quarters, we anticipate a measured revenue growth trajectory in Mission Solutions. Our focus lies in executing our strategic initiatives, optimizing our service offerings, and pursuing potential contract wins to drive future growth. We're confident in our ability to maintain a steady revenue stream and position Mission Solutions for long-term success.",
+        "Response Without KG(len)":104,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Okay. Fair enough. And I just wanted to ask on Mission Solutions. A lot of moving parts there as well, just with LOGCAP transition, some projects completing, I feel like we've seen maybe one or two DOE prospects go to competitors, I could be wrong there. But is there kind of an air pocket over the next couple of quarters here? What's the revenue growth trajectory like in Mission Solutions?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While there are many factors to consider in terms of revenue growth in our Mission Solutions business, we are committed to maintaining a strong position in this market. Recent developments such as the LOGCAP transition and the completion of certain projects may create some short-term challenges, but we are confident in our ability to navigate these changes and emerge stronger.\n\nWe are actively exploring new opportunities and expanding our distribution channel to mitigate the impact of any potential air pocket in revenue growth. We are also keeping a close eye on competitor activity and are prepared to respond strategically to maintain our competitive advantage.\n\nOur goal is to ensure that Mission Solutions remains a key growth driver for the Company. We are taking a proactive approach to address the current challenges and are confident in our ability to deliver sustainable, long-term growth in this business.",
+        "Response With KG(len)":145,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "revenue recognition"
+        ],
+        "Answer Found Words":[
+            "revenue recognition"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

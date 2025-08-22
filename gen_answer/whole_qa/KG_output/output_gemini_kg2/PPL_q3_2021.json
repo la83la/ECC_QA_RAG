@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hey, Vince, good morning. I just had one question. All of the other stuff has been asked, and you answered those. Just previously, you've highlighted sort of a potential prospective range of EPS growth trajectory comparing sort of PPL's forward-looking earnings growth rate to peers.\nI mean, obviously, now you've talked about the additional equity share buybacks, the capex plan is higher. Just can you share your thoughts there on what might that trajectory like the range that EPS growth might fall under?",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"Yes. I would just reiterate, I think what we've talked about in the past. So we've said we expect to have a competitive EPS growth rate off of our '22 midpoint when we come out with that. And as you know, that range is kind of anywhere from 4% to 8%.\nBut I would say, most of the ranges within that are even tighter in the 5% to 7% range. And so, we would expect to be solidly in that range.",
+        "Answer(len)":81,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, Vince, good morning. I just had one question. All of the other stuff has been asked, and you answered those. Just previously, you've highlighted sort of a potential prospective range of EPS growth trajectory comparing sort of PPL's forward-looking earnings growth rate to peers.\nI mean, obviously, now you've talked about the additional equity share buybacks, the capex plan is higher. Just can you share your thoughts there on what might that trajectory like the range that EPS growth might fall under?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to provide my thoughts on the EPS growth trajectory. As you mentioned, we've previously discussed the potential range of EPS growth, comparing PPL's forward-looking earnings growth rate to our peers. While the additional equity share buybacks and higher capex plan may impact the exact trajectory, I can share some insights based on our current outlook.\n\nConsidering the increased share repurchases, we expect to see a modest dilutive effect on EPS growth in the near term. However, over the longer term, the impact should be neutral, as the earnings accretion from our investments is expected to offset the dilution from the share buybacks.\n\nRegarding our capex plan, the higher investments in our transmission and distribution infrastructure and renewable energy projects may temporarily pressure EPS growth. However, these investments are critical for ensuring the reliability and resilience of our system and supporting our long-term growth strategy. As these investments come online, we anticipate them driving earnings growth in the future.\n\nOverall, while the exact EPS growth trajectory may fluctuate due to various factors, we remain confident in our ability to deliver solid earnings growth over the long term. Our focus on operational efficiency, cost control, and strategic investments positions us well to navigate the current challenges and capture the opportunities that lie ahead. We believe we can achieve EPS growth within the range we've previously discussed, and we will continue to work towards delivering value for our shareholders.\n\nOf course, this is just our current outlook, and the actual results may vary depending on various factors, including economic conditions, regulatory changes, and competitive dynamics. We will continue to monitor these factors and adjust our plans as needed to ensure we remain on track to achieve our long-term goals.",
+        "Response Without KG(len)":290,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, Vince, good morning. I just had one question. All of the other stuff has been asked, and you answered those. Just previously, you've highlighted sort of a potential prospective range of EPS growth trajectory comparing sort of PPL's forward-looking earnings growth rate to peers.\nI mean, obviously, now you've talked about the additional equity share buybacks, the capex plan is higher. Just can you share your thoughts there on what might that trajectory like the range that EPS growth might fall under?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to the internet or any knowledge beyond what you have provided, so I cannot answer the question about PPL's EPS growth trajectory.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "growth rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "growth rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,27 @@
+{
+  "BOH_q2_2021.txt": {
+    "0": {
+      "question": "I guess, maybe the first question just on capital, Dean mentioned plans to resume share buybacks. Give us a sense of, one, as you think about going through that authorization, how -- is there a certain level in terms of overall capital payout that you are targeting and what's the binding constraint when you think about the Tier 1 leverage ratio? What's -- where are you trying to maintain those ratios, as you think about capital return, also just a possibility of a dividend hike in the back half of the year?",
+      "answer": [
+        "Yeah. So the cut of the measurements that we look at are the -- is the Tier 1 leverage ratio. We've stated in the past that we'd like to stay above 7%. So we'll probably keep a little bit of a room above that, but that would be one measurement that would be kind of in consideration for how much we do in buybacks. In terms of the dividends, we have stated in the past that we like to be roughly 50% of our net income and dividends over the long term. So that's kind of a target that we would head toward."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "balance sheet"
+      ],
+      "question_terms": [
+        "leverage ratio"
+      ],
+      "answer_terms": [
+        "leverage ratio",
+        "long term"
+      ],
+      "in_A_in_Q": [
+        "leverage ratio"
+      ],
+      "in_A_not_in_Q": [
+        "long term"
+      ]
+    }
+  }
+}

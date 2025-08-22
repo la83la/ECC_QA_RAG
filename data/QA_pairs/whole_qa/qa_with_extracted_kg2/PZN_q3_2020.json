@@ -1,0 +1,51 @@
+{
+  "PZN_q3_2020.txt": {
+    "0": {
+      "question": "Okay. And with some of these headwinds, can you give us a sense for how much pressure you're feeling on fees. You guys have done a nice job. Looks like the weighted average fee is essentially flat over the last year at 41 basis points. But can you give us a sense for how much pressure you're feeling on the fees?",
+      "answer": [
+        "The fee pressure feels very, very similar to the -- what the fee pressure has been for the last few years. There are clearly trends toward lower fees in the institutional world, but we haven't seen any real pressure here that you would tie specifically to recent investment performance. So I would say the fee pressure state is real. We have always been committed to treating all of our clients fairly and equally. So we won't cut fees for one client without doing it across the board and we've maintained that discipline, and I think our clients understand and that, that's how we operate. So -- and we've been firm on that. So that as long as we're fair and reasonable and in line with the markets, we are OK. And so I would say this is the same fee pressure that we've seen for several years."
+      ],
+      "KG_terms": [
+        "interest expense",
+        "share repurchase",
+        "operating income",
+        "operating earnings",
+        "credit facility",
+        "revolving credit",
+        "combined company"
+      ],
+      "question_terms": [
+        "weighted average"
+      ],
+      "answer_terms": [
+        "investment performance"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "investment performance"
+      ]
+    },
+    "1": {
+      "question": "Okay. One last question for me. You guys closed a mutual fund in the quarter. Can you talk about that decision and how you're feeling about the remaining mutual fund business today?",
+      "answer": [
+        "Yeah. We closed a long-short mutual fund. And if you -- the strategy was in a simple way of putting it long value and short growth. And so the performance was pretty poor. We actually still believe that that's a smart way to do so. We're -- we've still continued on a separately managed basis to manage some of our own money in that way. But once you -- in something that's long-short that you're expecting to preserve capital by being hedged. The idea that we could ever make a go at that particular fund was low probability. So we closed it.\nOn the mutual fund in general, the mutual fund business in general, our commitment remains very high. We are -- we have actually more -- we've increased resources rather than decreased them. And in a world where investment performance is what it is, we don't expect a lot of near-term success. But having said that, there are a number of intermediaries that consider or use our fund that are all thinking about what should they do if value reemerges.\nAnd so we're in a lot of these kind of long drawn out conversations that we sort of feel they're not ready to pull the trigger to put their funds on their -- put our funds on their recommended lists or on their model managers or portfolios put that -- they want to know that they really understand us and know us, so that when they decide to pull that trigger, they could do it in a much more expedited fashion. So I'd call it -- I'd say, we haven't learned anything about whether we can be successful in this given the performance, but we're certainly not giving up."
+      ],
+      "KG_terms": [
+        "long term"
+      ],
+      "question_terms": [
+        "mutual fund"
+      ],
+      "answer_terms": [
+        "investment performance",
+        "mutual fund"
+      ],
+      "in_A_in_Q": [
+        "mutual fund"
+      ],
+      "in_A_not_in_Q": [
+        "investment performance"
+      ]
+    }
+  }
+}

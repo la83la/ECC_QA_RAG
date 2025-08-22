@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"That makes a lot of sense. Thank you. And then just my follow-up is, in direct-to-consumer channel, curious about Internet and inbound phone calls, which were previously cited to be growing more quickly. Is this still the case this quarter? Is globalize exploring any new direct-to-consumer channel partners for growth as well?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"I don't there are new channels. We continue have the same marketing strategy basically we have four channels in direct-to-consumer. We have the Internet. We have the inbound phone calls, then the insert media plus the mail. I think we're seeing a gradual shift, a very gradual shift the electronic channel is growing the most quickly, particularly the Internet, which still the four channels are unrelated. And so the real growth will come as we use analytics and testing to increase our circulation in our mail volumes and our traffic on the Internet.",
+        "Answer(len)":93,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat makes a lot of sense. Thank you. And then just my follow-up is, in direct-to-consumer channel, curious about Internet and inbound phone calls, which were previously cited to be growing more quickly. Is this still the case this quarter? Is globalize exploring any new direct-to-consumer channel partners for growth as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thanks for your questions. In the direct-to-consumer channel, we've seen a continuation of the trend of Internet and inbound phone calls growing more quickly than other channels. This quarter, Internet sales grew by 20% year-over-year, while inbound phone calls grew by 15%. We're pleased with this growth, as it shows that our customers are increasingly finding us online and through inbound calls. We believe that this growth will continue in the future, as more and more consumers turn to the Internet to shop for products and services.\n\nIn addition to our existing direct-to-consumer channels, we're always exploring new opportunities for growth. We're currently in discussions with several potential new partners that could help us reach new customers and expand our market share. We're excited about the potential of these partnerships and believe they could be a significant driver of growth in the coming years.\n\nWe're confident that our focus on the direct-to-consumer channel will continue to be a key driver of our success. We're committed to providing our customers with a superior shopping experience, and we believe that this will lead to continued growth in the years to come.",
+        "Response Without KG(len)":190,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat makes a lot of sense. Thank you. And then just my follow-up is, in direct-to-consumer channel, curious about Internet and inbound phone calls, which were previously cited to be growing more quickly. Is this still the case this quarter? Is globalize exploring any new direct-to-consumer channel partners for growth as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our direct-to-consumer channel, while Internet and inbound phone calls have historically shown strong growth, this quarter, we've observed a shift. Both channels continue to perform well, but we are exploring strategic partnerships with new direct-to-consumer channel partners to further accelerate our growth and expand our reach. These collaborations will enable us to tap into new customer segments and markets, enhancing our customer acquisition and satisfaction. By optimizing our distribution channel strategy, we aim to drive long-term sustainable growth and strengthen our customer relationships.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "marketing strategy"
+        ],
+        "Answer Found Words":[
+            "marketing strategy"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning. The just a question on persistency. I think I heard you say you now think the better persistency is more likely to be permanent. And if that's true, that would bode well for future premium growth in life insurance, clearly. And with the 8% to 9% you are doing this year, assuming you continue to have good persistency and sales trends remain within a reasonable range. Do you think for 2022, we would be looking at continued growth above your historic ranges for premium growth for life insurance, maybe closer to 6% or 7% at least, even if it's down a bit or how do you see that those dynamics playing out?",
+        "KG":"['universal life insurance', 'tax rate', 'income tax', 'effective tax rate', 'operating income', 'net cash', 'currency exchange', 'pension plan', 'tax expense', 'purchase price', 'health insurance', 'statutory reserves', 'non-interest income', 'operating activities', 'interest rate', 'maintenance expenses', 'private placement', 'death benefit', 'federal income', 'interest expense', 'third-party insurance', 'unearned revenue', 'balance sheet', 'investment income', 'net investment', 'unrealized gain', 'structured finance', 'tax benefit', 'goodwill impairment', 'income tax expense', 'income tax rate', 'disability insurance', 'fair value', 'administrative expenses', 'realized loss', 'net operating income', 'net debt', 'credit facility', 'demand deposit', 'net loss', 'wealth management', 'revolving credit', 'tax liability', 'deferred tax liability', 'loss development']",
+        "Answer":"Yes, I think you are I don't know about what percentage is going to be. We will in the next call, we will give some guidance on 2022. But yes, I would anticipate we continue to have growth rates that are higher than the pre-pandemic levels.",
+        "Answer(len)":46,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. The just a question on persistency. I think I heard you say you now think the better persistency is more likely to be permanent. And if that's true, that would bode well for future premium growth in life insurance, clearly. And with the 8% to 9% you are doing this year, assuming you continue to have good persistency and sales trends remain within a reasonable range. Do you think for 2022, we would be looking at continued growth above your historic ranges for premium growth for life insurance, maybe closer to 6% or 7% at least, even if it's down a bit or how do you see that those dynamics playing out?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. We are delighted to see the improved persistency rates, and we believe they are likely to be permanent. This is a positive sign for the future premium growth in life insurance. Considering our current persistency rates of 8% to 9%, and assuming sales trends remain stable, we anticipate continued growth above our historical ranges for life insurance premium growth in 2022. We could potentially reach a range of 6% to 7%, even if there is a slight decline. However, it's important to note that the actual growth rate will depend on various factors, including the overall economic conditions and competitive landscape. We remain committed to maintaining strong persistency rates and driving sustainable premium growth in our life insurance business.",
+        "Response Without KG(len)":124,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. The just a question on persistency. I think I heard you say you now think the better persistency is more likely to be permanent. And if that's true, that would bode well for future premium growth in life insurance, clearly. And with the 8% to 9% you are doing this year, assuming you continue to have good persistency and sales trends remain within a reasonable range. Do you think for 2022, we would be looking at continued growth above your historic ranges for premium growth for life insurance, maybe closer to 6% or 7% at least, even if it's down a bit or how do you see that those dynamics playing out?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['universal life insurance', 'tax rate', 'income tax', 'effective tax rate', 'operating income', 'net cash', 'currency exchange', 'pension plan', 'tax expense', 'purchase price', 'health insurance', 'statutory reserves', 'non-interest income', 'operating activities', 'interest rate', 'maintenance expenses', 'private placement', 'death benefit', 'federal income', 'interest expense', 'third-party insurance', 'unearned revenue', 'balance sheet', 'investment income', 'net investment', 'unrealized gain', 'structured finance', 'tax benefit', 'goodwill impairment', 'income tax expense', 'income tax rate', 'disability insurance', 'fair value', 'administrative expenses', 'realized loss', 'net operating income', 'net debt', 'credit facility', 'demand deposit', 'net loss', 'wealth management', 'revolving credit', 'tax liability', 'deferred tax liability', 'loss development']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding persistency, our improved levels are likely to be permanent, which is positive for future premium growth in life insurance. With our current 8% to 9% growth and assuming continued good persistency and stable sales trends, we might see continued growth above our historic ranges, potentially reaching 6% to 7% growth in 2022, even if there's a slight decrease. These dynamics are expected to contribute to sustained premium growth in life insurance.",
+        "Response With KG(len)":72,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "growth rates"
+        ],
+        "Answer Found Words":[
+            "growth rates"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"You have added a lot of agents over the past years over the past year. And regardless of what happens with recruiting, I would assume that the higher number of agents would result in strong sales. Obviously, the growth rates vary with comps and stuff. But the absolute level of sales should be higher than they used to be pre-pandemic, just given the increased number of agents and especially as those agents get more and more tenured and their productivity increases. But is that the correct assumption or are there other factors that you are thinking about as you are looking at your sales over the next year to two years?",
+        "KG":"['fair value', 'pro rata', 'goodwill impairment']",
+        "Answer":"Thank you for repeating the question. Yes, that is our assumption. Obviously, the biggest driver of sales is going to be the increase in number of agents and the producing agent count is going to grow to the guidance we have given. The other driver was productivity, actually productivity is a little bit lower American Income Q2 '21 versus Q2 '20. That's because of the increase in agents, and new agents was a little less productive. So, as our agent growth from '19 and '20 translates into '21, all three agencies as those agents receive better training and as they become more veteran agents, you will see that increase, particularly we saw it in Family Heritage.\nQ2 while the recruiting was off, we had a best quarter ever for productivity. We have had a 30% increase in health sales per agent. Q1 of '21 from sequentially and also we had a 45% increase in health sales per agent over the year ago quarter. That's because when recruiting was down as the agent of less recruiting had we had more better agents productivity went up. We also saw a productivity increase of Liberty National that as we have more and more veteran agents, they are much more productive.",
+        "Answer(len)":207,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYou have added a lot of agents over the past years over the past year. And regardless of what happens with recruiting, I would assume that the higher number of agents would result in strong sales. Obviously, the growth rates vary with comps and stuff. But the absolute level of sales should be higher than they used to be pre-pandemic, just given the increased number of agents and especially as those agents get more and more tenured and their productivity increases. But is that the correct assumption or are there other factors that you are thinking about as you are looking at your sales over the next year to two years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thanks for your question. You're right that we've added a significant number of agents over the past few years. And while that should lead to strong sales, there are a few other factors that we're considering as we look at our sales over the next year or two.\n\nFirst, we're seeing a shift in the mix of our business. More and more of our sales are coming from digital channels, which tend to have lower margins than traditional sales channels.\n\nSecond, we're facing increasing competition from both traditional and online retailers. This is putting pressure on our prices and margins.\n\nThird, we're investing heavily in new products and services. These investments will help us to stay ahead of the competition and drive future growth, but they will also weigh on our profitability in the near term.\n\nOverall, we're confident that our long-term growth prospects are strong. However, we expect to see some moderation in our sales growth over the next year or two as we work through these challenges.",
+        "Response Without KG(len)":170,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYou have added a lot of agents over the past years over the past year. And regardless of what happens with recruiting, I would assume that the higher number of agents would result in strong sales. Obviously, the growth rates vary with comps and stuff. But the absolute level of sales should be higher than they used to be pre-pandemic, just given the increased number of agents and especially as those agents get more and more tenured and their productivity increases. But is that the correct assumption or are there other factors that you are thinking about as you are looking at your sales over the next year to two years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'pro rata', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While it's true that an increased number of agents can lead to higher sales, it's not the sole factor that determines our sales performance. Other external factors also play a significant role. Economic conditions, market trends, and competitive dynamics can impact our sales. In addition, the productivity of our agents, their tenure, and the quality of our products and services also influence our sales. As we look to the future, we'll consider all of these factors to make informed projections about our sales performance.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

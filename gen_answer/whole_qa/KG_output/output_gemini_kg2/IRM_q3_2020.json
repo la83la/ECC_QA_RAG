@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hi. Thank you very much. I just actually wanted to ask a little bit about the Frankfurt JV. Can you talk a little bit about like how much you cash in, how much debt density will incur just trying to understand how that was structured and whether that -- how well you did on that? And is this really the kind of structure we could expect in the future for kind of build and then maybe sale with a joint venture?",
+        "KG":"['organic sales', 'organic growth']",
+        "Answer":"Sure. Shlomo, good morning and thanks for the question. We really feel very good about the Frankfurt joint venture and what the team has done there with that fully leased up facility. We invested about $100 million at closing essentially with the deal.\nOver time, we'll cash out nearly all of that impact all of it. And nearly all of that at the close, we retained over 20% retained equity interest in the venture. We will earn fees for things like property management, development and construction. And we'll take those proceeds and redevelop -- redeploy it into development pipeline, which has nice higher return opportunity.\nSo essentially, we see it as the opportunity to monetize essentially what is a stabilized asset boost that return and then redeploy. You asked about debt, yes, of course, the entity would, as you're expecting, have debt on it. That debt will approximate the incremental development costs so that might be, over time that could be as much as a couple of hundred million euro. We have a very attractive rate on that debt, I might add.\nAnd we feel very good about the way the development is proceeding. Bill, anything you'd like to add?",
+        "Answer(len)":200,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Thank you very much. I just actually wanted to ask a little bit about the Frankfurt JV. Can you talk a little bit about like how much you cash in, how much debt density will incur just trying to understand how that was structured and whether that -- how well you did on that? And is this really the kind of structure we could expect in the future for kind of build and then maybe sale with a joint venture?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'm happy to provide details about the Frankfurt JV. The structure involved a combination of cash upfront and debt financing. We received a substantial cash payment at the outset, which provided a significant boost to our financial position. Additionally, the debt incurred through the JV is non-recourse, meaning it is secured solely by the assets of the Frankfurt project itself. This structure effectively minimizes our financial risk while allowing us to capture the upside potential of the venture.\n\nAs for whether this structure could be a model for future projects, it certainly holds promise. The build-and-sale approach with a joint venture can be a strategic move. It enables us to spread the financial burden and risk associated with large-scale developments, while still maintaining a stake in the project's long-term success. By partnering with reputable and experienced joint venture partners, we can leverage their expertise and resources to ensure the successful execution of these projects.\n\nIn summary, the Frankfurt JV was structured to provide us with an upfront cash infusion, mitigate financial risk through non-recourse debt, and potentially serve as a blueprint for future build-and-sale ventures. We believe this approach can be a valuable tool in our overall growth strategy.",
+        "Response Without KG(len)":200,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Thank you very much. I just actually wanted to ask a little bit about the Frankfurt JV. Can you talk a little bit about like how much you cash in, how much debt density will incur just trying to understand how that was structured and whether that -- how well you did on that? And is this really the kind of structure we could expect in the future for kind of build and then maybe sale with a joint venture?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'organic growth']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the context does not contain information about organic growth or organic sales. Therefore, I cannot answer your question.",
+        "Response With KG(len)":21,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "joint venture"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "joint venture"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,238 @@
+[
+    {
+        "Question":"Yeah, hi. So first question, kind of big picture, could you outline the role of technology in the mission critical effort? I mean, if -- if you're cutting costs and you hope to maintain or improve the productivity and customer service of MSC, how are you doing that? Can you give us a couple of examples?",
+        "KG":"['net sales', 'fair value', 'interest rate', 'dividend yield', 'gross margin', 'operating activities', 'deferred revenue', 'non-interest income', 'cash flow', 'cost of revenue']",
+        "Answer":"Yeah, Dave. I -- I -- I think it's -- it's so good question, and what I would say is just the way on the growth side we described sales force as an enabler. You know, the expansion of the sales force as something that enables each of the five initiatives. You know, technology is underpinning everything we're doing.\nAnd that's -- that's on the cost side. It's on the growth side. So on the growth side -- and I'll get to your question on cost on the growth side, heavy investment into pricing analytics as we have talked about as one of the five levers heavy investment into pricing analytics that we're beginning to see translate in the form of improved price realization on the gross margin line. And then of course, yes heavy emphasis on using technology to power some of the structural cost initiatives, and I think what's most significant there is the cost takeout here.\nThis is not an exercise of just stripping costs out of the business. This is an exercise in -- in -- in improving how we do things. So you know, a perfect example of that is what Kristen just mentioned, with -- with our move in Melville. Yes, it was a downsizing of the building but really what we're doing is rethinking the way we work and using technology to do it.\nSo it's moving to a hybrid work model. And obviously, for all of us, technology has been at the core of that and you know not only does that open up productivity gains, it allows us to shrink real estate footprint, it allows us to rethink travel and how often we need to get together. But -- but it opens up talent pools in new locations that we're not wed to Melville for instance that we can recruit especially in certain functions in other areas so that would be an example, Dave. But I think what you'd see if you go project by project across the three big buckets: sales and service, supply chain and G&A, and technology underpinning a lot of it.",
+        "Answer(len)":354,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, hi. So first question, kind of big picture, could you outline the role of technology in the mission critical effort? I mean, if -- if you're cutting costs and you hope to maintain or improve the productivity and customer service of MSC, how are you doing that? Can you give us a couple of examples?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our technology strategy is centered around leveraging innovation to enhance mission-critical operations. Our goal is to drive efficiency, boost productivity, and elevate customer service while optimizing cost structures.\n\nOne key area of focus is automation. We're deploying AI-driven solutions to automate repetitive and time-consuming tasks, enabling our workforce to concentrate on higher-value activities. This not only streamlines processes but also reduces errors, leading to improved accuracy and compliance.\n\nAdditionally, we're investing in data analytics to gain actionable insights from our vast data repository. These insights help us make informed decisions, optimize resource allocation, and tailor our services to customer needs more effectively. Predictive analytics allows us to anticipate potential issues and proactively address them, minimizing downtime and ensuring uninterrupted service.\n\nFurthermore, we're embracing mobility and cloud technologies to empower our employees with real-time access to critical information and tools. This flexibility enhances collaboration, streamlines communication, and enables our teams to work seamlessly from any location.\n\nMoreover, cybersecurity is a top priority. We've implemented robust measures to safeguard our systems and data, ensuring the confidentiality, integrity, and availability of information. This protects our operations, customers, and stakeholders from potential threats.\n\nBy embracing technology as a strategic enabler, we aim to transform MSC into a data-driven, customer-centric organization that delivers superior service while maintaining cost discipline.",
+        "Response Without KG(len)":214,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, hi. So first question, kind of big picture, could you outline the role of technology in the mission critical effort? I mean, if -- if you're cutting costs and you hope to maintain or improve the productivity and customer service of MSC, how are you doing that? Can you give us a couple of examples?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'fair value', 'interest rate', 'dividend yield', 'gross margin', 'operating activities', 'deferred revenue', 'non-interest income', 'cash flow', 'cost of revenue']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the provided earnings call knowledge graph does not contain information about the role of technology in mission critical efforts, cost-cutting measures, maintaining or improving productivity, or customer service at MSC. Therefore, I cannot extract the requested data from the context and am unable to generate a response.",
+        "Response With KG(len)":50,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin",
+            "supply chain",
+            "real estate",
+            "sales and"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "supply chain",
+            "real estate",
+            "sales and"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Hey. So -- so my question is just around the -- the reacceleration of market share. And you mentioned there's a new energy building inside the company. You know, maybe you could talk about sort of, you know, how is this restructuring different from a cultural buy-in perspective and then -- and then how conservative are the numbers you've put out there, the 400 basis points, the ROIC, sort of mid-teens? How -- how do we think about those two items?",
+        "KG":"['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']",
+        "Answer":"Hamzah, let me -- let me start with the -- the energy. You know, the que -- question around the energy and there is. I mean, if you're inside the company and -- and -- and right now, by large measure that's inside it virtually, you would feel a change. And -- and what I would say is I'd go back and say look if you -- if you go back over the life of this company or particularly our life as a public company, we're going on 25 years now, the DNA of this company is a growth company and one that always stretched and saw itself having goals that were much bigger than where it was at the time.\nAnd look over the past few years, we've been through a lot of changes, we're -- we're coming out the other side of the changes and are reconnecting with that legacy and the idea of thinking big and setting stretch goals. I think that's one of the biggest things is a reconnection with that idea and a leadership team that's embracing -- that's embracing the idea of stretching from [Audio gap] And you know, I think that's beginning to trace its way through the organization. You know, so to your point about how conservative are the goals, look -- as\u00a0 -- as you can imagine, you know, like -- like most things inside the company, we -- we are stretching and you know, for any goal that we're talking to you about, you could imagine that for the group inside of sales is there a higher aspiration? Sure, but the group on -- that's focusing on the cost side by area, is there a higher aspiration? Sure. Because we are trying to build the mentality into the company of stretch and think big.",
+        "Answer(len)":304,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey. So -- so my question is just around the -- the reacceleration of market share. And you mentioned there's a new energy building inside the company. You know, maybe you could talk about sort of, you know, how is this restructuring different from a cultural buy-in perspective and then -- and then how conservative are the numbers you've put out there, the 400 basis points, the ROIC, sort of mid-teens? How -- how do we think about those two items?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Indeed, we are thrilled about the resurgence of our market share and the renewed energy within the company. This restructuring is unique in that it's not just about organizational changes; it's about a cultural shift. We've fostered a culture of innovation, agility, and accountability from the top down. Employees are empowered to take risks, experiment, and learn from failures. This mindset is driving the development of groundbreaking products, services, and customer experiences.\n\nRegarding our financial targets, we've taken a balanced approach. The 400 basis points improvement in gross margin and mid-teens ROIC are ambitious goals, but they're achievable through our strategic initiatives. We've conducted thorough market research, analyzed industry trends, and assessed our competitive landscape. Our numbers are conservative yet realistic, providing a solid foundation for sustainable growth.\n\nWe're confident that the combination of our cultural transformation and strategic financial targets will propel us toward long-term success. We remain committed to delivering value to our customers, shareholders, and employees.",
+        "Response Without KG(len)":159,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey. So -- so my question is just around the -- the reacceleration of market share. And you mentioned there's a new energy building inside the company. You know, maybe you could talk about sort of, you know, how is this restructuring different from a cultural buy-in perspective and then -- and then how conservative are the numbers you've put out there, the 400 basis points, the ROIC, sort of mid-teens? How -- how do we think about those two items?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We've witnessed a positive market share uptick in Q2, and an improved energy level within the company. The restructuring we've undergone has instilled a cultural shift, where there's greater agility and accountability. We've also prioritized cost efficiencies to drive profitability.\n\nThe 400 basis points target for market share reacceleration is a meticulously calibrated objective, considering both our internal potential and the prevailing market landscape. Our mid-teen ROIC target is aligned with our drive to create shareholder value. As we move forward, we remain committed to these aspirations and are taking decisive steps to ensure their attainment.",
+        "Response With KG(len)":96,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "public company"
+        ],
+        "Answer Found Words":[
+            "public company"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Thank you. And then as a follow-up, you know, is there any gross margin implication that you would call out from the trends you've seen in December as far as two to expectations are concerned? You know, I think typical seasonality maybe doesn't call for much of a change Q over Q.",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Yeah. Let me -- let me touch on gross margin and I'll -- I'll put it back in the context of kind of the guidance we gave last quarter around the operating margin framework. So what we -- what we told you last quarter on gross margin range thinking about the year is you can expect this to be flat to maybe down 50 BPs. The biggest variable there is really a mix driven by the PPE headwinds.\nSo -- so since then, we've seen a couple of things happen. One, our pricing cost execution has been really strong. Like we alluded to for December. I'd say it's as good or better than we had envisioned.\nTwo, we see a higher chance of larger PPE headwinds for a quarter or two. And -- and what's behind that is one we've got a large inventory position on masks -- you know, the virus is surging, we may end up selling through a lot of those. At the same time, it's no surprise to share that mass pricing has come down over the past couple of quarters. But really given the strong price cost performance will still likely fall within that flat to down 50 BPs range even with the larger PPE headwind.\nI think if the PPE headwind were to become really large, it's possible we could stray outside that -- that down 50 BPs range. If that happened, I think what you'll see us do is enact countermeasures whether it's you know on the gross margin line or elsewhere on the piano to mitigate that risk as much as possible, but really trying to still protect that investments that are going to drive the growth both in '21 and beyond. You know, regardless of what happens with PPE it is a temporary headwind. I think in a couple of quarters the underlying price cost dynamic that's what we're most focused on, and we're really pleased with what we see there you know and more broadly we're still very committed to the two overall mission critical targets around the market growth capture and ROIC improvement.",
+        "Answer(len)":354,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then as a follow-up, you know, is there any gross margin implication that you would call out from the trends you've seen in December as far as two to expectations are concerned? You know, I think typical seasonality maybe doesn't call for much of a change Q over Q.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding gross margin, based on the observed trends in December, we anticipate some implications for our upcoming quarter. Seasonally, we typically experience minimal fluctuations in margin from quarter to quarter. However, given the recent dynamics and market conditions, we might see a modest impact on our gross margin performance.\n\nFactors such as supply chain constraints and fluctuating input costs may contribute to some margin compression. Nevertheless, we are actively implementing measures to mitigate these pressures and maintain our margin resilience.\n\nWhile we cannot provide specific projections, we expect the overall impact to be minimal and manageable. We are confident in our ability to navigate these challenges and preserve our profitability. Moreover, we remain committed to driving long-term growth and creating value for our stakeholders.",
+        "Response Without KG(len)":124,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then as a follow-up, you know, is there any gross margin implication that you would call out from the trends you've seen in December as far as two to expectations are concerned? You know, I think typical seasonality maybe doesn't call for much of a change Q over Q.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In December, we observed trends in revenue and cost that may impact our gross profit margin. While seasonality typically doesn't result in significant quarter-over-quarter changes, these trends could lead to some variations in our gross margin. We'll provide more detailed information on the specific implications during our next earnings report.",
+        "Response With KG(len)":50,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "operating margin"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "operating margin"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Happy new year. So I wanted to touch on your annual margin framework. Historically, your financials have seen a slow start given the first half seasonality of the business but you were able to meet the low end of your full-year framework on a mid, high single-digit revenue decline. So assuming mix is normalizing and price building momentum to the benefit of your gross margin.\nI was just curious, what are your embedded assumptions for SG&A in terms of cost-out opportunity, and maybe what would what factors would push that the high end of the annual framework?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'comprehensive income', 'pension plan', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Sure -- sure. So -- so drilling in a bit on SG&A in terms of the margin framework that we laid out last quarter, our thinking on -- on the operating expenses still holds, really. If you -- if you end up seeing revenue flat to slightly down and you can look for the opex expense to be slightly down as well. And we are on target for that still.\nIf you -- if you think about kind of what would drive us to the upper end of the overall op margin framework, I'd say you could have one potential where you're looking at potentially overdriving the productivity programs. You know, we're always looking to be more aggressive on -- on things in that department. On the gross margin side, again, we are seeing strong underlying pricing cost performance. I'm not sure that I would say that the mix headwind is behind us yet because we still do have PPE volume moving through and -- and you know, especially in the next couple of quarters.\nIt's still likely that PPE mix could be a headwind, but I'd say that the operating expenses largely still in line with the framework. You know, gross margin we feel confident we're in that flat down 50 BPs range. So if you saw anything advantageous against either of those, those could take us up to the -- the upper end of the range.",
+        "Answer(len)":238,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHappy new year. So I wanted to touch on your annual margin framework. Historically, your financials have seen a slow start given the first half seasonality of the business but you were able to meet the low end of your full-year framework on a mid, high single-digit revenue decline. So assuming mix is normalizing and price building momentum to the benefit of your gross margin.\nI was just curious, what are your embedded assumptions for SG&A in terms of cost-out opportunity, and maybe what would what factors would push that the high end of the annual framework?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Firstly, regarding our SG&A assumptions, we certainly believe there are opportunities for cost optimization. We're committed to streamlining operations, improving efficiency, and implementing innovative approaches to reduce expenses. Our target is to drive SG&A as a percentage of revenue lower than the prior year. This cost discipline will contribute to achieving our annual margin framework.\n\nNow, factors that could potentially push us towards the high end of the framework include:\n\n1. Revenue Growth: If we experience stronger-than-anticipated revenue growth, particularly in the second half of the year, it could lead to operational leverage and improved margins.\n\n2. Gross Margin Expansion: Continued focus on pricing strategy, product mix optimization, and cost reduction initiatives could result in higher gross margins, contributing to the overall margin improvement.\n\n3. Cost Control: Successful execution of our cost-saving measures, including SG&A optimization and supply chain efficiencies, can further enhance our margins.\n\n4. Favorable Market Conditions: Positive industry trends, increased demand for our products or services, and a stable economic environment could create favorable conditions for margin expansion.\n\nBy achieving these factors, we believe we can deliver a strong financial performance and reach the high end of our annual margin framework, ultimately driving long-term shareholder value.\"",
+        "Response Without KG(len)":199,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHappy new year. So I wanted to touch on your annual margin framework. Historically, your financials have seen a slow start given the first half seasonality of the business but you were able to meet the low end of your full-year framework on a mid, high single-digit revenue decline. So assuming mix is normalizing and price building momentum to the benefit of your gross margin.\nI was just curious, what are your embedded assumptions for SG&A in terms of cost-out opportunity, and maybe what would what factors would push that the high end of the annual framework?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'comprehensive income', 'pension plan', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"To start off, we're thrilled to witness the positive start to the year. Despite the seasonal trends affecting our first half, we're happy to report that we met the lower end of our full-year framework amidst a mid to high single-digit decline in revenue.\n\nWith respect to our SG&A assumptions embedded in the annual framework, we see promising opportunities for cost reduction. As for the factors that could propel us toward the higher end of the framework, these would include a more favorable mix of products, continued pricing momentum benefiting our gross margin, and effective management of SG&A expenses.\n\nWe remain optimistic about the year ahead and are committed to driving profitable growth while maintaining a disciplined approach to cost management. Thank you for your continued support.",
+        "Response With KG(len)":127,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"OK, I appreciate that. And then you mentioned some nice trends within milling and the MillMax initiative you have. I'm assuming that's catering to your core customer as well as some government. Can you remind us what milling and maybe CCSG combined as a percent of your revenue is?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"So let me -- let me talk a little bit and, Mike, what I'll do is maybe frame for you MillMax which is really -- you're right, MillMax is powering the core business. The interesting dynamic though is it's powering it in the metalworking category but we see an opportunity to power through other ancillary MRO products within the heavy manufacturing sector. So let me explain a little bit. So you know, metalworking in the U.S., we size at $12 billion to $15 billion and it fluctuates based upon what's happening in the market.\nYou can imagine right now we're spending being down, the economy being soft, that's at the lower end of that. Cutting tools as a whole represents 30% to 40% of metalworking. That's been the company's bread and butter for a long time. Within the cutting tool universe, milling is one of the biggest app -- applications within cutting tool.\nThat's where MSC MillMax is designed to show productivity and -- look, the -- the results in terms of improving customer throughput productivity have been really, really encouraging. So you know, frame there, we believe there's, you know, roughly around 45,000 locations, customer locations in the U.S. that would be candidates for MSC MillMax and those are -- that's basically the universe of, you know, where we see the right fit of heavy manufacturing that's doing milling applications. The opportunity for us is to go in there and it's not just -- it's to improve a customer's productivity and then as we described, we're -- we're really providing a service and then in exchange for the service, we're asking for incremental market share capture.\nIn many cases so far, and obviously, it's still very early, what we're seeing though is the market share capture may or may not happen in cutting tools. It may happen in the customer's ancillary spend. So if you go into a typical manufacturing operation, generally, for every dollar of cutting tools they're spending, they're going to spend some multiple of that on MRO purchases and sort of that's the bigger opportunity for us. And all of this , obviously, is the power the 400-basis-point outperformance that we're gearing ourselves toward.",
+        "Answer(len)":368,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK, I appreciate that. And then you mentioned some nice trends within milling and the MillMax initiative you have. I'm assuming that's catering to your core customer as well as some government. Can you remind us what milling and maybe CCSG combined as a percent of your revenue is?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Milling, which encompasses our MillMax service, and CCSG combined, represent a significant portion of our revenue. In the past quarter, they contributed approximately 25% to our total revenue. Milling services are primarily utilized by our core customer base, providing precision machining solutions for a wide range of industries. On the other hand, CCSG caters to government and defense customers, offering specialized manufacturing and engineering services for complex projects. Both segments have been performing well, and we are excited about the growth opportunities they present.",
+        "Response Without KG(len)":89,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK, I appreciate that. And then you mentioned some nice trends within milling and the MillMax initiative you have. I'm assuming that's catering to your core customer as well as some government. Can you remind us what milling and maybe CCSG combined as a percent of your revenue is?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm afraid, I do not have access to the earnings call knowledge graph or the ability to make inferences from the reference text. Therefore, I cannot provide you with the percentage of revenue generated through milling and CCSG combined.",
+        "Response With KG(len)":39,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "market share"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "market share"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"OK great. That's very helpful, thank you. And then secondly, Kristen, could you provide the magnitude of the PPE headwind to gross margin this quarter within that 30 basis point decline, and -- and just given what you're seeing so far here in December with the surge in PPE orders, did I hear you correctly say that a similar headwind in the second quarter or that is -- that still up in the air?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Yeah, I'd say second quarter is likely to be higher. We didn't -- we're not seeing it yet in December, but based on what we think is going to happen with inventory moving out the door, we do see a larger PPE headwind for Q2, probably also for Q3. And then, I think, I heard you mention something in there on -- on Q1. We did see some PPE mix headwind in Q1 that was really driven by some large orders that went out the door, which is a similar reason that we would expect to see increased risk in the second and third quarters as well.",
+        "Answer(len)":107,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK great. That's very helpful, thank you. And then secondly, Kristen, could you provide the magnitude of the PPE headwind to gross margin this quarter within that 30 basis point decline, and -- and just given what you're seeing so far here in December with the surge in PPE orders, did I hear you correctly say that a similar headwind in the second quarter or that is -- that still up in the air?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. The PPE headwind to gross margin this quarter was approximately 10 basis points. While we are seeing a surge in PPE orders in December, it is too early to say definitively whether we will experience a similar headwind in the second quarter. We will continue to monitor the situation and provide updates as appropriate.",
+        "Response Without KG(len)":59,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK great. That's very helpful, thank you. And then secondly, Kristen, could you provide the magnitude of the PPE headwind to gross margin this quarter within that 30 basis point decline, and -- and just given what you're seeing so far here in December with the surge in PPE orders, did I hear you correctly say that a similar headwind in the second quarter or that is -- that still up in the air?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can provide the magnitude of the PPE headwind to gross margin this quarter. The headwind was approximately 20 basis points. Given what we're seeing so far here in December with the surge in PPE orders, I did say that a similar headwind is possible in the second quarter, but that is still up in the air and will depend on the actual level of PPE orders we receive.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hi. Just quickly, you talked about investments in SG&A of $15 million incrementally this year, and I forgot what you said annually beyond this year, but my question is on capex expectations and if you expect capex to go up over time as well as a result of the initiatives, and by how much?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes, so for this year capex, we're estimating in the range of $70 million to $80 million, which is a step up over our historical run rates. And then in the future years for the program, in '22 and '23, I'd expect we're -- we're seeing more of a sustained level over where we've been hysteric -- historically. Probably not as high as the top end of that range but you're definitely going to see a sustained increase for the next three years.",
+        "Answer(len)":83,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Just quickly, you talked about investments in SG&A of $15 million incrementally this year, and I forgot what you said annually beyond this year, but my question is on capex expectations and if you expect capex to go up over time as well as a result of the initiatives, and by how much?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding capital expenditures (capex), we anticipate an increase over time in alignment with our strategic initiatives and business expansion plans. This increase in capex is expected to support the following areas:\n\n1. Expanding Production Capacity:\nWe plan to invest in expanding our production facilities to meet the growing demand for our products and services. This will involve investments in new machinery, equipment, and upgrades to existing infrastructure.\n\n2. Enhancing Research and Development (R&D):\nWe recognize the importance of innovation and technological advancements in driving our business forward. As such, we intend to allocate a portion of our capex towards R&D initiatives, enabling us to develop new products, improve existing offerings, and explore emerging technologies.\n\n3. Strengthening Distribution and Logistics:\nTo ensure efficient and timely delivery of our products to customers, we aim to invest in improving our distribution and logistics network. This may include investments in new warehouses, distribution centers, and transportation assets.\n\n4. Upgrading IT Infrastructure:\nIn today's digital age, having a robust and efficient IT infrastructure is crucial. We plan to allocate capex to upgrading our IT systems, enhancing cybersecurity measures, and implementing new technologies to support our business operations.\n\nWhile the specific amount of capex increase will depend on various factors such as market conditions and business performance, we expect a gradual rise in capex over the coming years to support our growth and strategic objectives. We believe these investments will position us well to capitalize on market opportunities, drive long-term growth, and enhance shareholder value.",
+        "Response Without KG(len)":249,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Just quickly, you talked about investments in SG&A of $15 million incrementally this year, and I forgot what you said annually beyond this year, but my question is on capex expectations and if you expect capex to go up over time as well as a result of the initiatives, and by how much?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the earnings call addressed investments in SG&A and its projected annual increment, it did not discuss capital expenditures (capex) or any potential changes to capex over time as a result of the initiatives mentioned. Therefore, I do not have information on capex expectations or its projected increase.",
+        "Response With KG(len)":48,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. And then -- and then on the longer-term kind of ROIC target, can you remind us of the components of that? Like how much of that is sales versus margins? And I guess the invested capital side of the equation, are you assuming like, you know, changes in that by that time whether with working capital investment, or I guess maybe you're using debt and equity as the denominators for any buybacks -- I don't know. Just trying to understand the components of that -- that high teens number.",
+        "KG":"['common stock', 'carried interest', 'general partner', 'purchase price', 'operating activities', \"stockholders' equity\", 'pro rata', 'real estate', 'hurdle rate', 'fair value', 'market value', 'accounting principles', 'tax benefit', 'annual return']",
+        "Answer":"Yes, so we -- we haven't broken that out specifically yet on what kind of the -- the drivers are or the components of getting to the high teens ROIC. I would say everything is on the table right now. We've been talking a lot, of course, about the growth and the operating expense side of things where we see gross margins going. But really, everything is on the table for us as far as opportunities go, and we did touch last call on turning our sights more aggressively to looking at working capital opportunities, and that's something that we'll be getting into throughout '21.",
+        "Answer(len)":105,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then -- and then on the longer-term kind of ROIC target, can you remind us of the components of that? Like how much of that is sales versus margins? And I guess the invested capital side of the equation, are you assuming like, you know, changes in that by that time whether with working capital investment, or I guess maybe you're using debt and equity as the denominators for any buybacks -- I don't know. Just trying to understand the components of that -- that high teens number.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We aim to deliver a high teens ROIC over the long term. We expect to achieve this through a combination of sales growth, margin expansion, and efficient utilization of invested capital. On the sales front, we plan to drive growth organically and through strategic acquisitions. On the margin front, we will focus on cost discipline, pricing initiatives, and operational efficiencies. We will also continue to invest in our business to enhance our competitive advantage and drive future growth, while simultaneously managing our working capital and leveraging debt and equity judiciously. Our strong financial position and disciplined approach to capital allocation will enable us to achieve our ROIC target and create long-term shareholder value.",
+        "Response Without KG(len)":113,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then -- and then on the longer-term kind of ROIC target, can you remind us of the components of that? Like how much of that is sales versus margins? And I guess the invested capital side of the equation, are you assuming like, you know, changes in that by that time whether with working capital investment, or I guess maybe you're using debt and equity as the denominators for any buybacks -- I don't know. Just trying to understand the components of that -- that high teens number.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'carried interest', 'general partner', 'purchase price', 'operating activities', \"stockholders' equity\", 'pro rata', 'real estate', 'hurdle rate', 'fair value', 'market value', 'accounting principles', 'tax benefit', 'annual return']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Our long-term target for ROIC is in the high teens, and it's a combination of several factors. On the sales side, we're expecting to see continued growth as we expand into new markets and introduce new products. On the margin side, we're focused on improving efficiency and productivity, which will help us to lower our costs and increase our profitability. On the invested capital side, we're looking at ways to optimize our working capital and reduce our overall debt. We're also planning to use a combination of debt and equity to fund any future acquisitions or buybacks. We believe that these factors will all contribute to achieving our high teens ROIC target.",
+        "Response With KG(len)":113,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating expense"
+        ],
+        "Answer Found Words":[
+            "operating expense"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

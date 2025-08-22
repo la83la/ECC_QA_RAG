@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"And then as you think about capital allocation and you think about developments, buying new assets versus maybe buying back your stock, how do you think about your stock possibly trading, call it in the 5%-plus implied cap rate, but you're investing in the low 4s on some of your developments, for example, Phoenix. How do you think about capital allocation from that perspective?",
+        "KG":"['common stock']",
+        "Answer":"The development and purchasing sort of non-stabilized real estate is the best use of capital. We have disposition proceeds where we're trying to manage our tax basis by reinvesting via 1031 exchange. So in those areas of our business development and the non-stabilized real estate, right, we could produce yields that are above where we can buy fully stabilized real estate. And obviously, there's an arbitrage between producing that higher stabilized yield and where those assets would get revalued in the private market. So that aspect of our business is working well for us.",
+        "Answer(len)":94,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then as you think about capital allocation and you think about developments, buying new assets versus maybe buying back your stock, how do you think about your stock possibly trading, call it in the 5%-plus implied cap rate, but you're investing in the low 4s on some of your developments, for example, Phoenix. How do you think about capital allocation from that perspective?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question on capital allocation and the potential for share buybacks. We are always evaluating the best use of our capital, considering various factors such as potential returns, strategic fit, and market conditions. While our developments in Phoenix may offer attractive returns in the low 4s, we also recognize the potential value in repurchasing our shares when they are trading at implied cap rates above 5%. This approach allows us to return capital to shareholders while maintaining our commitment to growth through strategic acquisitions and developments.\n\nUltimately, our capital allocation decisions will depend on the specific circumstances and opportunities available at the time. We will continue to carefully assess all options to ensure we are making the best decisions for the long-term success and value creation of the company.",
+        "Response Without KG(len)":132,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then as you think about capital allocation and you think about developments, buying new assets versus maybe buying back your stock, how do you think about your stock possibly trading, call it in the 5%-plus implied cap rate, but you're investing in the low 4s on some of your developments, for example, Phoenix. How do you think about capital allocation from that perspective?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"When considering capital allocation, we evaluate various options, including acquiring new assets and repurchasing our common stock. We assess the potential returns and risks associated with each option to make informed decisions. While our stock may trade at an implied cap rate in the 5%-plus range, we focus on investing in developments that offer attractive returns, such as our Phoenix project, where we can achieve cap rates in the low 4s. We believe these investments provide long-term value for our shareholders.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

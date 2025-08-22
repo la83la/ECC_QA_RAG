@@ -1,0 +1,33 @@
+{
+  "PPL_q4_2020.txt": {
+    "0": {
+      "question": "Yeah. Thanks. Sorry, I did mean Pennsylvania transmission. Sorry. So thanks for that. And finally, just on slide 26, when I look at incentive revenues, there has been a slight decrease in that projection as well for the UK. So I just want to understand, is that also exchange rate or anything else on the incentive side?",
+      "answer": [
+        "It's purely exchange rate."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "foreign exchange",
+        "cash flow",
+        "top line",
+        "operating revenue",
+        "adjusted ebitda",
+        "administrative expenses",
+        "operating income",
+        "long-term debt",
+        "operating earnings",
+        "foreign exchange rate"
+      ],
+      "question_terms": [
+        "exchange rate"
+      ],
+      "answer_terms": [
+        "exchange rate"
+      ],
+      "in_A_in_Q": [
+        "exchange rate"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

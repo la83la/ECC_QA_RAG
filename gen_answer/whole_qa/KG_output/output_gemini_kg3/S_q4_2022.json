@@ -1,0 +1,87 @@
+[
+    {
+        "Question":"Hi. Good afternoon, and thank you for taking my question. And congrats on a solid quarter. Really nice set of results.\nSo if I'm keeping it to one question, I guess I'll keep it to a rather upfront and obvious one. I guess, Dave, if you could help us understand. I know you're not giving explicit guidance around operating margin impact of Attivo. It's nice to see it will be accretive to gross margins.\nBut how should we think about how you anticipate the impact that's going to have on your model, both this year and next year as maybe it gets a little bit of scale on top of your platform?",
+        "KG":"['operating income', 'net sales', 'operating profit', 'operating activities', 'operating earnings', '% change', 'net cash', 'gross profit', 'supply chain', 'annual report', 'goodwill impairment']",
+        "Answer":"Sure. So obviously, we have stated that it is accretive to our gross margin. From an operating margin standpoint, I think this current year, while we take into account our expected integration costs, the margin profile will be very similar to ours. If you take out those costs on a go-forward basis, it would be accretive to ours on an operating margin basis.\nAnd we'll have that guidance, obviously, when we specifically guide next quarter.",
+        "Answer(len)":75,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good afternoon, and thank you for taking my question. And congrats on a solid quarter. Really nice set of results.\nSo if I'm keeping it to one question, I guess I'll keep it to a rather upfront and obvious one. I guess, Dave, if you could help us understand. I know you're not giving explicit guidance around operating margin impact of Attivo. It's nice to see it will be accretive to gross margins.\nBut how should we think about how you anticipate the impact that's going to have on your model, both this year and next year as maybe it gets a little bit of scale on top of your platform?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question, and congratulations to the team on a solid quarter. I understand your interest in understanding the impact of Attivo on our operating margin. While we're not providing explicit guidance, I can share some insights.\n\nThe acquisition of Attivo is a strategic move that will enhance our capabilities and strengthen our position in the market. Attivo's technology and expertise in data analytics and AI will enable us to deliver even greater value to our customers.\n\nIn terms of the financial impact, Attivo is expected to be accretive to our gross margins. This is primarily due to the synergies and efficiencies we expect to achieve by integrating Attivo's technology into our platform.\n\nRegarding the impact on our operating margin, we anticipate that the integration of Attivo will require some initial investments. These investments will be primarily related to\u7814\u53d1 and sales and marketing. However, we expect these costs to be offset by the revenue growth and cost savings that we anticipate from the acquisition.\n\nOver the longer term, we believe that Attivo will contribute to the expansion of our operating margin. The combination of our strengths and Attivo's capabilities will allow us to improve our overall profitability and drive sustainable growth.\n\nThank you.",
+        "Response Without KG(len)":205,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good afternoon, and thank you for taking my question. And congrats on a solid quarter. Really nice set of results.\nSo if I'm keeping it to one question, I guess I'll keep it to a rather upfront and obvious one. I guess, Dave, if you could help us understand. I know you're not giving explicit guidance around operating margin impact of Attivo. It's nice to see it will be accretive to gross margins.\nBut how should we think about how you anticipate the impact that's going to have on your model, both this year and next year as maybe it gets a little bit of scale on top of your platform?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'net sales', 'operating profit', 'operating activities', 'operating earnings', '% change', 'net cash', 'gross profit', 'supply chain', 'annual report', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question and congratulations on a solid quarter. Attivo is expected to be accretive to gross margins. While we are not providing explicit guidance around the operating margin impact of Attivo this year or next year, we anticipate it will have a positive effect as it scales on top of our platform. We expect to see improvements in both gross profit and operating income as a result of cost synergies and revenue growth. The integration of Attivo's technology and expertise will enhance our supply chain and overall operations, leading to increased efficiency and profitability. This acquisition aligns with our long-term strategy to drive sustainable growth and deliver value to our shareholders. We are excited about the opportunities that Attivo brings, and we will provide further updates as we progress.",
+        "Response With KG(len)":132,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating margin"
+        ],
+        "in_A_not_in_Q":[
+            "gross margin"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "operating margin"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Got it. That's really helpful. And then just one quick follow-up. If I look at your sales and marketing efficiencies, they improved every quarter this year.\nWhat's driving that? And how should we think about the potential for additional gains in fiscal '23?",
+        "KG":"['operating margin', 'net sales', 'operating profit']",
+        "Answer":"Well, I think first and foremost, it's getting the right operational pieces in place over the last several quarters, which we worked really hard on in terms of onboarding, training, enablement. But that also extends out to our partner ecosystem as well because a new sales rep is going to be a lot more productive when they're dropped in a region that has mature, veteran, up-to-speed partnerships in place. And that's the state of the union today with our go-to-market.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. That's really helpful. And then just one quick follow-up. If I look at your sales and marketing efficiencies, they improved every quarter this year.\nWhat's driving that? And how should we think about the potential for additional gains in fiscal '23?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Good question. Yes, our sales and marketing have been very efficient. That's due to a combination of factors, including a heavier reliance on digital channels, more aligned sales and marketing efforts, and an increase in the automation of certain tasks.\n\n\"I think we can continue to improve our sales and marketing efficiencies next year. We plan to further integrate our sales and marketing teams, leverage technology to further automate tasks, and continue to invest in digital marketing channels. This should help us to continue to drive growth while also keeping our costs under control.\"",
+        "Response Without KG(len)":94,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. That's really helpful. And then just one quick follow-up. If I look at your sales and marketing efficiencies, they improved every quarter this year.\nWhat's driving that? And how should we think about the potential for additional gains in fiscal '23?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'net sales', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our improved sales and marketing efficiencies are a result of our ongoing focus on optimizing our go-to-market strategy and leveraging data-driven insights to target our marketing efforts more effectively. We've also been able to streamline our sales processes and improve our overall productivity. As we continue to refine our approach and leverage new technologies, we believe there's potential for additional gains in fiscal '23, which could positively impact our net sales and operating profit.",
+        "Response With KG(len)":74,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Great. Thanks for taking my questions. Just a comment on the partner channel. You noted 20% cost of business now coming through.\nGiven the success you're seeing here and the work you've done in the last 18 months to go and partner with the largest ones, how big could this get as a percent of your business? And as you continue to add end users through these partners, how are you thinking about customer additions in fiscal '23 versus the 3,000 you added in fiscal '22?",
+        "KG":"['operating cost']",
+        "Answer":"I mean I think the growth environment on the partner side is really unbounded. If you think about what we've done, it's not just partnering with security resellers. If you think about partnering with MDRs, with MSSPs, with incident response partners, each on their own, those macro ecosystems are growing massively, especially if you look at the MDR and MSSP space. So as we're growing and adding more of those partners, their own business is really growing super rapidly.\nAnd that's why if you see contribution, it's accelerating, and it will continue to accelerate. And I think what really is great about it is it just gives us exposure to a broad set of customers, especially with MSSPs that we wouldn't normally touch. And so we're doing all those things. And then in addition, we are continuing to totally focus on enterprise selling.\nAnd so selling that platform motion, selling modules, totally focusing on selling Complete into enterprise customers with this amazing collection of modules that we have as well. And that's why, frankly, we're so excited about the Attivo acquisition. We feel like it gives us several more important arrows in our quiver that we can go out and execute against.",
+        "Answer(len)":202,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks for taking my questions. Just a comment on the partner channel. You noted 20% cost of business now coming through.\nGiven the success you're seeing here and the work you've done in the last 18 months to go and partner with the largest ones, how big could this get as a percent of your business? And as you continue to add end users through these partners, how are you thinking about customer additions in fiscal '23 versus the 3,000 you added in fiscal '22?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, I'd be happy to address your inquiries regarding the partner channel and customer additions.\n\nThe partner channel is a crucial growth area for us, and we're excited about the progress we've made in the last 18 months. By partnering with the largest players in the industry, we've been able to significantly increase the number of businesses using our platform. Currently, 20% of our business comes through the partner channel, and we expect this percentage to continue to grow in the future.\n\nAs we add more end users through our partners, we anticipate a corresponding increase in customer additions in fiscal '23. We see significant potential to surpass the 3,000 customer additions we achieved in fiscal '22. The expansion of our partner ecosystem will enable us to reach a broader customer base and accelerate our growth. We are confident that the partner channel will play a key role in driving our success in the years to come.\n\nThank you for your questions. We appreciate your interest in our company and our partner channel strategy.",
+        "Response Without KG(len)":174,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks for taking my questions. Just a comment on the partner channel. You noted 20% cost of business now coming through.\nGiven the success you're seeing here and the work you've done in the last 18 months to go and partner with the largest ones, how big could this get as a percent of your business? And as you continue to add end users through these partners, how are you thinking about customer additions in fiscal '23 versus the 3,000 you added in fiscal '22?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating cost']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The partner channel has indeed become a significant aspect of our business, with 20% of our operating costs now attributed to it. We are excited about the potential for further growth in this area, given the success we've had and the strategic partnerships we've formed with leading players. As we continue to add end users through these partnerships, we anticipate a corresponding increase in customer additions in fiscal '23 compared to the 3,000 added in fiscal '22. We remain committed to fostering these partnerships and expanding our reach through this channel.",
+        "Response With KG(len)":91,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,33 @@
+{
+  "THR_q4_2020.txt": {
+    "0": {
+      "question": "Good morning. I didn't quite get it when you did your scenario planning, you said revenues plan on -- let's say plan on revenues being down 35%. Did you say you are going to be at that point you would be breakeven cash flow, breakeven operational help me out there, I missed that?",
+      "answer": [
+        "Yeah. Between a reduction of 35% and 40% lower than this last year's results. We believe that we would be free cash flow breakeven."
+      ],
+      "KG_terms": [
+        "price target",
+        "unit cost",
+        "inflection point",
+        "equity market",
+        "gross margin",
+        "net debt",
+        "market value",
+        "payout ratio",
+        "pro forma",
+        "deficit spending",
+        "dry powder"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

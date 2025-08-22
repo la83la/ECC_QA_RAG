@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"Okay. And then, I guess, that kind of brings me to the next question. I guess, first of all, if you can just talk about how Peace Valley is running. It sounds like you started that up in June. If you can provide any sort of update on what sort of run rate you guys are at now?\nAnd also if you're having any trepidation regarding the timing of the start-up, I mean, recognizing I guess there is some weakness in the retail channel. But overall, I mean, is there sufficient demand out there to kind of keep that running?\nAnd then just kind of last piece of this question. I think in the past you had said that expected to maybe get around 150 million square feet to 200 million square feet out of that mill this year, but I think that assumes perhaps a little bit later the start-up in the end of June, so any updates on that?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"No. We're sticking with the 150 million square feet to 200 million square feet for the year, even though we started up, as you mentioned, a few weeks earlier than originally planned. John, we do feel good about our decision there.\nObviously, it's a little questionable given the pricing movements since we started to build up. But if you look at underlying housing start forecast and we feel good about 1.5 million units to 1.6 million units being at least a near-term view of where housing starts are going to land.\nAnd if you work the math on that, the industry is going to need that production. That's the reason we started it up. I just want to reiterate all things that we have said in past. We did not start, we did not plan or start Peace Valley up because of the current pricing. At the time of the decision, we started Peace Valley because we felt like the long-term outlook for the housing was strong enough, where we needed that mill to meet our customer demand.\nAnd we still feel good about that decision. And we feel good about the near-term outlook for housing the near-term being, several years into the future. So we plan to continue to run that mill feed it up and going, because we really believe that that volume is going to be needed with our channel partners next year.\nAnd I'll just say that decision has been -- was very much supported by our channel partners, as they plan out for the next several quarters that they see a need for that volume. And we're glad. So we're not backing off of that decision at all.",
+        "Answer(len)":283,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then, I guess, that kind of brings me to the next question. I guess, first of all, if you can just talk about how Peace Valley is running. It sounds like you started that up in June. If you can provide any sort of update on what sort of run rate you guys are at now?\nAnd also if you're having any trepidation regarding the timing of the start-up, I mean, recognizing I guess there is some weakness in the retail channel. But overall, I mean, is there sufficient demand out there to kind of keep that running?\nAnd then just kind of last piece of this question. I think in the past you had said that expected to maybe get around 150 million square feet to 200 million square feet out of that mill this year, but I think that assumes perhaps a little bit later the start-up in the end of June, so any updates on that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Peace Valley's operation is going well, and we've been ramping up production since its start in June. We're encouraged by the market's response to our products and are confident that we can meet the demand. While the retail channel is experiencing some weakness, we believe that the overall demand for our products remains strong and will support continued operation of the mill.\n\nInitially, we anticipated producing between 150 million and 200 million square feet of oriented strand board at Peace Valley this year. However, given the later-than-planned start-up, we now expect production to be at the lower end of that range. We are monitoring market conditions closely and will adjust our production plans as necessary. We are excited about the potential of Peace Valley, and we are confident that it will continue to deliver value to our shareholders.",
+        "Response Without KG(len)":138,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then, I guess, that kind of brings me to the next question. I guess, first of all, if you can just talk about how Peace Valley is running. It sounds like you started that up in June. If you can provide any sort of update on what sort of run rate you guys are at now?\nAnd also if you're having any trepidation regarding the timing of the start-up, I mean, recognizing I guess there is some weakness in the retail channel. But overall, I mean, is there sufficient demand out there to kind of keep that running?\nAnd then just kind of last piece of this question. I think in the past you had said that expected to maybe get around 150 million square feet to 200 million square feet out of that mill this year, but I think that assumes perhaps a little bit later the start-up in the end of June, so any updates on that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our Peace Valley mill commenced operations in June and its current run rate is satisfactory. Despite the challenging retail environment, we remain confident in the demand for our products. We initially projected an output of 150 million to 200 million square feet from this mill this year, taking into account a later startup in late June. However, we may need to adjust this estimate based on the actual startup date.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "housing starts"
+        ],
+        "Answer Found Words":[
+            "housing starts"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. And just a quick follow-up. Engineered Wood Products in South America both strong topline growth there as well for those segments this quarter. Those are less transparent markets. Can you give us a sense of how prices are trending into the third quarter for those segments?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes. So, let me start with EWP, that's a price list. It's not a traded product it is our product sale other than we do sell supply within that segment, but we just based on our handout. LVL and I-joist are -- announced our sort of price list. We've done a good job with us with our margins there given the price inflation on the input material, which is lumber OSB and veneer. And typically, we're able to hold on to some of that as prices start falling kind of like OSB prices in way of lags. So in the near-term, we feel good about pricing there. But obviously as input prices continue to fall, there will be competitive pressure absorbed in our EWP segment as we go forward.\nThis competitive pressure to maintain some rates of reasonable margin level. In South America, it's a really interesting market down there. Typically in our 20 years of experience OSB pricing is much more stable. And while we've enjoyed good pricing down there this year, it's not been the magnitude of price increase that we've seen in the states. So but obviously, the kind of pricing we've seen in North America has influenced our innate ability to get pricing in South America, a little easier but if you look at the past that, it's been a lot stickier as well.\nSo we're in new territory given the magnitude of the price change in North America over the past year. So it's kind of hard to predict what that comes what shadows for South America. But I will say in the past, we've been able to really maintain pricing once we've been able to get it up. But I do feel like at some point, there could be some competitive pressure down there, if imports from North America are able to go down there, if pricing falls a lot. But I think for the near term, several quarters we're in really good shape from a margin standpoint in South America.\nAnd let me just make one other comment there. We're also running that operations probably as good as we had in two or three years operationally. So our cost position down there other than there has been raw material price increases, but our mill system is running as well as it has in a long time. And we're doing some investments down there to make it even better. So the midterm outlook for our South America business is really good.",
+        "Answer(len)":417,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And just a quick follow-up. Engineered Wood Products in South America both strong topline growth there as well for those segments this quarter. Those are less transparent markets. Can you give us a sense of how prices are trending into the third quarter for those segments?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide some insights into the pricing trends for our Engineered Wood Products segment in South America for the third quarter:\n\nWe have seen a continuation of the solid topline growth we experienced in the previous quarter. The market demand for our engineered wood products remains strong, driven by the increasing popularity of sustainable and durable building materials.\n\nIn terms of pricing, we have been able to maintain stable prices for the majority of our products. However, we have implemented modest price increases for certain specialty products to reflect their unique features and benefits.\n\nAdditionally, we have been closely monitoring the overall economic conditions and competitive landscape in South America. We are confident that our competitive pricing strategy, coupled with our focus on innovation and customer service, will enable us to continue navigating the market dynamics successfully.\n\nOverall, we are optimistic about the prospects for our Engineered Wood Products segment in South America, and we believe that we are well-positioned to capitalize on the growing demand for our products.",
+        "Response Without KG(len)":171,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And just a quick follow-up. Engineered Wood Products in South America both strong topline growth there as well for those segments this quarter. Those are less transparent markets. Can you give us a sense of how prices are trending into the third quarter for those segments?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In South America, engineered wood product segments experienced robust topline growth this quarter. While these markets are less transparent, we're closely monitoring price trends heading into Q3. We'll continue to leverage our distribution channels and relationships to maintain our competitive position and capture opportunities for further growth.",
+        "Response With KG(len)":47,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "near term"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "near term",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

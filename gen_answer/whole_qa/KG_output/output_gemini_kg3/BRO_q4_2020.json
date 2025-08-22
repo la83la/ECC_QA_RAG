@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. And the final point just on free cash flow conversion rate. Is there any sort of headwinds that we should be concerned about as we think about the conversion rate for 2020? And that's my last question.",
+        "KG":"['net cash']",
+        "Answer":"Look, just to clarify, so, Greg, we look at cash flow from operations as one of those key metrics, as no major items that we know about -- the one thing that can occur back and forth is the movement in the fiduciary cash because that ultimately rolls to cash flow from operations. So depending upon that movement, that's the only item that can cause noise up and down on some years but otherwise, no, nothing.",
+        "Answer(len)":76,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And the final point just on free cash flow conversion rate. Is there any sort of headwinds that we should be concerned about as we think about the conversion rate for 2020? And that's my last question.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's talk about the free cash flow conversion rate. We expect to maintain a strong conversion rate in 2020. We have a number of initiatives in place to improve our working capital management, including reducing our days sales outstanding and optimizing our inventory levels. We also expect to see some benefits from our cost-reduction efforts. Furthermore, we are focused on driving profitable growth, which will also contribute to our strong cash flow generation. While there may be some headwinds, such as changes in the economic environment, we are confident in our ability to maintain a healthy free cash flow conversion rate.",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And the final point just on free cash flow conversion rate. Is there any sort of headwinds that we should be concerned about as we think about the conversion rate for 2020? And that's my last question.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the free cash flow conversion rate, we don't anticipate any significant headwinds in 2020. Our continued focus on operational efficiency and cost discipline will help us maintain a healthy conversion rate. We expect to generate strong net cash from operating activities and utilize it to reduce debt, invest in growth initiatives, and return capital to shareholders. We remain committed to delivering long-term value for our investors and stakeholders.",
+        "Response With KG(len)":69,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

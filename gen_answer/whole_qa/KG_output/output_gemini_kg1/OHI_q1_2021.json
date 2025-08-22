@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"OK. Last for me is you had a lot of movement around in terms of your capital raising and so on swaps. Do you have a thought in mind about where interest expense could sort of run rate to, given all that movement that happened in the first quarter?",
+        "KG":"['operating profit', 'operating income']",
+        "Answer":"It's Bob here. If you look at the $700 million we issued, we paid off $350 million and a savings of about 100 basis points, but we also paid off $350 million of LIBOR-based borrowings that were 100 basis points less. So it should even out borrowing -- any credit facility borrowings to do a deal or something like that, pretty close to where it is now.",
+        "Answer(len)":67,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. Last for me is you had a lot of movement around in terms of your capital raising and so on swaps. Do you have a thought in mind about where interest expense could sort of run rate to, given all that movement that happened in the first quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Our interest expense is expected to fluctuate in the coming quarters due to the recent activities related to capital raising and swaps. Specifically, the issuance of new notes and the swaps have resulted in a non-cash charge in the first quarter. While these transactions have impacted our reported interest expense, it's important to note that our underlying cash interest expense has remained relatively stable.\n\nLooking ahead, we expect our interest expense to be influenced by several factors, including the prevailing interest rate environment, the utilization of our revolving credit facility, and any potential future debt issuances or refinancings. We are actively monitoring these factors and implementing strategies to manage our interest costs effectively. Our goal is to maintain a balanced approach that supports our growth objectives while ensuring the long-term financial health of the company.",
+        "Response Without KG(len)":136,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. Last for me is you had a lot of movement around in terms of your capital raising and so on swaps. Do you have a thought in mind about where interest expense could sort of run rate to, given all that movement that happened in the first quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer your question based on the context provided as there is no mention of 'operating profit' or 'operating income' in the provided earnings call knowledge graph.",
+        "Response With KG(len)":29,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "credit facility"
+        ],
+        "Answer Found Words":[
+            "credit facility"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

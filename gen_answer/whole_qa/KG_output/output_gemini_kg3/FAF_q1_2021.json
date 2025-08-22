@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Good morning. So first, just on the venture investments that you made, will that continue to be a part of the capital allocation strategy? And should we think of that is going to the same run rate you've had now since the last couple of years? And then just as you've said, as your tech spend grows, is it always just something that complements title? Or is it something that could sort of stand-alone as a segment or a business at some point?",
+        "KG":"['common stock', 'adjusted ebitda', 'management fee']",
+        "Answer":"I think we heard the first part of your question, George -- I'm sorry, Bose just about the venture investment, but we missed the second. One thing I'll just comment on the venture investments is we've invested $225 million since 2019. It seems like it was front-loaded. We're not seeing quite as many opportunities as we did in 2019, 2020, but there's no question that we're going to continue to invest. We've got additional transactions we expect in the second quarter.\nAnd so that's going to be ongoing part of our capital allocation strategy, although probably not quite to the degree that we saw over the last call it, 2020.",
+        "Answer(len)":110,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. So first, just on the venture investments that you made, will that continue to be a part of the capital allocation strategy? And should we think of that is going to the same run rate you've had now since the last couple of years? And then just as you've said, as your tech spend grows, is it always just something that complements title? Or is it something that could sort of stand-alone as a segment or a business at some point?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. Our venture investments have been a successful part of our capital allocation strategy, and we intend to continue making these investments. The run rate of these investments will likely remain consistent with what it has been over the past few years.\n\nRegarding our tech spend, it is primarily intended to complement our title business. We believe that investing in technology will allow us to provide a better experience for our customers and improve our efficiency. While it is possible that our tech business could eventually become a stand-alone segment or business, that is not our current focus. Our primary goal is to use technology to enhance our title business.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. So first, just on the venture investments that you made, will that continue to be a part of the capital allocation strategy? And should we think of that is going to the same run rate you've had now since the last couple of years? And then just as you've said, as your tech spend grows, is it always just something that complements title? Or is it something that could sort of stand-alone as a segment or a business at some point?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding venture investments, we believe they are a valuable part of our capital allocation strategy. They enable us to partner with innovative startups that align with our long-term vision. While the pace of these investments may fluctuate based on market conditions, we remain committed to supporting promising ventures that can contribute to our growth and drive shareholder value.\n\nAs for our tech spending, it is primarily intended to complement our core title operations. By investing in cutting-edge technology, we aim to enhance our products and services, improve customer experience, and drive efficiency across our business. However, we are open to exploring opportunities where our technology investments could potentially lead to new standalone segments or businesses. If such opportunities arise, we will carefully evaluate their potential and make decisions that align with our overall strategic goals.",
+        "Response With KG(len)":135,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "capital allocation"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "capital allocation"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I want to touch back on the venture investments. I think that's super interesting. And Dennis, I agree, I think that's underappreciated side of your story, but it's similar to that kind of Bose's question, but I mean you guys have chalked up some pretty good gains, OfferPad's obviously out there, and it sounds like Side [Phonetic] is maybe on the path toward monetizing at some point.\nBut just curious, do you take those returns and just kind of let it ride, do you let this grow? Or do you keep that invested capital kind of at a certain level and then you've redeployed some of that back into the core title. Just kind of how you think about that, if there's a kind of structured process around that?",
+        "KG":"['common stock', 'carried interest', 'general partner', 'purchase price', \"stockholders' equity\", 'pro rata', 'real estate', 'hurdle rate', 'fair value', 'market value', 'accounting principles', 'tax benefit', 'annual return']",
+        "Answer":"Yes. So we're -- it's relatively new for us. I mean, again, we did our first investment in 2019, and we found just tremendous value. A lot of it, again, as Dennis mentioned, is on the strategic side. But now we're finally starting to see big financial upside as well. It's going to be a while before we're actually able to monetize some of these investments, and we'll kind of cross that bridge when we come to it. But they've been very strategic partners as a broad statement.",
+        "Answer(len)":88,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI want to touch back on the venture investments. I think that's super interesting. And Dennis, I agree, I think that's underappreciated side of your story, but it's similar to that kind of Bose's question, but I mean you guys have chalked up some pretty good gains, OfferPad's obviously out there, and it sounds like Side [Phonetic] is maybe on the path toward monetizing at some point.\nBut just curious, do you take those returns and just kind of let it ride, do you let this grow? Or do you keep that invested capital kind of at a certain level and then you've redeployed some of that back into the core title. Just kind of how you think about that, if there's a kind of structured process around that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. Great question. Our venture investments strategy is a key element of our long-term growth plans. We've been actively investing in early-stage companies that align with our core business and share our vision of transforming the real estate industry. When we see a return on our investment through an exit, we evaluate several options. Sometimes, we may reinvest a portion of the proceeds back into the core title business to further strengthen our operations. Other times, we may utilize the returns to explore new opportunities or invest in additional startups that meet our strategic criteria. Our approach is flexible, allowing us to balance our commitment to driving organic growth with the potential upsides of venture investments. This strategy allows us to remain at the forefront of innovation while maintaining financial discipline and prudent risk management.",
+        "Response Without KG(len)":135,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI want to touch back on the venture investments. I think that's super interesting. And Dennis, I agree, I think that's underappreciated side of your story, but it's similar to that kind of Bose's question, but I mean you guys have chalked up some pretty good gains, OfferPad's obviously out there, and it sounds like Side [Phonetic] is maybe on the path toward monetizing at some point.\nBut just curious, do you take those returns and just kind of let it ride, do you let this grow? Or do you keep that invested capital kind of at a certain level and then you've redeployed some of that back into the core title. Just kind of how you think about that, if there's a kind of structured process around that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'carried interest', 'general partner', 'purchase price', \"stockholders' equity\", 'pro rata', 'real estate', 'hurdle rate', 'fair value', 'market value', 'accounting principles', 'tax benefit', 'annual return']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"\"Sure, happy to discuss our approach to venture investments. We see them as a strategic way to augment our core title business and gain exposure to innovative technologies and business models that can potentially enhance our own operations or provide synergies.\n\nAs for the returns, we typically let them ride and reinvest in the ventures that show promise. This allows us to benefit from their long-term growth potential and potentially generate significant gains. We may also use some of the returns to fund new ventures or strategic initiatives within our core title business.\n\nRegarding the level of invested capital, we maintain a flexible approach. We don't have a fixed target allocation for venture investments, as the opportunities we encounter can vary significantly. We assess each venture on its own merits and commit capital accordingly. This allows us to stay agile and adapt to changing market conditions.\n\nOur investment decisions are guided by a structured process that involves thorough due diligence, market research, and assessment of the venture's potential impact on our core business. We also consider factors such as the venture's management team, market size, competitive landscape, and potential exit strategies.\n\nBy adopting this approach, we aim to maximize the potential returns from our venture investments while also mitigating risks and maintaining a focus on our core title business.\"",
+        "Response With KG(len)":219,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Makes sense. On the commercial orders, it looks like the open order is up 5% year-over-year. I mean, the 1Q comp was actually pretty difficult. So that's encouraging to see. If you guys can maybe just kind of talk to the pipeline. I don't know if it's kind of the size or characteristics of the deals. And then any additional color on kind of regional asset class performance?",
+        "KG":"['rate of return', 'discount rate', 'intangible asset', 'expected return']",
+        "Answer":"Yeah, let me start on that and Mark can probably come in. It's just strong. John, as we mentioned in the last quarter, we could definitely see the strength picking up. It was a slow recovery in the residential market, but the strength has accelerated in the fourth quarter -- into the fourth quarter. It's broad-based right now across asset classes. We're starting to see the reemergence of big deal, which is encouraging to us.\nSo again, I'm not going to say there's going to be a record like '19. But definitely, as time goes on, we become more optimistic on this channel. And then John, I also want to mention that you did -- it wasn't a directed question, but I would like to mention that kind of no matter what the market rolls out -- it was a very tough market for us in commercial in the middle of the year. It doesn't ever stop us from investing in the business.\nIn my script, I mentioned, we've rolled out what we think is a market-leading, no question, new platform for commercial business. Again, 60,000 transactions for it. So kind of no matter what the market is, we're going to keep investing in these businesses to continue to grow efficiencies.",
+        "Answer(len)":211,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nMakes sense. On the commercial orders, it looks like the open order is up 5% year-over-year. I mean, the 1Q comp was actually pretty difficult. So that's encouraging to see. If you guys can maybe just kind of talk to the pipeline. I don't know if it's kind of the size or characteristics of the deals. And then any additional color on kind of regional asset class performance?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our commercial orders experienced a 5% increase year-over-year, demonstrating resilience despite a challenging first quarter last year. This positive development is attributed to a robust pipeline of opportunities. The deals we're pursuing are typically larger in size and have attractive characteristics. Geographically, we continue to see strong demand across all regions, with particular strength in Asia-Pacific and Europe. Our focus on providing customized solutions and maintaining strong relationships with clients has been instrumental in driving our success.",
+        "Response Without KG(len)":78,
+        "Prompt With KG":"Below are the questions during the earnings call:\nMakes sense. On the commercial orders, it looks like the open order is up 5% year-over-year. I mean, the 1Q comp was actually pretty difficult. So that's encouraging to see. If you guys can maybe just kind of talk to the pipeline. I don't know if it's kind of the size or characteristics of the deals. And then any additional color on kind of regional asset class performance?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['rate of return', 'discount rate', 'intangible asset', 'expected return']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the commercial orders, we've experienced a 5% year-over-year increase in our open orders. Even with the challenging comparables from Q1, this uptick is encouraging. Our sales pipeline continues to be robust, with a healthy mix of large and small deals across various regions and asset classes. In terms of regional performance, we've seen strong demand in Asia-Pacific and Europe, while the Americas have also shown consistent growth. We remain optimistic about our ability to capture market opportunities and drive further growth in our commercial portfolio.",
+        "Response With KG(len)":86,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "economic activity"
+        ],
+        "Answer Found Words":[
+            "economic activity"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

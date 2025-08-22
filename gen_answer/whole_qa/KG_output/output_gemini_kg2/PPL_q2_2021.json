@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. And then just lastly for me, Vince, what is the board's decision mean for maybe the timing of the dividend adjustment? And just remind us on the targeted payout range in the long term? Thank you.",
+        "KG":"['operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'cash flow', 'dividend yield', 'deferred balance']",
+        "Answer":"Yes. So we'll come out with the dividend guidance and all of that once we close the Rhode Island transaction, right? At that point in time, we'll be able to come out with our earnings guidance, what the growth rate -- narrow the range on the growth rate for earnings. As we've indicated, we expect once we adjust the dividend to a targeted payout of around 60% to 65%. We would expect to grow that going forward in line with our earnings.\nAnd all of that will be communicated once we close the Rhode Island transaction.",
+        "Answer(len)":96,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then just lastly for me, Vince, what is the board's decision mean for maybe the timing of the dividend adjustment? And just remind us on the targeted payout range in the long term? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the board's decision, there is no change to our commitment to maintaining a competitive dividend policy. Our objective is to balance prudent financial management with rewarding shareholders. The targeted payout ratio over the long term remains within the range of 40% to 60% of adjusted earnings. However, the adjustment of the dividend will depend on various factors, including the overall financial performance, capital needs, and market conditions. Our priority is to ensure the sustainability and long-term growth of the company while maintaining a strong dividend yield for shareholders. Rest assured, the board will continue to evaluate the dividend policy periodically and make adjustments as appropriate to serve the best interests of all stakeholders.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then just lastly for me, Vince, what is the board's decision mean for maybe the timing of the dividend adjustment? And just remind us on the targeted payout range in the long term? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'cash flow', 'dividend yield', 'deferred balance']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the context does not contain any information about the board's decision, timing of the dividend adjustment, or the targeted payout range in the long term. Therefore, I cannot answer this question.",
+        "Response With KG(len)":34,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "growth rate"
+        ],
+        "Answer Found Words":[
+            "growth rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hey, good morning. Thanks for taking the question. On Global Cellulose Fibers, I just want to talk about the port congestion that you're experiencing and maybe how that is impacting your volumes or your supply chain in that business?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"It's a good question, Kyle. It's a big issue. We're not losing orders because of it because we're spec-ed in, in a lot of the customers. It's just creating a long, long supply chain. So customers are trying to figure out the new duration between placing an order and actually receiving it and in some cases, trying to get our help to understand whether they should change their order cycle. So there's a lot of order management changes being talked about and figured out between IP as the supplier and our customers. But it affects more than our pulp business.\nIt affects our export containerboard, and we're even seeing it in our export paper business in Brazil. I don't think there's an immediate fix to it. So it's a velocity mission on the supply chain than it looks like, we're going to have to adapt to for some period of time.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks for taking the question. On Global Cellulose Fibers, I just want to talk about the port congestion that you're experiencing and maybe how that is impacting your volumes or your supply chain in that business?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Regarding our Global Cellulose Fibers business, we're certainly facing challenges due to port congestion, particularly in key export regions. This situation has caused delays in shipments and affected our overall supply chain efficiency. To mitigate these impacts, we're actively working with our logistics partners to explore alternative routes and optimize our transportation strategies. Our focus is to minimize disruptions and ensure timely deliveries to our customers. We recognize the importance of maintaining a reliable supply chain, and we're committed to finding innovative solutions to overcome these port congestion issues.\"",
+        "Response Without KG(len)":89,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks for taking the question. On Global Cellulose Fibers, I just want to talk about the port congestion that you're experiencing and maybe how that is impacting your volumes or your supply chain in that business?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Good morning. Thank you for your question. The port congestion has indeed had an impact on our volumes and supply chain in the Global Cellulose Fibers business. Specifically, we see delays in the shipments of our products due to the congestion, which leads to increased lead times and potential disruptions in our production schedule. However, we are actively working with our logistics partners to minimize these disruptions and ensure that we meet customer demand. I'm confident that we will be able to navigate through this challenge and continue to deliver strong performance in the Global Cellulose Fibers business.",
+        "Response With KG(len)":98,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

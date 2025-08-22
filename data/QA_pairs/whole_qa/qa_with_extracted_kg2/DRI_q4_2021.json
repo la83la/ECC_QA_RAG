@@ -1,0 +1,57 @@
+{
+  "DRI_q4_2021.txt": {
+    "0": {
+      "question": "Great, thanks. Raj, you guys impressively raised your dividend 25% to $1.10 and if you think about the historical 50% to 60% target payout ratio, this would imply EPS of $7.33 to $8.80 versus the former guidance of $7 to $7.50. Can you help rectify that a little bit? Is it just conservatism reflected in the former guidance?",
+      "answer": [
+        "Okay, great question. Let me -- let me start with. When you think about how we look at our dividend. The 50% to 60% is our target range, right. But in this point -- at this point given where we are with our cash on the balance sheet, we feel pretty good about going to the higher end of that range. So as you pointed out, if you look at 60%, then we're right, it is closer to the middle of our guidance. So if you take the middle of our guidance we are basically a 60% payout. So that's not that -- I would argue that's not that different from the 50% to 60% especially given we're sitting on a $1.2 billion cash flow and we expect to still generate significant free cash flow.\nAnd at the end of the day when we look at our business model, this will -- only the proposed dividend out of the dividend that we actually announced this morning only it's up about 50% of our free cash flow. So it feels really good about where we are and also just remember the target is over time, we had a year where we were below the target. So think of this as a way to kind of make up for a little bit of that."
+      ],
+      "KG_terms": [
+        "share repurchase",
+        "operating activities",
+        "net cash",
+        "cash flow",
+        "dividend yield"
+      ],
+      "question_terms": [
+        "payout ratio"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "business model",
+        "cash flow"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet",
+        "business model",
+        "cash flow"
+      ]
+    },
+    "1": {
+      "question": "Thank you. On the March earnings call, you reported that hourly labor productivity had improved, but I think you said over 20% for the system. So I'm just curious two things, how are you measuring labor productivity and I think you touched on it a little bit earlier, but how have you driven this level of improvement in productivity?",
+      "answer": [
+        "Hey, Jeff, this is Rick. Yes, we did mention that productivity was about 20% better across the system and we measured on an hours per guests basis. So how many, how many guests can we serve per hour per labor hour. And we're still seeing significant labor productivity improvements as Raj mentioned, we had a significant improvement in labor per -- labor margin even with inflation. And the way we did it with what we've been talking about for the last year is continue to improve our processes from the food coming into the back door to getting to the table, which means significant menu design work, significant prep work design work, which took a lot of the steps and procedures out of the kitchen.\nAnd what I would say is we are never done with that. We redesigned our processes. Over the last year, we have to look at them again and we have to redesign again. So we're going to continue to do that to drive efficiencies, where we should drive efficiencies, so that we can reinvest those savings in our plate and give a better experience for our guests."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "share repurchase",
+        "foreign exchange",
+        "operating income",
+        "fixed income",
+        "gross margin",
+        "interest expense"
+      ],
+      "question_terms": [
+        "labor productivity",
+        "earnings call"
+      ],
+      "answer_terms": [
+        "labor productivity"
+      ],
+      "in_A_in_Q": [
+        "labor productivity"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

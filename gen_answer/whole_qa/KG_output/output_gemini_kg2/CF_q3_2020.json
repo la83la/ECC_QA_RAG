@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Okay. And just as a follow-up, does the shift into the green arena -- we've been talking about sort of the desire to get back to investment grade. Does that sort of make that even more of a desire? Or does it -- maybe less of a desire? Or does it not change anything in terms of how you're thinking about your balance sheet overall?",
+        "KG":"['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'fixed income', 'short-term investments', 'cash equivalents', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'investment banking', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'interest rate', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue', 'balance sheet', 'leverage ratio']",
+        "Answer":"No. I mean I -- yes. I think we still have a strong desire to get back to investment grade. I think having another source from a customer base that is fundamentally different helps get a little more diversification in terms of the end market with higher margin associated with that base. And because we can go ahead and fund this first round of investments out of operating cash, we can continue to de-lever at the same time. So I think all of those are positives.",
+        "Answer(len)":86,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And just as a follow-up, does the shift into the green arena -- we've been talking about sort of the desire to get back to investment grade. Does that sort of make that even more of a desire? Or does it -- maybe less of a desire? Or does it not change anything in terms of how you're thinking about your balance sheet overall?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The shift into the green arena is an exciting development for our company, and it does not impact our desire to achieve an investment-grade credit rating. In fact, we believe that our commitment to sustainability and green technologies will strengthen our balance sheet and make us more attractive to investors. We are confident that our focus on green initiatives will lead to long-term growth and profitability, which will ultimately support our goal of achieving an investment-grade rating. Our commitment to fiscal responsibility and prudent financial management remains unchanged, and we will continue to make strategic investments that position our company for long-term success while maintaining a strong balance sheet.",
+        "Response Without KG(len)":109,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And just as a follow-up, does the shift into the green arena -- we've been talking about sort of the desire to get back to investment grade. Does that sort of make that even more of a desire? Or does it -- maybe less of a desire? Or does it not change anything in terms of how you're thinking about your balance sheet overall?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'fixed income', 'short-term investments', 'cash equivalents', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'investment banking', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'interest rate', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue', 'balance sheet', 'leverage ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The shift into the green arena does not directly impact our desire to achieve an investment-grade credit rating. Our balance sheet strategy remains focused on maintaining a strong financial position. We are committed to optimizing our capital structure, managing risk, and enhancing our overall financial flexibility. While the green arena presents opportunities for growth and diversification, it does not alter our fundamental approach to financial management. We will continue to evaluate our capital allocation decisions based on their potential to generate sustainable value for our shareholders.",
+        "Response With KG(len)":86,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "tax credit",
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "tax credit",
+            "cash flow"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

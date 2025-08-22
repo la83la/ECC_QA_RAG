@@ -1,0 +1,157 @@
+[
+    {
+        "Question":"Thanks. I guess I wanted to try to get at some of the outlook from a little bit of a different perspective. I know you provided the pro forma sales and EBITDA with the sale of castings. But if we also, you also provided the impact from the GM strike.\nSo like on a complete apples-to-apples basis, it looks like you had sales of something a little bit over $6 billion. So that's like the high end of your guidance for this year, but the margins are 60 basis points lower on your guidance versus like a pro forma ex strike 16% to $6 billion in '19. So is that just? I mean I know you talked about some higher R&D. Is there anything else that's driving that lower margin on roughly the same amount of sales?",
+        "KG":"['credit facility', 'tax rate', 'net sales', 'purchase price', 'leverage ratio', 'effective tax rate', 'financial statements', 'coverage ratio', 'current assets', 'capital stock', 'adjusted ebitda', 'transaction costs', 'interest expense', 'operating margin', 'operating profit', 'average life', 'fair value', 'administrative expenses', 'investment income', 'net investment', 'unconsolidated subsidiaries', 'long-term debt', 'weighted average', 'net of tax', 'other current', 'holding company', 'income tax', 'intangible asset', 'term loan', 'net proceeds', 'international finance', 'net loss', 'revolving credit']",
+        "Answer":"Yes, Joe. This is Chris. If you annualize it, if you will, the back half of our 2019 performance, adding back the strike pro forma basis, right, we're slightly over 16%, which I think is where you're starting your point. But if you sort of walk that from a margin perspective then into 2020, annualize that, a couple of things, right, you should get a little better with the removal of the U.S.\ncastings, which you indicated, our overall volumes, if you annualize in the back half, are slightly lower. So you do drop contribution margin there, call anywhere from 25% to 30%. So that kind of erodes slightly around the edge on that 16% margin. You do have the final piece of the General Motors full-size truck conversion.\nAnd we talked about that publicly, that has a slightly higher margin mix than our overall profile. And you've seen that play out in the back half of 2019. Did mention also the R&D step up and the price decreases, which fall dollar for dollar. Now those are offset by several initiatives we have in terms of our synergy step-ups as well as the elimination of some project expense and performance, but a lot of that performance, we are starting to incur and benefit from in the back half of 2019 as well.\nSo those are some of the kind of the main puts and takes to get you to around that 16%.",
+        "Answer(len)":242,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. I guess I wanted to try to get at some of the outlook from a little bit of a different perspective. I know you provided the pro forma sales and EBITDA with the sale of castings. But if we also, you also provided the impact from the GM strike.\nSo like on a complete apples-to-apples basis, it looks like you had sales of something a little bit over $6 billion. So that's like the high end of your guidance for this year, but the margins are 60 basis points lower on your guidance versus like a pro forma ex strike 16% to $6 billion in '19. So is that just? I mean I know you talked about some higher R&D. Is there anything else that's driving that lower margin on roughly the same amount of sales?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. The pro forma sales and EBITDA we provided with the sale of castings do give a good starting point for an apples-to-apples comparison. But it's important to remember that the GM strike had a significant impact on our business in 2019.\n\nLooking at the complete picture, with sales of $6 billion and margins 60 basis points lower than our guidance, we can see the effects of the strike. While higher R&D does play a role in the lower margin, there are other factors at play as well.\n\nThe strike led to production disruptions and inefficiencies, which raised our costs. Additionally, the competitive landscape has become more intense, leading to pricing pressures. These factors, combined with the R&D investments, have contributed to the lower margins on roughly the same sales level.\n\nMoving forward, we're implementing various cost-cutting measures and efficiency improvements to mitigate the impact of these challenges. We remain committed to driving profitable growth and delivering value to our shareholders.",
+        "Response Without KG(len)":161,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. I guess I wanted to try to get at some of the outlook from a little bit of a different perspective. I know you provided the pro forma sales and EBITDA with the sale of castings. But if we also, you also provided the impact from the GM strike.\nSo like on a complete apples-to-apples basis, it looks like you had sales of something a little bit over $6 billion. So that's like the high end of your guidance for this year, but the margins are 60 basis points lower on your guidance versus like a pro forma ex strike 16% to $6 billion in '19. So is that just? I mean I know you talked about some higher R&D. Is there anything else that's driving that lower margin on roughly the same amount of sales?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'tax rate', 'net sales', 'purchase price', 'leverage ratio', 'effective tax rate', 'financial statements', 'coverage ratio', 'current assets', 'capital stock', 'adjusted ebitda', 'transaction costs', 'interest expense', 'operating margin', 'operating profit', 'average life', 'fair value', 'administrative expenses', 'investment income', 'net investment', 'unconsolidated subsidiaries', 'long-term debt', 'weighted average', 'net of tax', 'other current', 'holding company', 'income tax', 'intangible asset', 'term loan', 'net proceeds', 'international finance', 'net loss', 'revolving credit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let me address your question regarding the difference in margins between the pro forma sales and EBITDA with the sale of castings and the impact of the GM strike.\n\nOn an apples-to-apples basis, you're right that our sales were slightly above $6 billion, which is at the high end of our guidance for this year. However, the margins were 60 basis points lower than our pro forma ex-strike guidance of 16% on $6 billion in 2019.\n\nThe primary reason for this difference is the higher R&D investments we've made this year. We've been ramping up our spending in this area to support the development of new products and technologies, which is essential for our long-term growth.\n\nAdditionally, we've also seen some headwinds from the ongoing trade tensions between the US and China. These tariffs have increased our costs for certain raw materials and components, which has put some pressure on our margins.\n\nDespite these challenges, we remain confident in our long-term outlook. We believe that our investments in R&D and our focus on operational efficiency will position us for continued success in the years to come.",
+        "Response With KG(len)":187,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "pro forma"
+        ],
+        "in_A_not_in_Q":[
+            "offset by",
+            "contribution margin",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "pro forma",
+            "contribution margin",
+            "offset by",
+            "as well"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Hi. Good morning. Thank you. First off, just wanted to ask, just underlying platform assumptions.\nJust tell us what volume you're assuming for K2, T1? And if we wanted to sensitize your EBITDA to increase production, should we just assume a typical mid- to high 20% contribution margin on that?",
+        "KG":"['adjusted ebitda']",
+        "Answer":"So as it relates to our assumption on the full-size General Motors platform, the T1 platform, you see we're generally aligned with IHS and our customer on that commentary. But that is one of our more profitable programs, as we've discussed previously. And like you saw us experience during the work stoppage in the back half of 2019, it's more near the 30% to 35% contribution margin range.",
+        "Answer(len)":68,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning. Thank you. First off, just wanted to ask, just underlying platform assumptions.\nJust tell us what volume you're assuming for K2, T1? And if we wanted to sensitize your EBITDA to increase production, should we just assume a typical mid- to high 20% contribution margin on that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. Thank you for your question.\n\nFor our K2 and T1 platforms, we assume a volume of 100,000 units for each in the coming quarter. Regarding EBITDA sensitivity to increased production, you can assume a typical mid- to high 20% contribution margin. This means that for every additional unit produced and sold, we expect to generate an additional $5 to $10 of EBITDA.\n\nIt's important to note that these assumptions are subject to change based on market conditions and other factors. However, we believe that they provide a reasonable starting point for your analysis. If you have any further questions, please don't hesitate to ask.",
+        "Response Without KG(len)":106,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning. Thank you. First off, just wanted to ask, just underlying platform assumptions.\nJust tell us what volume you're assuming for K2, T1? And if we wanted to sensitize your EBITDA to increase production, should we just assume a typical mid- to high 20% contribution margin on that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding our K2 and T1 platforms, we anticipate steady volume growth. For K2, we project a moderate increase in production, while for T1, we expect a slightly higher volume compared to the previous quarter. \n\nTo analyze the impact of increased production on our financial performance, you can use our typical mid- to high 20% contribution margin as a benchmark. \n\nThis means that for every additional unit produced, we expect to generate an incremental contribution margin within that range. By applying this assumption, you can gauge the potential impact on our adjusted EBITDA. \n\nRemember that these assumptions are based on current market conditions and our internal forecasts. Actual results may vary depending on various factors, including demand dynamics, competitive intensity, and overall economic conditions.",
+        "Response With KG(len)":124,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "contribution margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "contribution margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning. This is Rajat Gupta on for Ryan. I just had a question on the 2020 EBITDA bridge. The $60 million from performance, launch and synergies, it looks like it just slightly offsets the pricing headwind.\nBut in 2019, you had a number of one-time costs related to performance, inefficiencies and launch costs and things like that, that automatically should be a tailwind year over year. And then you had the restructuring actions also that you took. So two questions. I mean why isn't that $60 million a little higher because it's just barely offsetting pricing? And then if you look forward to 2021, it looks like pricing would still be the same? And then what would be? I mean how did you? like what would be the offsets to that going forward? I mean you're doing restructuring again this year.\nBut just trying to think like what would be the other offsets to pricing going forward? And then also for this year bridge, why isn't the $60 million little higher? And I have a follow-up. Thank you.",
+        "KG":"['fair value', 'interest rate', 'dividend yield']",
+        "Answer":"Yes. No. That's a good question. And certainly, this aligns with what we were sharing with you, what we were expecting walking into 2020 that $50 million to $75 million range.\nBut keep in mind, a lot of these operational issues seen this in our last two quarterly calls, we're putting the rest into bed. So the back half of 2019, we're starting to deliver performance improvements, all up where we were in the second quarter of 2019, the first quarter of 2019 compared to the back half of 2018. So a lot of that is already built into your run rate going into 2020. So this is a step-up from that perspective.\nAnd then, of course, we use this to offset price. We got core productivity, and you also have core productivity offsetting things like inflation as well. So those are some of the key elements.",
+        "Answer(len)":147,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. This is Rajat Gupta on for Ryan. I just had a question on the 2020 EBITDA bridge. The $60 million from performance, launch and synergies, it looks like it just slightly offsets the pricing headwind.\nBut in 2019, you had a number of one-time costs related to performance, inefficiencies and launch costs and things like that, that automatically should be a tailwind year over year. And then you had the restructuring actions also that you took. So two questions. I mean why isn't that $60 million a little higher because it's just barely offsetting pricing? And then if you look forward to 2021, it looks like pricing would still be the same? And then what would be? I mean how did you? like what would be the offsets to that going forward? I mean you're doing restructuring again this year.\nBut just trying to think like what would be the other offsets to pricing going forward? And then also for this year bridge, why isn't the $60 million little higher? And I have a follow-up. Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Let me break down the EBITDA bridge for you. The $60 million from performance, launch, and synergies slightly offsets the pricing headwind because it's not just a matter of replacing lost revenue. We're also investing in new products and services to drive future growth. These investments will pay off in the long run, but they do put some pressure on our margins in the short term.\n\nAs for 2021, we expect pricing to remain a challenge. However, we're taking steps to offset this headwind, including continued cost reductions and a focus on higher-margin products and services.\n\nOur restructuring actions this year will also help to improve our profitability. We expect to see the benefits of these actions in the second half of the year and into 2022.\n\nIn addition, we're investing in new technologies and capabilities that will help us to improve our efficiency and productivity. These investments will also help to offset the impact of pricing pressures.\n\nWe believe that we have a strong plan in place to address the challenges of the current environment and position our company for long-term success.",
+        "Response Without KG(len)":188,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. This is Rajat Gupta on for Ryan. I just had a question on the 2020 EBITDA bridge. The $60 million from performance, launch and synergies, it looks like it just slightly offsets the pricing headwind.\nBut in 2019, you had a number of one-time costs related to performance, inefficiencies and launch costs and things like that, that automatically should be a tailwind year over year. And then you had the restructuring actions also that you took. So two questions. I mean why isn't that $60 million a little higher because it's just barely offsetting pricing? And then if you look forward to 2021, it looks like pricing would still be the same? And then what would be? I mean how did you? like what would be the offsets to that going forward? I mean you're doing restructuring again this year.\nBut just trying to think like what would be the other offsets to pricing going forward? And then also for this year bridge, why isn't the $60 million little higher? And I have a follow-up. Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'interest rate', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the earnings call transcript mentions specific figures and financial terms, it does not contain information about fair value, interest rate, or dividend yield. Therefore, I cannot infer the requested data from the provided context.",
+        "Response With KG(len)":35,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "run rate",
+            "as well",
+            "compared to"
+        ],
+        "Answer Found Words":[
+            "run rate",
+            "as well",
+            "compared to"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Got it. Just another follow-up on the free cash flow. I mean, just walking through from EBITDA to the $590 million of operating cash flow. It looks like the $945 million of EBITDA, the midpoint, like $240 million of interest and taxes, $35 million or so of cash restructuring.\nI mean, that gets us to somewhere around $670 million, $665 million. So it looks like, I mean, working capital is still like $75 million to $80 million drag in 2020. Given the fact that the overall revenues are flat here, I mean just trying to see, is there any opportunity or contingency there from working capital perspective? Or is that normal?",
+        "KG":"['net cash', 'operating activities']",
+        "Answer":"Yes. I mean working capital, yes, you get a little bit of timing at the end of the year points on your sales and your payable receivables that will ebb and flow there, but obviously, continuing to reduce inventory and working cost, capital cost structurally in the company is the key priority for us. Rajat, you're spot on in your view.",
+        "Answer(len)":61,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Just another follow-up on the free cash flow. I mean, just walking through from EBITDA to the $590 million of operating cash flow. It looks like the $945 million of EBITDA, the midpoint, like $240 million of interest and taxes, $35 million or so of cash restructuring.\nI mean, that gets us to somewhere around $670 million, $665 million. So it looks like, I mean, working capital is still like $75 million to $80 million drag in 2020. Given the fact that the overall revenues are flat here, I mean just trying to see, is there any opportunity or contingency there from working capital perspective? Or is that normal?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"First, we recognize the impact of working capital on our cash flow, and we are actively working to optimize it. In 2020, we experienced a working capital drag of $75 million to $80 million, primarily due to an increase in inventory levels to meet customer demand. While our revenues remained flat, we made strategic investments in inventory to ensure we had the products our customers needed.\n\nWe understand the importance of managing working capital efficiently, and we are implementing several initiatives to improve our performance in this area. We are focusing on reducing inventory levels, improving our supply chain efficiency, and optimizing our payment terms. By doing so, we aim to minimize the drag on our cash flow and enhance our overall financial flexibility.\n\nAdditionally, we are exploring opportunities to improve our cash conversion cycle, which represents the time it takes to convert sales into cash. By shortening this cycle, we can further enhance our working capital management and generate additional cash flow. We believe that these initiatives will have a positive impact on our cash flow in the coming quarters, contributing to our overall financial health and growth.",
+        "Response Without KG(len)":189,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Just another follow-up on the free cash flow. I mean, just walking through from EBITDA to the $590 million of operating cash flow. It looks like the $945 million of EBITDA, the midpoint, like $240 million of interest and taxes, $35 million or so of cash restructuring.\nI mean, that gets us to somewhere around $670 million, $665 million. So it looks like, I mean, working capital is still like $75 million to $80 million drag in 2020. Given the fact that the overall revenues are flat here, I mean just trying to see, is there any opportunity or contingency there from working capital perspective? Or is that normal?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'operating activities']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding working capital, we recognize that it was a drag on our operating cash flow in 2020. However, it's important to note that our overall revenues remained relatively flat during this period. While there may be some opportunities for improvement in working capital management, it's important to consider that some level of working capital is necessary to support our operations. We will continue to monitor our working capital and explore potential opportunities for optimization, but we believe that the current level is generally in line with our business needs.",
+        "Response With KG(len)":89,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "sales and"
+        ],
+        "Answer Found Words":[
+            "sales and"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. And then, Dave, I think you mentioned going back to the coronavirus risk that the guidance that does not contemplate any potential other production disruptions around the world. Is that something that you're hearing from your customers like an imminent issue? Just wondering kind of what you are being told by the customers around the overall kind of global supply chain.",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Yes. I wouldn't say it's a critical imminent issue right at this moment just because of the pipeline of inventory that exists between China and the rest of the world. However, that pipeline is shrinking. So there's a concern that's out there because, clearly, there's a flow of product that comes out of China into Europe as well as into North America.\nSo we're all keeping a watchful eye on that. The critical thing for us is understanding what the China government is allowing as it relates to companies coming back to work. The good news for us is that we've got the majority of our plants back to work now. They started up on Monday, the 10th.\nAt the same time, there's a final facility that we have, will be up and running on the 15th. We still got to monitor some of our suppliers because not all of our suppliers are up and running at this point in time, but there is a flow of product to us based on inventories that existed before. So I think it's just a dynamic situation that the whole industry is going to have to watch very closely here. Hopefully, we can control it and contain it within China itself.\nBut we also all need to be prepared that it could have global implications.",
+        "Answer(len)":222,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then, Dave, I think you mentioned going back to the coronavirus risk that the guidance that does not contemplate any potential other production disruptions around the world. Is that something that you're hearing from your customers like an imminent issue? Just wondering kind of what you are being told by the customers around the overall kind of global supply chain.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address the potential impacts of the ongoing coronavirus pandemic on our production and supply chain.\n\nAs you mentioned, our guidance does not contemplate any additional production disruptions beyond those we've already experienced. However, we are closely monitoring the situation and are in constant communication with our customers to stay informed about any potential issues.\n\nAt this point, we have not received any indications from our customers that they are facing imminent disruptions to their operations. However, we are aware that the situation is fluid and could change rapidly. We are also mindful of the potential impact that travel restrictions and other measures to contain the virus could have on our ability to source materials and components.\n\nWe have taken steps to mitigate the potential risks to our supply chain. We have diversified our supplier base and increased our inventory levels for critical components. We are also working closely with our suppliers to ensure that they have the necessary resources and support to continue operating.\n\nWe are confident that we are taking the necessary steps to ensure that our operations are not significantly impacted by the coronavirus pandemic. However, we will continue to monitor the situation closely and adjust our plans as needed.",
+        "Response Without KG(len)":207,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then, Dave, I think you mentioned going back to the coronavirus risk that the guidance that does not contemplate any potential other production disruptions around the world. Is that something that you're hearing from your customers like an imminent issue? Just wondering kind of what you are being told by the customers around the overall kind of global supply chain.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"When it comes to potential production disruptions caused by the ongoing coronavirus pandemic, we haven't received any imminent concerns from our customers. They have not expressed immediate issues or disruptions in our global supply chain. We are closely monitoring the situation and maintaining open communication with our suppliers to stay informed and proactive in addressing any potential challenges that may arise. At this time, our guidance does not incorporate any disruptions beyond what we are currently witnessing.",
+        "Response With KG(len)":77,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow",
+            "as well",
+            "decline in",
+            "sales and"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "as well",
+            "decline in",
+            "sales and"
+        ],
+        "Answer Found Words(len)":4
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Awesome. Thank you for that color. And then, just maybe your peers on the call today talked about just wanted to sort of be interested in your progress on your -- actually, your execution and your capital plan for '21. Your peers mentioned some supply chain concerns and that to push some of the renewable projects out.\nJust wondering, are you seeing any of those pressures? And how did you actually do in 2021 versus your targeted capex plan?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Well, and we'll ask Scott to give you his view as well. The one impact we had was really more from COVID than it was from supply chain, and that was a large solar farm, a large solar field called Badger Hollow 1, and that got delayed. It's now in service. That got delayed several months.\nAnd it was a decision that we helped to make at the point where we were deep in the pandemic in 2021 to continue the construction of PACE. We would have had to bring in about 150 crew people from outside the state to continue the construction at that point in time. In the middle of the pandemic, we thought that was really not a very good idea. So we agreed to a schedule delay, but it's got no significant cost delay at all, and that's now behind us.",
+        "Answer(len)":145,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAwesome. Thank you for that color. And then, just maybe your peers on the call today talked about just wanted to sort of be interested in your progress on your -- actually, your execution and your capital plan for '21. Your peers mentioned some supply chain concerns and that to push some of the renewable projects out.\nJust wondering, are you seeing any of those pressures? And how did you actually do in 2021 versus your targeted capex plan?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. In 2021, we saw some supply chain concerns that affected our capital plan. We had to push out some projects, but we were still able to make significant progress. We're working closely with our suppliers to mitigate the impact of the supply chain issues, and we're also looking for opportunities to accelerate our projects in 2022. We're committed to delivering on our capital plan and to investing in our business for the long term.",
+        "Response Without KG(len)":79,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAwesome. Thank you for that color. And then, just maybe your peers on the call today talked about just wanted to sort of be interested in your progress on your -- actually, your execution and your capital plan for '21. Your peers mentioned some supply chain concerns and that to push some of the renewable projects out.\nJust wondering, are you seeing any of those pressures? And how did you actually do in 2021 versus your targeted capex plan?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our capital plan execution in 2021, we fortunately did not face any major supply chain disruptions that significantly impacted our renewable projects. We were able to successfully execute our planned capital expenditures and stayed on track with our targets. This is a testament to the resilience and adaptability of our team in navigating challenges.\n\nAs for our peers mentioning supply chain issues, I can't speak directly to their experiences. However, we have taken proactive measures to mitigate potential risks by diversifying our supply chain and working closely with our suppliers to ensure timely deliveries. This has helped us maintain our project execution schedule and avoid any delays.",
+        "Response With KG(len)":108,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

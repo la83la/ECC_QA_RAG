@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Hi guys. The hedges that benefited the book value per share in January 2020, should we expect that the contribution to the net spread from hedges should increase in the first quarter as things currently stand?",
+        "KG":"['unrealized investment', 'fair value', 'variable annuity']",
+        "Answer":"I would say, Chris, so it's -- again, it's a balance, OK? So on page 10, if you look at what -- the way we were positioned at the end of the year, some of the hedges that we had on the balance sheet, in September, we took off. And then we replaced those with options. And so on a net basis, I would say that's not going to be a major driver of where the earnings go, but that's sort of more of the dynamic aspect of when we feel like it's appropriate to lock in that financing cost in the future versus not. On that, I would say it's not going to be a major driver of contributing to net spread going forward. At worst, it's even.",
+        "Answer(len)":129,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi guys. The hedges that benefited the book value per share in January 2020, should we expect that the contribution to the net spread from hedges should increase in the first quarter as things currently stand?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. In the first quarter, we expect the contribution to the net spread from hedges to increase compared to the previous quarter. This is primarily due to the positive impact of our hedging strategies on our book value per share in January 2020. As things currently stand, we believe that the favorable market conditions will continue to benefit our hedging portfolio in the coming months. We remain committed to actively managing our hedges to mitigate risks and enhance shareholder value.",
+        "Response Without KG(len)":84,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi guys. The hedges that benefited the book value per share in January 2020, should we expect that the contribution to the net spread from hedges should increase in the first quarter as things currently stand?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['unrealized investment', 'fair value', 'variable annuity']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I don't have specific information regarding the first quarter's net spread contribution from hedges, I can provide some insights. Net spread from hedges is directly influenced by changes in the fair value of derivative financial instruments used to hedge risks. The unrealized investment gains or losses stemming from these hedges are reported as part of other comprehensive income and accumulate in accumulated other comprehensive income. In January 2020, favorable movements in the fair value of hedges positively impacted book value per share. However, it's essential to note that these values can fluctuate and may not necessarily increase in the first quarter. Other factors, such as changes in interest rates, equity markets, and foreign currency exchange rates, can also affect the net spread. For a more accurate assessment, I recommend consulting the company's financial statements and discussing the matter with the CFO or other financial experts.",
+        "Response With KG(len)":146,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And so am I reading it correctly where given that you had a really strong quarter, but you cut the dividend. And the book value seems to be taking a nice jump in January. But it -- that does not seem to be flowing through to earnings. So book value could benefit in the first quarter, it looks like the earnings run rate is not likely to be significantly different than it might have been in recent quarters unless leverage changes. I mean is that a fair way to look at it given everything?",
+        "KG":"['unrealized investment', 'operating income', 'fair value', 'variable annuity', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"So I'm going to -- let me try to repeat back. I'm a little confused on what you're asking. You're trying to understand the earnings run rate or the earnings, particularly, is that what you're -- is that the question that you're asking? I'm going to let Steve and Smriti get in more detail, but what has happened is, I do want to make sure that you and everyone else on this call understands how consistent we are in our process and what we say. We are very disciplined with our top-down approach. We gave you an opinion at the end of 2018 by third quarter, October 2018. We told you conditions were going to improve. We told you our financing costs were going to come down. We told you also several years ago, the Fed doesn't have the ability to raise rates and do what they were trying to do. Now things have moved in that direction. And we've been able to take advantage of that.\nAnd you have seen the results of that in 2019, and you see that today in terms of where we sit. And I'll let -- so again, it all starts with our macroeconomic view. And we want to make sure that you understand how consistent we are. And please go back and listen to our other conference calls, go back multiple years. And you're going to see and listen to what we say, and then you should be able to see what took place here over the last year and one month. And it shouldn't be too unusual. And then when we talk about the future or we give you the macro view that the Fed is on hold with a lower bar to reduce rates versus a higher bar to increase our rates, which will drive our financing cost. So Smriti and Steve, you want to chime in a little bit more to have Chris understand the outlook for 2020?",
+        "Answer(len)":328,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd so am I reading it correctly where given that you had a really strong quarter, but you cut the dividend. And the book value seems to be taking a nice jump in January. But it -- that does not seem to be flowing through to earnings. So book value could benefit in the first quarter, it looks like the earnings run rate is not likely to be significantly different than it might have been in recent quarters unless leverage changes. I mean is that a fair way to look at it given everything?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. It's important to note that the dividend cut was a strategic decision made to ensure the company's long-term financial health and stability. While this may have impacted our earnings in the short term, it will enable us to invest more in growth initiatives and strengthen our financial position.\n\nRegarding book value, the increase in January is primarily due to non-operating factors, such as unrealized gains on investments. While this positively impacts our overall financial position, it does not directly translate into earnings.\n\nAs for the earnings run rate, we anticipate a gradual improvement in the coming quarters as we focus on cost optimization, revenue growth, and operational efficiency. While leverage changes may have a temporary impact on earnings, our primary focus is on driving sustainable and profitable growth.\n\nWe understand the importance of providing consistent returns to our shareholders, and we are committed to delivering improved financial performance in the upcoming quarters.\"",
+        "Response Without KG(len)":157,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd so am I reading it correctly where given that you had a really strong quarter, but you cut the dividend. And the book value seems to be taking a nice jump in January. But it -- that does not seem to be flowing through to earnings. So book value could benefit in the first quarter, it looks like the earnings run rate is not likely to be significantly different than it might have been in recent quarters unless leverage changes. I mean is that a fair way to look at it given everything?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['unrealized investment', 'operating income', 'fair value', 'variable annuity', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we did indeed have a strong quarter, it's important to note that the dividend cut was a strategic decision based on long-term sustainability. The book value increase in January is promising, but its impact on earnings is not immediately apparent. There might be some benefit in the first quarter, but the earnings run rate is unlikely to see a significant change in the near term unless there is a shift in our leverage position.",
+        "Response With KG(len)":75,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "yield curve"
+        ],
+        "Answer Found Words":[
+            "yield curve"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

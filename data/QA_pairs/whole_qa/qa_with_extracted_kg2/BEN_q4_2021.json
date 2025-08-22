@@ -1,0 +1,102 @@
+{
+  "BEN_q4_2021.txt": {
+    "0": {
+      "question": "Hi. Thank you. So I like that you're using the cash to buy into good businesses. I think everything is accretive when you're earning nothing on cash. So I'm the big fan of that. If I took all the purchase price pieces and we can't see it all, it looks to me in the range of high teens to 20 times EBITDA. I'm just curious if that's about right and then what kind of ROI that kind of comes out to? Thanks.",
+      "answer": [
+        "Assume whether you take the $1.75 billion or whether you take the $1.75 billion plus the $338 million of additional deferred compensation."
+      ],
+      "KG_terms": [
+        "net debt",
+        "gross margin",
+        "debt financing",
+        "interest expense",
+        "intangible asset",
+        "common stock",
+        "u.s. treasury",
+        "private placement",
+        "cash flow"
+      ],
+      "question_terms": [
+        "purchase price"
+      ],
+      "answer_terms": [
+        "deferred compensation"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "deferred compensation"
+      ]
+    },
+    "1": {
+      "question": "Great. Thanks. And my follow-up just around the balance sheet dynamics pro forma for the deal. The deck says you guys have about $6 billion of cash and investments on a pro forma basis after the deal. Can you give us a sense how much of the $6 million is ultimately kind of unrestricted cash if you wanted to do something when they're paid out tomorrow, what would that look like? And then how much of future funds do you expect BEN's balance sheet to participate in, so in other words like the co-investment or seed capital what not, is it going to be 100% based on Franklin's balance sheet and how much of sort of resources do you think that's going to take on future fund raisers? Thank you.",
+      "answer": [
+        "Yeah. Okay. Thanks, Alex. So a couple of things there in terms of the sort of unrestricted cash that's available to do other things at the time that we close this transaction and we're assuming that we can close this transaction at the end of March, that that number will probably be something like a billion dollars. So that's the question, one. Question two on the GP commitment, there is very strong demand for the GP commitment from partners and employees, both at Lexington, and I know that the Franklin Templeton, senior executives and other folks are looking forward to being part of that also. But you're right to highlight the fact that Franklin Templeton were also from a balance sheet perspective be committing capital to support the GP level. So yeah -- and we have a commitment to that. We obviously can't say what the amount is because it depends on the future fund raising."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "marketable securities",
+        "net interest income",
+        "net debt",
+        "book value",
+        "net investment",
+        "cash equivalents",
+        "investment income",
+        "short-term investments",
+        "interest expense",
+        "operating activities",
+        "capital markets",
+        "credit facility",
+        "net cash",
+        "share repurchase",
+        "deferred revenue",
+        "pro forma",
+        "debt-to-capital ratio",
+        "net sales",
+        "net interest margin",
+        "unrestricted cash",
+        "net debt-to-ebitda ratio",
+        "adjusted ebitda",
+        "foreign exchange",
+        "tax credit",
+        "credit rating",
+        "first mortgage",
+        "long-term debt",
+        "corporate finance",
+        "top line",
+        "unsecured debt",
+        "efficiency ratio",
+        "run rate",
+        "interest rate",
+        "tier 1 capital",
+        "funded debt",
+        "liquidity ratio",
+        "purchase price",
+        "level 3 assets",
+        "net premiums written",
+        "level 3",
+        "revolving credit",
+        "net interest revenue",
+        "non-operating expense",
+        "retail sales",
+        "operating margin",
+        "operating income",
+        "growth rates",
+        "balance sheet",
+        "organic growth",
+        "fixed debt"
+      ],
+      "question_terms": [
+        "balance sheet",
+        "seed capital",
+        "pro forma"
+      ],
+      "answer_terms": [
+        "balance sheet"
+      ],
+      "in_A_in_Q": [
+        "balance sheet"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Great. And, that's helpful and then in terms of the 2022 cash flow, I know it's early, but can you discussed in your cash tax rate in 2022 and beyond. I mean is that expected to kick off the completion of the Kalamazoo project?",
+        "KG":"['price target', 'operating profit', 'bottom line', 'pro forma', 'operating income', 'unit cost', 'gross margin', 'inflection point', 'operating leverage', 'equity market', 'net debt', 'market value', 'payout ratio', 'deficit spending', 'dry powder', 'organic growth', 'share repurchase']",
+        "Answer":"Yeah Neel, as we've talked, we don't really see any material movement in our cash taxes next year. They may move up very modestly, but we're still out into the [Indecipherable] time horizon before we become a material US cash taxpayer, the completion of Kalamazoo the exiting of the IP partnership are all supportive of that and so you should expect to see that EBITDA as we articulated earlier step up materially our capex at $450 million is the statement that we've made again today. Cash taxes not up material amount of material and then obviously we'll have interest on the debt, which will be a net $5 to $5.5 billion range. Upon completion of the transactions. And that's, that will very significant cash flow generation in 2022 that we've talked about before in that 600 plus million dollar range and obviously move in the debt profile down into that 3.5 times range by the end of 2022 is something that we shared with you previously upon the announcement of the intend today are Packaging acquisition in that remains our intended goal with 2 years into that down in the back into the 2.5 to 3 times range.",
+        "Answer(len)":198,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And, that's helpful and then in terms of the 2022 cash flow, I know it's early, but can you discussed in your cash tax rate in 2022 and beyond. I mean is that expected to kick off the completion of the Kalamazoo project?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our cash tax rate in 2022 and beyond is a topic of considerable importance. As we move forward, we anticipate a gradual increase in our cash tax rate. This is primarily driven by the completion of the Kalamazoo project, which will result in a step-up in our taxable income. However, it's crucial to note that this increase will be offset by various tax planning strategies and initiatives we have in place. We remain committed to optimizing our tax efficiency and ensuring that our cash tax rate remains competitive. Rest assured, we will provide further updates and guidance on this matter as we progress through the year.",
+        "Response Without KG(len)":106,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And, that's helpful and then in terms of the 2022 cash flow, I know it's early, but can you discussed in your cash tax rate in 2022 and beyond. I mean is that expected to kick off the completion of the Kalamazoo project?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'operating profit', 'bottom line', 'pro forma', 'operating income', 'unit cost', 'gross margin', 'inflection point', 'operating leverage', 'equity market', 'net debt', 'market value', 'payout ratio', 'deficit spending', 'dry powder', 'organic growth', 'share repurchase']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question regarding our cash flow expectations in 2022 and beyond. While it's still early to provide specific guidance, let me share some insights into our anticipated cash tax rate and the potential impact of the Kalamazoo project completion.\n\nAs we progress through 2022, we expect our cash tax rate to be influenced by various factors, including changes in tax regulations, the timing of project-related expenses, and the overall financial performance of our business. We are actively monitoring these factors and working to optimize our tax strategies to minimize our cash tax burden.\n\nThe completion of the Kalamazoo project is a significant milestone for our company, and we anticipate it will have a positive impact on our cash flow. The project is expected to generate additional revenue and improve our operating margins, leading to an increase in our overall profitability. This, in turn, should result in higher levels of cash flow from operations.\n\nHowever, it is important to note that the timing of the cash flow benefits from the Kalamazoo project may vary depending on the prevailing economic conditions and the competitive landscape. We will continue to provide updates on our progress and the expected impact on our financial results as we move closer to the project's completion.",
+        "Response With KG(len)":211,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, Mike. Noted on two things, it looks like you're finally in a position to get bleach board pricing back to a better place if you were to implement all of these hikes that have been announced so far. When you can restore that business is cost of capital we still away from there?.",
+        "KG":"['discount rate']",
+        "Answer":"Yeah, Mark, it's Steve. Obviously, we talk about that a lot. As you can imagine at the answers, look at it is kind of at the $200 level per ton of what we're executing on across really all the substrates, but SBS did that that specifically would move it into that cost of capital type return profile, which is important to us. As we've talked about it isn't there, and it's a critical priority for us. So obviously some of that will depend upon inflation and then we'll have to take. If there is a need for more, we'll do that. If inflation were to be persistent. But that $200 goes a long way toward the cost of capital type returns for the SBS platform.",
+        "Answer(len)":125,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, Mike. Noted on two things, it looks like you're finally in a position to get bleach board pricing back to a better place if you were to implement all of these hikes that have been announced so far. When you can restore that business is cost of capital we still away from there?.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let me address those questions. Regarding bleach board pricing, it's true that the recently announced price increases are a step in the right direction towards restoring our business to a position where we can achieve our cost of capital. However, it's important to note that we're not there yet. The competitive landscape and overall market conditions will continue to play a role in determining our pricing strategy. Our goal is to find a balance that allows us to recover our costs while remaining competitive and responsive to customer needs. As for when we expect to fully restore our cost of capital, it's difficult to provide a specific timeline. It will depend on various factors, including the effectiveness of our pricing actions, the evolution of market dynamics, and the overall economic environment. We're committed to taking the necessary steps to improve our financial performance and create long-term value for our shareholders.",
+        "Response Without KG(len)":151,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, Mike. Noted on two things, it looks like you're finally in a position to get bleach board pricing back to a better place if you were to implement all of these hikes that have been announced so far. When you can restore that business is cost of capital we still away from there?.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['discount rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we've made progress in improving bleach board pricing, we're still not at a point where we can fully recover our cost of capital. We need to continue implementing the announced price hikes and closely monitor market conditions to ensure we can achieve our financial goals.",
+        "Response With KG(len)":46,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cost of capital"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cost of capital"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

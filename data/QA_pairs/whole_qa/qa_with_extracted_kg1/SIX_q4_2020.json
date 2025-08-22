@@ -1,0 +1,48 @@
+{
+  "SIX_q4_2020.txt": {
+    "0": {
+      "question": "Okay. And then again a bigger question -- bigger picture question. Again, I don't think you're going to answer this, because you kind of addressed it toward the end of your remarks. But, Mike, do you -- basically what I'm trying to get here is anything on the table at this point? And what I mean by that is whether that could be strategic alternatives, that could be selling assets, that could be looking at monetizing real estate of the company. But is basically anything on the table right now?",
+      "answer": [
+        "Yeah. So another good question, Steve. First of all, it's my fiduciary responsibility to shareholders, always look at all options, right. Having said that, I believe that we have a great ability to grow the business organically, focusing on the base business, and I also believe that we'll build the best long-term shareholder value. And what I would say maybe the other part of your question if you maybe are starting to lead into potential M&A or deals like that. To me the decision tree has always been very simple on this. The first is what is strategically relevant. Second, does it deliver shareholder value. And third, do we have the right to succeed in that direction or someone else. And I've always been very disciplined on that. But bottom line is, I think we have a good base organic business and growing that is going to deliver the best long-term shareholder value, and that's where we should focus."
+      ],
+      "KG_terms": [
+        "purchase price"
+      ],
+      "question_terms": [
+        "real estate"
+      ],
+      "answer_terms": [
+        "shareholder value",
+        "bottom line"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "shareholder value",
+        "bottom line"
+      ]
+    },
+    "1": {
+      "question": "Got you. Okay. That's helpful. And then holding long-term debt steady and considering your adjusted EBITDA guidance for the year, it looks like you'd be on track to finish 2020 around 4.5 times leverage. Can you discuss this year's debt priorities?",
+      "answer": [
+        "Yeah, Alex, hi. It's Mike. Yeah, you're about right on the net leverage ratio. That's why I said, we've got good cash flow, very strong cash flow. Look, we want to make sure we stay -- the ratings are important to us. We're very focused on keeping a very healthy balance sheet. I think that's in the best interest of our shareholders, especially our long-term shareholders. So that will be the top priority with any extra cash that comes our way. We think that's the right thing to do to get back between that 3 and 4."
+      ],
+      "KG_terms": [
+        "net debt"
+      ],
+      "question_terms": [
+        "long-term debt"
+      ],
+      "answer_terms": [
+        "cash flow",
+        "leverage ratio",
+        "balance sheet"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow",
+        "leverage ratio",
+        "balance sheet"
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "MLM_q2_2020.txt": {
+    "0": {
+      "question": "Hey, thanks for the question. I know you referenced 60% incrementals on aggregates gross profit in the past. But given what we did in the second quarter and the divergence between volume and pricing that we're seeing, is there any way to break down decrementals or incrementals as it relates to volume and price and how we should think about cost inflation? Or is there a level where pricing can't necessarily offset volumes where you wouldn't see aggregates gross profit -- gross margin expansion?",
+      "answer": [
+        "Well, I think theoretically, it's possible. We don't anticipate that to be the case. So, the pricing is one thing we can bank on. We get it every quarter. It's sustainable, and it does flow to the bottom line. So, that's the most powerful weapon in our quiver. And so, we've got that going for us. Additionally, this quarter and for the foreseeable few quarters, we've got lower diesel prices. So, that's going to -- that benefited this year, this quarter. It will benefit next quarter and for the rest of this year, I think. So, those are the things that we're expecting. Otherwise, it's blocking and tackling with watching your variable costs, making sure you're flexing. The theoretical question you're posing, if volumes drop tremendously, of course, fixed costs, the absorption isn't there where you need it to be. And that's where you're running into some headwinds. But we don't see that happening quite frankly."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "operating income",
+        "operating profit",
+        "gross margin",
+        "gross profit",
+        "profit margin",
+        "operating earnings",
+        "adjusted ebitda",
+        "operating expense",
+        "operating leverage",
+        "net sales",
+        "risk management",
+        "bottom line",
+        "pro forma",
+        "non-gaap earnings",
+        "net loss",
+        "cash flow",
+        "operating loss",
+        "operating overhead"
+      ],
+      "question_terms": [
+        "gross profit",
+        "gross margin"
+      ],
+      "answer_terms": [
+        "bottom line"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "bottom line"
+      ]
+    }
+  }
+}

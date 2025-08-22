@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Thanks very much. Anne, I was hoping you could help bridge the gap for us from last year's 3.4% operating margin to the 5% to 6% operating margin guidance for this year between gross margin and SG&A? And also if you could elaborate on why you're expecting the first quarter to be close to breakeven? That's my first question.",
+        "KG":"['operating income', 'operating profit', 'operating margin', 'top line', 'net sales', 'organic sales', 'tax rate']",
+        "Answer":"Chuck, yes, let me give you a little bit of context around it. So while we don't necessarily guide to specific lines in our P&L, what I can share with you is that, really, we talked about we have got mid-single-digit price increases that are basically offsetting the inflationary cost pressures that we've seen both in our supply chain fulfillment as well as the labor cost, which all run through our SG&A line just as a reminder. The biggest piece of the improvement, so over half of it is really coming from leverage that we're getting from top line growth. And the remainder of that bridge is really coming from the initiatives that Pete and Erik had talked about in their scripts and their opening comments between the merchandise margin work that we've been doing, the category management pieces to this that we've seen nice progress and early success in the fourth quarter that are going to continue into next year as well as the efficiencies that Pete talked about in his comments regarding fulfillment supply chain efficiencies.\nSo that's really the -- if I had to give a high level piece of that, that is really the components of the bridge. As far as Q1, there's always a very small quarter for us in general. While we did guide to the split on sales growth, first half, second half and it being more weighted from a growth rate perspective in the first half given the comps that we have, the comparisons we have to '21, it's always been a really small quarter for us. And with that, you do get a little bit less de-leverage on the quarter.",
+        "Answer(len)":279,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks very much. Anne, I was hoping you could help bridge the gap for us from last year's 3.4% operating margin to the 5% to 6% operating margin guidance for this year between gross margin and SG&A? And also if you could elaborate on why you're expecting the first quarter to be close to breakeven? That's my first question.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can help you bridge the gap between last year's 3.4% operating margin and this year's 5% to 6% operating margin guidance. The improvement in our operating margin is expected to be driven by a combination of factors, including:\n\n* Gross margin expansion: We expect to see an improvement in our gross margin as a result of several initiatives, including cost-cutting measures and a more favorable product mix.\n* SG&A expense leverage: We're also expecting to see leverage in our SG&A expenses as a percentage of revenue, due to our continued focus on operational efficiency and productivity.\n\nAs for your question about the first quarter, we expect it to be close to breakeven as we typically experience seasonality in our business. However, we're confident that we'll be able to achieve our full-year operating margin guidance of 5% to 6% as we execute on our strategic initiatives and capture the benefits of our cost-saving measures.\n\nThank you for your questions.",
+        "Response Without KG(len)":160,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks very much. Anne, I was hoping you could help bridge the gap for us from last year's 3.4% operating margin to the 5% to 6% operating margin guidance for this year between gross margin and SG&A? And also if you could elaborate on why you're expecting the first quarter to be close to breakeven? That's my first question.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating profit', 'operating margin', 'top line', 'net sales', 'organic sales', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. Last year, we achieved a 3.4% operating margin. This year, we are projecting a 5% to 6% operating margin. The improvement is expected to be driven by a combination of factors, including gross margin expansion and SG&A leverage. We expect gross margin to improve as a result of higher pricing and cost reduction initiatives, while SG&A leverage will be achieved through a combination of cost control and operating expense efficiency.\n\nRegarding the first quarter, we anticipate it to be close to breakeven due to seasonality and the timing of certain expenses. However, we expect to see a significant improvement in profitability in subsequent quarters as the year progresses. We remain confident in our ability to achieve our 5% to 6% operating margin target for the full year.\n\nTo summarize, we expect to improve our operating margin through gross margin expansion and SG&A leverage, offset by seasonality and the timing of certain expenses in the first quarter. Overall, we are confident in our ability to deliver sustainable, profitable growth in the coming years.",
+        "Response With KG(len)":177,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "top line",
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "top line",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

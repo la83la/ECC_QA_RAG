@@ -1,0 +1,28 @@
+{
+  "S_q4_2022.txt": {
+    "0": {
+      "question": "Hi. Good afternoon, and thank you for taking my question. And congrats on a solid quarter. Really nice set of results.\nSo if I'm keeping it to one question, I guess I'll keep it to a rather upfront and obvious one. I guess, Dave, if you could help us understand. I know you're not giving explicit guidance around operating margin impact of Attivo. It's nice to see it will be accretive to gross margins.\nBut how should we think about how you anticipate the impact that's going to have on your model, both this year and next year as maybe it gets a little bit of scale on top of your platform?",
+      "answer": [
+        "Sure. So obviously, we have stated that it is accretive to our gross margin. From an operating margin standpoint, I think this current year, while we take into account our expected integration costs, the margin profile will be very similar to ours. If you take out those costs on a go-forward basis, it would be accretive to ours on an operating margin basis.\nAnd we'll have that guidance, obviously, when we specifically guide next quarter."
+      ],
+      "KG_terms": [
+        "operating income",
+        "tax rate",
+        "operating profit"
+      ],
+      "question_terms": [
+        "operating margin"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "operating margin"
+      ],
+      "in_A_in_Q": [
+        "operating margin"
+      ],
+      "in_A_not_in_Q": [
+        "gross margin"
+      ]
+    }
+  }
+}

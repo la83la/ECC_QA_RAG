@@ -1,0 +1,27 @@
+{
+  "CMP_q4_2020.txt": {
+    "0": {
+      "question": "Cool. And then second on the interest expense guidance, sorry if this is a bit of a minor question. But it appears that you expect interest expense of plus $10 million or so year-over-year from 2019 to 2020. Could you just walk through the moving parts here and perhaps if this implies that you expect additional borrowing? Thanks.",
+      "answer": [
+        "No, the primary driver there is the incremental interest expense related to the bonds we issued back in November. So we've got the new $500 million bonds and they carry a higher interest rate than debt that was previously financed with short-term bank debt. So, that transaction really boosted our liquidity by about $125 million. It extended our tenor and pushed all of our maturities out past 2024."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating income"
+      ],
+      "question_terms": [
+        "interest expense"
+      ],
+      "answer_terms": [
+        "interest expense",
+        "interest rate"
+      ],
+      "in_A_in_Q": [
+        "interest expense"
+      ],
+      "in_A_not_in_Q": [
+        "interest rate"
+      ]
+    }
+  }
+}

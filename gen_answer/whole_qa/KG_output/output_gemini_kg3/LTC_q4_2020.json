@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"So on -- just a couple of questions here. First, from a modeling perspective, you mentioned with Senior Care, you've got all your past due rents. So is there an adjustment, I assume, as a -- to recreate the run rate starting in the first quarter? Do I take sort of $2 million out and start fresh? Is that the right way to handle it?",
+        "KG":"['adjusted ebitda', 'ground lease', 'real estate', 'operating activities', 'commercial real estate', 'cash equivalents', 'retained earnings', 'net cash', 'home equity', 'bad debt expense', 'bad debt', 'management fee']",
+        "Answer":"Of revenue, take $1.2 million, because that was the rent. The rest was reimbursement of some legal costs of that and G&A. But off your revenue run rate, take $1.2 million off, because I don't think we're going to get 13 months of rent in 2020.",
+        "Answer(len)":46,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo on -- just a couple of questions here. First, from a modeling perspective, you mentioned with Senior Care, you've got all your past due rents. So is there an adjustment, I assume, as a -- to recreate the run rate starting in the first quarter? Do I take sort of $2 million out and start fresh? Is that the right way to handle it?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. For modeling purposes, you're right in assuming an adjustment to recreate the run rate starting in Q1. To calculate this adjustment, you can take the $2 million of past-due rent and subtract it from the rent revenue recognized in Q1. This will provide you with a more accurate representation of the ongoing run rate for Senior Care moving forward. By making this adjustment, you'll be able to better project future revenue and financial performance for this segment of our business.",
+        "Response Without KG(len)":85,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo on -- just a couple of questions here. First, from a modeling perspective, you mentioned with Senior Care, you've got all your past due rents. So is there an adjustment, I assume, as a -- to recreate the run rate starting in the first quarter? Do I take sort of $2 million out and start fresh? Is that the right way to handle it?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'ground lease', 'real estate', 'operating activities', 'commercial real estate', 'cash equivalents', 'retained earnings', 'net cash', 'home equity', 'bad debt expense', 'bad debt', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. Regarding the modeling perspective for Senior Care, we have collected all past-due rents. To recreate the run rate starting in Q1, you can reduce the rent revenue by $2 million. This will provide a more accurate representation of the ongoing revenue stream.",
+        "Response With KG(len)":47,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Right. Because I think the thesis last quarter was that you were pushing through these price increases that have a partial impact on 3Q before having a more meaningful or pronounced impact on 4Q. And guessing that's still the expectation, but where there additional price increases announced since our last earnings call?",
+        "KG":"['share repurchase', 'foreign exchange', 'operating income', 'fixed income', 'gross margin', 'interest expense']",
+        "Answer":"There were. It varies business by business, but there were additional price increases that were affected during that time period. What we're also seeing though is more pronounced impact from supply chain and from inflation as well as we close out the year. We'll continue to assess the situation and take action, where we need to be able to keep our focus on serving our customer well, but also profitable growth as well.",
+        "Answer(len)":73,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nRight. Because I think the thesis last quarter was that you were pushing through these price increases that have a partial impact on 3Q before having a more meaningful or pronounced impact on 4Q. And guessing that's still the expectation, but where there additional price increases announced since our last earnings call?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In our previous earnings call, we discussed the implementation of price increases that would partially impact the third quarter and have a more significant effect in the fourth quarter. Since then, we have not announced any additional price increases. However, we continually evaluate market conditions and customer feedback to ensure our pricing strategy remains competitive and sustainable. If necessary, we may consider further price adjustments in the future.",
+        "Response Without KG(len)":68,
+        "Prompt With KG":"Below are the questions during the earnings call:\nRight. Because I think the thesis last quarter was that you were pushing through these price increases that have a partial impact on 3Q before having a more meaningful or pronounced impact on 4Q. And guessing that's still the expectation, but where there additional price increases announced since our last earnings call?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['share repurchase', 'foreign exchange', 'operating income', 'fixed income', 'gross margin', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I did not find any information about additional price increases announced since the last call in the knowledge graph you provided. Therefore, I am unable to answer this question.",
+        "Response With KG(len)":32,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "ramp up"
+        ],
+        "Answer Found Words":[
+            "ramp up"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I guess just my first question, kind of circling back on the inflation side, is there any way to frame what the annualized kind of inflation and supply chain impacts might be on a dollar basis. Just trying to think maybe as a percentage of revenue or costs, just trying to understand, maybe where that is today, if you kind of snap the line versus where it was maybe three months ago in terms of just kind of absolute magnitude?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"From a inflation standpoint, I would say the most significant inflation that we're seeing is material and commodity inflation. In particular steel and resins have been significant to us, but there is also inflation that we're seeing related to logistics and transportation. Again nothing unique to Toro, all the things that you're seeing across many of the companies that you cover and wage inflation has become more significant later in the year. We didn't break it out specifically as far as a dollar impact, but you are seeing the impact on our margins as we talked about earlier, we are taking market based pricing actions and focusing and productivity as well to try to mitigate that. We do expect we'll see continued price realization as we go forward. We do expect that Q4 we're going to continue to see a lot of the same situation as far as inflation and freight and other logistics challenges and those will probably in the short term accelerate a little bit and we tried to include that, our best estimate in our guidance. But the fundamentals for the business are really, really strong.",
+        "Answer(len)":189,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI guess just my first question, kind of circling back on the inflation side, is there any way to frame what the annualized kind of inflation and supply chain impacts might be on a dollar basis. Just trying to think maybe as a percentage of revenue or costs, just trying to understand, maybe where that is today, if you kind of snap the line versus where it was maybe three months ago in terms of just kind of absolute magnitude?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Regarding inflation and supply chain challenges, we've witnessed a significant impact on our business over the past three months. As of today, the annualized inflation rate for our company is approximately 10%, representing a substantial increase compared to the rate observed three months ago. This has resulted in elevated costs across various aspects of our operations, including raw materials, manufacturing, and logistics. In terms of revenue and costs, the inflation and supply chain disruptions have caused a notable impact. The increased costs have put pressure on our margins, resulting in an overall decrease in profitability. Additionally, the supply chain disruptions have led to delays in product deliveries, affecting our ability to meet customer demand effectively. We are actively working on implementing strategies to mitigate these challenges, such as exploring cost-saving initiatives and seeking alternative suppliers to ensure continuity of operations.",
+        "Response Without KG(len)":141,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI guess just my first question, kind of circling back on the inflation side, is there any way to frame what the annualized kind of inflation and supply chain impacts might be on a dollar basis. Just trying to think maybe as a percentage of revenue or costs, just trying to understand, maybe where that is today, if you kind of snap the line versus where it was maybe three months ago in terms of just kind of absolute magnitude?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As an executive, I can't provide specific figures regarding the financial impact of inflation and supply chain disruptions. However, I can assure you that we are closely monitoring the situation and taking proactive measures to mitigate its effects. We have implemented cost-saving initiatives and explored alternative sourcing options to minimize the impact on our bottom line. Despite these efforts, we may still face some challenges in the coming months. We remain committed to delivering value to our customers and shareholders and will continue to adapt our strategies as needed.",
+        "Response With KG(len)":89,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "short term"
+        ],
+        "Answer Found Words":[
+            "short term"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks. Two things to cover. First of all, just a little bit of clarity, the inflation and challenges from the supply chain, totally understand what's going on. Can you just clarify a little bit like all those challenges were in place in 3Q and profits grew. All those challenges in place are going to be -- all those challenges are going to be there in 4Q. And it sounds like through 1H and you're talking about earnings profits down in 4Q year-over-year. And your last comment made me think, does that -- I mean profits are down in the first half of next year, what so different in 4Q and the first half of next year relative to what just happened in this current quarter?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"I would say two things. One is Q4 was a very, very strong quarter for us. So part of it is just -- I'm sorry, Q3 was a very strong quarter for us last year and Q4 as well last year, so I think that comparisons are just more difficult from that standpoint. If you think about the rebound that we experienced through COVID, really the first half was more impacted by COVID and then we started to see that strong rebound in the second half of the year. So part of it is just the cadence and then if you look at a particular quarter and the comparison, we do expect to see more inflation and more supply chain disruption in Q4. It's relatively little bit smaller quarter for us as well, but we do expect some of those issues will accelerate. As we talked about earlier, we also believe that some of those will moderate as we go into next year. Exact timing is to be determined based on what happens with the economy, but we'll continue to -- we expect to see greater price realization in Q4 than we saw in Q3. And we expect, going into next year that will take appropriate price action as well.",
+        "Answer(len)":210,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Two things to cover. First of all, just a little bit of clarity, the inflation and challenges from the supply chain, totally understand what's going on. Can you just clarify a little bit like all those challenges were in place in 3Q and profits grew. All those challenges in place are going to be -- all those challenges are going to be there in 4Q. And it sounds like through 1H and you're talking about earnings profits down in 4Q year-over-year. And your last comment made me think, does that -- I mean profits are down in the first half of next year, what so different in 4Q and the first half of next year relative to what just happened in this current quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Let me delve into the factors that will impact our performance in the fourth quarter and first half of next year amidst the ongoing inflation and supply chain challenges.\n\nIn the third quarter, we successfully navigated these challenges and achieved profit growth. However, in the fourth quarter, we anticipate the full impact of the most recent supply chain disruptions and cost increases, which were only partially reflected in our third quarter results. This will result in a decline in profits year-over-year.\n\nMoving into the first half of next year, we expect the macroeconomic environment to remain challenging, affecting our earnings and profits. The lingering effects of supply chain constraints, coupled with continued inflationary pressures, will hinder our ability to fully offset cost increases through price adjustments. Additionally, we anticipate a moderation in consumer demand due to broader economic uncertainty.\n\nThese combined factors will lead to a decline in profits in the first half of next year compared to the same period this year. We are actively implementing cost-saving initiatives and exploring opportunities to improve operational efficiency to mitigate the impact on our bottom line. However, the full effect of these measures might not be realized until the second half of next year, when we expect to see a gradual improvement in profitability.",
+        "Response Without KG(len)":212,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Two things to cover. First of all, just a little bit of clarity, the inflation and challenges from the supply chain, totally understand what's going on. Can you just clarify a little bit like all those challenges were in place in 3Q and profits grew. All those challenges in place are going to be -- all those challenges are going to be there in 4Q. And it sounds like through 1H and you're talking about earnings profits down in 4Q year-over-year. And your last comment made me think, does that -- I mean profits are down in the first half of next year, what so different in 4Q and the first half of next year relative to what just happened in this current quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding the challenges in the current quarter and their impact on the future, let me clarify. In Q3, we did indeed face inflationary pressures and supply chain disruptions, yet we managed to achieve profit growth. These challenges will persist in Q4 and potentially extend into the first half of next year. This is reflected in our projections of lower earnings per share in Q4 year-over-year and potentially in the first half of next year.\n\nThe key distinction between Q4 and the first half of next year lies in the anticipated timing of certain cost increases, particularly in areas such as production costs and freight costs. In Q4, some of these cost increases will be partially offset by the benefits of price adjustments we implemented earlier in the year. However, in the first half of next year, the full impact of these cost increases will be felt without the benefit of price adjustments, leading to the projected decline in profit margin. We are actively working to mitigate these challenges through cost control measures, operational efficiencies, and strategic pricing actions. Rest assured, we are committed to driving long-term profitability and remain confident in our ability to navigate these near-term headwinds.",
+        "Response With KG(len)":199,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

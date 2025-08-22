@@ -1,0 +1,87 @@
+[
+    {
+        "Question":"I actually want to start with the gross margin. Embedded in the adjusted gross margin is money allocated for the inventory reduction and something else. Can you kind of just A, kind of parse out how much is embedded there? And B, would those costs continue into the first quarter of this year?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"John, so the inventory reduction which is mainly driven by force sensors, the amount is around $600,000. This is part of our long-term program to improve our working capital as we intentionally reduced our inventory levels. And this is the effect of reducing the inventory which affects the balance sheet. We did reduce it substantially.\nWe do believe that the inventory will still be -- continually be monitored, and we would expect to further reduce that, but definitely not to this dramatic effect which means the effect of the inventory reduction should be slowed down or should be almost diminished. Regarding the other effect which is around $400,000, the one-time inventory adjustment we annually conduct physical count of our inventory. And typically, the impact of those -- of this process is negligible. Because of the manufacturing relocations and system implementations, we had a number of negative singularities which individually were not material, but in aggregate, added to a more significant number which is the $400,000.\nWe don't expect this unusual situation to reoccur.",
+        "Answer(len)":173,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI actually want to start with the gross margin. Embedded in the adjusted gross margin is money allocated for the inventory reduction and something else. Can you kind of just A, kind of parse out how much is embedded there? And B, would those costs continue into the first quarter of this year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be pleased to address your questions regarding the gross margin and the costs embedded within it.\n\nA. Embedded Costs:\n\n1. Inventory Reduction: We have set aside a certain amount of money to facilitate the reduction of our inventory levels. This strategic move aims to optimize our inventory management and align it more closely with current demand patterns. By doing so, we not only enhance our operational efficiency but also reduce the associated carrying costs.\n\n2. Other Costs: In addition to the inventory reduction costs, there are other elements contributing to the adjusted gross margin. These include items such as purchase price variances, changes in foreign exchange rates, and adjustments related to product mix.\n\nB. Continuation into Q1:\n\n1. Inventory Reduction Costs: The costs associated with inventory reduction are expected to continue into the first quarter of this year. We are actively working to optimize our inventory levels and align them with the prevailing demand trends. This ongoing effort will enable us to maintain a lean and efficient supply chain, positively impacting our overall profitability.\n\n2. Other Costs: The other costs embedded in the adjusted gross margin are subject to various factors, including market dynamics, currency fluctuations, and product demand. While we closely monitor these factors and strive to mitigate their impact, their exact continuation into the first quarter cannot be precisely predicted.\n\nWe remain committed to maintaining a disciplined approach to cost management while focusing on strategies that drive long-term growth and profitability. Our aim is to strike a balance between operational efficiency and customer satisfaction, ensuring a sustainable financial performance.\n\nThank you for your questions.",
+        "Response Without KG(len)":268,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI actually want to start with the gross margin. Embedded in the adjusted gross margin is money allocated for the inventory reduction and something else. Can you kind of just A, kind of parse out how much is embedded there? And B, would those costs continue into the first quarter of this year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the gross margin question, the adjusted gross margin does contain funds specifically allocated for the inventory reduction initiative. The exact amount embedded for this purpose is not available at the moment.  As for the continuation of these costs into the first quarter of the year, it's expected that they will decrease but may not cease entirely.",
+        "Response With KG(len)":57,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you very much. Ziv, maybe as a follow-up to the coronavirus question earlier, you talked about the customers and your manufacturing. Are there any impacts on the supply chain that may cause some uncertainty in terms of the revenue line?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"If we speak about the supply chain in regards to supporting our own manufacturing which, again, it's not a sizable one, we may have a certain effect. But at this point in time, I'm considering that as a second effect because we had some inventory to support our production there in China. So it really depends how long it would take them to ease up the conditions so we would be able to provide essential or key raw materials. But I don't think this is, in that sense, a significant risk for our revenues.\nSince anyhow, our manufacturing base is not sizable in China.",
+        "Answer(len)":104,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you very much. Ziv, maybe as a follow-up to the coronavirus question earlier, you talked about the customers and your manufacturing. Are there any impacts on the supply chain that may cause some uncertainty in terms of the revenue line?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Good question. Fortunately, our global footprint and diversified supply chain have helped us mitigate any major disruptions caused by the coronavirus. While we've seen some delays and temporary closures in certain regions, our teams have worked diligently to reroute production and ensure that we continue to meet customer demand. We're closely monitoring the situation and remain confident in our ability to navigate these challenges without significant impact on our revenue stream.\"",
+        "Response Without KG(len)":71,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you very much. Ziv, maybe as a follow-up to the coronavirus question earlier, you talked about the customers and your manufacturing. Are there any impacts on the supply chain that may cause some uncertainty in terms of the revenue line?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly. Regarding the coronavirus, we've been closely monitoring the situation and taking proactive steps to minimize disruptions. While there may be some short-term impacts on our supply chain, we're working diligently with our suppliers to ensure minimal disruption to our manufacturing operations. Our focus is on maintaining the quality of our products and meeting customer demand in a timely manner.\n\nIn terms of revenue, we don't anticipate any significant uncertainty. We have a diversified customer base and a strong track record of growth. We remain confident in our ability to navigate any challenges that may arise and continue delivering value to our shareholders.",
+        "Response With KG(len)":103,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "raw materials",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"So in terms of the longer-term gross margin outlook, you set a goal of 45%. You're near 40% today on a pro forma basis. What are the key variables over the next couple of years that'll drive that incremental 500 to 600 basis points that still need to be made up? Is it more just revenue growth absorption or are there additional cost structure moves that can be made to I guess narrow that gap.",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'net sales', 'profit margin', 'adjusted ebitda', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead', 'retail sales', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt', 'long term']",
+        "Answer":"Regarding our three years projection which I still believe it's viable and we can make it. First, we will continue to take out cost out of the business as we did before. We did had in this specific quarter few singularities which we have reported and a significant inventory reduction which we are not expecting to repeat itself. And only those two effects by themselves are over $1 million, reaching when -- in Q1 of 2019, when we have exceeded those targets, we were at the revenue level of around about, let's say, 10% to 12% higher than the current run rate.\nSo definitely in order to reach those targets, we will have to be at a much higher volume as well.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo in terms of the longer-term gross margin outlook, you set a goal of 45%. You're near 40% today on a pro forma basis. What are the key variables over the next couple of years that'll drive that incremental 500 to 600 basis points that still need to be made up? Is it more just revenue growth absorption or are there additional cost structure moves that can be made to I guess narrow that gap.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our long-term gross margin target of 45% is an attainable goal given the underlying strength of our business model. Several key variables will contribute to achieving this target over the next few years.\n\nFirstly, revenue growth will play a crucial role in driving gross margin expansion. As we continue to scale our operations and increase our customer base, we expect to benefit from economies of scale and improved operating leverage. This will allow us to spread fixed costs over a larger revenue base, resulting in higher gross margins.\n\nSecondly, we are focused on optimizing our cost structure to improve efficiency and reduce expenses. This includes initiatives such as streamlining our supply chain, improving operational processes, and leveraging technology to automate tasks and reduce labor costs. By doing so, we can maintain a competitive cost structure while still delivering high-quality products and services to our customers.\n\nFinally, we believe that ongoing innovation and product development will contribute to gross margin expansion. By introducing new products and services with higher margins and expanding into new markets, we can further diversify our revenue streams and improve overall profitability.\n\nWe are confident that by executing on these strategies, we can achieve our long-term gross margin target of 45% and continue to deliver value to our shareholders.",
+        "Response Without KG(len)":212,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo in terms of the longer-term gross margin outlook, you set a goal of 45%. You're near 40% today on a pro forma basis. What are the key variables over the next couple of years that'll drive that incremental 500 to 600 basis points that still need to be made up? Is it more just revenue growth absorption or are there additional cost structure moves that can be made to I guess narrow that gap.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'net sales', 'profit margin', 'adjusted ebitda', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead', 'retail sales', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt', 'long term']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our long-term goal is to achieve a gross margin of 45%. Currently, we are at approximately 40% on a pro forma basis. To bridge this gap, we will focus on several key variables:\n\n1. Revenue Growth Absorption: Increasing revenue and sales volume will allow us to spread fixed costs over a larger base, resulting in improved gross margins.\n\n2. Cost Structure Optimization: We will continue to evaluate and optimize our cost structure, identifying areas where we can streamline operations, reduce inefficiencies, and enhance productivity. This will help us lower our cost of goods sold and operating expenses, leading to higher gross margins.\n\n3. Product Mix and Pricing: We will strategically manage our product mix and pricing to maximize profitability. This involves focusing on higher-margin products, adjusting pricing based on market dynamics, and implementing value-based pricing strategies.\n\n4. Supply Chain Efficiency: We will enhance our supply chain efficiency by optimizing inventory management, improving logistics and distribution, and leveraging technology to streamline processes. This will reduce costs and improve gross margins.\n\n5. Continuous Improvement: We are committed to continuous improvement across all aspects of our business, including production processes, procurement, and customer service. By implementing lean manufacturing techniques, optimizing supplier relationships, and enhancing customer satisfaction, we aim to drive operational excellence and improve overall profitability.",
+        "Response With KG(len)":213,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "run rate"
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,33 @@
+{
+  "WFC_q3_2021.txt": {
+    "0": {
+      "question": "OK. Got it. And just last quick one. Just long-term debt, you've been meaningfully reducing the footprint and helped by the mix improving on the balance sheet.\nJust how much more of an opportunity is that to continue to lower the long-term debt footprint and reduce the cost of it? Thanks, Mike.",
+      "answer": [
+        "Yes, yes. No. It's a good question. And I think our constraint is going to be TLAC, how much TLAC we have to hold.\nAnd I think you can probably model that out a little bit. So we have a little bit more room to go to continue to optimize the mix here and bring the long-term debt down. But it's likely at some point -- it's likely at some point next year, that will start to change."
+      ],
+      "KG_terms": [
+        "net debt",
+        "net interest income",
+        "price target",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "deferred revenue",
+        "dividend yield"
+      ],
+      "question_terms": [
+        "long-term debt",
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "long-term debt"
+      ],
+      "in_A_in_Q": [
+        "long-term debt"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"I want to ask about the better profitability across all channels, the improvements in gross margin and expense management. Looking to fourth quarter and into next year, how much of this do you view as sustainable, particularly as sales trends continue to recover?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"I'd say we're focused on improving the profitability of the business that we have, David. There's uncertainty around the level of consumer demand. I think that uncertainty and the volatility on the top-line may continue, to Mike's point, into next year.\nSo, our focus has been improving profitability really throughout the P&L. So, we're extremely encouraged by the improvement in gross margin. I'd say the single biggest contributor to that improved gross margin is the fact that we're improving our price realization in our own retail operation. Most of that's coming from eCommerce, which had become extremely promotional as a channel for us over the last few years. So, we've reversed that. And it goes hand-in-hand with that leaner inventory position. I think we've got the confidence of the beauty of our products, the quality of our brands to get paid a bit more for that, and that's what we're seeing in the P&L.\nSo, we're certainly planning for continued progress on gross margin. We've also had a strong focus on spending management, and that discipline will continue as well.",
+        "Answer(len)":180,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI want to ask about the better profitability across all channels, the improvements in gross margin and expense management. Looking to fourth quarter and into next year, how much of this do you view as sustainable, particularly as sales trends continue to recover?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We're pleased with the progress we've made in improving profitability across all channels. Our focus on gross margin and expense management has paid off, and we're confident that these improvements are sustainable.\n\nIn terms of sales trends, we expect them to continue to recover in the fourth quarter and into next year. This will put pressure on our margins, but we believe that we can continue to improve profitability by focusing on operational efficiency and cost control.\n\nWe're also investing in new products and services that we believe will drive growth in the long term. These investments will weigh on our profitability in the short term, but we're confident that they will pay off in the long run.\n\nOverall, we're optimistic about our ability to sustain our profitability improvements and continue to grow our business. We believe that we have the right strategy in place to achieve these goals.",
+        "Response Without KG(len)":154,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI want to ask about the better profitability across all channels, the improvements in gross margin and expense management. Looking to fourth quarter and into next year, how much of this do you view as sustainable, particularly as sales trends continue to recover?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our primary focus is driving sustainable growth through operational efficiency and cost discipline. We're committed to preserving the improved gross margin we've achieved through strategic pricing actions, coupled with effective cost management across all channels. While the sales trends are recovering, the sustainability of current profitability levels will depend on various factors, including macroeconomic conditions, competitive dynamics, and consumer preferences. Our aim is to maintain a balance between top-line growth and margin expansion by leveraging our strengths and adapting to the evolving market landscape.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

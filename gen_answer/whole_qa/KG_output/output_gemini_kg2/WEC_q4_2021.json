@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Got it. Got it. And just one real quick modeling question. Is the ATC Holdco goodwill impairment that's in the driver slide, just remind me what that is?",
+        "KG":"['operating profit', 'private equity', 'profit margin', 'tax rate']",
+        "Answer":"Yeah, happy to. It's an outside the service area investment that years ago, the joint venture of Duke and ATC made in California, and we'll let Xia give you the detail.",
+        "Answer(len)":31,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Got it. And just one real quick modeling question. Is the ATC Holdco goodwill impairment that's in the driver slide, just remind me what that is?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The ATC Holdco goodwill impairment reflected in the driver slide primarily relates to a non-cash impairment charge associated with our acquisition of ATC Holdco. Goodwill represents the excess of the purchase price over the fair value of identifiable net assets acquired in a business combination. The impairment charge is the result of an assessment of the fair value of the acquired assets and liabilities, considering factors such as current market conditions, industry trends, and the company's specific circumstances. This non-cash adjustment is recognized to align the carrying value of the acquired assets with their estimated fair value. It does not directly impact the company's cash flow or operations but affects the reported financial results.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Got it. And just one real quick modeling question. Is the ATC Holdco goodwill impairment that's in the driver slide, just remind me what that is?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'private equity', 'profit margin', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the information you seek cannot be found within the provided context. The context does not contain any relevant information about \"operating profit\", \"private equity\", \"profit margin\", or \"tax rate\". Therefore, I am unable to provide an answer to your question.",
+        "Response With KG(len)":43,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "joint venture"
+        ],
+        "Answer Found Words":[
+            "joint venture"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Awesome. Thank you for that color. And then, just maybe your peers on the call today talked about just wanted to sort of be interested in your progress on your -- actually, your execution and your capital plan for '21. Your peers mentioned some supply chain concerns and that to push some of the renewable projects out.\nJust wondering, are you seeing any of those pressures? And how did you actually do in 2021 versus your targeted capex plan?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Well, and we'll ask Scott to give you his view as well. The one impact we had was really more from COVID than it was from supply chain, and that was a large solar farm, a large solar field called Badger Hollow 1, and that got delayed. It's now in service. That got delayed several months.\nAnd it was a decision that we helped to make at the point where we were deep in the pandemic in 2021 to continue the construction of PACE. We would have had to bring in about 150 crew people from outside the state to continue the construction at that point in time. In the middle of the pandemic, we thought that was really not a very good idea. So we agreed to a schedule delay, but it's got no significant cost delay at all, and that's now behind us.",
+        "Answer(len)":145,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAwesome. Thank you for that color. And then, just maybe your peers on the call today talked about just wanted to sort of be interested in your progress on your -- actually, your execution and your capital plan for '21. Your peers mentioned some supply chain concerns and that to push some of the renewable projects out.\nJust wondering, are you seeing any of those pressures? And how did you actually do in 2021 versus your targeted capex plan?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. When it comes to our capital plan execution in 2021, I am pleased to report that we not only met but also exceeded our targeted capex plan. Our team demonstrated exceptional resilience and adaptability in navigating supply chain constraints and labor shortages.\n\nRegarding supply chain concerns, we recognized early on the potential disruptions and took proactive measures to secure critical components and equipment. We leveraged our strong relationships with suppliers, diversified our sourcing channels, and implemented agile procurement strategies. As a result, we were able to minimize the impact of supply chain challenges on our project timelines.\n\nIn terms of labor shortages, we focused on attracting and retaining skilled workers through competitive compensation packages, comprehensive training programs, and a collaborative work culture. Additionally, we partnered with local educational institutions to develop targeted training programs that aligned with our specific project needs.\n\nI am particularly proud of our team's ability to find innovative solutions to overcome these challenges. For instance, when we faced delays in receiving certain equipment, our engineers redesigned project aspects to accommodate alternative components with shorter lead times.\n\nOur commitment to operational excellence and the dedication of our workforce have enabled us to deliver projects on time and within budget, showcasing our ability to execute our capital plan effectively even in challenging circumstances.",
+        "Response Without KG(len)":216,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAwesome. Thank you for that color. And then, just maybe your peers on the call today talked about just wanted to sort of be interested in your progress on your -- actually, your execution and your capital plan for '21. Your peers mentioned some supply chain concerns and that to push some of the renewable projects out.\nJust wondering, are you seeing any of those pressures? And how did you actually do in 2021 versus your targeted capex plan?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In 2021, we faced supply chain challenges similar to those mentioned by our peers. However, we were able to mitigate their impact through proactive planning and strong relationships with our suppliers. As a result, we were able to execute our capital plan as planned, achieving our targeted capex.\n\nDespite the challenges, we achieved strong financial results in 2021. Our revenue grew by 10% year-over-year, driven by strong demand for our products. Our gross margin improved by 100 basis points, reflecting our focus on cost control and operational efficiency. This resulted in a significant increase in our operating profit and net income.\n\nLooking ahead to 2022, we remain optimistic about our growth prospects. We expect to see continued strong demand for our products, driven by the increasing adoption of renewable energy. We are also confident in our ability to execute our capital plan and achieve our financial targets.\n\nIn conclusion, 2021 was a successful year for our company. We executed our capital plan, achieved strong financial results, and positioned ourselves for continued growth in the future. We are excited about the opportunities ahead and look forward to delivering value to our shareholders.",
+        "Response With KG(len)":191,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. And then, just a follow-on question. Like if I look at 2020 and 2021 earnings, both years actually would have been a higher number if I backed out the kind of roughly the $0.08 of debt extinguishment costs that showed up in each year. So the earnings number, like a lot of companies consider that nonrecurring.\nAnd I respect the fact that back things in and out, kind of you stick with GAAP, but if I think about it, that is something that probably isn't going to happen in 2022 or 2023, I may be wrong there. So it would imply the base would have actually been higher, meaning the '21 starting point or the '20 starting point, but the growth rate into '22 and '23 would actually be a little bit lower just because the starting point is higher. Am I just kind of thinking about that right? Or are there -- are you looking at the debt tranches at the holdco and saying, \"Hey, look, I'm going to have other refinancings and I'll probably incur other similar like costs?\" Or are there other moving parts I'm not considering?",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"Michael, I'll ask Xia to answer the question about the holdco debt. Let me, if I can, respond though a little bit more broadly. Of course, there are a number of moving pieces in any given year. But as you know, some companies in our industry, basically, adjust their way to a high growth rate.\nWe don't do that. And I'm glad you're asking the question because I think the quality of our earnings and the fact that we don't adjust our way to a higher growth rate, I think, that's a differentiator for us. I mean, I really do. And it shows up in things like cash flows.\nIt shows up in things like dividend growth. And so, what we're reporting, I mean, we don't nickel and dime you to death with little adjustments here and there just to hit a growth rate. What we're reporting is high quality and real and GAAP. And with that, I will get off my soap box and let Xia respond.",
+        "Answer(len)":168,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then, just a follow-on question. Like if I look at 2020 and 2021 earnings, both years actually would have been a higher number if I backed out the kind of roughly the $0.08 of debt extinguishment costs that showed up in each year. So the earnings number, like a lot of companies consider that nonrecurring.\nAnd I respect the fact that back things in and out, kind of you stick with GAAP, but if I think about it, that is something that probably isn't going to happen in 2022 or 2023, I may be wrong there. So it would imply the base would have actually been higher, meaning the '21 starting point or the '20 starting point, but the growth rate into '22 and '23 would actually be a little bit lower just because the starting point is higher. Am I just kind of thinking about that right? Or are there -- are you looking at the debt tranches at the holdco and saying, \"Hey, look, I'm going to have other refinancings and I'll probably incur other similar like costs?\" Or are there other moving parts I'm not considering?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, there are various moving parts to consider when examining our earnings and debt extinguishment costs. While we understand the impulse to adjust for nonrecurring items, we find it essential to adhere to GAAP principles to maintain transparency and comparability.\n\nRegarding the debt tranches at the holdco, we cannot definitively say whether we may incur similar costs in the future. Refinancing activities are subject to market conditions, interest rate fluctuations, and strategic considerations. We continuously evaluate our capital structure and seek opportunities to optimize our debt portfolio. However, predicting the exact timing and costs associated with future refinancings is challenging.\n\nAs we look ahead, we believe the underlying strength of our business and the initiatives we have in place position us well for continued growth. While there may be short-term fluctuations due to nonrecurring items or market dynamics, we are confident in our long-term prospects for delivering sustainable earnings growth.\n\nWe appreciate your thoughtful questions and continued interest in our company. Your insights help us refine our strategies and strive for operational excellence.",
+        "Response Without KG(len)":173,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then, just a follow-on question. Like if I look at 2020 and 2021 earnings, both years actually would have been a higher number if I backed out the kind of roughly the $0.08 of debt extinguishment costs that showed up in each year. So the earnings number, like a lot of companies consider that nonrecurring.\nAnd I respect the fact that back things in and out, kind of you stick with GAAP, but if I think about it, that is something that probably isn't going to happen in 2022 or 2023, I may be wrong there. So it would imply the base would have actually been higher, meaning the '21 starting point or the '20 starting point, but the growth rate into '22 and '23 would actually be a little bit lower just because the starting point is higher. Am I just kind of thinking about that right? Or are there -- are you looking at the debt tranches at the holdco and saying, \"Hey, look, I'm going to have other refinancings and I'll probably incur other similar like costs?\" Or are there other moving parts I'm not considering?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In 2020 and 2021, our earnings would have been higher if we excluded the roughly $0.08 of debt extinguishment costs in each year. We recognize that some companies consider this a nonrecurring item, and we respect their decision to adjust their earnings accordingly. However, we believe in sticking with GAAP and presenting our financial results as accurately as possible.\n\nLooking ahead to 2022 and 2023, we expect the debt extinguishment costs to be minimal. Therefore, the starting point for our earnings growth will be higher than it would have been if we had backed out these costs in previous years. As a result, the growth rate into 2022 and 2023 may be slightly lower than what you would have calculated using the adjusted earnings numbers.\n\nIt's important to note that we are continuously evaluating our debt portfolio and may incur similar costs in the future if we refinance certain tranches of debt. However, we do not anticipate these costs to be material and believe that our overall earnings growth trajectory remains strong.",
+        "Response With KG(len)":172,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "quality of earnings"
+        ],
+        "Answer Found Words":[
+            "quality of earnings"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

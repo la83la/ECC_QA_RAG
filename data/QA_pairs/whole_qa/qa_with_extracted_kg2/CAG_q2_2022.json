@@ -1,0 +1,126 @@
+{
+  "CAG_q2_2022.txt": {
+    "0": {
+      "question": "Hi. Thanks so much. Dave, I just wanted to clarify, when you said to expect 3Q's margin to be roughly in line with 2Q's margin, is this comment solely about the operating margin or should that roughly apply to the gross margin as well?",
+      "answer": [
+        "I was commenting on the operating margin, but that's driven by the gross margin."
+      ],
+      "KG_terms": [
+        "operating income",
+        "operating margin",
+        "operating profit",
+        "operating earnings",
+        "cash flow",
+        "gross profit",
+        "adjusted ebitda",
+        "profit margin",
+        "net sales",
+        "supply chain",
+        "non-gaap earnings",
+        "gross margin",
+        "operating expense",
+        "operating leverage",
+        "bottom line",
+        "pro forma",
+        "net loss",
+        "operating loss",
+        "operating overhead",
+        "organic sales",
+        "net debt",
+        "leverage ratio",
+        "financial performance",
+        "trailing 12 months",
+        "organic growth",
+        "run rate",
+        "ebitda margin",
+        "non - gaap income"
+      ],
+      "question_terms": [
+        "gross margin",
+        "operating margin"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "operating margin"
+      ],
+      "in_A_in_Q": [
+        "gross margin",
+        "operating margin"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Hey. Thanks, operator. Good morning, everyone. Just two quick ones for me.\nMaybe the first, Dave, can you give us a little bit of help with some color on some of the below the operating profit line items for the balance of the year or for the full year? I think interest expense consensus is around $3.80. Equity income, I guess, with Ardent Mills, it's a -- there's some tailwinds there. So maybe that will be up. Just -- and also the tax rate, if you could just kind of help us a little bit in terms of how we should be thinking about the below the operating profit line for the full year?",
+      "answer": [
+        "Sure. I think on the interest expense, I think, that number is in line, the number that you quoted the $3.80. Ardent, we had benefit in the quarter, which you saw and we expect to continue to have benefits. So we see upside in Ardent and that contributes to our EPS, call it, $2.50.\nSo we have upside in Ardent year-to-go. And the tax rate should be in line with the 23% guide that we have. We are a little favorable this quarter slightly, but that's the right rate to use."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "effective tax rate",
+        "income tax",
+        "cash flow",
+        "profit margin",
+        "tax expense",
+        "operating income",
+        "tax benefit",
+        "operating profit",
+        "net investment",
+        "investment income",
+        "tax rate",
+        "foreign exchange",
+        "operating earnings",
+        "non-operating income",
+        "operating expense",
+        "deferred income tax",
+        "run rate",
+        "interest expense",
+        "book value",
+        "net debt",
+        "economic value",
+        "tax liability",
+        "tax credit",
+        "deferred tax liability",
+        "restructuring charge",
+        "fixed income",
+        "gross margin",
+        "corporate tax",
+        "business insurance",
+        "deferred tax asset",
+        "present value",
+        "non-gaap earnings",
+        "tax return",
+        "operating loss",
+        "tax charge",
+        "deferred tax",
+        "non - gaap income",
+        "accounting standard",
+        "non-cash charge",
+        "adjusted ebitda",
+        "stock compensation",
+        "long-term debt",
+        "term loan",
+        "top line",
+        "balance sheet",
+        "non-operating expense",
+        "net loss",
+        "capital employed",
+        "operating leverage",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "tax rate",
+        "interest expense",
+        "operating profit"
+      ],
+      "answer_terms": [
+        "tax rate",
+        "interest expense"
+      ],
+      "in_A_in_Q": [
+        "tax rate",
+        "interest expense"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

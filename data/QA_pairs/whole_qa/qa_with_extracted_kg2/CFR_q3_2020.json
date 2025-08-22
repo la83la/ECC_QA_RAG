@@ -1,0 +1,84 @@
+{
+  "CFR_q3_2020.txt": {
+    "0": {
+      "question": "Your fee income was up very nicely from the second quarter. Do you think these lineups have a good run rate going forward? And could you expect pretty healthy growth again in the fourth quarter? Or do you think that, that incremental improvement is kind of slowing down?",
+      "answer": [
+        "Yes. I think that -- yes, we were glad. And I think in the second quarter call, we said that we were starting to see in July that some of those accounts, especially as it related to service charges on deposits, where a big component of that is OD/NSF. And then the interchange fees and debit card fees there were trending up. And we did continue to see improvement there in the third quarter. A lot of it, as Phil mentioned, really is going to depend on what happens from an economic standpoint with the pandemic. I think the numbers that we're seeing in October are a little bit softer than the growth that we've been seeing in the third quarter. So it will be interesting to see how it plays out. The numbers are better. But again, we're not seeing that same sort of accelerated rate that we saw during the second quarter."
+      ],
+      "KG_terms": [
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "debit card"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "debit card"
+      ]
+    },
+    "1": {
+      "question": "I just wanted to ask, we'll see what happens, but Biden is leading in the polls right now. He's talking about increasing the corporate tax rate from 21% to 28%. If that pans out, do you have any idea what the impact would be to Cullen/Frost's tax rate at a 28% corporate tax rate?",
+      "answer": [
+        "Brady, of course, all that's going to be dependent on what taxable income is, right? The simple way to do it, if you're modeling it, for us, it's really pretty simple. It's just a 1/3 increase. If you think it's going to be 9%, you'd raise it by 1/3 to 12%. It's really almost as simple as that. But obviously, it's going to be dependent on what the forecast is for pre-tax earnings."
+      ],
+      "KG_terms": [
+        "effective tax rate",
+        "tax benefit",
+        "income tax",
+        "tax rate",
+        "tax expense",
+        "cash flow",
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "deferred income tax",
+        "interest expense",
+        "book value",
+        "tax liability",
+        "foreign exchange",
+        "operating earnings",
+        "economic value",
+        "operating expense",
+        "tax credit",
+        "net investment",
+        "deferred tax liability",
+        "restructuring charge",
+        "fixed income",
+        "gross margin",
+        "corporate tax",
+        "investment income",
+        "business insurance",
+        "deferred tax asset",
+        "present value",
+        "non-gaap earnings",
+        "run rate",
+        "tax return",
+        "operating loss",
+        "tax charge",
+        "deferred tax",
+        "non - gaap income",
+        "balance sheet"
+      ],
+      "question_terms": [
+        "tax rate",
+        "corporate tax"
+      ],
+      "answer_terms": [
+        "taxable income"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "taxable income"
+      ]
+    }
+  }
+}

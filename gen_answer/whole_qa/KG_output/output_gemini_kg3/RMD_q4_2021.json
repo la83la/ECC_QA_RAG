@@ -1,0 +1,87 @@
+[
+    {
+        "Question":"Thanks very much. My question was just around the likely mix going forward. You've talked about that $300 million to $350 million impact from the recall, but we know there's quite a big difference in the growth rates in the U.S. versus rest of the world in the quarter for devices.\nCan you just give us a feel for, firstly, why there was such a difference in the U.S. versus the rest of the world for the quarter; and then, going forward, how you think that mix might look in FY '22?",
+        "KG":"['fair value', 'pro rata', 'goodwill impairment']",
+        "Answer":"Yes, thanks for the question, John. And yeah, look, it's really exciting to be able to provide $300 million to $350 million in incremental revenue for our shareholders, but devices are much needed patients out there over the coming fiscal year. And we -- actually, we hope to get better than that as we look for more parts and pieces and components. That's our current forecast.\nLook, just breaking down the device numbers for the quarter, really strong device numbers for the U.S. at plus 30%. That was off a comp. If you remember this time a year ago, where sleep devices were weighed down and ventilators were picking up in the U.S., I think it was around plus 1%, the comp, and so a huge turnaround there, plus 30% in this last quarter.\nAnd then, in EMEA, Asia and rest of world, this time last year, we had plus-35% growth because we had really strong ventilator sales, particularly to some Asia Pacific regions in their COVID crises. And so that comp of plus 35% was being annualized, and we saw a minus 6% for EMEA, Asia and rest of world. So it's a combination, John, of multiple factors of COVID for both those sort of regions, U.S., Canada, Latin America, plus 30% versus EMEA, Asia and rest of world, lapping a plus 30% at their minus 6%. So as we project for the $300 million to $350 million, I think that's probably the most guidance we've ever given around an opportunity like this.\nI'm not going to split that by region or by type or by area. But I can tell you, it's supply chain-constrained, not demand-constrained. And everyone in all the 140 countries wants ResMed products. And every one we make, we sell, and we are doing everything we can to drive more and more elements in our supply chain, wherever that bottleneck is in supply.\nWhatever that part or piece is, I personally, as the CEO, I'm calling up that supplier and talking to their CEO and saying, \"Look, this component can go into a cellphone or a car or it can go into a medical device that literally gives someone the gift of breath, please prioritize our partner supply chain.\" And it's been working these last seven weeks. We've been able to match $300 million to $350 million in additional revenue. And our goal is to continue every week, every month to do better and better on that.",
+        "Answer(len)":412,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks very much. My question was just around the likely mix going forward. You've talked about that $300 million to $350 million impact from the recall, but we know there's quite a big difference in the growth rates in the U.S. versus rest of the world in the quarter for devices.\nCan you just give us a feel for, firstly, why there was such a difference in the U.S. versus the rest of the world for the quarter; and then, going forward, how you think that mix might look in FY '22?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide some insights into the different growth rates between the U.S. and the rest of the world for our devices segment in the quarter and our expectations for FY '22.\n\nFor the quarter, the U.S. market experienced a slower growth rate compared to the rest of the world. This was primarily due to the impact of the recall, which affected sales in the U.S. market. Additionally, there was a shift in consumer preferences towards lower-priced devices in the U.S., which also contributed to the lower growth rate.\n\nLooking ahead to FY '22, we expect the mix of our devices segment revenue to change. We anticipate that the U.S. market will continue to grow, but at a slower pace than the rest of the world. This is due to the fact that the U.S. market is already more mature than other regions, and we expect to see stronger growth in emerging markets.\n\nOverall, we are confident that our devices segment will continue to be a key growth driver for the company in FY '22. We are taking steps to mitigate the impact of the recall, and we are optimistic about the long-term growth prospects for our devices business.",
+        "Response Without KG(len)":200,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks very much. My question was just around the likely mix going forward. You've talked about that $300 million to $350 million impact from the recall, but we know there's quite a big difference in the growth rates in the U.S. versus rest of the world in the quarter for devices.\nCan you just give us a feel for, firstly, why there was such a difference in the U.S. versus the rest of the world for the quarter; and then, going forward, how you think that mix might look in FY '22?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'pro rata', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The divergence in growth rates between the U.S. and the rest of the world in Q1 was primarily driven by the timing of product launches and the impact of the global chip shortage. In the U.S., we saw a strong demand for our latest devices, while in the rest of the world, the chip shortage constrained our ability to meet demand. Looking ahead, we expect the mix to normalize in FY'22 as we ramp up production and address the supply constraints. We remain confident in the long-term growth prospects of both the U.S. and international markets.",
+        "Response With KG(len)":97,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning, Mick. Good morning, Brett. Going down the same line there. I mean, that's great additional detail on $300 million to $350 million.\nIs that devices only? Or is that the entire opportunity as you see it currently capturing consumables, as well as ventilator? Any incremental ventilator sales coming through?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes, David, that's a good clarification. So the $300 million to $350 million is incremental devices, including the Astrals, Stellars, AirCurves, Lumis, as well as AirSense 10 and AirSense 11. So it's all physical product devices. It does not include any potential upside in masks that you can get while selling great -- flow generator capabilities.\nAnd so it doesn't include incremental sales of those. It's focused on the device side. But both ventilation and sleep apnea devices are included in that number.",
+        "Answer(len)":83,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, Mick. Good morning, Brett. Going down the same line there. I mean, that's great additional detail on $300 million to $350 million.\nIs that devices only? Or is that the entire opportunity as you see it currently capturing consumables, as well as ventilator? Any incremental ventilator sales coming through?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. Thank you for your questions. The $300 million to $350 million opportunity that we see is for the entire market, including devices, consumables, and ventilators. We are seeing some incremental ventilator sales coming through, but the majority of the opportunity is in devices and consumables. We are encouraged by the progress we are making in capturing this opportunity and are confident that we will continue to see strong growth in this area.",
+        "Response Without KG(len)":74,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, Mick. Good morning, Brett. Going down the same line there. I mean, that's great additional detail on $300 million to $350 million.\nIs that devices only? Or is that the entire opportunity as you see it currently capturing consumables, as well as ventilator? Any incremental ventilator sales coming through?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our $300 million to $350 million estimate solely pertains to devices and excludes consumables and ventilator sales. Incremental ventilator sales have been minimal, and our primary focus remains on ramping up our device distribution channel.",
+        "Response With KG(len)":35,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, thanks for taking my call. Just looking at the supply chain issues, in particular, semiconductors. What can you do to actually increase in supply there? I know that last year, you got 38 million semiconductors from Infineon for COVID response. Are you able to get more access to semiconductors due to your position within the healthcare system?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'interest expense', 'operating activities', 'adjusted ebitda', 'operating profit', 'credit facility', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Andrew, great question. I'll address maybe the first half and hand to Rob Douglas to talk a little bit to that. But look, I can tell you, as CEO, traditionally, I'm taken into discussions with major customers, talking to the large multinational customers around the world and governments that we provide these great therapies and solutions for, so that I can engage with them and talk about our great value. Right at the moment, I'm not doing that because customer demand is almost infinite.\nAnd I'm being taken by my global supply team to talk to suppliers. And Andrew, without naming individuals, I know that individual supplier was named during the COVID crisis at their request, we are going, and I am spending time, not just one, two, three, four and five steps up our supply chain and talking to people who make these basic plastics, electronics and components and parts and pieces and telling them. Sometimes they're unaware that further down the supply chain, there's a life support ventilator or a noninvasive ventilator or a sleep apnea device that cures and treats sleep suffocation. And so just getting me that opportunity.\nFirstly, it's very interesting for me. It's a new dynamic, and we're getting really good response from these suppliers. They also are under difficult supply chain conditions and often ask me to go with them further up the supply chain to talk to someone else. And it's a game of sort of bottleneck, debottlenecking, if you like, in the global supply chain.\nWe have a very advanced engineering team that are looking all day every day in our global supply alliance internally, led by Linda Laidlaw and her team and Andrew Price and his team, and they are pulling me in and doing much more themselves all day, every day to drive that. So it's an ongoing opportunity for us. It's a supply chain opportunity that's unique due to COVID impacts on freight costs, impacts on freight availability but also the growth that we see ahead due to this unique situation. Rob, any more color to talk about there on our supply chain for -- to Andrew's question?",
+        "Answer(len)":360,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thanks for taking my call. Just looking at the supply chain issues, in particular, semiconductors. What can you do to actually increase in supply there? I know that last year, you got 38 million semiconductors from Infineon for COVID response. Are you able to get more access to semiconductors due to your position within the healthcare system?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"In addressing the supply chain challenges, particularly concerning semiconductors, we are actively engaged in securing a steady supply to meet the growing demand. We recognize the critical role of semiconductors in our medical devices, and we are leveraging our strong relationships with suppliers and industry partners to obtain priority access. Additionally, we are exploring alternative sources and innovative solutions to mitigate supply disruptions. Our commitment to patient care remains our top priority, and we are continuously working to ensure that our products and services are available to those who need them.\"",
+        "Response Without KG(len)":91,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thanks for taking my call. Just looking at the supply chain issues, in particular, semiconductors. What can you do to actually increase in supply there? I know that last year, you got 38 million semiconductors from Infineon for COVID response. Are you able to get more access to semiconductors due to your position within the healthcare system?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'interest expense', 'operating activities', 'adjusted ebitda', 'operating profit', 'credit facility', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the supply chain issues, particularly semiconductors, we're actively working on strategies to increase our supply. Last year, we procured 38 million semiconductors from Infineon for COVID response. However, we're exploring various avenues to secure additional semiconductors. Our position within the healthcare system may provide us with certain advantages in accessing semiconductors, but we're also considering alternative suppliers and evaluating the feasibility of long-term contracts to mitigate supply disruptions. We'll keep you updated on our progress in addressing this challenge.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

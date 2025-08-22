@@ -1,0 +1,48 @@
+{
+  "TDC_q2_2021.txt": {
+    "0": {
+      "question": "Okay. Thank you. And Claire, I imagine we'll hear more about this at the Analyst Day. But if we look at past subscription transitions, typically, a company exits with free cash flow that's 1.5 to 2 times what the free cash flow of the business was before that transition. So for Teradata, that would mean you started at $300 million, you could end up in the $450 million to $600 million range as normalized free cash flow. Is that fair for your business? Or is there something different in the hardware component?",
+      "answer": [
+        "Good afternoon, Katie. Thank you for the warm welcome. You're absolutely right. We will be sharing more information with you on our long-term plan and free cash flow generation and capital allocation strategy at our Investor Day in September. One thing I would say is we are pleased with the cash flow generation that we saw in Q2, but also the fact that we were able to increase our full year guide to at least $400 million."
+      ],
+      "KG_terms": [
+        "net cash"
+      ],
+      "question_terms": [
+        "free cash"
+      ],
+      "answer_terms": [
+        "capital allocation",
+        "cash flow",
+        "free cash"
+      ],
+      "in_A_in_Q": [
+        "free cash"
+      ],
+      "in_A_not_in_Q": [
+        "capital allocation",
+        "cash flow"
+      ]
+    },
+    "1": {
+      "question": "My congrats as well on your new role. Looking forward to working with you. Steve, I think what stood out to me is that the success is not just in the base, but it's net new customers, new to franchise. That said, I'm wondering, could you talk -- and obviously, you've had a lot of success on the cloud side. Could you talk though about just how you think about operating in a hybrid environment. right? Because clearly, we sort of have one foot on both sides at this point. But your success in the cloud is interesting. And obviously, I think what what's getting all the attention. But the hybrid approach, just talk about how well positioned you're there, you see there relative to competition.",
+      "answer": [
+        "Yes. Clearly, we see the ability that we have from a hybrid perspective as real differentiation when we compare to cloud native or born in the cloud solutions. And indeed, what we see in our customer base is they are being very judicious about how they utilize and place their data from both a performance and cost perspective. So they really -- customers really want that optionality between cloud and on-prem. They also want to try and avoid that hyperscaler cloud vendor lock in, a lot of the enterprises we work with are seeing that for many of their use cases, they have the kind of economies of scale that make an on-prem solution very attractive. So it was great in the prepared remarks when I referred to a tax authority in the Middle East, selecting us over more traditional competition that really demonstrates the fact that we can win on-prem, we can get a vision of hybrid cloud to move forward, and the customers can really realize value quickly while optimizing their existing environments. And I think it's a core strength for Teradata as we move forward, especially as financial operations of data management and data in the cloud becomes more important for our customers."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "economies of scale"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "economies of scale"
+      ]
+    }
+  }
+}

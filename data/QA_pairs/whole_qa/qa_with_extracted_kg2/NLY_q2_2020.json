@@ -1,0 +1,45 @@
+{
+  "NLY_q2_2020.txt": {
+    "0": {
+      "question": "Yes. I think I understand. For the agency derivatives portfolio, I realize you guys maybe don't get asked about this very often, but how much of your cost basis was amortized through core earnings in that portfolio last quarter? And then with rates having coming down, quite a bit. I mean, presumably, some of those assets have cheapened.\nHow are you guys thinking about your footprint in that portfolio?",
+      "answer": [
+        "Well, look, first of all, I'll talk about the footprint and agency derivatives, for example. And what we're talking about here, Eric, is the difference between balance sheet leverage and structural leverage. So, right now, balance sheet leverage, pools of finance through the repo market is more attractive than structural leverage, meaning derivatives who -- when I say structural leverage, I mean an asset whose outcome is dependent on a large asset like derivatives are. So, balance sheet leverage is incredibly inexpensive right now and abundantly available because the reserves and system.\nAnd in the agency space, it's more favorable than structural leverage through derivatives. So, that could change, but derivatives would have to cheapen a little bit, as well as MSR for it to be more attractive. MSR has different structural aspects to it that make it very cheap. But nonetheless, structural leverage is a little bit inferior right now to balance sheet leverage.\nNow, in terms of amortization of the cost, I'll give you the MSR, for example, which mimics the derivatives portfolio. There was deprecation in the amount on the balance sheet of MSR, half of which was amortization and the other half of which was the multiple compression. So, I think we had 25 billion of the 277 million of the MSR that started the quarter was actual amortization and derivatives, you might say, would -- on the IO side would mimic that."
+      ],
+      "KG_terms": [
+        "net proceeds"
+      ],
+      "question_terms": [
+        "cost basis"
+      ],
+      "answer_terms": [
+        "balance sheet"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet"
+      ]
+    },
+    "1": {
+      "question": "OK. So, is it fair to say that the repurchase will be part of the flex in terms of using that excess earnings in the short term?",
+      "answer": [
+        "It's all dependent, Rick, on the attractiveness of the repurchase option relative to other options in our capital allocation policy. In the second quarter and beyond, as we mentioned, we bought back 175 million worth of stock. The average price of those shares was, I believe, $6.30, so we're meaningfully above that level now. So, we're very happy that the market picked up the slack and did a lot of that work.\nAs we look at the buyback policy, it's not a point in time estimate, everything changes on a daily basis because asset prices changes and the relative attractiveness of buying back stock, versus putting that capital to work in the portfolio changes. And if you just think about the immediate accretion of the stock buyback in terms of book value versus the longer-term earnings of the portfolio, there is a trade-off there, certainly. And yes, we generated 25% accretion from the buyback thus far. But when you look at the portfolio and the economic return of the portfolio in the quarter, that was 15%, and that persists, we think.\nSo, it's not an apples-to-apples comparison. We have to look at how attractive assets are and then put that in the context of where the stock price is and make a buyback decision based on that."
+      ],
+      "KG_terms": [
+        "current liabilities",
+        "direct investment",
+        "capital markets",
+        "purchase price"
+      ],
+      "question_terms": [
+        "short term"
+      ],
+      "answer_terms": [
+        "book value"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "book value"
+      ]
+    }
+  }
+}

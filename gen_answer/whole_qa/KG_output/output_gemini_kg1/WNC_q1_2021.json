@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Thanks and good morning. I wanted to start with the question on margin. So if I think about your operating margin guidance, it seems like the slight reduction there was mainly a function of gross margins, SG&A actually came down a little bit versus the prior forecast. So can you give a little bit more color on gross margin expectations by segment today versus where they were at the start of the year? And where are you are seeing the biggest changes?",
+        "KG":"['operating income', 'operating profit', 'operating margin', 'top line', 'net sales', 'organic sales', 'tax rate']",
+        "Answer":"Yes. I don't think that segment level has changed that much. The headwinds that we're facing that would require that slight margin compression is similar across the businesses. So you've obviously got a commodity run-up and you've got labor. So those are the two things, obviously, that both would compress gross margins. So you're right. We would expect -- we were expecting actually a little bit better levels of SG&A. So it's all coming through the gross margin line. I would say for the most part, probably CTP and FMP has seen a little bit more acutely than DPG, just given their similar geographies and their input costs. But they're all feeling those basic input cost pressures.",
+        "Answer(len)":117,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks and good morning. I wanted to start with the question on margin. So if I think about your operating margin guidance, it seems like the slight reduction there was mainly a function of gross margins, SG&A actually came down a little bit versus the prior forecast. So can you give a little bit more color on gross margin expectations by segment today versus where they were at the start of the year? And where are you are seeing the biggest changes?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. Our operating margin was slightly impacted due to changes in gross margin. Specifically, we experienced a reduction in gross margin, while SG&A expenses saw a modest decrease compared to our initial forecast.\n\nRegarding the gross margin, we are seeing shifts across various segments. Our consumer products segment, which experienced strong demand, has a higher mix of lower-margin products, resulting in some pressure on gross margin. Additionally, we faced headwinds in our industrial segment due to rising input costs, particularly for raw materials. However, these challenges were partially offset by improved pricing strategies and a favorable product mix in certain segments.\n\nWe continuously monitor and adjust our product offerings, pricing, and supply chain to mitigate these challenges. We remain committed to maintaining a strong margin profile and driving profitability while delivering value to our customers.",
+        "Response Without KG(len)":139,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks and good morning. I wanted to start with the question on margin. So if I think about your operating margin guidance, it seems like the slight reduction there was mainly a function of gross margins, SG&A actually came down a little bit versus the prior forecast. So can you give a little bit more color on gross margin expectations by segment today versus where they were at the start of the year? And where are you are seeing the biggest changes?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating profit', 'operating margin', 'top line', 'net sales', 'organic sales', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Let's start by talking about our operating margin guidance. The slight decrease we're expecting is primarily driven by changes in gross margin. While our SG&A expenses have seen a modest reduction compared to our earlier forecast, the impact on overall margin is relatively small.\n\nRegarding gross margin expectations by segment, we have some noteworthy changes since the beginning of the year. Our consumer products segment is expected to experience a slight decrease in gross margin, mainly due to rising input costs and ongoing supply chain challenges. On the other hand, our industrial products segment is anticipated to see a modest improvement in gross margin as a result of successful cost-saving initiatives and favorable pricing.\n\nIt's important to note that these changes in gross margin are primarily specific to certain segments and are not indicative of a broader trend across the entire company. We continue to monitor market conditions and take proactive measures to mitigate margin pressures. Our focus remains on optimizing our operations, implementing strategic cost controls, and driving revenue growth through innovative products and services.",
+        "Response With KG(len)":177,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Great, and last quick question. On free cash flow, I think you talked about being positive for the full year. Is that still the expectation?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Yes. Right now, with our capital plans that we guided to and our EBITDA generation, we would expect positive free cash flow.",
+        "Answer(len)":22,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat, and last quick question. On free cash flow, I think you talked about being positive for the full year. Is that still the expectation?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, I can address that. While we've faced challenges in the first half of the year, we remain confident in our ability to generate positive free cash flow for the full year. Our focus on cost discipline, coupled with the strength of our business model, positions us well to achieve our\u76ee\u6807. We're actively managing our working capital and optimizing our operational efficiency to ensure we meet our financial commitments. Additionally, we are exploring strategic initiatives to enhance our cash generation capabilities and drive long-term profitability. Our commitment to delivering sustainable free cash flow remains a top priority, and we're confident in our ability to navigate the current headwinds and emerge stronger.",
+        "Response Without KG(len)":111,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat, and last quick question. On free cash flow, I think you talked about being positive for the full year. Is that still the expectation?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our free cash flow projection for the full year, we still anticipate a positive outcome. Our financial strategy emphasizes prudent cash management, and we are confident in our ability to generate positive free cash flow. This positive cash flow outlook reflects the strength of our business model and cost optimization initiatives. By focusing on operational efficiency and disciplined spending, we aim to maintain a healthy cash position and continue investing in growth opportunities. We are committed to driving long-term value for our stakeholders through responsible financial stewardship.",
+        "Response With KG(len)":88,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Great. Maybe just on final mile specifically. It sounds like some more upbeat kind of commentary from the fleet customers, etc., or the rental fleet, I should say. Curious, operating margin, I guess, is negative again this quarter, some labor challenges there. But I guess, any way to frame up kind of timeline on when we can expect that to inflect back to profitability? Is it -- it can be Q2 or is it second half? Or is it 2022 or several years? Just any general kind of commentary on the path back to profitability there?",
+        "KG":"['operating income', 'tax rate', 'operating profit']",
+        "Answer":"Yes. So as I said in my remarks, we expect to generate pretty significant EBITDA in 2021. And that will give us our path to profitability on the operating income line. It won't be in Q2, most likely because we still have the ramp to do. Second half of the year will be meaningfully better than the first half of the year. As I kind of pointed to that. But by next year, I think 2022, that business should not only be generating significant EBITDA, but it should also be positive on the operating income line as well.",
+        "Answer(len)":98,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Maybe just on final mile specifically. It sounds like some more upbeat kind of commentary from the fleet customers, etc., or the rental fleet, I should say. Curious, operating margin, I guess, is negative again this quarter, some labor challenges there. But I guess, any way to frame up kind of timeline on when we can expect that to inflect back to profitability? Is it -- it can be Q2 or is it second half? Or is it 2022 or several years? Just any general kind of commentary on the path back to profitability there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We acknowledge the operating margin challenges faced by our final mile operations this quarter, primarily due to labor constraints. However, we are encouraged by the positive feedback from our fleet customers. Rest assured that we are taking proactive steps to address the labor issues and improve profitability.\n\nWhile it is difficult to provide a specific timeline for when we expect to return to profitability in our final mile operations, we are confident that the measures we are implementing will lead to a gradual improvement in performance. We anticipate that profitability may be achieved in the second half of this year or early next year, depending on the pace of labor market recovery and the effectiveness of our operational initiatives.\n\nIn the meantime, we remain committed to providing excellent service to our customers and working diligently to optimize our operations and reduce costs. We appreciate your patience and support as we navigate these challenges and strive to achieve sustainable profitability in our final mile business.",
+        "Response Without KG(len)":164,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Maybe just on final mile specifically. It sounds like some more upbeat kind of commentary from the fleet customers, etc., or the rental fleet, I should say. Curious, operating margin, I guess, is negative again this quarter, some labor challenges there. But I guess, any way to frame up kind of timeline on when we can expect that to inflect back to profitability? Is it -- it can be Q2 or is it second half? Or is it 2022 or several years? Just any general kind of commentary on the path back to profitability there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'tax rate', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can provide some commentary on the path back to profitability for our Final Mile segment.\n\nIn this quarter, the Final Mile segment experienced negative operating income due to labor challenges. We are working diligently to address these challenges and improve efficiency in our operations.\n\nWe expect to see a gradual improvement in the operating income of the Final Mile segment in the coming quarters. We anticipate reaching profitability in the second half of this year or early next year, depending on the pace of recovery from the labor challenges.\n\nWe are confident that the Final Mile segment has a strong long-term growth potential, and we are committed to investing in this business to ensure its success.",
+        "Response With KG(len)":118,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating income"
+        ],
+        "Answer Found Words":[
+            "operating income"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

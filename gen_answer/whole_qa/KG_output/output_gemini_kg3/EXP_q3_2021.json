@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Hey, good morning. Thanks, and congrats on a great quarter. So I guess, first off on the Wallboard business volume was very strong, and it seems like you outperformed some of the industry numbers that we've seen even for your region. So I guess; number one is, do you feel like there was any pre-buy going on in the quarter given the price increases that were announced? Or do you think this is mostly driven by the improvement we've seen in new residential demand? And is there any -- or do you feel like there was any market shifts or anything like that in the quarter? I think I know the answer to that, but market share shifts, just given the outperformance?",
+        "KG":"['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']",
+        "Answer":"Yeah, thanks, Trey, it's a good question. Similar to the last couple of quarters, I would tell you that if you look at the regional breakdown of both housing starts and the Wallboard shipment data across the country, we once again benefited from a very strong regional footprint or -- and where we are generally in the southern half of the U.S. So that's remained consistent for me in the last several months. And then in terms of just --yeah, underlying demand for Wallboards, which has been very strong as Michael commented, 80% to 85% of Wallboard is driven by residential construction activity, the most important part of that being new residential construction. And even more specifically within that, single-family construction activity is what really drives Wallboard demand a the end of the day. And we've all seen the recent housing start data, the housing permit data that has continued to be very strong, which sets up really well for Wallboard. And I think that's why you're seeing the strength broadly for the Wallboard business right now.",
+        "Answer(len)":177,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks, and congrats on a great quarter. So I guess, first off on the Wallboard business volume was very strong, and it seems like you outperformed some of the industry numbers that we've seen even for your region. So I guess; number one is, do you feel like there was any pre-buy going on in the quarter given the price increases that were announced? Or do you think this is mostly driven by the improvement we've seen in new residential demand? And is there any -- or do you feel like there was any market shifts or anything like that in the quarter? I think I know the answer to that, but market share shifts, just given the outperformance?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"* Yes, we did see some pre-buying in the quarter as customers looked to lock in prices before the announced increases.\n\n\n* However, the majority of the volume growth was due to the continued strength in new housing demand, particularly in our region.\n\n\n* We did not see any significant market share shifts in the quarter, and we believe we maintained our strong position in the market.",
+        "Response Without KG(len)":67,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks, and congrats on a great quarter. So I guess, first off on the Wallboard business volume was very strong, and it seems like you outperformed some of the industry numbers that we've seen even for your region. So I guess; number one is, do you feel like there was any pre-buy going on in the quarter given the price increases that were announced? Or do you think this is mostly driven by the improvement we've seen in new residential demand? And is there any -- or do you feel like there was any market shifts or anything like that in the quarter? I think I know the answer to that, but market share shifts, just given the outperformance?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Addressing the Wallboard business volume, we experienced robust growth in the quarter, outperforming industry benchmarks in our region. This positive momentum was primarily driven by the solid uptrend in new residential demand, which fueled increased construction activities. While we cannot completely rule out some pre-buy behavior in anticipation of price adjustments, the primary factor behind this growth is the surging demand for residential construction. We did not observe any significant market shifts or market share shifts during the quarter.",
+        "Response With KG(len)":79,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "housing starts"
+        ],
+        "Answer Found Words":[
+            "housing starts"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you. Good morning, everyone, and congrats on the results as well. Just going back quickly on the previous question. Do you have any existing plans in place to reduce CO2 emissions, and that's my number one question. And then the number two question will be, have you been looking on blended cement, basically to be able to reduce the clinker factor? We understand that some DOT's, including the one in Texas is now allowing for lower clinker factors on cement. So are you looking for any opportunities to reduce it by using other substitutes?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yeah, when we look at cement as whole, we've always looked at that side, which is that something that we've always been interested in and is tied to your first part of the question on your ton of cement and CO2 emissions with it. If you can do some blended cement or some other additives into it, we have a fly ash business, we do [Indecipherable] We've always been looking at how to reduce CO2 emissions. And part of that is through blending cement. And we also have a slide [Phonetic] operation that falls into that same category. And so, we've been looking at all aspects of that for several years, and we plan on doing it going forward also.",
+        "Answer(len)":120,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning, everyone, and congrats on the results as well. Just going back quickly on the previous question. Do you have any existing plans in place to reduce CO2 emissions, and that's my number one question. And then the number two question will be, have you been looking on blended cement, basically to be able to reduce the clinker factor? We understand that some DOT's, including the one in Texas is now allowing for lower clinker factors on cement. So are you looking for any opportunities to reduce it by using other substitutes?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. We are committed to reducing our carbon footprint and have several plans in place to achieve this goal. We are investing heavily in renewable energy sources, such as solar and wind power, to reduce our reliance on fossil fuels. Additionally, we are actively researching and developing new technologies to capture and store carbon dioxide emissions. These efforts are not just important for the environment but also make good business sense, as they will help us to reduce our operating costs and remain competitive in the long term.\n\nRegarding blended cement, we are actively exploring the use of alternative materials, such as fly ash and slag, to reduce the clinker factor in our cement. We believe that this is a promising avenue for reducing our CO2 emissions, and we are working closely with DOT's to ensure that our products meet their requirements. We are also looking at the potential for using blended cement in new applications, such as road construction, where it can help to improve performance and durability.",
+        "Response Without KG(len)":173,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning, everyone, and congrats on the results as well. Just going back quickly on the previous question. Do you have any existing plans in place to reduce CO2 emissions, and that's my number one question. And then the number two question will be, have you been looking on blended cement, basically to be able to reduce the clinker factor? We understand that some DOT's, including the one in Texas is now allowing for lower clinker factors on cement. So are you looking for any opportunities to reduce it by using other substitutes?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding carbon dioxide (CO2) emissions reduction, we do have existing plans in place. We are actively exploring the use of blended cement, which involves reducing the clinker factor by utilizing alternative materials. This aligns with the recent developments in certain jurisdictions, such as the Texas Department of Transportation, which now permits lower clinker factors in cement. We are evaluating opportunities to leverage these changes and incorporate them into our operations, thereby reducing our environmental footprint while maintaining the quality and performance of our products.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"What is your Wallboard capacity. I mean, when we see housing starts and permits up 30%, just trying to think through how much you can grow your Wallboard shipments?",
+        "KG":"['leading indicator', 'blue chip', 'housing market']",
+        "Answer":"Yeah, I don't know -- we disclosed that obviously in our Form 10-K. It's just shy of $4 billion support fees with five plants, four of which are located in Western Mississippi to sit on the natural gypsum deposits, which are extremely front of all, right near the facilities. And the other plant, big plant is in South Carolina with the long-term synthetic gypsum supply contract there. And so, I think what you've seen is as the housing demand has picked up, that's pushing demand, which is pushing utilization rates. But there is a finite shipping radius from which you can ship from. So that is what they keep in mind. As you look at growth in Wallboard demand, we've been very fortunate that's grown stronger in our markets and in several others.",
+        "Answer(len)":133,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nWhat is your Wallboard capacity. I mean, when we see housing starts and permits up 30%, just trying to think through how much you can grow your Wallboard shipments?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. Our current Wallboard capacity allows us to meet the demands of the market. We have been closely monitoring the housing industry and have anticipated the growth in housing starts and permits. To ensure we can continue to meet customer demand, we have implemented several strategies to increase our production capacity. These include expanding our existing facilities, investing in new equipment, and optimizing our manufacturing processes. We are confident that we have the resources in place to support the expected growth in Wallboard shipments.\n\nWe are committed to providing our customers with high-quality products and services. We believe that our strategic investments in capacity expansion and process improvement will enable us to continue to be a reliable supplier to the construction industry. We are excited about the opportunities that lie ahead and look forward to continuing to grow our business in the years to come.\"",
+        "Response Without KG(len)":149,
+        "Prompt With KG":"Below are the questions during the earnings call:\nWhat is your Wallboard capacity. I mean, when we see housing starts and permits up 30%, just trying to think through how much you can grow your Wallboard shipments?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['leading indicator', 'blue chip', 'housing market']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. I'd like to point out that the housing market is a leading indicator of our business, and we've captured significant share with several blue-chip customers. In fact, we see our Wallboard shipments growing in tandem with the housing market. As such, we're confident in our ability to meet the growing demand for our products.",
+        "Response With KG(len)":59,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

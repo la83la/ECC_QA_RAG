@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"OK. That's helpful. And then as a follow-up I guess, just on the annuities segment. I'd be interested if you could talk a little bit about flows.\nI mean those have held up pretty darn well with the interest rate environment. So I was just interested to know what you're doing that's driving that. Do you think you can kind of continue the positive flows into 2020?",
+        "KG":"['interest expense', 'pro forma', 'debt restructuring', 'cost of capital', 'open interest']",
+        "Answer":"Yeah. Alex, the flows were positive across all of the different types of products. And we've been talking about price changes that could affect the level of sales volume, and consequently, positive negative flows. It's hard to predict today whether we'll have positive or negative flows in 2020 from one of the -- either the VAs without, VAs with guarantees or fixed annuities because it's, in part, dependent on what the competition does.\nBut I guess I would say that to the extent that we did have a negative flow, we come back to -- from an earnings per share perspective, that would be because sales are lower. We'll take capital from that reduced sales and we would expect to buy our shares buyback. So from -- down to the bottom line, EPS growth will be a little indifferent between those two economic outcomes. We continue to focus on the franchise strength and maintaining a level of sales that's consistent with keeping our quality distribution organization, our quality distribution partners.\nAnd so it's combination of all those things that go into the dynamics around positive or negative flows and where it comes out from a long-term earnings perspective.",
+        "Answer(len)":198,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. That's helpful. And then as a follow-up I guess, just on the annuities segment. I'd be interested if you could talk a little bit about flows.\nI mean those have held up pretty darn well with the interest rate environment. So I was just interested to know what you're doing that's driving that. Do you think you can kind of continue the positive flows into 2020?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our annuities segment has indeed demonstrated resilience by maintaining positive flows despite the challenging interest rate environment. This is primarily attributed to our strategic efforts and the compelling value proposition we offer to our customers.\n\nFirstly, we have consistently focused on developing innovative annuity products that cater to the evolving needs of our customers. Our annuities portfolio includes products designed for various risk appetites, investment objectives, and retirement planning needs. By staying attuned to market trends and customer preferences, we have been able to attract and retain policyholders effectively.\n\nSecondly, we prioritize building strong relationships with our distribution partners, including independent agents, financial advisors, and brokers. These partnerships allow us to reach a broader customer base and provide personalized advice and guidance to potential annuitants. Our dedicated sales force and the expertise of our distribution partners have been instrumental in driving positive flows.\n\nThirdly, we emphasize transparent and competitive pricing. Our annuity products are competitively priced to offer attractive yields while maintaining financial strength and stability. We believe in providing fair value to our customers, which has contributed to the sustained demand for our annuities.\n\nLooking ahead to 2020, we are cautiously optimistic about continuing the positive flows into the annuities segment. We remain focused on product innovation, strengthening distribution partnerships, and maintaining competitive pricing. However, we recognize that the interest rate environment remains uncertain, and we will continue to monitor market conditions closely and adjust our strategies as needed.",
+        "Response Without KG(len)":241,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. That's helpful. And then as a follow-up I guess, just on the annuities segment. I'd be interested if you could talk a little bit about flows.\nI mean those have held up pretty darn well with the interest rate environment. So I was just interested to know what you're doing that's driving that. Do you think you can kind of continue the positive flows into 2020?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'pro forma', 'debt restructuring', 'cost of capital', 'open interest']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As for the annuities segment, our positive flows have remained resilient despite the interest rate environment. A key factor driving this success is our commitment to offering competitive rates and innovative products that meet the evolving needs of our customers. We recognize the importance of adaptability in the current market conditions, and our sales team has been actively engaging with clients to understand their financial goals and tailor solutions accordingly. Additionally, we have implemented targeted marketing campaigns to raise awareness about the benefits of annuities, emphasizing their potential for long-term growth and financial security. We believe that by continuing to prioritize customer-centricity and product innovation, we can maintain the positive momentum in our annuities business and continue to attract new customers in 2020 and beyond.",
+        "Response With KG(len)":125,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "bottom line"
+        ],
+        "Answer Found Words":[
+            "bottom line"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

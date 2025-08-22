@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got you. And then one -- just one quick one if I can just lob it in here. You implemented the $100 million share repurchase program. I guess given the reductions we continue to see in your cat exposure, I imagine that's freeing up a fair amount of capital.\nCan you just talk about what your kind of expectations are for capital management here in 2022?",
+        "KG":"['price target', 'operating profit', 'equity market', 'gross margin', 'cash flow', 'forward contract']",
+        "Answer":"Yes. I think we're going to -- right now, we've got that authorization. We'll be opportunistic in to look to use that through the rest of the year. We'll see how the year plays out, Brian.\nI think a lot of it will be dependent on our net operating income, our net income as we earn it through the year. But you got to remember, we're also looking to continue to grow in this particular attractive market on the insurance side. So again, as I look to where to deploy capital, number one would be good profitable growth, and that's something that we continue to expect to see this year. Albert, would you add anything to that?",
+        "Answer(len)":117,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you. And then one -- just one quick one if I can just lob it in here. You implemented the $100 million share repurchase program. I guess given the reductions we continue to see in your cat exposure, I imagine that's freeing up a fair amount of capital.\nCan you just talk about what your kind of expectations are for capital management here in 2022?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. Our $100 million share repurchase program reflects our continued commitment to returning capital to shareholders. We believe this is a prudent use of our capital, given our strong financial position and the attractive valuation of our shares. We expect to complete this program by the end of 2022.\n\nIn addition to the share repurchase program, we will continue to evaluate other opportunities to deploy our capital, including investments in our business and potential acquisitions. We are committed to maintaining a strong balance sheet and returning capital to shareholders through dividends and share repurchases. \n\nThe reduction in our cat exposure has freed up a significant amount of capital, which we are using to fund these initiatives. We believe that this will allow us to continue to grow our business and create value for our shareholders.\n\nWe are also exploring opportunities to expand our business into new markets and products. We expect to make additional announcements about these initiatives in the coming months. \n\nThank you for your question.",
+        "Response Without KG(len)":171,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you. And then one -- just one quick one if I can just lob it in here. You implemented the $100 million share repurchase program. I guess given the reductions we continue to see in your cat exposure, I imagine that's freeing up a fair amount of capital.\nCan you just talk about what your kind of expectations are for capital management here in 2022?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'operating profit', 'equity market', 'gross margin', 'cash flow', 'forward contract']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We have recently executed a $100 million share repurchase program, reflecting our continued commitment to prudent capital management and returning value to shareholders. As we continue to reduce our cat exposure, we expect to free up a substantial amount of capital. Our expectations for capital management in 2022 encompass various strategies: we will continue to invest in our core operations to fuel growth, explore strategic acquisitions that align with our long-term goals, and maintain a strong balance sheet by managing debt and maintaining appropriate liquidity levels. We aim to allocate capital in a manner that maximizes shareholder value and positions the company for sustained success. Our capital management approach is guided by a prudent and disciplined framework that considers market conditions, financial performance, and future opportunities.",
+        "Response With KG(len)":126,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating income"
+        ],
+        "Answer Found Words":[
+            "operating income"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

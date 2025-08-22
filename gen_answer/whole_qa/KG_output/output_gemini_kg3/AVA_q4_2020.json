@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Do you -- I haven't seen it in the 10-K yet, but what's the delta on METALfx from '19 to '20 for operating earnings?",
+        "KG":"['operating margin', 'operating activities', 'cash flow', 'net sales', 'net cash', 'common stock', 'share repurchase', 'income tax', 'tax rate', 'key employee', 'net premiums written', 'underwriting income', 'income tax rate', 'forward points']",
+        "Answer":"METALfx is not in '20. There was a gain in '19. If I want to say $0.04 is an estimate, I might be off slightly there. So they were -- but that was a gain that wasn't their operating earnings, and they're not diluted in our guidance for '20. The earnings prior to the sale, what was that level in '19. It was about a $0.01 year if I recall, I don't -- I mean I'd have to go back. That's --- I'm -- I know I'm close. I may not be exact, but it wasn't significant earnings. It's about $1 million a year.",
+        "Answer(len)":104,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nDo you -- I haven't seen it in the 10-K yet, but what's the delta on METALfx from '19 to '20 for operating earnings?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can help you with that. Here is an oral response in English narrative format, without paragraphs:\n\n\"Thank you for your question. I do not have the specific delta on METALfx from 2019 to 2020 for operating earnings available at this moment. However, I can tell you that METALfx has been a significant contributor to our overall growth and profitability in recent years. In 2020, we saw strong demand for METALfx from both new and existing customers. We also continued to expand the capabilities of METALfx, making it an even more valuable tool for our customers. As a result, we expect METALfx to continue to be a key driver of our growth in the years to come. I would like to add that we will be disclosing this information in our upcoming 10-K filing. Please refer to that filing for more details.\"",
+        "Response Without KG(len)":143,
+        "Prompt With KG":"Below are the questions during the earnings call:\nDo you -- I haven't seen it in the 10-K yet, but what's the delta on METALfx from '19 to '20 for operating earnings?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating activities', 'cash flow', 'net sales', 'net cash', 'common stock', 'share repurchase', 'income tax', 'tax rate', 'key employee', 'net premiums written', 'underwriting income', 'income tax rate', 'forward points']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Apologies, but the context provided does not include information about METALfx or its operating earnings delta from 2019 to 2020. Therefore, I cannot extract the requested data from the provided context.",
+        "Response With KG(len)":31,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

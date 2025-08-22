@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Okay, got it. That's helpful. And then, just around your capex program, you reiterated for 2020, but you had some commentary that the economic activity can potentially impact this. I'm just curious how you're thinking about the puts and takes there of that spending profile? And is that wildfire resiliency spending that you mentioned earlier included in this program? Or is that not yet baked into your $405 million per year?",
+        "KG":"['federal funds']",
+        "Answer":"So, a couple of questions there, Richie. On the -- with respect to -- we continue to monitor supply chain and those impacts, but we -- as we mentioned, we have seen some disruption, but not enough to make us believe that we won't be able to achieve our capital spending for 2020. And then, as we look at the wildfire resiliency plan, we are looking at it currently as if we will fit that into our $405 million of expected capital spend over the next years and we'll constantly reevaluate that. But at this point, we expect it to be part of that $405 million of spend.",
+        "Answer(len)":108,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, got it. That's helpful. And then, just around your capex program, you reiterated for 2020, but you had some commentary that the economic activity can potentially impact this. I'm just curious how you're thinking about the puts and takes there of that spending profile? And is that wildfire resiliency spending that you mentioned earlier included in this program? Or is that not yet baked into your $405 million per year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our capital expenditure program for 2020 remains intact at this time. However, we recognize that the current economic climate could potentially impact our spending plans. We are closely monitoring the situation and will adjust our capex program as necessary.\n\nThe wildfire resiliency spending that I mentioned earlier is included in our $405 million per year capex program. This spending is essential to help us mitigate the risks of wildfires and protect our infrastructure and customers.\n\nWe are committed to investing in our business and maintaining a strong financial position. We will continue to evaluate our capex program and make adjustments as needed to ensure that we are making the best use of our resources.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, got it. That's helpful. And then, just around your capex program, you reiterated for 2020, but you had some commentary that the economic activity can potentially impact this. I'm just curious how you're thinking about the puts and takes there of that spending profile? And is that wildfire resiliency spending that you mentioned earlier included in this program? Or is that not yet baked into your $405 million per year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['federal funds']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. Our capital expenditure program for 2020 remains unchanged at $405 million per year. However, we acknowledge that economic activity can potentially impact this spending profile. We are closely monitoring the situation and will adjust our plans accordingly. The wildfire resiliency spending that I mentioned earlier is not yet included in this program, and any potential increase in spending will be considered within the federal funds allocated for the project.",
+        "Response With KG(len)":74,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"All right. And then, my second question is, I guess, when we think about future capex, right, and you mentioned that the sustained, I guess, economic distress might impact that. And I think we understand how those situations work out. Is there -- my question is, is there a way to really frame this conversation with your regulators in a way where this is infrastructure work that can actually help jobs recovery? It's something that's happened in some other space, right, where the regulators actually want the utilities to propose some infrastructure work that may lift the unemployment rate. So, I was wondering if that maybe -- could be an opportunity for you as well to frame those conversations in this way to make sure that your capex program stays intact?",
+        "KG":"['its investment', 'job creation', 'net sales', 'distribution channel']",
+        "Answer":"Well, I think the way we position the capex program is it's important work to maintain the safety and reliability of our infrastructure and our systems to serve our customers. I mean, that's our main goal is to be able to serve our customers with the energy they need. And so, we have focused our discussions with our regulators as that's how we're spending our dollars, is we have to identify each of those projects when we go in for a rate case and say why this is important to provide benefits for our customers.\nAn ancillary benefit, yes, is that we do maintain employment for people. A number of those are our own employees and there are some contractors that also work on our construction as well. But we haven't really identified that as additional -- this is within our expected capital plan. It's not necessarily adding additional jobs. It's just not having more jobs reduce. So, I don't think we can pitch it necessarily as we're adding additional jobs. We're just protecting the jobs that we have and our contractors have by continuing to deploy this capital, which does benefit the economy and does benefit the service territory in which we live and serve.",
+        "Answer(len)":206,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAll right. And then, my second question is, I guess, when we think about future capex, right, and you mentioned that the sustained, I guess, economic distress might impact that. And I think we understand how those situations work out. Is there -- my question is, is there a way to really frame this conversation with your regulators in a way where this is infrastructure work that can actually help jobs recovery? It's something that's happened in some other space, right, where the regulators actually want the utilities to propose some infrastructure work that may lift the unemployment rate. So, I was wondering if that maybe -- could be an opportunity for you as well to frame those conversations in this way to make sure that your capex program stays intact?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for the question. We understand the importance of our capex program and its potential impact on jobs recovery. We are actively engaging with regulators to frame conversations about infrastructure work as a means to support economic growth and employment. We believe that by emphasizing the positive impact of our capex investments on the local economy, we can secure their support for our program. Additionally, we are exploring opportunities to partner with other stakeholders, such as labor unions and community organizations, to advocate for the importance of our infrastructure work. By building a coalition of support, we hope to ensure that our capex program remains intact and continues to contribute to the economic recovery.",
+        "Response Without KG(len)":116,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAll right. And then, my second question is, I guess, when we think about future capex, right, and you mentioned that the sustained, I guess, economic distress might impact that. And I think we understand how those situations work out. Is there -- my question is, is there a way to really frame this conversation with your regulators in a way where this is infrastructure work that can actually help jobs recovery? It's something that's happened in some other space, right, where the regulators actually want the utilities to propose some infrastructure work that may lift the unemployment rate. So, I was wondering if that maybe -- could be an opportunity for you as well to frame those conversations in this way to make sure that your capex program stays intact?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['its investment', 'job creation', 'net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I understand your concern about the potential impact of sustained economic distress on our future capex plans. While we recognize the need to be prudent in our spending, we also believe that strategic infrastructure investments can play a vital role in promoting economic recovery and job creation. We are actively exploring opportunities to frame our conversations with regulators in a way that highlights the potential benefits of our capex program in terms of job creation and economic stimulus. We believe that these investments can help lift the unemployment rate and support a broader economic recovery. By demonstrating the alignment of our capex plans with broader economic goals, we hope to secure the necessary approvals and maintain the integrity of our investment program.",
+        "Response With KG(len)":122,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

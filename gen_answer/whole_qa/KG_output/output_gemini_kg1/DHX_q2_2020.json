@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Got it. And then, one other question on the credit facility. I guess, just what is the plan there? You guys drew down last quarter, seems like you still have it there, its execution until kind of the clarity of the environment evolves that you're going to keep it that way or is there a plan to pay it back? Just curious on your thoughts?",
+        "KG":"['interest expense', 'interest rate']",
+        "Answer":"Yes, this is Kevin, Kara. For at least the near-term, we just envision keeping the cash on our balance sheet where we are today at 1.2 times leverage, that incremental cost of borrowing is very low and we view it as an insurance policy that's worth keeping. We have evaluated whether we pay it back and I think for right now, we just feel comfortable with the cash on the balance sheet.",
+        "Answer(len)":72,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then, one other question on the credit facility. I guess, just what is the plan there? You guys drew down last quarter, seems like you still have it there, its execution until kind of the clarity of the environment evolves that you're going to keep it that way or is there a plan to pay it back? Just curious on your thoughts?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. The credit facility has been a valuable resource for us during this uncertain economic period. Given the ongoing volatility in the financial markets, we believe it is prudent to maintain this facility for the time being. We will continue to monitor the situation closely and evaluate our options as conditions evolve. However, at this time, we do not have an immediate plan to pay back the outstanding balance. We remain committed to maintaining a strong financial position and will take appropriate actions to ensure we have the necessary liquidity to support our operations and strategic objectives.",
+        "Response Without KG(len)":101,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then, one other question on the credit facility. I guess, just what is the plan there? You guys drew down last quarter, seems like you still have it there, its execution until kind of the clarity of the environment evolves that you're going to keep it that way or is there a plan to pay it back? Just curious on your thoughts?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'interest rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our credit facility, we utilized a portion of it last quarter, and it remains outstanding. Our strategy is to maintain this facility until the economic landscape becomes clearer. This approach allows us to preserve financial flexibility and have access to liquidity if needed. We will continue to monitor the situation and make adjustments as necessary.",
+        "Response With KG(len)":56,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "incremental cost",
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "incremental cost",
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

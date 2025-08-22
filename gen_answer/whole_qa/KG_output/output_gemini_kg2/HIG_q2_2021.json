@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Hi, good morning. I just had a question for Doug on the Commercial Lines underlying loss ratio ex CAT. Solid improvement in the quarter. The 1.3 points kind of slowed a bit versus the level of improvement we saw last quarter, which was over two points. I guess, could you sort of walk through why, obviously still impressive margin improvement, but why it decelerated? And how you're feeling about reaching the two points of underlying loss ratio improvement target for 2021?",
+        "KG":"['operating income']",
+        "Answer":"Yes. I would say consistent, favorable direction moves on loss ratio. I did mention a couple of areas where we had volatility in properties. So if you think about Small Commercial and international Global Specialty, a little bit in the quarter volatility that was working against that improvement. But yes, I'm still confident in the long-term trend and feel like our experts are all over our reserve picks.",
+        "Answer(len)":68,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. I just had a question for Doug on the Commercial Lines underlying loss ratio ex CAT. Solid improvement in the quarter. The 1.3 points kind of slowed a bit versus the level of improvement we saw last quarter, which was over two points. I guess, could you sort of walk through why, obviously still impressive margin improvement, but why it decelerated? And how you're feeling about reaching the two points of underlying loss ratio improvement target for 2021?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thanks for the question. Our commercial lines underlying loss ratio ex CAT improved solidly in the quarter, with a 1.3 point increase. While this was a slower pace of improvement when compared to the previous quarter's 2 point gain, it is still a significant improvement.\n\nThere are a few reasons for the deceleration in the rate of improvement. First, we experienced a higher level of catastrophe losses in the current quarter compared to the previous quarter. Second, we saw an increase in the frequency of claims, particularly in the areas of auto and workers' compensation.\n\nDespite these challenges, we remain confident in our ability to reach our target of 2 points of underlying loss ratio improvement for the full year 2021. We are taking a number of actions to mitigate the impact of catastrophe losses and to reduce the frequency and severity of claims. We are also working to improve our pricing and underwriting discipline.\n\nWe believe that these actions will help us to achieve our target and to continue to improve the profitability of our commercial lines business.",
+        "Response Without KG(len)":180,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. I just had a question for Doug on the Commercial Lines underlying loss ratio ex CAT. Solid improvement in the quarter. The 1.3 points kind of slowed a bit versus the level of improvement we saw last quarter, which was over two points. I guess, could you sort of walk through why, obviously still impressive margin improvement, but why it decelerated? And how you're feeling about reaching the two points of underlying loss ratio improvement target for 2021?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. The deceleration in the improvement of our Commercial Lines underlying loss ratio ex CAT is mainly attributed to a few factors. Firstly, we experienced an increase in large loss activity during the quarter, which impacted our overall loss ratio. Secondly, there was a slight uptick in the frequency of smaller claims, likely influenced by the gradual reopening of businesses and increased economic activity. Despite these challenges, we are still pleased with the overall improvement in our underlying loss ratio and remain confident in achieving our target of two points of improvement for the full year 2021. We are actively working to mitigate the impact of large losses through enhanced underwriting practices and reinsurance strategies. Additionally, we are leveraging data analytics to identify and address emerging trends in claims frequency and severity. We believe that these proactive measures will help us maintain a favorable loss ratio and drive continued profitability in our Commercial Lines business.",
+        "Response With KG(len)":159,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "loss ratio"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "loss ratio"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks. Good morning. My first question, I want to go back, Chris, to some of your opening comments. You mentioned recent elevated inflation data, but that you also thought your loss ratio assumptions were sufficient against this. But then you guys did mention considering taking pricing action. So if you're considering taking pricing actions, wouldn't that imply that inflation might be running higher than you expected? And I know we touched on this a little bit during the call, but I'm hoping just if you could flesh out like what areas of inflation you're most worried about in terms of impacting your profitability.",
+        "KG":"['operating income']",
+        "Answer":"Yes, happy to. And Doug and I will tag team here. So yes, I think the general comment that inflation is up, you've written about it and others have too. It's fairly self-evident. I think when we looked at our picks and our loss ratio picks, particularly in our property and the homeowners lines, as Doug described, there's activities that are positive, and there's activities that are headwinds. When we net out all the positives and negatives, positives being mostly frequency against the severity pickup, whether it be inflationary or large loss activity, it still nets out where we -- our picks for home and property on a full year basis, we think, are going to hold. So -- and Doug, I think that the pricing actions that we've talked about are primarily in the homeowners line where we're trying to keep up with inflationary side, particularly on our insured values on Schedule As. And we have some programs and some new things that we've added to keep up with Schedule A values.",
+        "Answer(len)":173,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Good morning. My first question, I want to go back, Chris, to some of your opening comments. You mentioned recent elevated inflation data, but that you also thought your loss ratio assumptions were sufficient against this. But then you guys did mention considering taking pricing action. So if you're considering taking pricing actions, wouldn't that imply that inflation might be running higher than you expected? And I know we touched on this a little bit during the call, but I'm hoping just if you could flesh out like what areas of inflation you're most worried about in terms of impacting your profitability.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. While it's true that we have witnessed elevated inflation data recently, we believe our current loss ratio assumptions are still adequate in light of the situation. However, we do recognize the potential impact of inflation on our profitability and are actively monitoring the situation.\n\nIn terms of areas of inflation that we are most concerned about, we are focused primarily on the rising costs associated with claims and operating expenses. We are seeing inflationary pressures in various areas, including medical costs, labor expenses, and supply chain disruptions. These factors are contributing to an increase in our overall expenses and we are evaluating the need to adjust our pricing strategies accordingly.\n\nWe are committed to maintaining a balance between managing our costs and providing competitive pricing to our customers. By closely monitoring the inflation trends and taking proactive measures, we aim to mitigate the impact of inflation on our profitability and continue delivering value to our customers.",
+        "Response Without KG(len)":161,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Good morning. My first question, I want to go back, Chris, to some of your opening comments. You mentioned recent elevated inflation data, but that you also thought your loss ratio assumptions were sufficient against this. But then you guys did mention considering taking pricing action. So if you're considering taking pricing actions, wouldn't that imply that inflation might be running higher than you expected? And I know we touched on this a little bit during the call, but I'm hoping just if you could flesh out like what areas of inflation you're most worried about in terms of impacting your profitability.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we mentioned that our loss ratio assumptions are sufficient against the elevated inflation data, we are considering taking pricing actions to address the potential impact of inflation on our profitability. The areas of inflation that we are most concerned about are those that could have a direct impact on our operating income, such as the cost of goods sold and labor expenses. We will continue to monitor the situation and take appropriate actions to mitigate the impact of inflation on our business.",
+        "Response With KG(len)":83,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "loss ratio"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "loss ratio"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Great. And then the second question, I'm just curious, so some good growth in Small Commercial. I mean one of the things that people talk about is that if the economy reopens, it's really more beneficial for the E&S markets because new business formation typically doesn't fall in the Standard Commercial Lines market. Is that a true statement? Or are we kind of going to think about things in a little bit different way where you could really see some nice big growth in new businesses as we continue to see economic growth?",
+        "KG":"['retail sales', 'open interest']",
+        "Answer":"Well, economic growth is a good thing for our business, and I would say that is probably partially true. I think it's true by sector. So our pricing algorithms and our underwriting decision points do look at geography, they look at class, they look at sectors of class. So there are new business start-ups that we're interested in writing on a retail basis. And then I would also say there are probably sectors of Small Commercial that better fit E&S. I think that it will be a good thing for our economic engine. And I'm glad you raised the point because we saw some of that in the second quarter, which is why we adjusted our audit premium going forward. But I don't feel like the real labor unlock has occurred yet, and I think that will provide a further spring in the second half of the year.",
+        "Answer(len)":148,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then the second question, I'm just curious, so some good growth in Small Commercial. I mean one of the things that people talk about is that if the economy reopens, it's really more beneficial for the E&S markets because new business formation typically doesn't fall in the Standard Commercial Lines market. Is that a true statement? Or are we kind of going to think about things in a little bit different way where you could really see some nice big growth in new businesses as we continue to see economic growth?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, the notion that an economic reopening would predominantly benefit the E&S sector due to an increase in new business formation is not entirely accurate. While it's true that the E&S market often caters to unique risks and niche industries, new business formation can occur across all commercial lines, including Standard Commercial Lines. In fact, as the economy recovers and expands, we anticipate a rise in new business creation in both E&S and Standard Commercial Lines segments. We are well-positioned to capture this growth across the board, given our comprehensive product offerings, distribution capabilities, and strong relationships with brokers. Our Small Commercial segment, in particular, is poised to benefit from the influx of new businesses, as we have a proven track record of providing tailored solutions to small and mid-sized enterprises. Overall, we expect to see robust growth in both our E&S and Standard Commercial Lines businesses as economic activity rebounds and new business formation accelerates.",
+        "Response Without KG(len)":156,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then the second question, I'm just curious, so some good growth in Small Commercial. I mean one of the things that people talk about is that if the economy reopens, it's really more beneficial for the E&S markets because new business formation typically doesn't fall in the Standard Commercial Lines market. Is that a true statement? Or are we kind of going to think about things in a little bit different way where you could really see some nice big growth in new businesses as we continue to see economic growth?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['retail sales', 'open interest']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for the question. It is true that the reopening of the economy can be more beneficial for the E&S markets. New business formation typically falls outside the Standard Commercial Lines market, and thus E&S markets can see a surge in activity as new businesses are created. However, we believe that there will also be opportunities for growth in the Standard Commercial Lines market as the economy recovers. As businesses reopen and expand, they will need to purchase insurance to protect their assets and operations. We are well-positioned to capitalize on this growth with our strong product offerings and distribution network.",
+        "Response With KG(len)":102,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "economic growth"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "economic growth"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

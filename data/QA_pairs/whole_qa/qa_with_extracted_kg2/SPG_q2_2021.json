@@ -1,0 +1,98 @@
+{
+  "SPG_q2_2021.txt": {
+    "0": {
+      "question": "Great. Just two quick ones. Well, one quick one, maybe one a little bit longer. The first one, just on the dollar increase, can you just break that down into just some major buckets? The $1 increase, the guidance about $380 million, I would assume part of it is $0.32, the deferred tax liability that you booked this quarter, which leaves another $0.68 unaccounted for.\nMaybe if you can just bucket it into like maybe retailer investments, core and other would be helpful.",
+      "answer": [
+        "You're right. You're right. $0.32 of that is because of the deferred tax. And then, $0.68 plus is from just core plus retail.\nBut we're not going to break out which is which. But the good news is we've got our core beating our initial budget, and retail, the same -- were in the same spot."
+      ],
+      "KG_terms": [
+        "tax benefit",
+        "income tax",
+        "other long-term liabilities",
+        "long-term liabilities",
+        "tax rate",
+        "tax liability",
+        "operating earnings",
+        "book value"
+      ],
+      "question_terms": [
+        "deferred tax liability"
+      ],
+      "answer_terms": [
+        "deferred tax"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "deferred tax"
+      ]
+    },
+    "1": {
+      "question": "Well, that's -- you're right. It's a long -- that's a long -- if I did that question justice, it would be a long answer. So let me just say this, and this is really important. The retailers that we bought, if we didn't buy them, they would be gone.\nSo I'm most proud -- forget about the numbers and what it's meant for us financially. But we're most proud because we basically kept companies alive that otherwise would be dead, buried and liquidated. And what we found out is, you know what, if we just focus on the business, focus on cash flow, focus on the consumer, we could stabilize the business, have patient money, patient -- not worried about comp from 1 quarter to the next. We could turn those around.\nAnd I'm most proud because I should know maybe buying those, but our SPARC operations employ thousands of people. And then, when you add Penny, you've got well over 50,000, 60,000 people. So don't underestimate what we've done. I mean we're not -- these were companies that were, frankly, roadkill and we saved them.\nAnd for that, I'm very, very thankful for. So that's one. And then, I'd say, Michael, generally -- and I can get into this in more detail. It's just too much to tell you now.\nI'd say two things. One is the store is accretive -- if you talk to the retailers that run these businesses, and in our case in particular, because most of these companies didn't have the capital to invest in the Internet and the omnichannel, we're taking at the store level, OK? So these are really -- turned in to be good physical store operators. Now, Eddie Bauer is more sophisticated on the e-commerce than some of the other ones that we got when we bought them. But the store is a really, really important component that gets -- in today's world, for what -- it is what it is, gets overlooked.\nAnd I'd say we've also had a great partner in ABG that adds a lot to the marketing and know-how about sourcing that was very important to what we have. And then, Brookfield has been a terrific partner as well and adds a lot of value. They're in some deals. They've been converted in others.\nBut they've been, like us, what do we do that's right through the business, how do we keep these companies alive and prosper, level-headed, quick decisions, all the rest of the stuff. So omnichannel clearly is very important to the future. But these companies are basically surviving and prospering because of their physical footprint, not because of e-commerce.",
+      "answer": [
+        "Right. And I'd say if I have a vote, I know you probably wouldn't give me a vote, but on the retailer versus core Simon earnings, I do think there's a difference. The market can describe what multiple they want, you're in a -- you have leases and contracts, retailers on the other hand of just a different business model."
+      ],
+      "KG_terms": [
+        "net debt",
+        "share repurchase",
+        "balance sheet",
+        "marketable securities",
+        "operating activities",
+        "short-term investments",
+        "cash equivalents",
+        "net cash",
+        "leverage ratio",
+        "invested capital",
+        "adjusted ebitda",
+        "capital investment",
+        "investment income",
+        "trailing 12 months",
+        "run rate",
+        "common stock",
+        "capital expenditure",
+        "term loan",
+        "long term",
+        "dividend rate",
+        "payout ratio",
+        "net proceeds",
+        "crude oil",
+        "tax rate",
+        "revolving credit",
+        "cash dividend",
+        "unrestricted cash",
+        "operating profit",
+        "restricted cash",
+        "holding company",
+        "loyalty program",
+        "long-term investments",
+        "bottom line",
+        "top line",
+        "income tax",
+        "tax planning",
+        "short-term debt",
+        "credit facility",
+        "reinvestment rate",
+        "total return",
+        "interest expense",
+        "u.s. treasury",
+        "liquidity ratio",
+        "gross profit",
+        "book value",
+        "dividend yield",
+        "short term",
+        "capital investments",
+        "stock repurchase",
+        "net leverage"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "business model"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "business model"
+      ]
+    }
+  }
+}

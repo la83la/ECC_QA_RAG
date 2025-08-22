@@ -1,0 +1,69 @@
+{
+  "CMP_q4_2020.txt": {
+    "0": {
+      "question": "That's great. And just as an aside, feel free to steal anything decent that I'd say for your own use. So I've been stealing from the other guys on these calls for a long time. So, just one other question and I admit this is going to be kind of wonky. So -- but it has to do with the $58 million of refunds, I guess, or the settlement that you're due to receive from the Canadian authorities. And I was just wondering if you could characterize that. In other words, I'm assuming that may be a dispute that's been settled over resource taxes, which might be paid on a per ton of production basis. And again, that's just an assumption.\nI'm coming at this more recently, but are there any implications for your efficiency or your cost basis going forward from that settlement? In other words, where are the basis for assigning, let's say, resource taxes or other assessments changed in such a way that in 2020, 2021, there will be structurally lower assessments relative to what was -- what you were being charged before the dispute. In other words, are there some longer-term structural implications that we should model in based on that settlement? Thank you.",
+      "answer": [
+        "Thanks, David. I'll take that. I'll try to summarize that quickly. So this goes back to a dispute between -- in terms of our transfer price between the US and Canada. We won that -- we won that dispute, so we had to pay taxes back in 2017 to Canada revenue and during 20 -- or I'm sorry, 2018 and now we're just now getting our US refund, so that's $58 million; that's from a settlement that happened previously. The only impact -- so what that was, was transfer pricing and it comes down to where is -- where does the profit in our North American salt system as it relates to highway deicing salt, whereas is the profit accounted, is it in the US or is it in Canada? So the only impact will be around the tax rate. So it's all below the line. The part of that you can see in terms of our tax rate guidance for 2020 right around that 30%, it's already embedded in that. So there is no further implication we would expect."
+      ],
+      "KG_terms": [
+        "net proceeds"
+      ],
+      "question_terms": [
+        "cost basis"
+      ],
+      "answer_terms": [
+        "tax rate",
+        "transfer pricing"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "tax rate",
+        "transfer pricing"
+      ]
+    },
+    "1": {
+      "question": "Cool. And then second on the interest expense guidance, sorry if this is a bit of a minor question. But it appears that you expect interest expense of plus $10 million or so year-over-year from 2019 to 2020. Could you just walk through the moving parts here and perhaps if this implies that you expect additional borrowing? Thanks.",
+      "answer": [
+        "No, the primary driver there is the incremental interest expense related to the bonds we issued back in November. So we've got the new $500 million bonds and they carry a higher interest rate than debt that was previously financed with short-term bank debt. So, that transaction really boosted our liquidity by about $125 million. It extended our tenor and pushed all of our maturities out past 2024."
+      ],
+      "KG_terms": [
+        "operating income",
+        "tax rate",
+        "non-operating income",
+        "net investment",
+        "investment income",
+        "operating profit",
+        "accounting standard",
+        "non-cash charge",
+        "adjusted ebitda",
+        "operating margin",
+        "stock compensation",
+        "foreign exchange",
+        "effective tax rate",
+        "long-term debt",
+        "operating earnings",
+        "net debt",
+        "term loan",
+        "top line",
+        "balance sheet",
+        "non-operating expense",
+        "run rate",
+        "net loss",
+        "cash flow"
+      ],
+      "question_terms": [
+        "interest expense"
+      ],
+      "answer_terms": [
+        "interest rate",
+        "interest expense"
+      ],
+      "in_A_in_Q": [
+        "interest expense"
+      ],
+      "in_A_not_in_Q": [
+        "interest rate"
+      ]
+    }
+  }
+}

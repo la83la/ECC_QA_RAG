@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. Okay and one last thing on the supply chain issues, what would you say are the top two or three things that are the most pricing at this point?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"This is David. Its a mixed bag. Its different from market-to-market. So I cant really tell you that its one category or the other, but were seeing what Id call spotty supply chain in each one of our markets. And so overall, I dont think its just one thing.",
+        "Answer(len)":49,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Okay and one last thing on the supply chain issues, what would you say are the top two or three things that are the most pricing at this point?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let me address the supply chain issues and the top challenges we are currently facing:\n\n1. **Global Component Shortages**:\nThe global semiconductor shortage continues to pose significant challenges. We rely on these components for a wide range of products, and the limited supply has resulted in production delays and increased costs. We're actively working with our suppliers to secure the necessary components and explore alternative sources to mitigate the impact.\n\n2. **Escalating Transportation Costs**:\nThe rising costs of transportation, particularly ocean freight, have added pressure to our supply chain operations. The congestion at ports and a shortage of containers have resulted in increased shipping rates and longer transit times. We are exploring options for optimizing our logistics network and exploring alternative modes of transportation to reduce costs and improve efficiency.\n\n3. **Labor Shortages**:\nThe global labor shortage has also affected our ability to maintain a consistent workforce. We are experiencing difficulties in attracting and retaining skilled labor, leading to production disruptions and increased costs associated with overtime and temporary staffing. We are actively implementing initiatives to enhance employee retention, improve working conditions, and attract new talent.\n\nWe remain committed to addressing these challenges and finding innovative solutions to minimize disruptions and ensure a resilient supply chain. We are working closely with our suppliers, logistics partners, and employees to overcome these obstacles and continue delivering value to our customers.",
+        "Response Without KG(len)":229,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Okay and one last thing on the supply chain issues, what would you say are the top two or three things that are the most pricing at this point?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our top supply chain challenges are twofold. Firstly, we continue to grapple with increased production costs stemming from supply chain complexities and global constraints. Secondly, we face disruptions in our inbound logistics operations, particularly in transporting our products from manufacturing facilities to our distribution centers. These challenges have impacted our margins and overall profitability in recent quarters.",
+        "Response With KG(len)":57,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

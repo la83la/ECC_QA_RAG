@@ -1,0 +1,25 @@
+{
+  "HNI_q2_2020.txt": {
+    "0": {
+      "question": "Great. And then, I guess, a question on the residential side of the business. Is there a headwind in the second half just from the lack of housing starts in April and May?",
+      "answer": [
+        "That's a great question. Because April, May, permits were down about 18% year-over-year, and it's usually a 90-day lag. Now the flip side is, permits were up 10% in June and there's a pretty healthy backlog as well. So that's and remodel, as I commented earlier, remodel retro is stronger than we think. So it could be, but we think it's going to be fairly smooth given all the demand out there."
+      ],
+      "KG_terms": [
+        "leading indicator",
+        "blue chip",
+        "housing market"
+      ],
+      "question_terms": [
+        "housing starts"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    }
+  }
+}

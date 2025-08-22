@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Hi, good morning. Thanks for taking my questions. Looking at the Homegenius segment, I think in 2020, the lowest quarter for revenue was the fourth quarter. Is there any sort of seasonality to the top line there that might make that the case again in 4Q '21? Or do you think there was more isolated data point there?",
+        "KG":"['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"Yes, Cullen, that's a great question. This is Rick. I think we -- today, we remain committed to our guidance that we provided in terms of total revenue. I think there is seasonality in the mortgage business and real estate business generally, right? So we would look at Homegenius today as being kind of in that market space today where you could see seasonality. I think different factors play than the last year than what we would see this year. And I think we've given guidance around both 2021 and 2022 in terms of revenue, and we continue to remain confident on that. I would say that I couldn't be more proud of the team that's executing our Homegenius plan and really the progress being made. And when you look at kind of from our side we're continuing to see our customer pipelines build, but just as important, not only are we adding new clients, we're penetrating existing clients. So, we're happy about the business that we're doing. But we're in the mortgage real estate cycles, if you will, and we will manage and navigate those through and feel comfortable with the guidance that we've provided.",
+        "Answer(len)":196,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Thanks for taking my questions. Looking at the Homegenius segment, I think in 2020, the lowest quarter for revenue was the fourth quarter. Is there any sort of seasonality to the top line there that might make that the case again in 4Q '21? Or do you think there was more isolated data point there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. While seasonality does impact the Homegenius segment, our fourth-quarter 2020 revenue was primarily affected by the pandemic. The market dynamics that contributed to the dip are not expected to recur in the fourth quarter of 2021. In fact, we anticipate continued growth in this segment driven by the resilience of the housing market and the increasing demand for our services. Our strategic initiatives, including the expansion of our agent network and the launch of new products, further position us for success in the coming quarters.",
+        "Response Without KG(len)":86,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Thanks for taking my questions. Looking at the Homegenius segment, I think in 2020, the lowest quarter for revenue was the fourth quarter. Is there any sort of seasonality to the top line there that might make that the case again in 4Q '21? Or do you think there was more isolated data point there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I am unable to accurately answer your question as the information provided does not reference the Homegenius segment, its revenue, or seasonality. Furthermore, the provided terms do not pertain to the inquiry.",
+        "Response With KG(len)":35,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it, that's helpful. And then, just sticking with the Homegenius segment kind of in the presentation, the SaaS contribution to revenue has been lower than the low end of the target. So I was just curious what might cause that to ramp up and get closer to that target here kind of in the intermediate term?",
+        "KG":"['operating profit']",
+        "Answer":"Yes. I think as we went through -- again, thank you for the question. As we went through at Investor Day, really our focused on kind of the growth in SaaS, it really comes starting in 2022. So anything that you see happening this year is kind of on the early side I would say is from a Homegenius perspective, our title business, as we said and kind of forecast, our title would lead to growth kind of early on here, with kind of our SaaS business following and our other real estate services, providing a very steady and valuable contribution along the way. So we've -- in our SaaS business, we're early in the rollout. I would say from a customer point of view, the feedback on our smart workflow system and our property intelligence platforms have been very positive and very encouraging. And so I think as we roll to in 2022, we would expect to see the contribution start to develop from the SaaS business. I think what we did is, we focused on Investor Day more about the number of users that we grow over a period of time. And so we would look to start to discuss and provide that information as we get into 2022.",
+        "Answer(len)":211,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it, that's helpful. And then, just sticking with the Homegenius segment kind of in the presentation, the SaaS contribution to revenue has been lower than the low end of the target. So I was just curious what might cause that to ramp up and get closer to that target here kind of in the intermediate term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The SaaS contribution to revenue in the Homegenius segment has been below the low end of our target, primarily due to a few factors. Firstly, the overall real estate market has been experiencing a slowdown, which has impacted the demand for our SaaS solutions. Secondly, we have been facing increased competition in the market, which has made it more challenging to acquire new customers. Additionally, we have been investing heavily in our SaaS platform to enhance its capabilities and features, which has resulted in higher costs and lower margins.\n\nTo address these challenges, we are taking several steps to ramp up our SaaS contribution to revenue and get closer to our target. We are expanding our sales and marketing efforts to reach a broader customer base and drive demand for our SaaS solutions. We are also working on enhancing our platform's functionality and developing new features to make it more attractive to potential customers. Furthermore, we are exploring strategic partnerships and collaborations to accelerate our growth in the SaaS market. By implementing these measures, we are confident that we can increase our SaaS contribution to revenue and achieve our long-term goals.",
+        "Response Without KG(len)":192,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it, that's helpful. And then, just sticking with the Homegenius segment kind of in the presentation, the SaaS contribution to revenue has been lower than the low end of the target. So I was just curious what might cause that to ramp up and get closer to that target here kind of in the intermediate term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"SaaS contribution to revenue was lower than the low end of our target. We are taking steps to address this and expect to see improvement in the intermediate term. We are executing on initiatives that are designed to increase our SaaS pipeline and drive bookings. We are also focused on improving our sales effectiveness and increasing our partner engagement. We believe that these initiatives will help us achieve our target of 15-20% SaaS contribution to revenue in the intermediate term.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,145 @@
+[
+    {
+        "Question":"And just on that, Eric, while some airlines are under-performing the traffic numbers, as you just mentioned, are others starting to recognize your value proposition? Are you gaining any market share here? And I wanted to call out China, specifically, since it sounds like PMA has not yet really penetrated that one region.",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Yeah. I mean, as you know, we're hesitant to talk about specific regions or customers. We pretty much deal with everybody. So it's not so much getting new customers for us as it is selling customers more of our product line. And I'm very optimistic that we are going to be selling. I've seen a lot of specifics on customers interested in and working on improving product that they had not in the past. Our time has come. There is no reason that if somebody is buying X percent of our product line, they shouldn't be buying the entire product line.\nAnd we've got, I believe, the best people in the field. One of the reasons why our results and margins were better than expected but lower than we would have liked is because while there was a lot of shared sacrifice in terms of furloughs, and reduced hours and reduced pay, we've done everything we could and we can to keep our people, whether it's the new product development folks or the sales folks, quality, purchasing, everything to keep our people on our payroll, because we believe that we're going to come out this extremely strong, and we don't want to be caught flat-footed. We've got a number of peers in the industry, who I believe were very aggressive with their reductions, and I think that is going to hamper them coming out, whereas HEICO has continued to maintain that infrastructure.",
+        "Answer(len)":242,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd just on that, Eric, while some airlines are under-performing the traffic numbers, as you just mentioned, are others starting to recognize your value proposition? Are you gaining any market share here? And I wanted to call out China, specifically, since it sounds like PMA has not yet really penetrated that one region.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding market share and our value proposition, we've seen a positive trend. While some airlines may be facing challenges, others are recognizing the value we offer. This is evident in the growing number of partnerships and collaborations we've established.\n\nRegarding China, we acknowledge that PMA has yet to make significant inroads. However, we are actively exploring opportunities and engaging in discussions with potential partners in the region. China represents a vast and dynamic market, and we are committed to finding ways to introduce our services and solutions to this region.\n\nWe believe that our focus on innovation, coupled with our strong partnerships, will continue to drive growth and market share gains. We remain optimistic about the long-term prospects of PMA and our ability to make a meaningful impact in the aviation industry.",
+        "Response Without KG(len)":132,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd just on that, Eric, while some airlines are under-performing the traffic numbers, as you just mentioned, are others starting to recognize your value proposition? Are you gaining any market share here? And I wanted to call out China, specifically, since it sounds like PMA has not yet really penetrated that one region.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot provide an oral response to the questions about airlines' market share or penetration in China, as the context does not contain information about gross margin, bottom line, net cash, pro forma, or operating margin. Therefore, I cannot respond to the questions presented.",
+        "Response With KG(len)":45,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "product line"
+        ],
+        "Answer Found Words":[
+            "product line"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. I'll leave margins for the next person, but, Victor, just quickly on your side, I just was going to ask if you talk a little bit more about the decline in sales in the quarter and the impact of COVID, and how you think that sets up here for the fourth quarter in terms of organic growth?",
+        "KG":"['top line', 'life insurance', 'price target']",
+        "Answer":"Yeah. Thanks, Rob. This is Victor. Maybe taking it a little bit in reverse order and thinking about the fourth quarter, which, of course, we're in right now, I'm not sure where things will wind up exactly within the fourth quarter. I could see us being up 5% or 10% just as easily as I could see us being down 5% or 10% in the fourth quarter, and that, sort of, gets into then the first part of your question and the kind of things that we're dealing with. And so, of course, commercial aviation that part of ETG is down, and it's comparable to what we're seeing within the Flight Support Group -- in the commercial aviation businesses within the Flight Support Group, and I expect that to have a trajectory that will be comparable to what we experienced in the Flight Support Group.\nAnd then -- so the other part that has impacted some of the markets, the more general markets that we've talked about, that are serving the broader economy, some of the harsh environment markets have been slower and\/or have slower demand, not dramatically, but you'll see 5% to 20% down in some product lines and things like that. So that's kind of the part of the business that's just a little bit slower.\nAnd then you get to the part that isn't slower, right, that has strong orders that remains healthy, which is the bulk of the business and that's in the defense and space side. And what we continue to see are disruptions that we talked about in the early part of the call that comes from -- generally, it's supply chain side of it, but sometimes the customer side where, let's say, on the supply chain, it's deliveries, it's -- will have a supplier, which is experiencing their own outbreak issues in their plant, and they will have a line go down or something in there two weeks or four weeks later, something like that. We have it and they are late delivering to us, and then in turn that slows us down. And so you see things just kind of moving out nothing dramatic, but things can move out for a month or two weeks or something like that, and it shifts it from one quarter to the next.\nAnd then on the customer side, we will see the same kind of effect, where they will be closed or they will be at half staffing or something like that for two weeks or four weeks, and PO doesn't get out and the ordered doesn't get placed, and then we have decisions to make. Well, we know it's coming. Do we go ahead, do we build ahead? And we generally don't take a lot of risk on building ahead and committing capital far in advance ourselves. We grapple with those decisions. We've got actually some government customers. I won't, obviously, name who they are, but we've got government customers who can't work online. They can't have their people working from home for security reasons, and they are at 30% or 50% staffing levels, and so they are delayed simply because they have people on these rotating shifts, and they're like one month on and one month off, it's just stuff like that. So not a fundamental change. The demand is there, and it eventually gets placed. So we're very optimistic about those, and that's why I say it could just as easily be up 5% or 10% as down 5% or 10%. I don't think anything dramatic fortunately, and overall pretty, pretty healthy, but it makes it difficult to forecast, if you will, at the margins.\nKeep in mind one other thing when you look at the business, you look at the ETG for example, and you're talking about a business that's couple of hundred million-ish in a quarter, 1% is about $2 million, a little bit more, but that 1% is about $2 million. And you have a few businesses that shift by just a few hundred thousand dollars, and it moves from one quarter to the next, then you have a small number of businesses where that happens. It can have an effect where you have 1% or 2% or 3% of organic growth all of a sudden disappears and moves.",
+        "Answer(len)":720,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. I'll leave margins for the next person, but, Victor, just quickly on your side, I just was going to ask if you talk a little bit more about the decline in sales in the quarter and the impact of COVID, and how you think that sets up here for the fourth quarter in terms of organic growth?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The decline in sales in the quarter was primarily driven by the impact of COVID-19, which led to widespread disruptions in the global economy and a decline in consumer spending. The restrictions and lockdowns imposed by governments to curb the spread of the virus resulted in the closure of stores and a shift towards online shopping, which negatively impacted our sales. We also saw a decline in demand from some of our key customers, who were facing their challenges amidst the pandemic.\n\nHowever, we are cautiously optimistic about the fourth quarter. With the gradual easing of restrictions and the rollout of vaccines, we are witnessing a recovery in consumer confidence and spending. We believe that this, coupled with our continued focus on product innovation, cost optimization, and strategic marketing initiatives, will contribute to a return to organic growth in the fourth quarter.\n\nWe remain committed to navigating the challenges presented by COVID-19 and remain confident in the long-term growth prospects of our business. We believe that our strong brand recognition, loyal customer base, and diversified product portfolio position us well to emerge from this crisis stronger than ever before.",
+        "Response Without KG(len)":190,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. I'll leave margins for the next person, but, Victor, just quickly on your side, I just was going to ask if you talk a little bit more about the decline in sales in the quarter and the impact of COVID, and how you think that sets up here for the fourth quarter in terms of organic growth?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'life insurance', 'price target']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The decline in sales in the quarter was primarily driven by the impact of COVID-19 on our life insurance business, due to lower sales volumes and increased claims. The organic growth outlook for the fourth quarter is positive, as we expect to see a rebound in life insurance sales as the pandemic subsides. We remain confident in our long-term growth prospects and continue to execute our strategic initiatives to drive top-line growth.",
+        "Response With KG(len)":73,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "organic growth"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "organic growth",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Good morning. Hey, Eric, want to just to follow-up on Rob's -- left me the margin question, so I'll ask it. Just how you're thinking about the kind of -- the decrementals were, I guess, in kind of looking at high-30s. How you think about margins kind of trending from here, if clearly this 3Q was kind of the trough from an overall top line perspective?",
+        "KG":"['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"Okay. Good morning, Peter, and thanks for your question. So, if you add back the bad debt reserve that we had in the third quarter, the Flight Support Group's operating margin was around 11%, so -- the adjusted operating margin. And, of course, we had no way of knowing the impact of what these bad debt charges would be when we originally said at the end of our second quarter call that the Flight Support Group would operate in the breakeven area with sales down 50% to 60%. So I think we did at sales-wise much better than we expected, as well as margins much better than we expected.\nAnd going forward, it really depends on the slope of the recovery. We're very optimistic that we will recover and we're going to come back much stronger than when we went in, but the period of time that it's going to take for that recovery is difficult at this point, but I would say probably somewhat comparable if I were to guess to the third quarter.",
+        "Answer(len)":175,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Hey, Eric, want to just to follow-up on Rob's -- left me the margin question, so I'll ask it. Just how you're thinking about the kind of -- the decrementals were, I guess, in kind of looking at high-30s. How you think about margins kind of trending from here, if clearly this 3Q was kind of the trough from an overall top line perspective?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to discuss our thoughts on margins. As you mentioned, we did experience a trough in our overall top line in Q3. However, we believe that the actions we've taken to improve our cost structure, as well as the strength of our current product portfolio, position us well for margin improvement going forward. We expect our decrementals to trend down in the coming quarters, driven by operating leverage and continued cost discipline. Additionally, we are focused on driving revenue growth through the expansion of our sales force and the introduction of new products, which should also contribute to margin improvement. Overall, we are confident in our ability to deliver sustainable margin expansion in the future.",
+        "Response Without KG(len)":118,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Hey, Eric, want to just to follow-up on Rob's -- left me the margin question, so I'll ask it. Just how you're thinking about the kind of -- the decrementals were, I guess, in kind of looking at high-30s. How you think about margins kind of trending from here, if clearly this 3Q was kind of the trough from an overall top line perspective?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I do not have access to real-time information or the ability to infer based on knowledge graphs. Therefore, I cannot provide an oral response to the question about margin trends based on the earnings call you mentioned.",
+        "Response With KG(len)":40,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "bad debt",
+            "operating margin"
+        ],
+        "Answer Found Words":[
+            "bad debt",
+            "operating margin"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Sure. That's helpful. And then last question, Eric. I'm sorry, I'm focusing them all on you today, and going all the way back to Peter's question, I just wanted to clarify the bad debt expense, you add it back, we get 11% margins, I get it. The decline was a little steeper than most of your peers, and I think you mentioned you've kept a lot of staff on R&D and sales, etc. How do we think about the way up? Is it still a 30% incremental on the way up? Can you guide us a little bit there?",
+        "KG":"['gross margin']",
+        "Answer":"Hey, Sheila, this is Carlos. So, on the decrements, I think for Q3, we were around 37% for this segment. My view continues to be that our decrements resemble a component of fixed costs on our normal margins, which roughly 40%. I do think on the comeback. So, as we continue to follow the industry and hopefully outpace the industry, I do think those decrements will shrink or the -- I'm sorry, the add backs or the additional revenue will produce probably higher incremental margins than the decrements were, because we have leaned out in our Flight Support Group a little bit and we'll be piling back that volume on a lower cost basis. So I think that that will be very favorable.\nBut in regards to our competitors, I don't know what competitors you're comparing us to, but I -- just candidly, we -- second quarter, we told folks that if we were down 50%, 60% of the segment, we'd break even. I think we did about what we thought we do. In fact, absent that bad debt charge, I was actually happy, not satisfied, but happy that we were able to produce an adjusted 11% margin and think that if we're looking forward, although we're not giving guidance, I don't expect -- Eric, you can correct me on this if you believe, but I don't expect Q4 margins to be too much different.",
+        "Answer(len)":235,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSure. That's helpful. And then last question, Eric. I'm sorry, I'm focusing them all on you today, and going all the way back to Peter's question, I just wanted to clarify the bad debt expense, you add it back, we get 11% margins, I get it. The decline was a little steeper than most of your peers, and I think you mentioned you've kept a lot of staff on R&D and sales, etc. How do we think about the way up? Is it still a 30% incremental on the way up? Can you guide us a little bit there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"First of all, thank you all for your questions today, and I apologize for taking up so much time. Secondly, Peter, I appreciate the clarification on the bad debt expense. To answer your question, the decline was likely steeper than our peers due to our focus on maintaining our staff in R&D and sales. As for the way up, we expect to see a 30% incremental margin, similar to our historical performance. We believe this is a realistic target given our strong market position and the continued demand for our products.",
+        "Response Without KG(len)":91,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSure. That's helpful. And then last question, Eric. I'm sorry, I'm focusing them all on you today, and going all the way back to Peter's question, I just wanted to clarify the bad debt expense, you add it back, we get 11% margins, I get it. The decline was a little steeper than most of your peers, and I think you mentioned you've kept a lot of staff on R&D and sales, etc. How do we think about the way up? Is it still a 30% incremental on the way up? Can you guide us a little bit there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can address that. Our gross margin experienced some decline, which was slightly steeper compared to our peers. However, it's important to note that we have strategically maintained a significant portion of our workforce in R&D and sales departments. As we move forward, we anticipate a gradual recovery in our gross margin. While the exact trajectory may vary, we believe that we can still achieve an incremental margin of approximately 30% as we progress. This is based on our continued focus on cost discipline and operational efficiency, coupled with the expected growth in revenue.",
+        "Response With KG(len)":95,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "bad debt"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "bad debt"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yeah. Got it. And what about on the inventory side, I mean your parts that go to distribution, do you have a good view of what kind of inventories in the channel? And if we were looking at those bankrupt airlines, maybe not all bankrupt airlines, but certainly ones that cease operations, like expressed jet, does that inventory hit the marketplace? Are you guys tracking sort of those parts out there, competing parts for the HEICO product line, and any thoughts on that?",
+        "KG":"['restructuring charge']",
+        "Answer":"No, I think the companies that have had the airlines that have had to reorganize, I think they had very little inventory. And we work with them to keep them flying to help them out, but I think they had very little inventory. I don't anticipate there being an impact based on that. Okay. Got it. Last one, Carlos, your inventory up again in this quarter. How should we think about your inventory levels, and maybe how some of that converts to cash here? Good question. Surprised it took this long to get it. So look, as you can imagine, when you're dealing with highly sophisticated electronics, highly sophisticated metals for aerospace and commercial aircraft, you have to put in orders for raw materials, well in advance. And so we're not immune. We're like everybody else. We had a lot of POs outstanding -- non-cancelable POs outstanding going into this in March, where we had a lot of long lead time materials that we committed to. And look, we got out of everything we could, but there are certain things that we were committed to we couldn't get out of. So really this quarter was affected by that. We had to take a fair amount of inventory that if we had our druthers, we might not have taken at this time. However, it's all consumable has long shelf life not things that will go bad on us. So from that perspective, I guess, it's an investment in our backlog and when volumes pick up we'll have it available, but that was the inventory jump. I mean that -- when you peel the onion back that's the whole onion right there.",
+        "Answer(len)":280,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah. Got it. And what about on the inventory side, I mean your parts that go to distribution, do you have a good view of what kind of inventories in the channel? And if we were looking at those bankrupt airlines, maybe not all bankrupt airlines, but certainly ones that cease operations, like expressed jet, does that inventory hit the marketplace? Are you guys tracking sort of those parts out there, competing parts for the HEICO product line, and any thoughts on that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our inventory in distribution channels, we have a comprehensive view of the inventory levels. In the unfortunate event of an airline bankruptcy, particularly those that cease operations like ExpressJet, the inventory they held may enter the marketplace. We closely monitor the movement of these competing parts and take proactive steps to maintain our competitive edge. Our robust supply chain management system allows us to adjust our production and distribution strategies accordingly to mitigate potential impacts on our product line. We continuously evaluate market dynamics and customer requirements to ensure we deliver the best solutions to our valued customers.",
+        "Response Without KG(len)":99,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah. Got it. And what about on the inventory side, I mean your parts that go to distribution, do you have a good view of what kind of inventories in the channel? And if we were looking at those bankrupt airlines, maybe not all bankrupt airlines, but certainly ones that cease operations, like expressed jet, does that inventory hit the marketplace? Are you guys tracking sort of those parts out there, competing parts for the HEICO product line, and any thoughts on that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['restructuring charge']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding inventory levels in the distribution channels, we maintain a close watch on inventory levels to ensure we meet customer demand while minimizing the risk of excess inventory. We actively monitor the market, including the impact of bankruptcies like Expressed Jet, on the availability of competing parts that may affect our HEICO product line. Our sales and marketing teams are constantly tracking market trends and competitor activities to stay informed and adjust our strategies accordingly.",
+        "Response With KG(len)":75,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "raw materials"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

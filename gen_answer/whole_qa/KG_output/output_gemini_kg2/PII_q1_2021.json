@@ -1,0 +1,88 @@
+[
+    {
+        "Question":"Hey, good morning. Just a question on some of the selective pricing that you're taking. Is there any way to quantify how much price you're passing on right now? And then maybe how much price you need to take or you plan to take in theory to offset some of the gross margin pressure?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Sure. So the announced price increase in ORV was about two and a half percent and that's obviously the biggest factor for us, biggest part of the market. And that comes into effect May 1st. So we'll start to see that in Q2 and through the balance of the year.\nIn terms of the offset, the offset really is a combination of price, lower promo, lower finance, interest, not just price. And so right now, with that increase, we're basically offsetting the cost of the increased logistics and the commodities, but it's on a dollar basis. So you lose a little bit in the gross -- from a gross margin percentage basis. We'll continue to look at price.\nI mean, obviously, it's tough to forecast commodities and logistics for the full year. We're in a little bit of unprecedented times, particularly from a logistics standpoint. Things are moving around pretty violently. So we'll continue to look at pricing through the course of the year.\nWe have model year introductions coming up in August, so that should give us another opportunity. And so we'll continue to consider that as the year progresses.",
+        "Answer(len)":191,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning. Just a question on some of the selective pricing that you're taking. Is there any way to quantify how much price you're passing on right now? And then maybe how much price you need to take or you plan to take in theory to offset some of the gross margin pressure?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for the question. We're taking a selective approach to pricing in order to balance the need to offset rising costs with the potential impact on demand. The amount of price we're passing on varies by product and market, and we're constantly evaluating the situation to make adjustments as needed.\n\nOverall, we aim to take enough price to offset the gross margin pressure we're facing, while also remaining competitive in the marketplace. We believe this approach will allow us to protect our margins and continue to invest in our business.\n\nIn terms of quantifying the amount of price we're passing on, it's difficult to give a specific number since it varies so much. However, I can say that we're seeing some price increases in the range of 5% to 10% across our product portfolio. We're also taking steps to reduce costs in other areas of our business, such as by optimizing our supply chain and improving our operational efficiency.\n\nWe're confident that our selective pricing approach will allow us to navigate the current challenges and emerge stronger. We're committed to providing our customers with the best possible products and services, while also delivering value to our shareholders.",
+        "Response Without KG(len)":199,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning. Just a question on some of the selective pricing that you're taking. Is there any way to quantify how much price you're passing on right now? And then maybe how much price you need to take or you plan to take in theory to offset some of the gross margin pressure?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, with regard to selective pricing, assessing the specific quantum of price passed on is challenging. However, we've deliberately taken strategic steps to strike a balance between offsetting inflationary pressures partially and minimizing the impact on our esteemed clientele.\n\nTo provide some context, the current inflationary scenario has brought forth a unique set of challenges, necessitating a delicate calibration of pricing strategies. We've implemented selective price adjustments in select categories, striving to maintain a judicious equilibrium between safeguarding our financial well-being and preserving customer satisfaction.\n\nAs for the quantum of price increases needed to counter gross margin pressures, it's contingent upon various factors, encompassing competitive dynamics, customer receptiveness, and the broader macroeconomic landscape. While we cannot project an exact figure, our pricing strategy will continue to be guided by a data-driven, customer-centric approach.\n\nUltimately, our goal is to navigate these challenging times skillfully while prioritizing the preservation of customer loyalty and the long-term sustainability of our business.",
+        "Response With KG(len)":157,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. OK. And in terms of gross margin, obviously, a lot's going on right now. But how are you guys thinking about your longer-term gross margins? Do you still see an opportunity to get back to that prior peak margin, tariffs aside obviously, exiting next year? Or does that get pushed off essentially?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Well, I think there's some complexity around it. And I hate having this discussion because it always feels like there's a but to the sentence, but there is. I think the onetime costs that we're dealing with now, and we do think they're onetime, the elevated, whether it's steel, resins, from a commodity standpoint, certainly the logistics spike that we've seen, we do think those are going to abate. And as I pointed out in my prepared remarks, our supply chain transformation continues to progress incredibly well.\nAnd so we're continuing that upward trajectory. These onetime costs are going to start to abate. Obviously, promo and some things like that will start to come back in. But we look at it as an opportunity for us to leverage the existing footprint we have.\nAnd I think the biggest unknown that we've got is where are tariffs headed, which is not something we spend an awful lot of time talking about. And frankly, I think it's too early in the new administration's time line for us to have a viewpoint. I mean, we obviously continue to self-advocate and work through the -- whether they're political or through the administrative channels. But I don't suspect we're going to hear a whole lot until the end of the year, maybe into next year.\nAnd I think that's going to be one of the biggest unknowns for us to be able to get to that high 20% range. Bob, anything you would add?",
+        "Answer(len)":249,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. OK. And in terms of gross margin, obviously, a lot's going on right now. But how are you guys thinking about your longer-term gross margins? Do you still see an opportunity to get back to that prior peak margin, tariffs aside obviously, exiting next year? Or does that get pushed off essentially?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our long-term gross margins, we recognize the current challenges, including the impact of tariffs. While we strive to achieve our previous peak margin, we acknowledge that the timeline may be impacted by external factors. We remain committed to optimizing our cost structure and exploring avenues to mitigate the effects of tariffs. Our focus is on maintaining a healthy gross margin while balancing various factors, including competitive dynamics and the evolving market landscape. As we navigate these uncertainties, we will continue to assess the situation and take necessary actions to ensure the long-term sustainability of our business.",
+        "Response Without KG(len)":97,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. OK. And in terms of gross margin, obviously, a lot's going on right now. But how are you guys thinking about your longer-term gross margins? Do you still see an opportunity to get back to that prior peak margin, tariffs aside obviously, exiting next year? Or does that get pushed off essentially?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of our long-term gross margins, we believe there is an opportunity for us to return to our previous peak margins, excluding the impact of tariffs. This may take some time, but we are confident that we can achieve this goal through a combination of factors, including operational efficiencies, cost optimization, and strategic pricing. We will continue to monitor the situation and adjust our plans as needed to ensure that we are on track to achieve our long-term financial objectives.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, good morning. Nice quarter. I hope we can dig a little bit more into the profitability of the boats business, given the flexibility of the cost structure. I think the gross margin came in a bit ahead of what we had expected and ahead of 2019's first quarter.\nSo is that something that can sustain over the remainder of the year? Or was there some part of mix or some other factor that maybe we should consider as different in the first quarter?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead', 'long term']",
+        "Answer":"No. I think the first quarter is relatively reflective of the strength we see in that business. One of the things we really liked about the business model, when we bought Boat Holdings, was that the majority of it was pontoons, which is relatively flexible from a volume standpoint and not particularly capital-intensive. So that team has done a great job being able to ramp up production in Q1.\nQ2 will be a little bit more challenging just because of shortages of foam across the whole marine industry, foam for seating and foam for flotation. So you'll see some challenges in Q2 that will pick back up in Q3, Q4. But in terms of gross margins for the year, we expect to be able to continue to improve as that business grows. We've got a lot of cost improvement initiatives in place.\nBut obviously, it has the same commodities and logistics challenges as the rest of the business.",
+        "Answer(len)":158,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Nice quarter. I hope we can dig a little bit more into the profitability of the boats business, given the flexibility of the cost structure. I think the gross margin came in a bit ahead of what we had expected and ahead of 2019's first quarter.\nSo is that something that can sustain over the remainder of the year? Or was there some part of mix or some other factor that maybe we should consider as different in the first quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. The profitability of our boats business is a testament to the hard work and dedication of our team. We have been focused on improving our cost structure and increasing efficiency, and these efforts are paying off. The gross margin in the first quarter was indeed ahead of our expectations, and we believe that this is a trend that can continue throughout the year. We have a number of initiatives in place to drive profitability, including a focus on higher-margin products, cost control, and operational efficiency. We are also benefiting from favorable market conditions, with strong demand for our boats. We are confident that we can sustain our profitability over the rest of the year and continue to deliver strong results for our shareholders.",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Nice quarter. I hope we can dig a little bit more into the profitability of the boats business, given the flexibility of the cost structure. I think the gross margin came in a bit ahead of what we had expected and ahead of 2019's first quarter.\nSo is that something that can sustain over the remainder of the year? Or was there some part of mix or some other factor that maybe we should consider as different in the first quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead', 'long term']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to discuss the profitability of our boats business. Our gross margin for the first quarter was indeed higher than expected, and it also exceeded the gross margin we achieved in the first quarter of 2019. While we're pleased with this result, it's important to note that it may not be sustainable throughout the rest of the year.\n\nThere are a few factors that contributed to our strong gross margin in Q1. One was a favorable product mix, with a higher proportion of higher-margin boats being sold. Additionally, we saw some cost savings due to operational efficiencies. However, it's important to consider that these factors may not persist in the coming quarters. The competitive landscape, raw material costs, and overall economic conditions can all impact our margins going forward.\n\nWe remain focused on maintaining a healthy gross margin over the long term. We're committed to delivering high-quality products that provide value to our customers, while also managing our costs effectively. We'll continue to monitor the market and adjust our strategies as needed to ensure the continued profitability of our boats business.",
+        "Response With KG(len)":184,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "ramp up",
+            "business model"
+        ],
+        "Answer Found Words":[
+            "ramp up",
+            "business model"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

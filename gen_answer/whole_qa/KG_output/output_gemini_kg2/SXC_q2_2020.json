@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"150,000 a quarter of it. So who do you -- I guess, how do you expect to take market share otherwise domestically if you want to grow beyond that 100k? Are there other projects [Phonetic] currently planned or are you going to have to actually go out and take customers in competitive situations?",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Well, our focus is to be a long-term reliable supplier, no different than what we have with our integrated customers. If we make a quality product and we do so reliably and we're cost efficient, market share will naturally come to us. Customers, whether it's steel customers, whether it's foundry coke customers, they look for diversity in their supply base for a variety of good reasons, and we'll stand ready to really be a preeminent supplier. We've made the investments. So we've got good balance sheet. We have the ability to commit ourselves through this market for the long-term, no different than the integrated blast furnace market. So we're going to earn our way by, again, producing a reliable high quality coke product in the cost-efficient manner.",
+        "Answer(len)":127,
+        "Prompt Without KG":"Below are the questions during the earnings call:\n150,000 a quarter of it. So who do you -- I guess, how do you expect to take market share otherwise domestically if you want to grow beyond that 100k? Are there other projects [Phonetic] currently planned or are you going to have to actually go out and take customers in competitive situations?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In terms of expanding our market share domestically and achieving growth beyond the current 100k level, we have a comprehensive strategy in place. Firstly, we will continue to invest in our core products and services, enhancing their quality and value proposition. This will help us retain existing customers and attract new ones. Additionally, we plan to enter new market segments and geographies, exploring opportunities for growth beyond our current customer base. Furthermore, we will focus on strengthening our partnerships and developing strategic alliances to increase our reach and visibility. By implementing these initiatives, we aim to increase our market share and drive growth in the domestic market. As for taking customers in competitive situations, we will employ a combination of competitive pricing, superior customer service, and innovative solutions to differentiate ourselves and win over customers from our competitors. We believe that our comprehensive approach will enable us to achieve our growth objectives and establish a strong position in the domestic market.",
+        "Response Without KG(len)":161,
+        "Prompt With KG":"Below are the questions during the earnings call:\n150,000 a quarter of it. So who do you -- I guess, how do you expect to take market share otherwise domestically if you want to grow beyond that 100k? Are there other projects [Phonetic] currently planned or are you going to have to actually go out and take customers in competitive situations?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our focus remains on achieving organic growth through customer acquisition and retention. We aim to drive sales by providing exceptional products and services that cater to market demands. As for expanding beyond 100k domestically, we intend to strategically target competitive situations to attract customers. This may involve introducing new projects or initiatives that differentiate us from competitors and resonate with consumer preferences. We believe in the strength of our products and our ability to capture market share through organic sales growth.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "market share"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

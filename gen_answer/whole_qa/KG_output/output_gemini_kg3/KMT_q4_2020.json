@@ -1,0 +1,90 @@
+[
+    {
+        "Question":"Okay, that's helpful, I guess. And then, in the same vein, just -- this whole notion of continuing to move manufacturing to low cost countries when the whole -- I think the whole rest of the world is doing the opposite and moving back to being close to customer. Can you talk about like why are we continuing on this low-cost country strategy when I think there is enough evidence that it's not a viable strategy long term because low-cost countries end up being neutralized and normalized and are no longer low cost?",
+        "KG":"['common stock', 'fair value', 'net cash', 'interest expense', 'deferred revenue', 'asset allocation', 'retained earnings', 'payout ratio', 'net change', 'current ratio', 'restricted stock', 'credit facility', 'revolving credit', 'rate of return', 'net interest margin', 'open market', 'net debt', 'net sales', 'fixed income', 'dividend payout ratio', 'fixed-rate payment', 'investment securities', 'long-term liabilities', 'cash equivalents', 'current liabilities', 'short-term investments', 'long-term debt', 'other long-term liabilities', 'federal funds', 'net loss']",
+        "Answer":"Yeah, I think that's right. So let me just clarify something. Our strategy is to move, sort of in region for region. So I think strategy is exactly what you said. We're -- we want to be closer to the customers, and I think you're also right, there are -- 20 years ago, there was a lot of low-cost countries, that's not necessarily the case.\nNow, there are lower cost countries and we've talked about that and our footprint rationalization has taken advantage of that. Just keep in mind, we had heavy -- a lot of our production capability was in Germany, all right. And I think anyone would argue that Germany is the lowest cost option, but we didn't necessarily move out of Germany or rationalized our footprint just around cost. We rationalized it around customer service and what do we got to do to have the right availability and delivery performance and then still optimize the structure. So it hasn't been optimized around lower -- low cost.\nThat being said, we do have an excellent facility in India, which happens to have low labor costs. We have a facility in Vietnam, which also happens to have low labor cost and also China, but the strategy is really driven by what do we need to do to serve the customers and penetrate that market, while we also look for opportunities to continue to improve our profitability?",
+        "Answer(len)":237,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, that's helpful, I guess. And then, in the same vein, just -- this whole notion of continuing to move manufacturing to low cost countries when the whole -- I think the whole rest of the world is doing the opposite and moving back to being close to customer. Can you talk about like why are we continuing on this low-cost country strategy when I think there is enough evidence that it's not a viable strategy long term because low-cost countries end up being neutralized and normalized and are no longer low cost?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Our company's strategy to continue manufacturing in low-cost countries is a deliberate and well-researched decision. We recognize that the global landscape is changing, and consumer preferences are shifting towards localized production. However, we believe that maintaining a presence in low-cost countries offers several key advantages that cannot be overlooked. Firstly, accessing a wider talent pool of skilled workers is crucial for our operations. These countries often have a large and cost-effective labor force, enabling us to maintain competitive production costs. Secondly, establishing manufacturing facilities in these regions allows us to tap into local resources and materials, reducing transportation expenses and minimizing supply chain disruptions. Thirdly, governments in these countries often provide attractive incentives and favorable regulatory environments, making it cost-effective to operate. Lastly, we believe that investing in these communities through job creation and economic development is a responsible and sustainable practice that benefits all stakeholders. While we acknowledge the potential challenges and risks associated with manufacturing in low-cost countries, we are committed to mitigating these concerns through robust supply chain management, ethical sourcing practices, and continuous innovation. We firmly believe that our strategy aligns with our long-term goals and enables us to remain competitive in a rapidly evolving global market.",
+        "Response Without KG(len)":206,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, that's helpful, I guess. And then, in the same vein, just -- this whole notion of continuing to move manufacturing to low cost countries when the whole -- I think the whole rest of the world is doing the opposite and moving back to being close to customer. Can you talk about like why are we continuing on this low-cost country strategy when I think there is enough evidence that it's not a viable strategy long term because low-cost countries end up being neutralized and normalized and are no longer low cost?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'fair value', 'net cash', 'interest expense', 'deferred revenue', 'asset allocation', 'retained earnings', 'payout ratio', 'net change', 'current ratio', 'restricted stock', 'credit facility', 'revolving credit', 'rate of return', 'net interest margin', 'open market', 'net debt', 'net sales', 'fixed income', 'dividend payout ratio', 'fixed-rate payment', 'investment securities', 'long-term liabilities', 'cash equivalents', 'current liabilities', 'short-term investments', 'long-term debt', 'other long-term liabilities', 'federal funds', 'net loss']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The decision to move manufacturing to low-cost countries is a multifaceted one that involves careful consideration of various factors. While there is a trend towards reshoring, it is important to understand that low-cost countries still offer certain advantages that cannot be overlooked. By leveraging these benefits, companies can optimize their operations and maintain competitiveness. However, it is also crucial to recognize that the geopolitical landscape and economic conditions can change over time, potentially eroding the cost advantages of these countries. Therefore, it is imperative to continuously evaluate the viability of our manufacturing strategy and make adjustments as necessary to ensure long-term sustainability.",
+        "Response With KG(len)":102,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "customer service"
+        ],
+        "Answer Found Words":[
+            "customer service"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Wanted to ask about just some of the trends that you're -- that you might be seeing in the cutting tool metalworking markets. I think from my perspective as we were going into June, some of the virus cases were coming down and then things seem to have gotten worse here as we go into the summer.\nIs -- are your customers kind of following that trend with maybe recoveries that start to happen, some green shoots and then with the viruses going out, they're pulling back and that resulting in the some of the tone that we're hearing on the call today?",
+        "KG":"['interest expense']",
+        "Answer":"Yeah. I would -- if I start with transportation, particularly in Americas as I looked at what the automotive companies are doing, they seem to be still committed to ramping up their production and while there has been an increase in cases particularly in the U.S. I didn't get the sense from them that they were, that they were slowing down. They were going to continue their ramp up.\nAnd I think that's actually the case for aerospace and sort of the energy companies. So I think, we see aerospace, transportation, energy kind of being flat in terms of market demand from Q4 to Q1, but it's not -- it's more of macroeconomic than there are some pulling back now from -- my sense is that they're not necessarily pulling back from their ramp up plans.\nAnd then, general engineering, which has got a lot of smaller sized machine shops and that type of customer, there could be a little bit of them pulling back as they try to ramp up and there is increase in cases, but my sense there is, it's just maybe more macro-driven there -- the demand signal hasn't quite caused them to want to ramp up.\nSo I don't know if the COVID-19 disruption is necessarily affecting it, but that a -- that is one thing that they're all worried about, and they're not really sure which is why it's very difficult for them to speculate beyond even the first quarter. So it's hard to pull that out of them, because they just don't know.",
+        "Answer(len)":260,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nWanted to ask about just some of the trends that you're -- that you might be seeing in the cutting tool metalworking markets. I think from my perspective as we were going into June, some of the virus cases were coming down and then things seem to have gotten worse here as we go into the summer.\nIs -- are your customers kind of following that trend with maybe recoveries that start to happen, some green shoots and then with the viruses going out, they're pulling back and that resulting in the some of the tone that we're hearing on the call today?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. The trends in the cutting tool metalworking markets have been somewhat volatile, reflecting the broader economic uncertainty caused by the COVID-19 pandemic. In June, as virus cases appeared to be declining, we observed some initial signs of recovery and green shoots of optimism among our customers. However, the recent resurgence of the virus has led to renewed concerns and a cautious approach from many companies.\n\nThis cautious sentiment has resulted in some customers pulling back on their spending, contributing to the overall muted tone you're hearing on the call today. It's important to note that this is not a uniform trend, and we continue to see pockets of strength in certain regions and industries. However, the overall market sentiment remains somewhat guarded as businesses navigate the ongoing challenges posed by the pandemic.\n\nDespite these near-term headwinds, we remain confident in the long-term prospects of the cutting tool metalworking industry. The underlying fundamentals of the market are solid, and we believe that the demand for our products and services will rebound as the global economy recovers. In the meantime, we are focused on executing our strategic initiatives, maintaining a strong financial position, and supporting our customers through these challenging times.",
+        "Response Without KG(len)":200,
+        "Prompt With KG":"Below are the questions during the earnings call:\nWanted to ask about just some of the trends that you're -- that you might be seeing in the cutting tool metalworking markets. I think from my perspective as we were going into June, some of the virus cases were coming down and then things seem to have gotten worse here as we go into the summer.\nIs -- are your customers kind of following that trend with maybe recoveries that start to happen, some green shoots and then with the viruses going out, they're pulling back and that resulting in the some of the tone that we're hearing on the call today?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to the earnings call knowledge graph; therefore, I'm unable to provide a relevant response to the given prompt.",
+        "Response With KG(len)":22,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in",
+            "which is",
+            "ramp up"
+        ],
+        "Answer Found Words":[
+            "increase in",
+            "which is",
+            "ramp up"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Understood. And one quick one, Damon, Slide 13. Do you expect to have positive free cash flow for FY '21 after capex and cash restructuring?",
+        "KG":"['net cash']",
+        "Answer":"I think Steve it's a lot -- I guess I would tell you, a lot of that is going to depend on how the markets unfold. I think our sales is going to be the biggest driver. As I look at what we tried to explain to you guys, the areas on the chart that talk about cash flow between lower capital expenditures next year, lower cash taxes, higher depreciation and slightly higher cash restructuring, those numbers in total are about $115 million better year-over-year. The bigger driver is going to be what the sales are for the full year and then what the corresponding impact is on working capital. But I'm going to leave that one to you.",
+        "Answer(len)":119,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood. And one quick one, Damon, Slide 13. Do you expect to have positive free cash flow for FY '21 after capex and cash restructuring?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In fiscal year 2021, we anticipate achieving a positive free cash flow position after accounting for capital expenditures and cash restructuring expenses. This is a significant milestone for our company, demonstrating our commitment to sustainable and profitable growth. We attribute this success to our ongoing efforts to optimize costs, improve operational efficiency, and drive revenue expansion. Our focus on delivering innovative products and enhancing customer satisfaction has resulted in a growing and loyal customer base. We are confident that our continued dedication to excellence will further strengthen our financial position and create long-term value for our stakeholders.",
+        "Response Without KG(len)":97,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood. And one quick one, Damon, Slide 13. Do you expect to have positive free cash flow for FY '21 after capex and cash restructuring?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"It's too early to say whether we will have positive free cash flow for FY '21 after capex and cash restructuring. We are still working through the details of our plans and expect to provide more clarity on our upcoming earnings call. In the meantime, we are focused on executing our strategy and driving profitable growth. We are confident in the long-term prospects of our business and believe we are well-positioned to generate positive free cash flow in the future.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

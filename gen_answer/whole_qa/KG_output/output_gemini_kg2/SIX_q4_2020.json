@@ -1,0 +1,92 @@
+[
+    {
+        "Question":"Understood. And just one last one for me. If you could just help me with the incremental operating expense that you're going to spend for 2020. Is it simply more labor that you need to invest in to improve the guest experience? I mean, I guess, what did you find in these guest satisfaction surveys that made you kind of come to this conclusion?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'operating revenue', 'income statement', 'adjusted ebitda', 'operating leverage', 'operating cost', 'non-gaap earnings', 'run rate', 'profit margin', 'operating ratio']",
+        "Answer":"Yeah. Got it. Just again, Lenny mentioned it, but you've got about $20 million in wages, Brett, minimum wages, some competitive pressures, and then you've got as well, as we discussed, two other things. The second is ideally installing the bonus back for our team. Our team is going to receive a zero bonus for 2019 results. So ideally we'd like to deliver because it's important to recruit and retain the right talent to drive the strategy long term. So that's potentially another $20 million as he mentioned.\nNow, specific to the marketing and the opex, which was the other $20 million that Lenny referenced, we're going to be very thoughtful and methodical here, and we're going to target that money into what we think are the right parks, with the right investments, with the right returns, based on what the guests are telling us. And so we do look at the guest data. It's done well. We also are looking at third-party data as well to see how we're trending. So we will continue to look at things around our clean, fast, friendly, and food as we look at these types of investment.",
+        "Answer(len)":194,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood. And just one last one for me. If you could just help me with the incremental operating expense that you're going to spend for 2020. Is it simply more labor that you need to invest in to improve the guest experience? I mean, I guess, what did you find in these guest satisfaction surveys that made you kind of come to this conclusion?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Firstly, our commitment to improving guest satisfaction has brought us here. We've identified areas where heightened attention and engagement are crucial. We need more staff to provide warm, attentive service, ensuring our guests feel genuinely cared for throughout their stay. This investment in additional labor will create a welcoming ambiance and assist in handling the growing number of guest requests.\n\nSecondly, our focus on amenities and services is paramount to enhancing the guest experience. We're introducing new attractions and recreational activities tailored to the preferences of our diverse clientele. This will require dedicated staff to facilitate these activities, ensuring smooth operations and guest enjoyment.\n\nThirdly, we're investing in technology to streamline operations and better serve our guests. This includes implementing digital platforms for smoother check-in and check-out, mobile apps for personalized recommendations and service requests, and enhanced Wi-Fi connectivity throughout our facilities. These improvements necessitate additional IT support and maintenance staff.\n\nIn summary, the incremental operating expense we're budgeting for 2020 is a strategic investment aimed at elevating our guest experience, providing a welcoming and memorable stay for each individual who chooses our facilities.",
+        "Response Without KG(len)":184,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood. And just one last one for me. If you could just help me with the incremental operating expense that you're going to spend for 2020. Is it simply more labor that you need to invest in to improve the guest experience? I mean, I guess, what did you find in these guest satisfaction surveys that made you kind of come to this conclusion?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'operating revenue', 'income statement', 'adjusted ebitda', 'operating leverage', 'operating cost', 'non-gaap earnings', 'run rate', 'profit margin', 'operating ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the context does not contain any information about the incremental operating expense for 2020, labor investment, or guest satisfaction surveys. Therefore, I'm unable to answer your question.",
+        "Response With KG(len)":28,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "long term"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. And then again a bigger question -- bigger picture question. Again, I don't think you're going to answer this, because you kind of addressed it toward the end of your remarks. But, Mike, do you -- basically what I'm trying to get here is anything on the table at this point? And what I mean by that is whether that could be strategic alternatives, that could be selling assets, that could be looking at monetizing real estate of the company. But is basically anything on the table right now?",
+        "KG":"['cash flow', 'commercial real estate', 'operating income', 'net investment', 'wholesale banking', 'investment banking', 'investment income', 'net loss', 'operating revenue', 'structured finance', 'investment management', 'restructuring charge', 'net interest income', 'balance sheet', 'capital markets', 'warehouse lending', 'net proceeds', 'income statement', 'run rate', 'operating loss', 'commercial lending']",
+        "Answer":"Yeah. So another good question, Steve. First of all, it's my fiduciary responsibility to shareholders, always look at all options, right. Having said that, I believe that we have a great ability to grow the business organically, focusing on the base business, and I also believe that we'll build the best long-term shareholder value. And what I would say maybe the other part of your question if you maybe are starting to lead into potential M&A or deals like that. To me the decision tree has always been very simple on this. The first is what is strategically relevant. Second, does it deliver shareholder value. And third, do we have the right to succeed in that direction or someone else. And I've always been very disciplined on that. But bottom line is, I think we have a good base organic business and growing that is going to deliver the best long-term shareholder value, and that's where we should focus.",
+        "Answer(len)":159,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then again a bigger question -- bigger picture question. Again, I don't think you're going to answer this, because you kind of addressed it toward the end of your remarks. But, Mike, do you -- basically what I'm trying to get here is anything on the table at this point? And what I mean by that is whether that could be strategic alternatives, that could be selling assets, that could be looking at monetizing real estate of the company. But is basically anything on the table right now?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thanks for the question. I appreciate it. Look, we're always looking at all of our options as a company and doing what's in the best interest of our shareholders. We think the best way to create value is to focus on our core competencies and businesses, and to continue to execute on our strategies. We're very excited about the opportunities that we see in front of us, and we believe that we have a great foundation in place to continue to grow and deliver value for our shareholders. We're open to exploring anything that makes sense for our business, but our focus is on executing our strategy and continuing to grow our business.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then again a bigger question -- bigger picture question. Again, I don't think you're going to answer this, because you kind of addressed it toward the end of your remarks. But, Mike, do you -- basically what I'm trying to get here is anything on the table at this point? And what I mean by that is whether that could be strategic alternatives, that could be selling assets, that could be looking at monetizing real estate of the company. But is basically anything on the table right now?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'commercial real estate', 'operating income', 'net investment', 'wholesale banking', 'investment banking', 'investment income', 'net loss', 'operating revenue', 'structured finance', 'investment management', 'restructuring charge', 'net interest income', 'balance sheet', 'capital markets', 'warehouse lending', 'net proceeds', 'income statement', 'run rate', 'operating loss', 'commercial lending']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Good morning, everyone. I appreciate your question regarding the company's strategic direction. While I cannot delve into specifics at this time, I can assure you that we are actively evaluating all options to enhance shareholder value.\n\nAs you know, the current market conditions have presented challenges for our industry. However, we remain committed to taking proactive steps to address these challenges and position the company for long-term success.\n\nWe are continuously reviewing our operations, cost structure, and strategic initiatives to identify areas for improvement. This includes exploring potential opportunities for asset divestment, real estate optimization, and strategic partnerships. Our goal is to streamline our operations, enhance efficiency, and focus on our core strengths.\n\nWe understand that these are uncertain times for our stakeholders, and we are committed to providing timely updates as we make progress in our strategic planning process. Your continued support and confidence in our team are greatly appreciated.",
+        "Response With KG(len)":151,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "bottom line",
+            "shareholder value"
+        ],
+        "Answer Found Words":[
+            "bottom line",
+            "shareholder value"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Got you. Okay. That's helpful. And then holding long-term debt steady and considering your adjusted EBITDA guidance for the year, it looks like you'd be on track to finish 2020 around 4.5 times leverage. Can you discuss this year's debt priorities?",
+        "KG":"['interest expense', 'net interest margin', 'cash equivalents', 'current liabilities', 'operating income', 'commercial paper', 'term loan', 'balance sheet', 'leverage ratio', 'non-interest income', 'other current liabilities']",
+        "Answer":"Yeah, Alex, hi. It's Mike. Yeah, you're about right on the net leverage ratio. That's why I said, we've got good cash flow, very strong cash flow. Look, we want to make sure we stay -- the ratings are important to us. We're very focused on keeping a very healthy balance sheet. I think that's in the best interest of our shareholders, especially our long-term shareholders. So that will be the top priority with any extra cash that comes our way. We think that's the right thing to do to get back between that 3 and 4.",
+        "Answer(len)":97,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you. Okay. That's helpful. And then holding long-term debt steady and considering your adjusted EBITDA guidance for the year, it looks like you'd be on track to finish 2020 around 4.5 times leverage. Can you discuss this year's debt priorities?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our debt reduction plan this year is focused on striking a balance between meeting our financial obligations, investing in growth, and maintaining a healthy leverage ratio. We aim to steadily reduce our long-term debt while ensuring we have ample resources to capture growth opportunities and sustain our operations. By maintaining discipline in our financial management and prioritizing strategic investments, we strive to achieve a solid financial position that supports our long-term success.",
+        "Response Without KG(len)":72,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you. Okay. That's helpful. And then holding long-term debt steady and considering your adjusted EBITDA guidance for the year, it looks like you'd be on track to finish 2020 around 4.5 times leverage. Can you discuss this year's debt priorities?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'net interest margin', 'cash equivalents', 'current liabilities', 'operating income', 'commercial paper', 'term loan', 'balance sheet', 'leverage ratio', 'non-interest income', 'other current liabilities']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our target for 2020 leverage is 4.5 times EBITDA. We expect to achieve this through a combination of debt reduction and EBITDA growth. We plan to reduce our debt by using our cash flow from operations and by refinancing some of our existing debt at lower interest rates. We also expect to grow our EBITDA through a combination of organic growth and acquisitions.",
+        "Response With KG(len)":63,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "leverage ratio",
+            "balance sheet",
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "leverage ratio",
+            "balance sheet",
+            "cash flow"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

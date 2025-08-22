@@ -1,0 +1,98 @@
+{
+  "TDC_q3_2020.txt": {
+    "0": {
+      "question": "Yes, thank you. Good afternoon. Mark, can you help us reconcile the really strong third quarter results? Steve's bullish comments on Vantage cloud adoption, your comments about accelerating cloud adoption in the fourth quarter with the guidance that doesn't necessarily imply sort of normal fourth quarter, you know, strong seasonality. Is there anything in terms of timing of when deals are closing? That's impacting the recurring revenue guidance for the fourth quarter? And then I have a quick follow up.",
+      "answer": [
+        "Yeah, well, first of all, we're taking a conservative approach just as we did in Q2 and Q3 when we laid it out, not expecting much in terms of contribution from whatever business we close in Q4. Not all the ARR that exists at the end of Q3 starts to flow to revenue on October 1, the start dates can be out further. Clearly, we're seeing lots of momentum in the cloud, and we're seeing interest in our consumption model in the cloud and you start working when you have consumption deals, you don't take revenue ratably, from the AR perspective, you take it as it's consumed and that can vary as well. So overall, it's a conservative posture we're taking and we are bullish about what we see in our business for Q4."
+      ],
+      "KG_terms": [
+        "gross profit",
+        "net sales",
+        "gross margin",
+        "at par",
+        "purchase price",
+        "par value",
+        "gross profit margin",
+        "net interest income",
+        "profit margin"
+      ],
+      "question_terms": [
+        "recurring revenue"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    },
+    "1": {
+      "question": "And Mark, coming into this year, you view 2020 as the year of inflection for really all financial metrics. And we certainly saw it in free cash flow, which has been credibly strong this year. But when you think about revenue, EPS and free cash flow growth, do you think that we could see the trifecta in 2021? Obviously, understanding that you're not guiding to specific numbers yet?",
+      "answer": [
+        "Yeah, well, you know, we we've said all along, we thought sort of 19 becomes the bottom across a lot of our metrics, certainly for free cash flow for EPS, given the midpoint of our Q4 guide, that puts our full year at $1.19. Well, ahead of the prior US$5, and that, you know, includes probably $0.07, $0.06, $0.07 cents of FX headwinds compared to the $5 in the prior year, even at the dollar $19. So, yes, we believe we're focused on profitable growth, growing the top line as well as growing the margin profile of the business. And we'll lay that out on our Q4 call."
+      ],
+      "KG_terms": [
+        "net cash"
+      ],
+      "question_terms": [
+        "free cash"
+      ],
+      "answer_terms": [
+        "as well",
+        "top line",
+        "free cash",
+        "compared to"
+      ],
+      "in_A_in_Q": [
+        "free cash"
+      ],
+      "in_A_not_in_Q": [
+        "as well",
+        "top line",
+        "compared to"
+      ]
+    },
+    "2": {
+      "question": "Yes, thank you. Mark, your EPS guide for the fourth quarter suggests maybe about $10 million or so more expense than that what we talked previously. And you alluded to some of the things, including incremental marketing efforts that Steve mentioned, to address misperceptions about club performance and cost. Is this something that you view as a one rate expense that we should be analyzing into calendar '21? I know you also said that there was $80 million, $90 million of savings such had come through. So just trying to think through the moving pieces over here whether or not this incremental sales and marketing expense is going to continue into 2021? And I have a follow up?",
+      "answer": [
+        "Yeah, so a couple of things. As I mentioned in my prepared remarks, you know, Q3 EPS came in much higher than we anticipated. Some of that was a shift out of expense out of Q3 to Q4, clearly, some things that we were thinking were going to happen in Q3 that have now been sort of scheduled into Q4, that's having an impact on the EPS delta. Better than expected gross margins, we're not expecting the gross margins at 61% in Q4. So both of those things are reflected in why the EPS guide is where it is not. We do not expect that the Q4 number annualized to be the run rate going forward. Clearly, there are some one-time things that we're doing in Q4. That will persist across next year. And, as you adroitly pointed out, given the actions we've taken to date, it potentially has savings next year prior to any of our reinvestment and what we're doing. But-and we'll weigh all that out when we get to our Q4 call."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "net sales",
+        "operating profit"
+      ],
+      "question_terms": [
+        "sales and"
+      ],
+      "answer_terms": [
+        "run rate"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "run rate"
+      ]
+    },
+    "3": {
+      "question": "All right, great. Yeah, look forward to seeing those cloud metrics. I guess staying on the cloud topic. If you could give us a little bit more color on what type of customers you're seeing, moving to the cloud, and you know, how the consumption model, you know, might be changing the way customers are using Teradata? And, you know, kind of are you picking up new customers that you never would have before? Or is this mainly on-premise targeted customers that are shifting some workloads to the cloud as well?",
+      "answer": [
+        "I'll take that. And we are-we're seeing all of the elements that you just outlined. And I think you saw in some of my opening comments that we're seeing tremendous success with our existing customers. So our cloud wins are really a mix of on-prem migrations, as well as net new workloads. And we're being really aggressive on that migration front, because we want to make sure that we take customers on the cloud journey. And our consumption pricing model is essentially given as a lot less friction and moving clouds-moving customers to the cloud. And so we see the opportunity of both our technology advances and our commercial models, as providing opportunities for both existing and new customers to really try out Teradata in the cloud, experience the real differentiator capability and [Indecipherable] operating with performance and scale and delivering real business advantage.\nOne of the things that Teradata is fantastic out there, when it's on-prem, or in the cloud, is our query optimization and workload management. What that means is that our customers and that are using Teradata either in the client-either in public cloud environments or on-prem, can make sure that their critical workloads are executing at the most effective and efficient cost point, yeah. So having that consumption pricing option has a really affordable [Indecipherable] you go, usage phase capability, really does give us that incremental capability to get new customers with us. And as you heard in the prepared remarks, I think we've got some good examples of customers that are taking advantage of that."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [
+        "as well"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

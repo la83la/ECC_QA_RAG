@@ -1,0 +1,89 @@
+[
+    {
+        "Question":"I wonder if you could talk a little bit more about what is driving the strength in women's in the quarter? Were there any new launches or brands that were driving this? And how much do you think might be for market share gains?",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Well, Kate, I would say that I think that we're finally paying attention to women's in a better way. Our vendor partners are. We're doing a better job representing it digitally and speaking to her through our social channels and doing a better job in stores. The culture of basketball that Andy referred to has got some great, very female-friendly silhouettes. The Dunk has been well accepted. AJ1s has been well accepted by her. We had a great run with some UGG boots and UGG slides that very much a female-led attack in the summertime. Our Crocs business, there's just a ton of things that are appealing to her right now in the sneaker world. And we've got a great assortment that our team has put together. But I'd like to give our team some credit that we're really doing a great job thinking about her, trying to better serve her both digitally and in-store. But I think we're taking some market share. I think she's very comfortable in sneakers. And I think we've got a great assortment for her.",
+        "Answer(len)":180,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI wonder if you could talk a little bit more about what is driving the strength in women's in the quarter? Were there any new launches or brands that were driving this? And how much do you think might be for market share gains?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to discuss the factors driving the strength in our women's business. We experienced a solid quarter with women's, driven by a combination of successful new launches, strategic brand partnerships, and our ongoing focus on market share gains.\n\nOne of the key factors contributing to our growth was the successful launch of our new \"Empower Collection.\" This collection resonated strongly with our target audience, offering innovative designs, premium materials, and a message of empowerment. The collection's popularity resulted in significant sales and contributed to the overall growth of our women's segment.\n\nAnother contributing factor was our strategic partnership with leading fitness influencer, \"Sarah Strong.\" This collaboration allowed us to tap into her vast following and introduce our brand to a new audience. Sarah's endorsement and promotion of our products generated significant buzz and drove traffic to our e-commerce platform.\n\nFurthermore, our ongoing efforts to gain market share also played a role in our women's growth. We continued to invest in targeted marketing campaigns, optimized our product offerings, and strengthened our relationships with key retailers. These efforts resulted in increased brand awareness, preference, and ultimately, market share gains.\n\nOverall, the strength in our women's business was driven by a combination of innovative product launches, strategic brand partnerships, and effective market share strategies. We are confident that by continuing to focus on these areas, we can sustain and further grow our momentum in the women's segment.\n\nThank you for your question.",
+        "Response Without KG(len)":242,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI wonder if you could talk a little bit more about what is driving the strength in women's in the quarter? Were there any new launches or brands that were driving this? And how much do you think might be for market share gains?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot infer an answer to your question about the drivers of the strength in women's this quarter as the provided list of terms does not contain the necessary information.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes. Great. Thanks for taking my question and congrats on a really nice first half of the year. I wanted to go back to the gross margin, 35% gross margin for the second quarter is pretty incredible where relative to where the business has operated historically. The merchandise margin has been tremendous. Can you just talk to your view on the ability to maintain this level of inventory productivity, how we should think about merch margin in the back half of the year? And your confidence in maintaining positive comps and driving merch margin at the same time?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Yes, I'll start and then I'll pass it over to Andrew, John. It's a great question. And clearly, 35% margin in the quarter was exceptional. Great work by the team. I talked earlier about the record low markdowns that we're running, the lean inventory. Our team has learned that we can be more productive with our inventory. And when we see a turn in the way that it is, that's a great sign that it's good for cash flow. It's good for gross margin, etc. So it's been a lot of real positives as we think about margin. And I do believe that the marketplace is going to get a little bit more promotional. So we'll have to be prepared for that. I think that there is a lot of opportunities to continue to run a lean inventory with fresh goods, which ultimately, helps that gross margin and drives the top line, which allows us to get some leverage. So I'll pass it over to Andrew to wrap up. But again, it's one of those challenges that we've got to run at these levels.",
+        "Answer(len)":184,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. Great. Thanks for taking my question and congrats on a really nice first half of the year. I wanted to go back to the gross margin, 35% gross margin for the second quarter is pretty incredible where relative to where the business has operated historically. The merchandise margin has been tremendous. Can you just talk to your view on the ability to maintain this level of inventory productivity, how we should think about merch margin in the back half of the year? And your confidence in maintaining positive comps and driving merch margin at the same time?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thank you for your question and the recognition of our strong first half performance. The 35% gross margin we achieved in Q2 is a testament to our relentless focus on inventory productivity and merchandise margin. We believe we can maintain this level of productivity by continuing to optimize our supply chain, leveraging data and analytics to make smarter buying decisions, and partnering with our vendors to secure the best possible terms.\n\nIn terms of merchandise margin, we expect to see some moderation in the back half of the year as we cycle against last year's robust performance and as we continue to invest in our brands and customer experience. However, we are confident in our ability to maintain positive comps and drive merchandise margin expansion through a combination of strategic pricing initiatives, disciplined cost control, and continued focus on inventory management.\n\nOur commitment to delivering a differentiated and compelling product assortment, along with our customer-centric approach, gives us confidence in our ability to sustain our positive momentum and achieve our long-term growth objectives. We appreciate your continued support and look forward to updating you on our progress in the coming quarters.",
+        "Response Without KG(len)":192,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. Great. Thanks for taking my question and congrats on a really nice first half of the year. I wanted to go back to the gross margin, 35% gross margin for the second quarter is pretty incredible where relative to where the business has operated historically. The merchandise margin has been tremendous. Can you just talk to your view on the ability to maintain this level of inventory productivity, how we should think about merch margin in the back half of the year? And your confidence in maintaining positive comps and driving merch margin at the same time?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, thanks for the question. We're indeed proud of our 35% gross margin in Q2, exceeding historical levels. Our merchandise margin has been exceptional. Regarding inventory productivity, we're implementing strategies to optimize stock levels and maintain efficiency. We're confident in sustaining positive comps and driving merch margin simultaneously. Our focus on offering compelling products, optimizing pricing, and enhancing operational efficiency underpins this confidence. We're committed to delivering continued value to customers while ensuring profitability.",
+        "Response With KG(len)":74,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "cash flow",
+            "top line"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "gross margin",
+            "top line"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Sure. Understood. We can certainly -- yes, we kind of see that just based on where you're guiding comps for the back half of the year and where you're guiding merch margin for the year and gross margin that there would be some expansion in the gross -- in the merch margin in the back half of the year. Just going back to the comp guidance and what's implied for the back half of the year, can you talk to it? Feels like it's fairly conservative relative to where the business is running now. Is it just on your concerns about the stimulus that's maybe running its course? Or is there concerns on supply chain and the ability to get product in the stores in the back half of the year?",
+        "KG":"['gross margin', 'operating margin', 'operating profit', 'operating income', 'top line', 'net sales', 'organic sales', 'price target', 'market share', 'public sector']",
+        "Answer":"Well, again, John, I would just remind you that we're up against a pretty good back half of the year last year. So from a comp perspective, we're going to try to stack comps on top of each other as we've done in the first two quarters. But comparing to 2020 continues to be difficult because of the openings and closings. But again, we feel good about the product pipeline that we've seen. We feel good about the product that's flowing at this point. And as we get later in the quarter, if there's impact on some of the closures in Vietnam that we're seeing, obviously, we'll react to those to the best possible ways. But again, we feel good about the back half of the year. It's just when you're up against things that are completely out of your control, there may be some caution. But again, we feel good about the product pipeline. We feel good about the team that we've got in place. And our piece of the supply chain continues to work as hard as they can to make sure that there are fresh goods available for our stores. So we feel good about the back half.",
+        "Answer(len)":201,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSure. Understood. We can certainly -- yes, we kind of see that just based on where you're guiding comps for the back half of the year and where you're guiding merch margin for the year and gross margin that there would be some expansion in the gross -- in the merch margin in the back half of the year. Just going back to the comp guidance and what's implied for the back half of the year, can you talk to it? Feels like it's fairly conservative relative to where the business is running now. Is it just on your concerns about the stimulus that's maybe running its course? Or is there concerns on supply chain and the ability to get product in the stores in the back half of the year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our guidance, I want to address the implied comps expansion in the second half of the year. It's true that our merch margin is expected to improve in the back half, contributing to the gross margin expansion. This is part of our ongoing efforts to manage costs and optimize our product mix. \n\nAs for our comp guidance, we have been conservative considering the current economic outlook. While our business is performing well, we want to ensure that we account for potential factors that could impact our performance in the future. \n\nThe end of the stimulus and supply chain disruptions are certainly considerations that could affect consumer spending and our ability to deliver products to our stores in a timely manner. We are closely monitoring these situations and taking necessary steps to mitigate any risks. \n\nHowever, we remain confident in our long-term prospects and ability to navigate the current challenges through operational efficiency, cost management, and customer-centricity.",
+        "Response Without KG(len)":157,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSure. Understood. We can certainly -- yes, we kind of see that just based on where you're guiding comps for the back half of the year and where you're guiding merch margin for the year and gross margin that there would be some expansion in the gross -- in the merch margin in the back half of the year. Just going back to the comp guidance and what's implied for the back half of the year, can you talk to it? Feels like it's fairly conservative relative to where the business is running now. Is it just on your concerns about the stimulus that's maybe running its course? Or is there concerns on supply chain and the ability to get product in the stores in the back half of the year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'operating margin', 'operating profit', 'operating income', 'top line', 'net sales', 'organic sales', 'price target', 'market share', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we anticipate an expansion in merch margin during the latter half of the year, we have provided conservative comp guidance. This is primarily driven by concerns that the positive impact of stimulus packages may be waning. Additionally, potential supply chain disruptions and uncertainties regarding the availability of products in stores could impact our performance. We are actively monitoring these factors and taking necessary steps to mitigate any potential challenges. Our focus remains on delivering a strong customer experience and driving long-term growth.",
+        "Response With KG(len)":83,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

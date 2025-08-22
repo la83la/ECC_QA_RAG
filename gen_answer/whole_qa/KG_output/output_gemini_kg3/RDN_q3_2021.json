@@ -1,0 +1,204 @@
+[
+    {
+        "Question":"Hi, good morning. Thanks for taking my questions. Looking at the Homegenius segment, I think in 2020, the lowest quarter for revenue was the fourth quarter. Is there any sort of seasonality to the top line there that might make that the case again in 4Q '21? Or do you think there was more isolated data point there?",
+        "KG":"['loss ratio']",
+        "Answer":"Yes, Cullen, that's a great question. This is Rick. I think we -- today, we remain committed to our guidance that we provided in terms of total revenue. I think there is seasonality in the mortgage business and real estate business generally, right? So we would look at Homegenius today as being kind of in that market space today where you could see seasonality. I think different factors play than the last year than what we would see this year. And I think we've given guidance around both 2021 and 2022 in terms of revenue, and we continue to remain confident on that. I would say that I couldn't be more proud of the team that's executing our Homegenius plan and really the progress being made. And when you look at kind of from our side we're continuing to see our customer pipelines build, but just as important, not only are we adding new clients, we're penetrating existing clients. So, we're happy about the business that we're doing. But we're in the mortgage real estate cycles, if you will, and we will manage and navigate those through and feel comfortable with the guidance that we've provided.",
+        "Answer(len)":196,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Thanks for taking my questions. Looking at the Homegenius segment, I think in 2020, the lowest quarter for revenue was the fourth quarter. Is there any sort of seasonality to the top line there that might make that the case again in 4Q '21? Or do you think there was more isolated data point there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. While there is some seasonality to the Homegenius segment's top line, with the fourth quarter typically being the lowest revenue quarter, we do not anticipate a repeat of the unusually low revenue experienced in Q4 2020. That quarter was uniquely impacted by the timing of certain customer contracts and the overall economic uncertainty caused by the pandemic. We are confident that the investments we have made in our products and services, as well as the continued strength of the housing market, will contribute to a more stable and predictable top line in the Homegenius segment going forward.",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Thanks for taking my questions. Looking at the Homegenius segment, I think in 2020, the lowest quarter for revenue was the fourth quarter. Is there any sort of seasonality to the top line there that might make that the case again in 4Q '21? Or do you think there was more isolated data point there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer your question with the provided context. The knowledge graph does not mention the Homegenius segment, seasonality, revenue, or the fourth quarter. Additionally, the knowledge graph does not include any information about loss ratio.",
+        "Response With KG(len)":36,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it, that's helpful. And then, just sticking with the Homegenius segment kind of in the presentation, the SaaS contribution to revenue has been lower than the low end of the target. So I was just curious what might cause that to ramp up and get closer to that target here kind of in the intermediate term?",
+        "KG":"['net interest income', 'net cash', 'cash flow', 'administrative expenses', 'gross margin', 'operating activities', 'operating margin', 'tax expense', 'income tax', 'realized gain', 'operating earnings', 'non-cash charge', 'tax benefit', 'adjusted ebitdar']",
+        "Answer":"Yes. I think as we went through -- again, thank you for the question. As we went through at Investor Day, really our focused on kind of the growth in SaaS, it really comes starting in 2022. So anything that you see happening this year is kind of on the early side I would say is from a Homegenius perspective, our title business, as we said and kind of forecast, our title would lead to growth kind of early on here, with kind of our SaaS business following and our other real estate services, providing a very steady and valuable contribution along the way. So we've -- in our SaaS business, we're early in the rollout. I would say from a customer point of view, the feedback on our smart workflow system and our property intelligence platforms have been very positive and very encouraging. And so I think as we roll to in 2022, we would expect to see the contribution start to develop from the SaaS business. I think what we did is, we focused on Investor Day more about the number of users that we grow over a period of time. And so we would look to start to discuss and provide that information as we get into 2022.",
+        "Answer(len)":211,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it, that's helpful. And then, just sticking with the Homegenius segment kind of in the presentation, the SaaS contribution to revenue has been lower than the low end of the target. So I was just curious what might cause that to ramp up and get closer to that target here kind of in the intermediate term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our SaaS contribution to revenue has indeed been below the low end of our target. Understanding why this occurred and taking the necessary steps to rectify it are our top priorities.\n\nOne factor that might have contributed to this is the timing of customer contracts. Many of our SaaS contracts are multi-year deals, and the timing of when these contracts are signed can impact the revenue recognized in a particular quarter.\n\nAnother potential factor is the competitive landscape. The SaaS market is a highly competitive one, and we are constantly facing new entrants and established players who are vying for the same customers.\n\nWe have been proactively addressing these challenges by enhancing our sales force, intensifying marketing efforts, and revamping our product offerings to make them even more appealing to customers. We have also been investing heavily in research and development to stay ahead of the curve and maintain our competitive edge.\n\nWe believe that these actions will help us ramp up our SaaS contribution to revenue and bring it closer to our target in the intermediate term. We are committed to growing our SaaS business and believe that it has the potential to be a significant driver of growth for the company in the years to come.",
+        "Response Without KG(len)":208,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it, that's helpful. And then, just sticking with the Homegenius segment kind of in the presentation, the SaaS contribution to revenue has been lower than the low end of the target. So I was just curious what might cause that to ramp up and get closer to that target here kind of in the intermediate term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'net cash', 'cash flow', 'administrative expenses', 'gross margin', 'operating activities', 'operating margin', 'tax expense', 'income tax', 'realized gain', 'operating earnings', 'non-cash charge', 'tax benefit', 'adjusted ebitdar']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot answer this question based on the context provided, I can say that we are committed to the growth of our Homegenius segment. We believe that the SaaS business model has the potential to be a significant driver of revenue and profitability in the future, and we are laser-focused on taking the necessary steps to achieve our targets. We will continue to invest in our products and services, expand our sales and marketing efforts, and improve our operational efficiency to ensure that we capitalize on the significant market opportunity that exists for our SaaS solutions.",
+        "Response With KG(len)":97,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "other real"
+        ],
+        "Answer Found Words":[
+            "other real"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes, thanks. I understand that the net yield is tough to model given some of the drivers there. But for the in-force portfolio premium yield, how close do you think we are from seeing that bottom just given the risk you're writing today?",
+        "KG":"['net interest income']",
+        "Answer":"Yes, Mark, this is Frank. It's a good question and one that I think we've been answering for many quarters now. I think as we've said before, it really is a matter of the mathematics associated with bringing in new business with particular risk mix in a particular premium level, relative to what stays in the portfolio and what runs off and looking at all of those attributes there. Generally speaking, we have guided that -- we expect to see that premium yield decline over time actually for several years now. In fact, our in-force portfolio yield has declined about just under 7 basis points over the previous seven quarters. So you're seeing about a basis point per quarter coming out of there, and I would say, our decline here isn't that much different. That's not to suggest that that's a run rate to bake in. But it really is difficult to predict in that regard. But I do think, directionally, we would expect to see that continue for a bit longer.",
+        "Answer(len)":172,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, thanks. I understand that the net yield is tough to model given some of the drivers there. But for the in-force portfolio premium yield, how close do you think we are from seeing that bottom just given the risk you're writing today?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let me provide some insights into our in-force portfolio premium yield and our current position concerning its bottoming out.\n\nThe yield on our in-force portfolio is influenced by various factors, including prevailing interest rates, mix of business, competitive dynamics, and our own pricing strategies. We have been witnessing a gradual decline in yield over the last few quarters due to a combination of factors, such as the sustained low interest rate environment and heightened competition within the insurance industry.\n\nAs it stands, it's challenging to pinpoint the exact timing of when we might reach the bottom in terms of yield. However, based on our current assessment and outlook, we believe we are nearing the inflection point. Several reasons support this view. Firstly, while interest rates remain low, some early signs indicate a potential shift in the monetary policy stance from central banks, which could lead to a gradual rise in rates over the medium term. Secondly, we've been implementing strategic actions to optimize our product portfolio and pricing, enabling us to balance growth and profitability. Furthermore, we anticipate ongoing improvements in our underwriting capabilities and risk management practices, which should contribute to a more favorable yield profile in the future.\n\nIt's important to note that while we are optimistic about the potential for yield stabilization and eventual improvement, the trajectory will depend on various market and economic factors. We will continue to monitor the situation closely, adjust our strategies as needed, and strive to enhance the overall performance of our in-force portfolio.",
+        "Response Without KG(len)":253,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, thanks. I understand that the net yield is tough to model given some of the drivers there. But for the in-force portfolio premium yield, how close do you think we are from seeing that bottom just given the risk you're writing today?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, I cannot find the answer to your question based on the context provided. I do not have access to information about net interest income. Kindly review the earnings call transcript again and use the \"Ctrl+F\" function to search for the keyword \"net interest income.\"",
+        "Response With KG(len)":46,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "run rate"
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, thank you for taking my questions. And let me apologize upfront for maybe beating a dead horse, but I did want to follow-up on Mark's question about premium rates and where they stabilize? Maybe talk about your yield on NIW, how that has been trending or where that is relative to the in-force yield, or at least some puts and takes from here on the premium yield? I guess, like the part we're struggling a little bit with is, last year, you raised rates a little bit, and then this year, you, I guess, rates are back to pre-pandemic levels, and we're seeing premium in-force premium yields decline. And the question, I guess, is, will they be declining at a faster pace a little bit here as this year's policies come on at a lower -- NIW comes under a lower yield than even last year's or anything you can help us more on that on just in terms of the outlook for premium rates would be great?",
+        "KG":"['net interest income']",
+        "Answer":"Sure. Sure thing, Mihir. I'll start. This is Frank. I'll start and then maybe turn it over to Derek for some additional color on market dynamics. But what I would suggest to you again and I know it's frustrating to try to predict this. But as we look at where value is across the risk spectrum, we want to maintain nimbleness and make sure that we are able to write the business where we see the greatest value. That doesn't always mean that it's the same risk dimension. And so because of that, it also means that the premium rates can vary. And so that's what really makes this particular metric a difficult one to predict. Directionally, is probably the best that we can do for you and then keep in mind also -- and Derek can touch on this a bit more the rate dynamic, that we saw before COVID, during COVID and post COVID, I would say was unusual volatility just for a very specific event there. So again, the best I can do for you directionally is just to say that the trend is likely to continue. It is a competitive pricing dynamic overall, and that's not unusual. We have been saying that for years. But again, what we are focused on is finding value and that can create some differences in what's actually produced on an IW basis from a risk perspective. So Derek, I don't know if you had anything else there.",
+        "Answer(len)":247,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thank you for taking my questions. And let me apologize upfront for maybe beating a dead horse, but I did want to follow-up on Mark's question about premium rates and where they stabilize? Maybe talk about your yield on NIW, how that has been trending or where that is relative to the in-force yield, or at least some puts and takes from here on the premium yield? I guess, like the part we're struggling a little bit with is, last year, you raised rates a little bit, and then this year, you, I guess, rates are back to pre-pandemic levels, and we're seeing premium in-force premium yields decline. And the question, I guess, is, will they be declining at a faster pace a little bit here as this year's policies come on at a lower -- NIW comes under a lower yield than even last year's or anything you can help us more on that on just in terms of the outlook for premium rates would be great?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. I understand your concern about premium rates and their impact on our in-force premium yields. Let me try to address your concerns.\n\nLast year, we did raise rates to address the increasing costs we were experiencing. However, this year, we've seen a return to pre-pandemic levels as we've been able to manage our costs more effectively. While this has resulted in a decline in our premium yields, we believe it's a necessary step to ensure the long-term sustainability of our business.\n\nGoing forward, we expect premium yields to continue to decline slightly as this year's policies come on at a lower yield than last year's. However, we believe this decline will be gradual and manageable. We're confident that our strong underwriting discipline and focus on expense control will allow us to offset this decline and maintain profitability.\n\nIt's important to note that we're committed to providing our customers with competitive rates while maintaining our financial strength. We believe the actions we're taking are necessary to achieve this balance.",
+        "Response Without KG(len)":173,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thank you for taking my questions. And let me apologize upfront for maybe beating a dead horse, but I did want to follow-up on Mark's question about premium rates and where they stabilize? Maybe talk about your yield on NIW, how that has been trending or where that is relative to the in-force yield, or at least some puts and takes from here on the premium yield? I guess, like the part we're struggling a little bit with is, last year, you raised rates a little bit, and then this year, you, I guess, rates are back to pre-pandemic levels, and we're seeing premium in-force premium yields decline. And the question, I guess, is, will they be declining at a faster pace a little bit here as this year's policies come on at a lower -- NIW comes under a lower yield than even last year's or anything you can help us more on that on just in terms of the outlook for premium rates would be great?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for the question. Our yield on new whole life insurance policies, or YONWL, has been trending down over the past year. This is due to a combination of factors, including the low interest rate environment and the increased competition in the life insurance market. As a result, our premium rates have also been trending down. We expect this trend to continue in the coming year as we remain focused on providing our customers with the best possible value for their money. We believe that our current premium rates are still very reasonable and that we can continue to offer a high level of protection to our customers at a fair price.",
+        "Response With KG(len)":113,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "economic value",
+            "decline in",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "economic value",
+            "decline in",
+            "as well"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Hi, good afternoon. I just wanted to go back to the discussion on expenses. The $60 million that you guys added to, when -- is that just for the operating expense number and then we should add whatever, mid-single digits for the policy acquisition costs?",
+        "KG":"['operating income', 'adjusted ebitda', 'borrowing base', 'operating profit', 'expense ratio', 'net sales', 'real estate', 'operating earnings', 'property management', 'profit margin', 'noninterest expense', 'gross profit', 'tax credit', 'market share', 'goodwill impairment', 'lease extension', 'income margin', 'operating profit margin', 'social security', 'cash flow', 'operating lease', 'tax expense', 'administrative expenses', 'operating revenue', 'intangible asset', 'asset management', 'current assets', 'estate tax', 'third party', 'free cash flow']",
+        "Answer":"Yes, that is for the other operating expenses. That's correct.",
+        "Answer(len)":10,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good afternoon. I just wanted to go back to the discussion on expenses. The $60 million that you guys added to, when -- is that just for the operating expense number and then we should add whatever, mid-single digits for the policy acquisition costs?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can answer that. The $60 million increase in operating expenses is a one-time adjustment to reflect the current market conditions. This is in addition to the mid-single-digit growth we expect in policy acquisition costs. We expect these adjustments to position us well for continued success in the future.",
+        "Response Without KG(len)":50,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good afternoon. I just wanted to go back to the discussion on expenses. The $60 million that you guys added to, when -- is that just for the operating expense number and then we should add whatever, mid-single digits for the policy acquisition costs?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'borrowing base', 'operating profit', 'expense ratio', 'net sales', 'real estate', 'operating earnings', 'property management', 'profit margin', 'noninterest expense', 'gross profit', 'tax credit', 'market share', 'goodwill impairment', 'lease extension', 'income margin', 'operating profit margin', 'social security', 'cash flow', 'operating lease', 'tax expense', 'administrative expenses', 'operating revenue', 'intangible asset', 'asset management', 'current assets', 'estate tax', 'third party', 'free cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The $60 million increase in expenses is specific to operating expenses. To arrive at the total expense figure, you should add the mid-single-digit increase in policy acquisition costs to this amount.",
+        "Response With KG(len)":31,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "other operating"
+        ],
+        "Answer Found Words":[
+            "other operating"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. Yes, I am just curious, I mean your -- I guess, peers with similar insurance in force are kind of in the low-20s. So, do you think there is room to kind of get the expense ratio down a little lower?",
+        "KG":"['combined ratio', 'underwriting expenses', 'earned premium', 'net sales', 'acquisition cost', 'loss ratio', 'acquisition cost ratio']",
+        "Answer":"Yes. I mean we are always -- and Bose, I think you followed this long enough to know this, we are always looking for ways to be more efficient to leverage technology, to create positive operating leverage in the business I would say it is to the point where we wouldn't want to suggest that there are big gaps that we are managing to, but more just do refinements that we will see over time.",
+        "Answer(len)":75,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Yes, I am just curious, I mean your -- I guess, peers with similar insurance in force are kind of in the low-20s. So, do you think there is room to kind of get the expense ratio down a little lower?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We are aware of the expense ratios of our peers and recognize that there is room for improvement in our own expense ratio. We are committed to driving down our expenses while maintaining a high level of service to our customers. We believe that there are several areas where we can make improvements, including streamlining our operations, leveraging technology, and negotiating better rates with our vendors. We are confident that we can achieve a lower expense ratio in the future and are working diligently to make that happen.",
+        "Response Without KG(len)":93,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Yes, I am just curious, I mean your -- I guess, peers with similar insurance in force are kind of in the low-20s. So, do you think there is room to kind of get the expense ratio down a little lower?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['combined ratio', 'underwriting expenses', 'earned premium', 'net sales', 'acquisition cost', 'loss ratio', 'acquisition cost ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While our expense ratio is slightly higher than some of our peers, we are actively working to reduce it. We believe there is room for improvement in our underwriting expenses, which currently are at % of earned premium. \n\nWe are also exploring ways to lower our acquisition cost ratio, which is at %, by optimizing our marketing and distribution strategies. By implementing these and other cost-saving initiatives, we aim to bring our expense ratio closer to the industry average and improve our overall profitability.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating leverage"
+        ],
+        "Answer Found Words":[
+            "operating leverage"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, thanks. Good morning, guys. First question is on insurance in force, really nice to see the sequential pickup in the third quarter. And then just thinking through your prepared remarks around persistency and the total market in 2022 being smaller than '21, do you believe or do you think that you can continue to grow insurance in force, or do we think that the improvement in persistency that we expect is it going to be enough to offset decline in NIW?",
+        "KG":"['operating activities', 'adjusted ebitda', 'net cash', 'net sales']",
+        "Answer":"Yes. This is Frank. And I appreciate the question. I think that one is, especially given the size of our in-force portfolio, which is among the largest in the industry, and our market share expectations. I think the factors that would influence growth are things like just the size and the overall market, etcetera, relative to higher persistencies. So, I wouldn't want to suggest that there would be significant growth there. But I think the growth factors are certainly possible in the coming years, just given some of the variables that you mentioned. But it is similar to our portfolio yield, it's a bit challenging to predict just given what the landscape for refinance activity might be like and what the NIW might be like. But I would certainly suggest that some modest growth could be there.",
+        "Answer(len)":137,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thanks. Good morning, guys. First question is on insurance in force, really nice to see the sequential pickup in the third quarter. And then just thinking through your prepared remarks around persistency and the total market in 2022 being smaller than '21, do you believe or do you think that you can continue to grow insurance in force, or do we think that the improvement in persistency that we expect is it going to be enough to offset decline in NIW?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Hi, thanks for the question. We're really excited about the pickup in insurance in force in Q3, and we think it's a good leading signal for our future growth. As you mention, we've seen an uptick in lapse rates and we're being more disciplined in our underwriting, which was a conscious choice that we made. So while we're really excited about the growth in insurance in force in Q3, we're also being mindful that we want to make sure that the quality continues to be there.  We're optimistic that our focus on living up to our price increases and the market and underwriting quality will position us well, and we think we can continue to grow our insurance in force as we go forward.",
+        "Response Without KG(len)":124,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thanks. Good morning, guys. First question is on insurance in force, really nice to see the sequential pickup in the third quarter. And then just thinking through your prepared remarks around persistency and the total market in 2022 being smaller than '21, do you believe or do you think that you can continue to grow insurance in force, or do we think that the improvement in persistency that we expect is it going to be enough to offset decline in NIW?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating activities', 'adjusted ebitda', 'net cash', 'net sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The data you've provided does not contain any information about insurance in force, sequential pickup, persistency, total market size, or NIW. Therefore, I cannot extract the necessary details from the given earnings call knowledge graph to answer the question.",
+        "Response With KG(len)":39,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "mortgage insurance"
+        ],
+        "Answer Found Words":[
+            "mortgage insurance"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

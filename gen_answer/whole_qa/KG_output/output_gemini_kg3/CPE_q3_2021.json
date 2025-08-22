@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Perhaps for Joe or Kevin, your leverage stats have dramatically improved to date as a result of asset sales, the Kimmeridge equitization, the Primexx transaction and commodity strength in general. With the potential to achieve a sub-two times net debt-to-EBITDA leverage in 2022, how should we think about your longer-term preference for capital allocation of the free cash flow once you achieve a sub-one time -- sub-one and a half times net debt-to-EBITDA?",
+        "KG":"['net cash', 'interest expense', 'common stock', 'foreign exchange', 'credit facility', 'leverage ratio', 'purchase price', 'fair value', 'operating activities', 'third party', 'cash flow', 'stock option', 'term loan', 'revolving credit', 'forward contract', 'net settlement']",
+        "Answer":"Sure, Derrick. Thanks for the question. And it's good to be here thinking about these types of questions. In the near term, it's pretty simple.\nWe laid out, we're going to give equityholders value through debt repayment. So that's pretty clear for the coming quarters. But with the pace of deleveraging, as you mentioned, at least the credit metrics will improve dramatically. I guess, the other part of the equation there is absolute debt as well.\nSo there's probably two targets that we need to be thinking about as we start progressing toward returns of capital. But we've made some longer-term goals around leverage metrics of one and a half times and below two times absolute debt reduction. So those are firm, and we got to make sure we don't lose sight of that. But we think that over time, we can look at returns of capital to shareholders and complement that continued debt reduction to those long-term goals.",
+        "Answer(len)":159,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nPerhaps for Joe or Kevin, your leverage stats have dramatically improved to date as a result of asset sales, the Kimmeridge equitization, the Primexx transaction and commodity strength in general. With the potential to achieve a sub-two times net debt-to-EBITDA leverage in 2022, how should we think about your longer-term preference for capital allocation of the free cash flow once you achieve a sub-one time -- sub-one and a half times net debt-to-EBITDA?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We are pleased with the significant improvement in our leverage stats this year. Achieving a sub-two times net debt-to-EBITDA leverage in 2022 is a testament to our strategic asset sales, the Kimmeridge equitization, the Primexx transaction, and the strength in commodity prices.\n\nOnce we achieve a sub-one and a half times net debt-to-EBITDA leverage, our longer-term preference for capital allocation of the free cash flow will prioritize several areas. Firstly, we will continue to invest in our existing assets to maintain and enhance their productivity and efficiency. This includes investments in new technologies, equipment, and maintenance.\n\nSecondly, we will evaluate opportunities for strategic acquisitions that align with our long-term growth strategy. We believe there may be attractive opportunities to acquire assets that complement our existing portfolio or expand our operations into new areas.\n\nThirdly, we will consider returning capital to our shareholders through dividends or share buybacks. We understand the importance of rewarding our shareholders for their continued support and believe that returning capital is an appropriate use of our free cash flow once we have addressed our other capital allocation priorities.\n\nFinally, we will maintain a strong balance sheet and preserve financial flexibility. We believe it is important to maintain a conservative financial profile to weather any potential downturns in the market and to be well-positioned to seize opportunities as they arise.",
+        "Response Without KG(len)":228,
+        "Prompt With KG":"Below are the questions during the earnings call:\nPerhaps for Joe or Kevin, your leverage stats have dramatically improved to date as a result of asset sales, the Kimmeridge equitization, the Primexx transaction and commodity strength in general. With the potential to achieve a sub-two times net debt-to-EBITDA leverage in 2022, how should we think about your longer-term preference for capital allocation of the free cash flow once you achieve a sub-one time -- sub-one and a half times net debt-to-EBITDA?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'interest expense', 'common stock', 'foreign exchange', 'credit facility', 'leverage ratio', 'purchase price', 'fair value', 'operating activities', 'third party', 'cash flow', 'stock option', 'term loan', 'revolving credit', 'forward contract', 'net settlement']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Once we reach a sub-two times net debt-to-EBITDA leverage in 2022, our capital allocation priorities will be as follows:\n\n1. **Pay Down Debt:** We will prioritize using our free cash flow to further reduce our overall debt levels. This will strengthen our balance sheet and provide us with greater financial flexibility.\n\n\n2. **Invest in Growth Opportunities:** We will also allocate capital to growth opportunities that have the potential to generate attractive returns. These opportunities may include expanding our existing operations or entering new markets.\n\n\n3. **Return Capital to Shareholders:** As our financial position continues to improve, we will consider returning capital to shareholders through dividends or share repurchases.\n\n\n4. **Maintain a Strong Balance Sheet:** We are committed to maintaining a strong balance sheet with ample liquidity and low leverage. This will allow us to weather any potential economic downturns and continue to execute our long-term growth plans.",
+        "Response With KG(len)":147,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "near term",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "near term",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"The one that I wanted to hone in on here in terms of your operators that seems to have not really stabilized, and we did just talk about Holiday. The occupancy there continues to slide. It sounds like Eric, you're saying that, that continues to be a pressure point likely through October as well. Are they current on rent? And do you foresee any issues? And how to think about what would be happening in terms of coverage there real time?",
+        "KG":"['bad debt']",
+        "Answer":"Yes. They're current on rent. And recall that we do have credit on that. We've got deposits and they've got working capital deposits, what we call a sinking fund on their balance sheet as a result of our restructure. So, their occupancy decline is worrisome, but they seem to be managing through it.",
+        "Answer(len)":53,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThe one that I wanted to hone in on here in terms of your operators that seems to have not really stabilized, and we did just talk about Holiday. The occupancy there continues to slide. It sounds like Eric, you're saying that, that continues to be a pressure point likely through October as well. Are they current on rent? And do you foresee any issues? And how to think about what would be happening in terms of coverage there real time?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's address the matter of our Holiday operators. It's true that their occupancy rate has been declining, and we anticipate this trend to persist through October. However, I want to emphasize that they are current on their rent payments, indicating their commitment to meeting their obligations.\n\nIn terms of coverage, we are closely monitoring the situation. We have taken steps to provide additional support to the operators during this challenging period. We are confident that these measures will help them stabilize their operations and improve their occupancy rate in the coming months.\n\nWe are also exploring opportunities to enhance the performance of these properties. We believe that by implementing operational improvements and investing in renovations, we can increase their appeal to potential guests and boost occupancy.\n\nOverall, we are committed to working with our Holiday operators to overcome these challenges and ensure the long-term success of their businesses. We believe that these properties have significant potential, and we are confident that we can turn things around.",
+        "Response Without KG(len)":167,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThe one that I wanted to hone in on here in terms of your operators that seems to have not really stabilized, and we did just talk about Holiday. The occupancy there continues to slide. It sounds like Eric, you're saying that, that continues to be a pressure point likely through October as well. Are they current on rent? And do you foresee any issues? And how to think about what would be happening in terms of coverage there real time?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['bad debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I understand there's concern regarding our operators' financial stability, particularly in light of Holiday's declining occupancy. While it's true that this situation has applied pressure, I'm pleased to report that our operators remain current on their rent payments. We're closely monitoring the situation and are confident that they will continue to meet their obligations. In terms of coverage, we're actively working with our operators to ensure they have the necessary support to maintain a healthy financial position. We're committed to maintaining a strong relationship with our operators and are confident that we can navigate this period of uncertainty together.",
+        "Response With KG(len)":99,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

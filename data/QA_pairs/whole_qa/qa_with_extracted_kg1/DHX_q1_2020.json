@@ -1,0 +1,24 @@
+{
+  "DHX_q1_2020.txt": {
+    "0": {
+      "question": "Okay, thanks. And lastly, Kevin, can you remind me how much you have available still on your credit facility?",
+      "answer": [
+        "Yes, sorry. We have $53 million available. It's a $90 million credit facility, and we have $37 million outstanding."
+      ],
+      "KG_terms": [
+        "interest expense",
+        "interest rate"
+      ],
+      "question_terms": [
+        "credit facility"
+      ],
+      "answer_terms": [
+        "credit facility"
+      ],
+      "in_A_in_Q": [
+        "credit facility"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

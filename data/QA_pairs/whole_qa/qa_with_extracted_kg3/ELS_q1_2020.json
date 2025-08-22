@@ -1,0 +1,26 @@
+{
+  "ELS_q1_2020.txt": {
+    "0": {
+      "question": "Okay. The 7.6% decline in transient revenue that you experienced in the first quarter, how much of that was demand driven versus your decision to halt reservations?",
+      "answer": [
+        "It was primarily our decision in that. It was toward -- Patrick, correct me, I think it's toward the middle of March or March 18th or something, where we just said that this seems like an opportunity for us that we would prefer to kind of stop the traffic going in and out and then we made that decision and I think it proved to be the absolute right decision for our customers and for our employees and then it was also couple of weeks after that, that decision was made, the shelter-in-place orders were put in place across the state."
+      ],
+      "KG_terms": [
+        "operating activities",
+        "adjusted ebitda",
+        "net cash",
+        "net sales"
+      ],
+      "question_terms": [
+        "decline in"
+      ],
+      "answer_terms": [
+        "was primarily"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "was primarily"
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+[
+    {
+        "Question":"Yes, thank you. Good afternoon. Mark, can you help us reconcile the really strong third quarter results? Steve's bullish comments on Vantage cloud adoption, your comments about accelerating cloud adoption in the fourth quarter with the guidance that doesn't necessarily imply sort of normal fourth quarter, you know, strong seasonality. Is there anything in terms of timing of when deals are closing? That's impacting the recurring revenue guidance for the fourth quarter? And then I have a quick follow up.",
+        "KG":"['gross profit', 'net sales', 'gross margin', 'at par', 'purchase price', 'par value', 'gross profit margin', 'net interest income', 'profit margin']",
+        "Answer":"Yeah, well, first of all, we're taking a conservative approach just as we did in Q2 and Q3 when we laid it out, not expecting much in terms of contribution from whatever business we close in Q4. Not all the ARR that exists at the end of Q3 starts to flow to revenue on October 1, the start dates can be out further. Clearly, we're seeing lots of momentum in the cloud, and we're seeing interest in our consumption model in the cloud and you start working when you have consumption deals, you don't take revenue ratably, from the AR perspective, you take it as it's consumed and that can vary as well. So overall, it's a conservative posture we're taking and we are bullish about what we see in our business for Q4.",
+        "Answer(len)":134,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, thank you. Good afternoon. Mark, can you help us reconcile the really strong third quarter results? Steve's bullish comments on Vantage cloud adoption, your comments about accelerating cloud adoption in the fourth quarter with the guidance that doesn't necessarily imply sort of normal fourth quarter, you know, strong seasonality. Is there anything in terms of timing of when deals are closing? That's impacting the recurring revenue guidance for the fourth quarter? And then I have a quick follow up.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. I understand your concerns about the guidance for the fourth quarter. Let me try to address them. First of all, I want to emphasize that we are very pleased with the strong results in the third quarter. The Vantage cloud adoption is exceeding our expectations, and we are seeing accelerated cloud adoption across the board. However, we are being cautious in our guidance for the fourth quarter. There are a few factors that are impacting the recurring revenue guidance.  One is the timing of deals closing. We have a number of large deals that are still in negotiation, and we are not sure when they will close. Another factor is the impact of the COVID-19 pandemic. We are seeing some customers delaying their cloud adoption plans due to the economic uncertainty.  Despite these challenges, we are confident in our long-term growth prospects. We believe that the cloud is the future, and we are investing heavily in our Vantage cloud platform. We believe that this investment will pay off in the long run, and we are excited about the future.  In terms of the timing of deals closing, we are working hard to close the deals that are in negotiation. However, we are not going to compromise on our pricing or our terms. We are committed to providing our customers with the best possible value, and we are not going to sacrifice that in order to close a deal.  With respect to the impact of the COVID-19 pandemic, we are taking a number of steps to mitigate the impact on our business. We are working with our customers to help them through this challenging time, and we are confident that we will emerge from this pandemic stronger than ever.  Thank you for your questions.",
+        "Response Without KG(len)":298,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, thank you. Good afternoon. Mark, can you help us reconcile the really strong third quarter results? Steve's bullish comments on Vantage cloud adoption, your comments about accelerating cloud adoption in the fourth quarter with the guidance that doesn't necessarily imply sort of normal fourth quarter, you know, strong seasonality. Is there anything in terms of timing of when deals are closing? That's impacting the recurring revenue guidance for the fourth quarter? And then I have a quick follow up.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'net sales', 'gross margin', 'at par', 'purchase price', 'par value', 'gross profit margin', 'net interest income', 'profit margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our Q3 results illustrate the increasing adoption of Vantage cloud services, but Q4 guidance factors in timing and deal closures, affecting recurring revenue projections.",
+        "Response With KG(len)":24,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And Mark, coming into this year, you view 2020 as the year of inflection for really all financial metrics. And we certainly saw it in free cash flow, which has been credibly strong this year. But when you think about revenue, EPS and free cash flow growth, do you think that we could see the trifecta in 2021? Obviously, understanding that you're not guiding to specific numbers yet?",
+        "KG":"['net cash']",
+        "Answer":"Yeah, well, you know, we we've said all along, we thought sort of 19 becomes the bottom across a lot of our metrics, certainly for free cash flow for EPS, given the midpoint of our Q4 guide, that puts our full year at $1.19. Well, ahead of the prior US$5, and that, you know, includes probably $0.07, $0.06, $0.07 cents of FX headwinds compared to the $5 in the prior year, even at the dollar $19. So, yes, we believe we're focused on profitable growth, growing the top line as well as growing the margin profile of the business. And we'll lay that out on our Q4 call.",
+        "Answer(len)":108,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd Mark, coming into this year, you view 2020 as the year of inflection for really all financial metrics. And we certainly saw it in free cash flow, which has been credibly strong this year. But when you think about revenue, EPS and free cash flow growth, do you think that we could see the trifecta in 2021? Obviously, understanding that you're not guiding to specific numbers yet?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. 2020 truly has been a year of inflection for our financial metrics, and we're thrilled with the progress we've made in free cash flow. As for 2021, we're not providing specific guidance at this time, but I can share some thoughts on our potential for revenue, EPS, and free cash flow growth.\n\nWe're confident in our ability to continue growing revenue in 2021. We have a strong pipeline of new products and services, and we're seeing continued demand for our existing offerings. In terms of EPS, we expect to see improvement in 2021 as we continue to focus on cost control and operational efficiency. And finally, we believe that our free cash flow growth can continue in 2021 as we further optimize our working capital and capital expenditures.\n\nWhile we're not committing to specific targets, we're excited about the potential for the trifecta of revenue, EPS, and free cash flow growth in 2021. We have a solid foundation in place, and we're confident that we can continue to execute on our strategy and deliver strong results for our shareholders.",
+        "Response Without KG(len)":184,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd Mark, coming into this year, you view 2020 as the year of inflection for really all financial metrics. And we certainly saw it in free cash flow, which has been credibly strong this year. But when you think about revenue, EPS and free cash flow growth, do you think that we could see the trifecta in 2021? Obviously, understanding that you're not guiding to specific numbers yet?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we're not providing specific guidance at this time, we are certainly optimistic about the potential for continued growth across multiple financial metrics in 2021. Our strong free cash flow performance this year is a testament to the resilience of our business model and the effectiveness of our cost management initiatives. As we move into next year, we believe that we are well-positioned to drive revenue growth, improve profitability, and generate even stronger free cash flow. We are confident in our ability to deliver a trifecta of growth in 2021, and we look forward to updating you on our progress throughout the year.",
+        "Response With KG(len)":103,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "free cash"
+        ],
+        "in_A_not_in_Q":[
+            "as well",
+            "top line",
+            "compared to"
+        ],
+        "Answer Found Words":[
+            "as well",
+            "top line",
+            "free cash",
+            "compared to"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Yes, thank you. Mark, your EPS guide for the fourth quarter suggests maybe about $10 million or so more expense than that what we talked previously. And you alluded to some of the things, including incremental marketing efforts that Steve mentioned, to address misperceptions about club performance and cost. Is this something that you view as a one rate expense that we should be analyzing into calendar '21? I know you also said that there was $80 million, $90 million of savings such had come through. So just trying to think through the moving pieces over here whether or not this incremental sales and marketing expense is going to continue into 2021? And I have a follow up?",
+        "KG":"['operating margin', 'net sales', 'operating profit']",
+        "Answer":"Yeah, so a couple of things. As I mentioned in my prepared remarks, you know, Q3 EPS came in much higher than we anticipated. Some of that was a shift out of expense out of Q3 to Q4, clearly, some things that we were thinking were going to happen in Q3 that have now been sort of scheduled into Q4, that's having an impact on the EPS delta. Better than expected gross margins, we're not expecting the gross margins at 61% in Q4. So both of those things are reflected in why the EPS guide is where it is not. We do not expect that the Q4 number annualized to be the run rate going forward. Clearly, there are some one-time things that we're doing in Q4. That will persist across next year. And, as you adroitly pointed out, given the actions we've taken to date, it potentially has savings next year prior to any of our reinvestment and what we're doing. But-and we'll weigh all that out when we get to our Q4 call.",
+        "Answer(len)":175,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, thank you. Mark, your EPS guide for the fourth quarter suggests maybe about $10 million or so more expense than that what we talked previously. And you alluded to some of the things, including incremental marketing efforts that Steve mentioned, to address misperceptions about club performance and cost. Is this something that you view as a one rate expense that we should be analyzing into calendar '21? I know you also said that there was $80 million, $90 million of savings such had come through. So just trying to think through the moving pieces over here whether or not this incremental sales and marketing expense is going to continue into 2021? And I have a follow up?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The incremental sales and marketing expense in Q4 is a one-time investment to address misperceptions about club performance and cost. We believe this is necessary to drive membership growth and retention in the long term. The $80 million to $90 million of savings we achieved in 2020 will help offset these expenses. We expect our sales and marketing expenses to normalize in 2021.",
+        "Response Without KG(len)":68,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, thank you. Mark, your EPS guide for the fourth quarter suggests maybe about $10 million or so more expense than that what we talked previously. And you alluded to some of the things, including incremental marketing efforts that Steve mentioned, to address misperceptions about club performance and cost. Is this something that you view as a one rate expense that we should be analyzing into calendar '21? I know you also said that there was $80 million, $90 million of savings such had come through. So just trying to think through the moving pieces over here whether or not this incremental sales and marketing expense is going to continue into 2021? And I have a follow up?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'net sales', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. The increase in our fourth quarter expenses, approximately $10 million, is primarily driven by incremental marketing efforts to address misperceptions about club performance and cost. While this expense may continue into 2021, we expect it to be a one-time expense and not a recurring cost.\n\nIt's important to note that these marketing efforts are part of a broader strategy to improve our club performance and increase our revenue. We believe that this investment will pay off in the long run by attracting new members and retaining existing ones.\n\nHowever, we are also focused on cost control and have identified $80-90 million in savings that we expect to realize in the coming year. These savings will help to offset the increased marketing expenses and maintain our profitability.\n\nOverall, we believe that these strategic investments in marketing and cost control will position us for continued success in 2021 and beyond.",
+        "Response With KG(len)":153,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "run rate"
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"All right, great. Yeah, look forward to seeing those cloud metrics. I guess staying on the cloud topic. If you could give us a little bit more color on what type of customers you're seeing, moving to the cloud, and you know, how the consumption model, you know, might be changing the way customers are using Teradata? And, you know, kind of are you picking up new customers that you never would have before? Or is this mainly on-premise targeted customers that are shifting some workloads to the cloud as well?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"I'll take that. And we are-we're seeing all of the elements that you just outlined. And I think you saw in some of my opening comments that we're seeing tremendous success with our existing customers. So our cloud wins are really a mix of on-prem migrations, as well as net new workloads. And we're being really aggressive on that migration front, because we want to make sure that we take customers on the cloud journey. And our consumption pricing model is essentially given as a lot less friction and moving clouds-moving customers to the cloud. And so we see the opportunity of both our technology advances and our commercial models, as providing opportunities for both existing and new customers to really try out Teradata in the cloud, experience the real differentiator capability and [Indecipherable] operating with performance and scale and delivering real business advantage.\nOne of the things that Teradata is fantastic out there, when it's on-prem, or in the cloud, is our query optimization and workload management. What that means is that our customers and that are using Teradata either in the client-either in public cloud environments or on-prem, can make sure that their critical workloads are executing at the most effective and efficient cost point, yeah. So having that consumption pricing option has a really affordable [Indecipherable] you go, usage phase capability, really does give us that incremental capability to get new customers with us. And as you heard in the prepared remarks, I think we've got some good examples of customers that are taking advantage of that.",
+        "Answer(len)":260,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAll right, great. Yeah, look forward to seeing those cloud metrics. I guess staying on the cloud topic. If you could give us a little bit more color on what type of customers you're seeing, moving to the cloud, and you know, how the consumption model, you know, might be changing the way customers are using Teradata? And, you know, kind of are you picking up new customers that you never would have before? Or is this mainly on-premise targeted customers that are shifting some workloads to the cloud as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let me shed some light on the customer trends we've observed regarding our cloud offerings. Our cloud journey has been quite exciting, with customers gravitating towards our solutions for various reasons. One notable trend we've witnessed is companies looking to supplement their on-premise deployments with cloud-based capabilities. This hybrid approach allows them to leverage the scalability and agility of the cloud while maintaining their existing infrastructure.\n\nFurthermore, we've noticed an influx of new customers who might not have considered Teradata in the past. The cloud has leveled the playing field, enabling us to reach businesses that were previously hesitant to adopt our solutions due to resource constraints or IT complexities. The consumption model associated with the cloud has also been a game-changer. Customers appreciate the flexibility and cost-effectiveness it offers, allowing them to scale their usage based on demand without large upfront investments.\n\nIn summary, our cloud initiatives have attracted both existing and new customers, with the consumption model proving to be a key driver. We are optimistic about the future of Teradata in the cloud and believe it will continue to revolutionize the way businesses utilize our solutions.",
+        "Response Without KG(len)":190,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAll right, great. Yeah, look forward to seeing those cloud metrics. I guess staying on the cloud topic. If you could give us a little bit more color on what type of customers you're seeing, moving to the cloud, and you know, how the consumption model, you know, might be changing the way customers are using Teradata? And, you know, kind of are you picking up new customers that you never would have before? Or is this mainly on-premise targeted customers that are shifting some workloads to the cloud as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot generate a response based on the provided context because the terms 'net sales' and 'distribution channel' are not mentioned in the context. Therefore, I cannot answer your question.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

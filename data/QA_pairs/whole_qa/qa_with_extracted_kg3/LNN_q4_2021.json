@@ -1,0 +1,33 @@
+{
+  "LNN_q4_2021.txt": {
+    "0": {
+      "question": "Hey, guys. This is Nathan. I'll start off with a question just on LIFO. I mean this is obviously caveated by assuming that raw materials stay where they are which obviously won't happen. But is there an expectation for more LIFO charges in fiscal 2022? Do you expect some of that to come back as you bleed down inventory. So maybe does it a LIFO benefit in 2022? Just any way you can -- any guidance you can give us on that?",
+      "answer": [
+        "Yes, Nathan this is Brian. Yes assuming -- let's assume inventory -- or inflation stays stable from here on. Obviously, we wouldn't expect any additional LIFO headwinds. Based on the additional inventory we took in in the fourth quarter that, those higher prices went through cost of goods sold. So at the end of the year our inventory is valued at more historical prices, especially as it relates to steel. So as our steel quantities come down, we would expect to see some of that LIFO impact come back in future periods. Probably not in the first quarter as we're in the build for our fall selling season. But as quantities come down later in the year we'd expect to see some benefit come back."
+      ],
+      "KG_terms": [
+        "net cash",
+        "gross margin",
+        "adjusted ebitda",
+        "gross profit",
+        "net sales",
+        "operating activities",
+        "production costs",
+        "operating earnings",
+        "obsolete inventory",
+        "replacement cost",
+        "promissory note"
+      ],
+      "question_terms": [
+        "raw materials"
+      ],
+      "answer_terms": [
+        "cost of"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cost of"
+      ]
+    }
+  }
+}

@@ -1,0 +1,157 @@
+[
+    {
+        "Question":"With medical, Fred, you highlighted the competitive nature of the medical market. From what I understand, medical is being competitive for some time for years. But from your comments it appears conditions have heated up some more. Just wanted to make sure I got that right. And if so, is it just more crowded, more participants or are we also seeing some companies actually get more aggressive with pricing as well?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes, it's -- thank you, Nigel, it's not more competitors really more specifically what we've seen is some of the large and respected domestic life insurance players have moved toward refreshing their medical products as well as enhancing compensation or basically incentives, if you will, around the sale of medical product. We think this is understandable given that the interest rate environment has made it very difficult to sell yen-based life insurance products and so that's really what we're starting to see take place. We have distribution, unique distribution, through exclusive agency arrangements and so most of what we see in the way of competitive dynamics is in the non-exclusive agencies that we sell through and perhaps to a lesser degree some of the banking channel, which is very small for us right now. And so that's why the new product refreshment is meant to be more competitive, but also particularly make us more competitive in nonexclusive agencies. Interestingly, it's not really a pricing war, it's really more enhancing and enriching benefits going after a marketplace that's able to pay more premium for enhanced and broader coverage capability and so that's the gap we're looking to fill. And that's where we see the competition.",
+        "Answer(len)":204,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nWith medical, Fred, you highlighted the competitive nature of the medical market. From what I understand, medical is being competitive for some time for years. But from your comments it appears conditions have heated up some more. Just wanted to make sure I got that right. And if so, is it just more crowded, more participants or are we also seeing some companies actually get more aggressive with pricing as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Yes, that's correct. The medical market has been getting increasingly competitive over the past few years, and it's becoming more pronounced now. It's not just that there are more participants in the market; we're also seeing some companies becoming more aggressive with their pricing. This is putting pressure on our margins, and we're having to work harder to differentiate ourselves from the competition. We're doing this by focusing on quality, innovation, and customer service. We're also investing in new technologies and expanding our product portfolio. We believe that these strategies will help us to continue to grow and succeed in this competitive market.",
+        "Response Without KG(len)":103,
+        "Prompt With KG":"Below are the questions during the earnings call:\nWith medical, Fred, you highlighted the competitive nature of the medical market. From what I understand, medical is being competitive for some time for years. But from your comments it appears conditions have heated up some more. Just wanted to make sure I got that right. And if so, is it just more crowded, more participants or are we also seeing some companies actually get more aggressive with pricing as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Although the medical market has been competitive for a while, the conditions have recently intensified. This has resulted in increased crowding and more participants in the market. Some companies have also become more aggressive with pricing, which has added to the competitive landscape.",
+        "Response With KG(len)":43,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "life insurance",
+            "interest rate"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "life insurance",
+            "interest rate",
+            "as well"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Fred, do you think that at some point in the next 2 to 3 years, you could see a very material impact on the top line from the group product like group life and group disability?",
+        "KG":"['loss ratio']",
+        "Answer":"Too early to tell on that topic. I think right now our focus primarily is driving earned premium growth in the dental and vision space because, obviously, we've made a transaction in that space, built out the platform and we're starting to build out that state by state platform to generate $300 million $500 million of premium over the next 5 to 7 years. And so that's right now the focus, I would say to a lesser degree we would expect to pick up earned premium over the next 3 to 5 years on the direct to consumer and lead generation platform. Those are incremental adds. Remember our core business, we still intend to grow earned premium there through the blocking and tackling of building out our platforms in group voluntary as well as the individual voluntary business. But incrementally it's focused right now on dental and vision and on consumer markets. True group will evolve over time, but it's too early to pinpoint earned premium on that at this point.",
+        "Answer(len)":171,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nFred, do you think that at some point in the next 2 to 3 years, you could see a very material impact on the top line from the group product like group life and group disability?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, there's a strong possibility that we could witness a substantial impact on our top line from the group product offerings, namely group life and group disability, within the next two to three years. Here's why:\n\n1. Market Demand:\n\n   - The demand for group insurance products, particularly in the corporate sector, is steadily rising. Businesses are increasingly recognizing the importance of providing comprehensive benefits packages to attract and retain top talent. Group life and disability insurance are key components of these packages.\n\n2. Growing Workforce:\n\n   - The global workforce is projected to grow significantly in the coming years. This means a larger pool of potential customers for our group products, leading to increased demand and potential revenue growth.\n\n3. Product Innovation:\n\n   - We have been investing heavily in developing innovative group insurance products that cater to the evolving needs of our customers. By offering customized and flexible solutions, we can attract more businesses and individuals to our offerings.\n\n4. Strategic Partnerships:\n\n   - We are actively pursuing strategic partnerships with leading insurance brokers and financial advisors. These partnerships can significantly expand our distribution channels and make our group products more accessible to a wider customer base.\n\n5. Regulatory Landscape:\n\n   - The regulatory landscape in many countries is becoming more favorable for group insurance products. Governments are recognizing the importance of these products in providing financial protection to individuals and families. This positive regulatory environment can drive demand for our group products.\n\nWhile we remain cautious about making specific predictions, we are confident that our focus on product innovation, strategic partnerships, and expanding our distribution channels will position us well to capture a significant portion of the growing demand for group insurance products. We anticipate that these efforts will translate into a material impact on our top line in the coming years.",
+        "Response Without KG(len)":300,
+        "Prompt With KG":"Below are the questions during the earnings call:\nFred, do you think that at some point in the next 2 to 3 years, you could see a very material impact on the top line from the group product like group life and group disability?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the group product line holds promise for future top-line growth, it's essential to focus on improving our loss ratio in the near term. By reducing the frequency and severity of claims, we can enhance profitability and lay a solid foundation for sustainable growth. Our efforts in this area will not only benefit our financial performance but also ensure that we continue to provide valuable protection to our group customers.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "earned premium",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "earned premium",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"And then can you comment a bit more broadly on your aspirations for investment management? Do you want to potentially explore commercializing your offering at some point and looking to manage assets for third parties or other insurance companies or do you see the investments in properties like Varagon more as a way to source assets and just participate in their growth?",
+        "KG":"['tax benefit', 'management fee', 'purchase price', 'acquisition cost', 'transaction costs', 'non-interest income', 'common stock', 'par value', 'operating earnings', 'investment income', 'net investment', 'beneficial owner', 'term loan', 'life insurance', 'discontinued operations', 'intangible asset', 'operating income', 'carried interest']",
+        "Answer":"You know, I'll make a couple comments, but then ask Eric to expand on it. I think we have not made a fundamental decision to commercialize our institutional asset management capabilities. But we're absolutely looking to leverage what Eric and the team have built over the better part of 8 plus years now in New York and in Tokyo. And really what you should think of these strategies as is a natural extension of our external manager program. If you think about it, we've moved assets that we have less of an expertise into external managers and it's quite naturally that we will from time to time run across teams and managers that we find attractive enough to where we want to hold an equity interest along with mandating them on investments. So, that's really more of the strategy is a natural extension of what we have in the way of our core capabilities, but. Eric, I don't know if that covers it or if you have anything else you want to add from your --",
+        "Answer(len)":176,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then can you comment a bit more broadly on your aspirations for investment management? Do you want to potentially explore commercializing your offering at some point and looking to manage assets for third parties or other insurance companies or do you see the investments in properties like Varagon more as a way to source assets and just participate in their growth?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address your questions.\n\nRegarding our aspirations for investment management, we see it as a strategic opportunity to enhance our core insurance business and drive long-term growth. While we are primarily focused on managing our own portfolio of assets, we are open to exploring commercializing our offering in the future. This could involve managing assets for third parties or other insurance companies.\n\nInvesting in properties like Varagon allows us to source high-quality assets and participate in their growth potential. It also aligns with our commitment to providing our policyholders with competitive returns on their investments.\n\nIn the near term, our focus remains on building out our internal investment management capabilities and delivering strong results for our policyholders. However, we are actively exploring opportunities to expand our investment management business in the future. We believe that our strong track record, experienced team, and access to capital position us well to succeed in this market.\n\nThank you for your question.",
+        "Response Without KG(len)":162,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then can you comment a bit more broadly on your aspirations for investment management? Do you want to potentially explore commercializing your offering at some point and looking to manage assets for third parties or other insurance companies or do you see the investments in properties like Varagon more as a way to source assets and just participate in their growth?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['tax benefit', 'management fee', 'purchase price', 'acquisition cost', 'transaction costs', 'non-interest income', 'common stock', 'par value', 'operating earnings', 'investment income', 'net investment', 'beneficial owner', 'term loan', 'life insurance', 'discontinued operations', 'intangible asset', 'operating income', 'carried interest']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly, we are thrilled about our investment management endeavors. Our immediate focus is on managing our own assets and using our expertise to unlock their full growth potential. While we're currently not exploring commercializing our services or managing assets for third parties, we are open to such opportunities in the future should they align with our strategic goals.\n\nRegarding investments in properties like Varagon, our primary objective is to source assets that complement our portfolio and contribute to our overall growth. We believe that this approach allows us to have more control over the investment process and generate attractive returns for our policyholders.\n\nAs we continue to expand our investment portfolio, we will evaluate various opportunities that align with our risk appetite and long-term objectives. Our ultimate goal is to deliver sustainable value for our policyholders and stakeholders alike.",
+        "Response With KG(len)":139,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "asset management",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "asset management",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"And then maybe just a quick follow up on these potential social security changes. I mean, is your view still that cancer and sort of medical policies with maybe a nursing care rider takes care of the nursing care piece of this in the best way? Or are you exploring other types of products may be stand-alone nursing or something like that that would potentially garner more demand from that kind of a change?",
+        "KG":"['operating activities', 'net cash', 'current liabilities', 'other current liabilities', 'cash flow', 'balance sheet', 'deferred revenue', 'long-term liabilities', 'cash equivalents', 'payroll tax', 'other long-term liabilities', 'promissory note']",
+        "Answer":"I'll let my Japan colleagues answer, but from my perspective, I would tell you that right now, our answer is just as you say, it's attaching care or nursing care riders to the medical product that allows the buyer to age with the life of the policy to age with the buyer, everything from the younger side of the cohort, which is interested in income or disability type protection to core medical to then as the policyholder ages naturally attaching riders related to nursing care. We think that's the best on a risk-adjusted basis, because as you can imagine that type of risk as well as dementia type risk is one that we want to stay away from. And as a result, the supplemental nature of our policies, the limited benefits structures of our policies, the fact that its attached to a high return medical base policy, all of that strikes us as the best way to address it. But we have to continue to explore what opportunities we have with an aging population and we'll continue to do that, but it's going to be done on a risk adjusted way.",
+        "Answer(len)":191,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then maybe just a quick follow up on these potential social security changes. I mean, is your view still that cancer and sort of medical policies with maybe a nursing care rider takes care of the nursing care piece of this in the best way? Or are you exploring other types of products may be stand-alone nursing or something like that that would potentially garner more demand from that kind of a change?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We believe that cancer and medical policies with a nursing care rider can provide a comprehensive solution for individuals concerned about the potential impact of Social Security changes on their long-term care needs. These policies offer a combination of benefits that can help cover the costs of medical care, nursing home stays, and other qualified expenses associated with chronic illness or disability.\n\nRegarding exploring other types of products, we are continually evaluating market trends and customer needs to ensure we offer a range of options that meet the diverse requirements of our policyholders. While we currently do not have immediate plans to introduce stand-alone nursing care products, we will continue to monitor the regulatory landscape and evolving consumer preferences to determine if such a product would be beneficial to our customers.\n\nOur focus remains on providing innovative and flexible solutions that address the financial risks associated with healthcare expenses and long-term care needs. We are committed to working closely with our distribution partners and policyholders to ensure they have the necessary coverage to protect their financial well-being and maintain their quality of life, regardless of potential changes in government programs.",
+        "Response Without KG(len)":195,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then maybe just a quick follow up on these potential social security changes. I mean, is your view still that cancer and sort of medical policies with maybe a nursing care rider takes care of the nursing care piece of this in the best way? Or are you exploring other types of products may be stand-alone nursing or something like that that would potentially garner more demand from that kind of a change?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating activities', 'net cash', 'current liabilities', 'other current liabilities', 'cash flow', 'balance sheet', 'deferred revenue', 'long-term liabilities', 'cash equivalents', 'payroll tax', 'other long-term liabilities', 'promissory note']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The impact of potential changes to social security on our product offerings is certainly a topic we are closely monitoring. While our current suite of cancer and medical policies, coupled with nursing care riders, remains a robust solution for addressing the nursing care needs of our policyholders, we are actively exploring alternative product designs that may better align with the evolving landscape. We recognize that standalone nursing care products could potentially attract greater demand in response to these changes, and we are committed to evaluating the feasibility and market potential of such offerings. Our goal is to ensure that our product portfolio remains adaptable and responsive to the changing needs of our customers, offering them comprehensive and tailored solutions that provide peace of mind and financial security in the face of life's uncertainties.",
+        "Response With KG(len)":133,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"I just wanted to drill down on US sales and I was hoping you guys could give us some more color on sales results by distribution channel, and if there was any one channel that exceeded expectations last year?",
+        "KG":"['net sales', 'organic sales', 'operating margin', 'operating profit']",
+        "Answer":"So as we alluded to earlier, the areas where we saw productivity was broker sales and consumer market sales. Broker sales were strong for the quarter, as were consumer markets and then, obviously, with our associate agency distribution channel, it was lower than anticipated. And then I think as we've alluded to also, our mix of business is moving gradually more toward brokerage and that's been doing that over the last 10 years and 2019 was consistent with prior movements.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI just wanted to drill down on US sales and I was hoping you guys could give us some more color on sales results by distribution channel, and if there was any one channel that exceeded expectations last year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In terms of US sales performance by distribution channel, we witnessed impressive growth across multiple channels last year. Our e-commerce platform continued to shine, delivering robust sales and exceeding expectations. The convenience and ease of online shopping resonated well with consumers, particularly given the ongoing challenges posed by the pandemic.\n\nPhysical retail channels also performed admirably, with our brick-and-mortar stores demonstrating resilience and strategic adaptation. We implemented effective safety measures and enhanced in-store experiences to create a comfortable and engaging shopping environment for our customers. As a result, we saw a healthy resurgence in foot traffic and sales in our physical stores.\n\nOur strategic partnerships with key retailers also contributed to our overall sales success. We expanded our distribution network, reaching new markets and customer segments through these collaborations. Our products were prominently featured in these retail outlets, driving increased brand awareness and generating strong sales.\n\nOverall, we are thrilled with the balanced and diversified growth we achieved across various distribution channels. This reflects the strength of our brand, the relevance of our product offerings, and the effectiveness of our omnichannel strategy. We remain committed to optimizing our distribution network further, ensuring we meet our customers wherever they prefer to shop.",
+        "Response Without KG(len)":201,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI just wanted to drill down on US sales and I was hoping you guys could give us some more color on sales results by distribution channel, and if there was any one channel that exceeded expectations last year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'organic sales', 'operating margin', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the information you have provided does not contain any details about US sales results by distribution channel or which channel may have exceeded expectations last year. Therefore, I cannot provide an oral response based on the information provided.",
+        "Response With KG(len)":41,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "distribution channel",
+            "sales and"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "distribution channel",
+            "sales and"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

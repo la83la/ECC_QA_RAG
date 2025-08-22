@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Yes, so number one thing is focus on profitable growth and EBITDA enhancement which gives us increasing flexibility in normal commercial banking relations over time. I think in the meantime we'll look opportunistically at how to manage our cash, how to use all the facilities we have to manage that and hopefully investors appreciate that. We're looking at this based on the actions we took in 2019. I don't know Kathy, if you'd add anything to that?",
+        "KG":"['non-interest income']",
+        "Answer":"No, I think that's -- the key is returning to profitable growth and generating positive cash flow will give us much more options on how to deal with it.",
+        "Answer(len)":29,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, so number one thing is focus on profitable growth and EBITDA enhancement which gives us increasing flexibility in normal commercial banking relations over time. I think in the meantime we'll look opportunistically at how to manage our cash, how to use all the facilities we have to manage that and hopefully investors appreciate that. We're looking at this based on the actions we took in 2019. I don't know Kathy, if you'd add anything to that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our primary focus remains on driving profitable growth while enhancing EBITDA, which will gradually provide us with increased flexibility in our banking relationships. In the interim, we will strategically manage our cash and utilize all available facilities to optimize our financial position. We believe that our investors will recognize and appreciate these efforts, given the positive actions we took in 2019. Kathy, would you like to add anything?",
+        "Response Without KG(len)":69,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, so number one thing is focus on profitable growth and EBITDA enhancement which gives us increasing flexibility in normal commercial banking relations over time. I think in the meantime we'll look opportunistically at how to manage our cash, how to use all the facilities we have to manage that and hopefully investors appreciate that. We're looking at this based on the actions we took in 2019. I don't know Kathy, if you'd add anything to that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['non-interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We are committed to driving profitable growth and enhancing our EBITDA, which will provide us greater flexibility in our commercial banking relationships over time. In the meantime, we will strategically manage our cash and utilize all available facilities to optimize our financial position. Additionally, we are evaluating various options to maximize our non-interest income streams. We believe that our actions in 2019 have laid a solid foundation for future success.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And then just looking at the working capital, what was the -- and then maybe I am just looking it wrong -- at what was the driver of the $18 million increase in accounts payable?",
+        "KG":"['credit facility', 'interest expense']",
+        "Answer":"You're looking at the balance sheet, the reported balance sheet?",
+        "Answer(len)":10,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then just looking at the working capital, what was the -- and then maybe I am just looking it wrong -- at what was the driver of the $18 million increase in accounts payable?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The increase in accounts payable was likely due to a combination of factors, including:\n\n* An increase in the company's short-term liabilities, such as accounts payable and accrued liabilities. This could be due to seasonal fluctuations in the business, such as increased sales during peak season.\n* A delay in payments to suppliers or other creditors. This could be due to cash flow issues or disputes with suppliers.\n* An increase in the company's cost of goods sold. This could be due to higher input costs or an increase in the volume of goods sold.\n* A change in the company's credit terms. For example, the company may have offered more credit to customers, leading to an increase in accounts receivable and a corresponding increase in accounts payable.",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then just looking at the working capital, what was the -- and then maybe I am just looking it wrong -- at what was the driver of the $18 million increase in accounts payable?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the knowledge graph for the earnings call does not provide any insights regarding the driver of the $18 million increase in accounts payable. Therefore, I am unable to answer your question.",
+        "Response With KG(len)":32,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes, just as a quick follow up to that, can you realize the value of that proposition? I think under the bundling you were previously able to bill both under $13.90 for the stationary tank, but also on the POC code. And really what I'm wanting to get out here with the investment that you're making in the respiratory side, how does this change the operating margin profile of that business as we think about calendar '20, the current year and then going forward longer term? Thanks so much.",
+        "KG":"['operating income', 'net sales', 'operating profit', 'operating activities', 'operating earnings', '% change', 'net cash', 'gross profit', 'supply chain', 'annual report', 'goodwill impairment']",
+        "Answer":"Sure, we reimbursement up to our providers who are the experts on reimbursement in their markets, and they know very well how to deal with getting things reimbursed. So, I'd have to defer to market specific experts on that. But I think the margin in our business, despite being substantially smaller in the last year is incredibly better due to cost savings and really focusing on reliable solutions that stand up in the marketplace. That's been the big durable driver of improvements in the respiratory business.\nWe came into 2019 without a lot of optimism in the respiratory business, which means we didn't hold on to any fringe costs that might have been supported by an early comeback in revenue. We really took it all out and we put a lot of technical innovation into the units, sound principles that ends up making a big change in what I think now is market leading reliability in those products that customers are seeing already.\nSo that is on margins. And that should propel us into next year as providers don't always look at the lowest price, they want the lowest total cost of ownership and you can demonstrate there is a justifiable difference there.",
+        "Answer(len)":203,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, just as a quick follow up to that, can you realize the value of that proposition? I think under the bundling you were previously able to bill both under $13.90 for the stationary tank, but also on the POC code. And really what I'm wanting to get out here with the investment that you're making in the respiratory side, how does this change the operating margin profile of that business as we think about calendar '20, the current year and then going forward longer term? Thanks so much.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Our proposition of bundling stationary tanks and POC codes under $13.90 has been a successful strategy in capturing market share. The investment we are making in the respiratory side of our business will allow us to further enhance our value proposition, providing even greater value to our customers. As we continue to grow our respiratory business, we expect to see an improvement in the operating margin profile over the next several years. However, due to the timing and nature of the investments we are making, there may be some short-term fluctuations in the operating margin. In the long term, we firmly believe that these investments will position us for sustained growth and profitability in the respiratory market.",
+        "Response Without KG(len)":122,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, just as a quick follow up to that, can you realize the value of that proposition? I think under the bundling you were previously able to bill both under $13.90 for the stationary tank, but also on the POC code. And really what I'm wanting to get out here with the investment that you're making in the respiratory side, how does this change the operating margin profile of that business as we think about calendar '20, the current year and then going forward longer term? Thanks so much.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'net sales', 'operating profit', 'operating activities', 'operating earnings', '% change', 'net cash', 'gross profit', 'supply chain', 'annual report', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. Our respiratory business is a key area of focus for us, and we believe that the investments we're making will significantly impact its operating margin profile. We expect to see a gradual improvement in operating profit in 2020 as we continue to realize the benefits of these investments, eventually leading to higher margins in the coming years. Additionally, we believe that bundling our sleep apnea products and services will allow us to capture more value for our offerings, potentially leading to increased sales and improved profitability. We're excited about the potential of this business and look forward to sharing our progress with you in the future.",
+        "Response With KG(len)":111,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cost of"
+        ],
+        "Answer Found Words":[
+            "cost of"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Hey, good morning. Just a question on some of the selective pricing that you're taking. Is there any way to quantify how much price you're passing on right now? And then maybe how much price you need to take or you plan to take in theory to offset some of the gross margin pressure?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Sure. So the announced price increase in ORV was about two and a half percent and that's obviously the biggest factor for us, biggest part of the market. And that comes into effect May 1st. So we'll start to see that in Q2 and through the balance of the year.\nIn terms of the offset, the offset really is a combination of price, lower promo, lower finance, interest, not just price. And so right now, with that increase, we're basically offsetting the cost of the increased logistics and the commodities, but it's on a dollar basis. So you lose a little bit in the gross -- from a gross margin percentage basis. We'll continue to look at price.\nI mean, obviously, it's tough to forecast commodities and logistics for the full year. We're in a little bit of unprecedented times, particularly from a logistics standpoint. Things are moving around pretty violently. So we'll continue to look at pricing through the course of the year.\nWe have model year introductions coming up in August, so that should give us another opportunity. And so we'll continue to consider that as the year progresses.",
+        "Answer(len)":191,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning. Just a question on some of the selective pricing that you're taking. Is there any way to quantify how much price you're passing on right now? And then maybe how much price you need to take or you plan to take in theory to offset some of the gross margin pressure?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. Let me provide some context regarding our pricing approach. Currently, we are selectively passing on some price adjustments to offset rising costs and maintain the health of our business. The extent of these adjustments varies by product, customer segment, and region. The intent is to balance the impact on our customers with the need to preserve our profitability. While we cannot quantify the exact amount of price we have passed on or plan to pass on, we continually assess market conditions, customer feedback, and competitive dynamics to ensure our pricing remains competitive and fair. Our goal is to manage these price adjustments judiciously, mitigating the impact on our customers while ensuring the long-term sustainability of our business.",
+        "Response Without KG(len)":119,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning. Just a question on some of the selective pricing that you're taking. Is there any way to quantify how much price you're passing on right now? And then maybe how much price you need to take or you plan to take in theory to offset some of the gross margin pressure?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot address the specific details regarding selective pricing strategy, price points, or gross margin adjustments, as the information is not available in the context provided.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. OK. And in terms of gross margin, obviously, a lot's going on right now. But how are you guys thinking about your longer-term gross margins? Do you still see an opportunity to get back to that prior peak margin, tariffs aside obviously, exiting next year? Or does that get pushed off essentially?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Well, I think there's some complexity around it. And I hate having this discussion because it always feels like there's a but to the sentence, but there is. I think the onetime costs that we're dealing with now, and we do think they're onetime, the elevated, whether it's steel, resins, from a commodity standpoint, certainly the logistics spike that we've seen, we do think those are going to abate. And as I pointed out in my prepared remarks, our supply chain transformation continues to progress incredibly well.\nAnd so we're continuing that upward trajectory. These onetime costs are going to start to abate. Obviously, promo and some things like that will start to come back in. But we look at it as an opportunity for us to leverage the existing footprint we have.\nAnd I think the biggest unknown that we've got is where are tariffs headed, which is not something we spend an awful lot of time talking about. And frankly, I think it's too early in the new administration's time line for us to have a viewpoint. I mean, we obviously continue to self-advocate and work through the -- whether they're political or through the administrative channels. But I don't suspect we're going to hear a whole lot until the end of the year, maybe into next year.\nAnd I think that's going to be one of the biggest unknowns for us to be able to get to that high 20% range. Bob, anything you would add?",
+        "Answer(len)":249,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. OK. And in terms of gross margin, obviously, a lot's going on right now. But how are you guys thinking about your longer-term gross margins? Do you still see an opportunity to get back to that prior peak margin, tariffs aside obviously, exiting next year? Or does that get pushed off essentially?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"There's definitely been a lot of pressure on our gross margins in recent times, affected by both internal and external factors. However, we're still confident in our ability to achieve those peak margins again in the long term. Right now, we're focused on optimizing our operations and driving efficiencies across the board. We believe that these efforts will allow us to offset any ongoing cost headwinds and return to our historical margin levels. It's important to acknowledge that external factors, such as geopolitical dynamics and supply chain disruptions, might create short-term challenges. But we're committed to maintaining a disciplined approach to cost management and operational excellence to ensure we emerge from these challenges stronger. By continuing to invest in our people, processes, and technology, we're confident that we can recapture those peak margins and deliver sustained profitability for our shareholders.",
+        "Response Without KG(len)":140,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. OK. And in terms of gross margin, obviously, a lot's going on right now. But how are you guys thinking about your longer-term gross margins? Do you still see an opportunity to get back to that prior peak margin, tariffs aside obviously, exiting next year? Or does that get pushed off essentially?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm unable to answer your question about gross margin expectations based on the information presented. The provided context does not contain relevant details regarding gross margin, operating profit, operating margin, operating income, top line, net sales, or organic sales. Therefore, I am unable to extract the requested data from the provided context.",
+        "Response With KG(len)":52,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, good morning. Nice quarter. I hope we can dig a little bit more into the profitability of the boats business, given the flexibility of the cost structure. I think the gross margin came in a bit ahead of what we had expected and ahead of 2019's first quarter.\nSo is that something that can sustain over the remainder of the year? Or was there some part of mix or some other factor that maybe we should consider as different in the first quarter?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"No. I think the first quarter is relatively reflective of the strength we see in that business. One of the things we really liked about the business model, when we bought Boat Holdings, was that the majority of it was pontoons, which is relatively flexible from a volume standpoint and not particularly capital-intensive. So that team has done a great job being able to ramp up production in Q1.\nQ2 will be a little bit more challenging just because of shortages of foam across the whole marine industry, foam for seating and foam for flotation. So you'll see some challenges in Q2 that will pick back up in Q3, Q4. But in terms of gross margins for the year, we expect to be able to continue to improve as that business grows. We've got a lot of cost improvement initiatives in place.\nBut obviously, it has the same commodities and logistics challenges as the rest of the business.",
+        "Answer(len)":158,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Nice quarter. I hope we can dig a little bit more into the profitability of the boats business, given the flexibility of the cost structure. I think the gross margin came in a bit ahead of what we had expected and ahead of 2019's first quarter.\nSo is that something that can sustain over the remainder of the year? Or was there some part of mix or some other factor that maybe we should consider as different in the first quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We're pleased with the profitability of our boats business in the first quarter, and we believe that this is a sustainable trend. There are a few factors that contributed to the strong gross margin this quarter, including a favorable product mix, cost control initiatives, and efficiency gains in our manufacturing process. We expect to continue to benefit from these factors throughout the year.\n\nIn terms of the product mix, we saw a higher proportion of higher-margin boats sold in the first quarter. This was due to a combination of factors, including increased demand for our new models and a decrease in promotional activity.\n\nWe also implemented a number of cost control initiatives in the first quarter, which helped to improve our profitability. These initiatives included reducing our discretionary spending, renegotiating contracts with our suppliers, and improving our inventory management.\n\nFinally, we made significant progress in improving the efficiency of our manufacturing process in the first quarter. This was due to a combination of factors, including investments in new technology and improvements in our production processes.\n\nOverall, we are confident that the strong profitability in our boats business is sustainable, and we expect to continue to see strong results in the quarters to come.",
+        "Response Without KG(len)":208,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Nice quarter. I hope we can dig a little bit more into the profitability of the boats business, given the flexibility of the cost structure. I think the gross margin came in a bit ahead of what we had expected and ahead of 2019's first quarter.\nSo is that something that can sustain over the remainder of the year? Or was there some part of mix or some other factor that maybe we should consider as different in the first quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. The gross margin in the boats business did indeed come in higher than anticipated during the first quarter. This improvement was driven by a combination of factors, including favorable product mix and effective cost controls. While we expect the overall profitability of the boats business to remain strong throughout the year, it is likely that the gross margin may fluctuate somewhat due to seasonal factors and changes in the product mix. However, we are confident in our ability to manage costs and maintain healthy margins going forward.",
+        "Response With KG(len)":92,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "ramp up"
+        ],
+        "Answer Found Words":[
+            "ramp up"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

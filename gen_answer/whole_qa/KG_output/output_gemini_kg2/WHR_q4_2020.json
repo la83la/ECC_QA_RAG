@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"So long term, what should that net cost number be as opposed to the 50 basis points?",
+        "KG":"['operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'cash flow', 'dividend yield', 'deferred balance']",
+        "Answer":"I mean -- and again it's -- Sam, I would come back to what we said at the global investor conference. Our aspiration will be, yeah, half a point to a point should be the net cost takeout, absent of raw material impact. And that's kind of the long-term expectation we should have of a business of our size.",
+        "Answer(len)":59,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo long term, what should that net cost number be as opposed to the 50 basis points?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, here is an oral response in English narrative format, without paragraphs:\n\n**Earnings Call Response**\n\nThank you for your question. Our long-term goal is to achieve a net cost number that is significantly lower than our current 50 basis points. We believe that this is achievable through a combination of factors, including:\n\n* **Improved efficiency:** We are continuously working to improve the efficiency of our operations, which will help to reduce our overall costs.\n\n* **Increased scale:** As we grow our business, we will be able to spread our fixed costs over a larger number of customers, which will also help to reduce our net cost.\n\n* **Innovative new products and services:** We are committed to developing innovative new products and services that will meet the needs of our customers and help them to save money.\n\nWe believe that these factors will allow us to achieve our long-term goal of a lower net cost number. Thank you for your question.\n\n**Additional Comments (Optional)**\n\n* We are confident that we can achieve our long-term goal of a lower net cost number.\n* We are committed to providing our customers with the best possible products and services at the lowest possible cost.\n* We believe that our focus on efficiency, scale, and innovation will allow us to achieve our goals.\n\nPlease note that this is just an example, and the actual response of a company executive may vary depending on the specific circumstances.",
+        "Response Without KG(len)":241,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo long term, what should that net cost number be as opposed to the 50 basis points?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'cash flow', 'dividend yield', 'deferred balance']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm afraid I cannot furnish insights into the long-term net cost number as I cannot find information about it based on the context you provided.",
+        "Response With KG(len)":25,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "raw material"
+        ],
+        "Answer Found Words":[
+            "raw material"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, thanks for the question. Just given all the moving pieces in free cash flow, what do you think the right way to think about long-term EBITDA to free cash conversion is?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Well, as we've always said, we see our long-term free cash flow goal around 5% to 6% of sales. So as we begin to exit this year, I think you start to look at a conversion that begins to get into the 85%-plus area. And again, I think 2020, as we mentioned, we still have some key onetime items that we need to do such as some legal settlements and other things. But once you get beyond that, we do expect to be in that 5% to 6% of sales as a free cash flow percentage.",
+        "Answer(len)":96,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, thanks for the question. Just given all the moving pieces in free cash flow, what do you think the right way to think about long-term EBITDA to free cash conversion is?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, here is an oral response in English narrative format:\n\n\"Thank you for your question. The long-term EBITDA to free cash flow conversion is a complex issue with several moving parts. There are a few key factors that we consider when thinking about this conversion. First, we look at our capital expenditures. We have a number of growth initiatives that require significant investment, and these investments can impact our free cash flow in the short term. However, we believe that these investments will ultimately lead to higher EBITDA and free cash flow in the long term. Second, we consider our working capital. We have been working to reduce our working capital as a percentage of revenue, and we believe that this will continue to be a source of free cash flow improvement. Third, we look at our taxes. Our effective tax rate can vary depending on a number of factors, including the mix of our earnings and the jurisdictions in which we operate. Finally, we consider our debt and other financial obligations. We have a number of debt obligations that require regular payments, and these payments can impact our free cash flow. We are committed to managing our debt and other financial obligations in a responsible manner. Overall, we believe that our long-term EBITDA to free cash flow conversion will be strong. We have a number of initiatives in place that we believe will drive EBITDA growth and free cash flow improvement. We are confident that we can continue to create value for our shareholders over the long term.\"",
+        "Response Without KG(len)":259,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, thanks for the question. Just given all the moving pieces in free cash flow, what do you think the right way to think about long-term EBITDA to free cash conversion is?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Understanding long-term EBITDA to free cash conversion requires considering various factors that impact cash flow. It's important to evaluate the company's capital investments, including those in property, equipment, and acquisitions, as these can affect cash flow in the short term. Additionally, changes in working capital, such as accounts receivable and payable, can impact cash flow. It's also crucial to consider the company's dividend policy and share repurchases, as these can directly affect cash flow. By assessing these factors and their impact on cash flow, we can gain insights into the long-term EBITDA to free cash conversion.",
+        "Response With KG(len)":96,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

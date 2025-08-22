@@ -1,0 +1,90 @@
+[
+    {
+        "Question":"Good morning, Frank. You mentioned that raws in some of your primary materials were up 40%-plus in the third quarter. That was significantly up from what it was in the second quarter. Can you talk about where you see that trending? What is of most particular concern for you in terms of raw material availability?",
+        "KG":"['operating profit', 'operating margin', 'gross margin', 'organic growth', 'gross profit']",
+        "Answer":"Sure. I can give you some examples, I think, Frank. First of all, we were starting to see some flattening out of raw material prices in certain resins and other categories, oil-related items until the onset of the Russian war on Ukraine. And that flattening out has changed, and things are once again, for geopolitical reasons, now looking like they might be heading up.\nSo it's anybody's guess as to where we'll be in the fourth quarter. I can give you some specifics just to put things in context. For instance, in consumer, aerosol cans year over year are up 66%. Alkyd resins are up 113%.\nAcrylic latex is up 41%. Monomers are up 86%. More appropriately to our industrial product lines, epoxy resins year over year are up 72%. MDI's up 106%.\nAnd so it's a litany of sad, higher increases in critical raw materials. We had seen a significant improvement in availability. Most of the force -- not all, but most of the force majeures that have been announced over the last 12 to 15 months had been rescinded. But once again, we're anticipating some challenges in certain resins, particularly some bio-based resins that we source in Europe and from India as a result of the disruptions from the Ukraine war.",
+        "Answer(len)":213,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, Frank. You mentioned that raws in some of your primary materials were up 40%-plus in the third quarter. That was significantly up from what it was in the second quarter. Can you talk about where you see that trending? What is of most particular concern for you in terms of raw material availability?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Good morning, everyone. Thank you for joining us today. I'd like to address the significant increase in raw material costs we experienced in the third quarter. As mentioned, we saw an average increase of over 40% compared to the second quarter. This was primarily driven by factors such as supply chain disruptions, geopolitical uncertainties, and rising energy prices.\n\nIn terms of raw material availability, our primary concern is securing a consistent supply of critical materials at competitive prices. We are actively working with our suppliers to mitigate these challenges, exploring alternative sourcing options, and implementing cost-saving measures to offset the impact on our margins.\n\nWhile we anticipate that raw material costs may remain elevated in the short term, we are confident in our ability to navigate these challenges and maintain our profitability. Our focus remains on driving operational efficiency, optimizing our supply chain, and implementing strategic pricing adjustments to minimize the impact on our customers.\n\nOverall, we remain optimistic about the long-term outlook for our business. Our commitment to innovation, customer satisfaction, and sustainable practices positions us well to navigate these current headwinds and continue delivering value to our stakeholders.\"",
+        "Response Without KG(len)":190,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, Frank. You mentioned that raws in some of your primary materials were up 40%-plus in the third quarter. That was significantly up from what it was in the second quarter. Can you talk about where you see that trending? What is of most particular concern for you in terms of raw material availability?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'gross margin', 'organic growth', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I am unable to answer your question as the provided context does not contain information on the terms requested.",
+        "Response With KG(len)":22,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw material"
+        ],
+        "in_A_not_in_Q":[
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "raw materials",
+            "raw material"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"This is Steven Haynes on for Vincent. Thanks for taking the question. I just want to ask a question on cash flow. Operating cash has been about $500 million year on year through the first nine months and it's mostly on working capital.\nSo could you just talk a little bit on how you're thinking about operating cash generation for the full year and if you're expecting kind of a big release of working capital in the fourth quarter?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Sure. You're absolutely right. Our operating cash flows were negatively impacted by working capital, largely driven by supply chain issues we've been discussing and inflation, quite honestly. We expect that this inflation is going to continue, and we're going to continue to purchase opportunistically where we can to help lock in availability and price.\nSo you may see some unusual relationships in working capital as it relates to cash flows for the next few quarters.",
+        "Answer(len)":75,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThis is Steven Haynes on for Vincent. Thanks for taking the question. I just want to ask a question on cash flow. Operating cash has been about $500 million year on year through the first nine months and it's mostly on working capital.\nSo could you just talk a little bit on how you're thinking about operating cash generation for the full year and if you're expecting kind of a big release of working capital in the fourth quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, Steven. Regarding operating cash generation, we've seen a steady $500 million year-over-year increase in the first nine months, primarily driven by working capital. As we approach the final quarter, we anticipate a more significant release of working capital, which would positively impact our overall cash flow position. This release is expected to be driven by a combination of factors, including the timing of customer payments, inventory management initiatives, and ongoing efforts to optimize our supply chain. We remain focused on enhancing our working capital efficiency and expect this release to contribute to a stronger cash flow performance in the fourth quarter. Our strategic initiatives to reduce inventory levels and improve payment terms with customers are also expected to have a positive impact on our cash flow generation. Overall, we are confident in our ability to deliver a solid cash flow performance for the full year, driven by the anticipated working capital release and our ongoing focus on operational efficiency.",
+        "Response Without KG(len)":160,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThis is Steven Haynes on for Vincent. Thanks for taking the question. I just want to ask a question on cash flow. Operating cash has been about $500 million year on year through the first nine months and it's mostly on working capital.\nSo could you just talk a little bit on how you're thinking about operating cash generation for the full year and if you're expecting kind of a big release of working capital in the fourth quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding our operating cash flow, we've seen a steady $500 million year-on-year through the first nine months, primarily driven by working capital. For the full year, we expect operating cash generation to remain strong. While we may not see a significant release of working capital in Q4, we anticipate a gradual improvement in cash flow from operations. Our focus remains on optimizing working capital management and driving operational efficiencies to enhance cash flow generation.",
+        "Response With KG(len)":75,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. And my last question is on the consumer business. So PPG expanded its relationship with Home Depot in primers and sealers and crafting paint and stains. And when you look at your market share at Home Depot or generally your big-box retail business, do you think your share is like flat or up or down? Can you tell?",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"I don't think we have lost any market share and there's no area where we can point to. The biggest challenge for us and for most people in the consumer markets as well as some of the basic architectural paint business is supply. And so we prided ourselves on fill rates of 98%, 99%. It's where we operated for a long time.\nAnd as a result of both the COVID disruption and supply chain challenges, fill rates have been significantly lower. And that's been a challenge for us, for others in our industry, and, quite candidly, when you go to one of the big retailers, for people in a lot of places. So the challenge is supply relative to raw material availability and costs and COVID-related disruptions much more so than market share challenges at this point. And we are expanding capacity in our consumer businesses to make sure as we put these disruptions behind us, that we can get back to those high fill rates and maintain market share and grow.",
+        "Answer(len)":172,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. And my last question is on the consumer business. So PPG expanded its relationship with Home Depot in primers and sealers and crafting paint and stains. And when you look at your market share at Home Depot or generally your big-box retail business, do you think your share is like flat or up or down? Can you tell?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll take that question. In terms of our market share at Home Depot and our broader big-box retail business, our analysis indicates that our market position has remained relatively stable. While there may be some minor fluctuations, our market share has generally held steady. This stability is a testament to the enduring strength of our brand, the quality of our products, and the strong relationships we've built with our retail partners.\n\nWe're continuously focused on maintaining and growing our market share through strategic initiatives and ongoing investments. By staying attuned to consumer trends, delivering innovative products, and strengthening our relationships with retailers, we aim to solidify our position as a leading provider of coatings and related products in the home improvement and DIY markets.",
+        "Response Without KG(len)":125,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. And my last question is on the consumer business. So PPG expanded its relationship with Home Depot in primers and sealers and crafting paint and stains. And when you look at your market share at Home Depot or generally your big-box retail business, do you think your share is like flat or up or down? Can you tell?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the context does not provide information related to PPG's market share in Home Depot, or about whether it is flat, up, or down. Therefore, I am unable to answer your question.",
+        "Response With KG(len)":32,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain",
+            "raw material"
+        ],
+        "Answer Found Words":[
+            "market share",
+            "supply chain",
+            "raw material"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

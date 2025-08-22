@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Yeah. I had a question about the earn out, so to speak. If in fact the reserves prove out in favor of NORCAL, in essence the reserve estimates that NORCAL -- NORCAL's position, will that be additional purchase price, the payment of some or all of the earn out?",
+        "KG":"['price target', 'gross margin']",
+        "Answer":"Yeah. I believe that will be additional purchase price with contingent consideration. Again, three years later, after the deal closes, paid six months thereafter. And, yeah, it would be contingent consideration on additional purchase price.",
+        "Answer(len)":35,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah. I had a question about the earn out, so to speak. If in fact the reserves prove out in favor of NORCAL, in essence the reserve estimates that NORCAL -- NORCAL's position, will that be additional purchase price, the payment of some or all of the earn out?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. The earn-out structure is designed to incentivize NORCAL's continued success and to align the interests of both companies. If the reserve estimates provided by NORCAL prove to be accurate and result in a favorable outcome, it could potentially trigger additional purchase price payments or the release of a portion or all of the earn-out. The specific terms of the earn-out, including the conditions and thresholds that need to be met, are outlined in the definitive agreements between the two companies. We are confident in NORCAL's capabilities and expertise, and we are excited about the potential upside that this earn-out structure presents. We believe it is a fair and equitable arrangement that benefits both parties involved.",
+        "Response Without KG(len)":116,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah. I had a question about the earn out, so to speak. If in fact the reserves prove out in favor of NORCAL, in essence the reserve estimates that NORCAL -- NORCAL's position, will that be additional purchase price, the payment of some or all of the earn out?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I'm unable to answer this question as the terms \"purchase price\", \"reserve\", \"earn out\", and \"earn out payment\" are not found in the given context. Thus, I don't have sufficient information to provide an accurate response.",
+        "Response With KG(len)":39,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "purchase price"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "purchase price"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

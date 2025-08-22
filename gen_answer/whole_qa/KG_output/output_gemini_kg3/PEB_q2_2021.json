@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"I'll just add that as a native Georgian, I know all about Jekyll. So you guys should have called me before you started bidding, but just a quick question on leisure. Maybe given some of the kind of anomalies in the macro environment where we think about stimulus this year, we think about pent-up demand coming out of COVID lockdowns last year. I mean what are the chances that leisure underperforms in 2022, if this year is indeed an anomaly? And then I'm also curious for what your guest satisfaction scores look like right now to the extent that labor bottlenecks are impacting service, especially at the resorts.",
+        "KG":"['net sales']",
+        "Answer":"Sure. So interesting question on leisure. We actually believe that leisure through next year will actually be stronger than this year. And if you think about it in our portfolio, even in Florida, the first quarter was terrible compared to '19. Southern California, in fact, the West Coast was closed for the most part, for the first three, four months of the year. And a large percentage of the population that's been vaccinated didn't really get vaccinated until May and June. And so, we think the robust nature of the desire to travel on the part of the leisure customer is going to continue. And I also think the stress of the environment, obviously, hasn't gone away yet with the rise of the Delta variant. We think that -- when we think about leisure on the road and the financial condition of the consumer, while there's been additional stimulus, the direct stimulus for our customer has probably been zero.\nIt's not the people traveling to our resorts who got $3,000 in pay. It's generally the upper upscale socioeconomic demographic. So given the robust nature of the economy, the Algolfact that it's more like later-cycle economic activity than early cycle, we really do think it's not only getting continue but it's likely to actually increase over the course of the next 12 to 18 months.",
+        "Answer(len)":224,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI'll just add that as a native Georgian, I know all about Jekyll. So you guys should have called me before you started bidding, but just a quick question on leisure. Maybe given some of the kind of anomalies in the macro environment where we think about stimulus this year, we think about pent-up demand coming out of COVID lockdowns last year. I mean what are the chances that leisure underperforms in 2022, if this year is indeed an anomaly? And then I'm also curious for what your guest satisfaction scores look like right now to the extent that labor bottlenecks are impacting service, especially at the resorts.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll address your questions on leisure performance and guest satisfaction scores.\n\nRegarding the possibility of leisure underperforming in 2022, we recognize that this year has been somewhat anomalous, with stimulus measures and pent-up demand driving strong leisure travel. However, we believe that leisure travel will continue to perform well in 2022, albeit at a more moderate pace. The underlying demand for leisure travel remains strong, and we are confident in our ability to capture this demand through our diverse portfolio of resorts and attractions.\n\nAs for our guest satisfaction scores, we have been closely monitoring them in light of the labor bottlenecks and their potential impact on service levels. While we have seen some pressure on scores in certain areas, overall, our guest satisfaction scores remain high. We are taking steps to address the labor challenges and minimize any disruption to our guests' experience. We are confident that we can maintain our high standards of service and continue to deliver exceptional guest experiences.",
+        "Response Without KG(len)":164,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI'll just add that as a native Georgian, I know all about Jekyll. So you guys should have called me before you started bidding, but just a quick question on leisure. Maybe given some of the kind of anomalies in the macro environment where we think about stimulus this year, we think about pent-up demand coming out of COVID lockdowns last year. I mean what are the chances that leisure underperforms in 2022, if this year is indeed an anomaly? And then I'm also curious for what your guest satisfaction scores look like right now to the extent that labor bottlenecks are impacting service, especially at the resorts.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot directly answer your questions on leisure performance and guest satisfaction scores due to the absence of relevant information in the context provided, I can assure you that our team is closely monitoring market trends, customer feedback, and macro-economic factors to ensure we are well-positioned to address any challenges or opportunities that may arise in the leisure segment. We remain committed to delivering exceptional experiences to our guests while maintaining operational efficiency and profitability.",
+        "Response With KG(len)":76,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "economic activity",
+            "compared to"
+        ],
+        "Answer Found Words":[
+            "economic activity",
+            "compared to"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

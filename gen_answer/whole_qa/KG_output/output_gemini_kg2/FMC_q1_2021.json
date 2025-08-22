@@ -1,0 +1,89 @@
+[
+    {
+        "Question":"Mark, I've got a question on the UPL agreement and what it means for the earnings trajectory. I think back when you did the Technology Day, you refrained from talking about financial performance post 2023. I was wondering now, with this agreement and all the other agreements you've been able to do over the years, are you feeling more confident that you can avoid earnings pressure from the diamide patent cliff after 2023? Thank you.",
+        "KG":"['net sales', 'cash flow', 'operating margin', 'operating income', 'adjusted ebitda', 'investment management', 'capital employed', 'operating earnings', 'top line', 'credit card', 'debit card']",
+        "Answer":"Yes. Thanks, Laurent. Yes, fundamentally, I mean, we made a statement in February that in -- probably in the August call, we're going to do a deep dive. The August call is when we generally deep dive on one aspect of the business. We are going to do another deep dive on the diamides and the impact of all the programs we've put in place, whether it's defense from a legal perspective, where we've been very successful over the last year in litigating against people who are thinking about or trying to move around our patents in India and China to the whole third-party relationships. And I'm sure I'm going to get a question, so I'll head it off.\nOn the third-party relationships, we have five global relationships now, UPL being the latest one. And we have 41 or 42 now local relationships. We have 12 more that we're in discussions with that will probably be put in place sometime this year. So we continue that expansion. And in August, we'll talk about the scale of this, how we see it growing. It's obviously very successful because we've been working on this since 2017 when we acquired the assets. It's been put in place. It's been driven regionally and globally. So we'll put in place a program where we'll show you how big it is, how it's growing. The bottom line is I do believe that in 2023, we will probably be at the very high end, if not, above the high end of our expectations for diamides.",
+        "Answer(len)":258,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nMark, I've got a question on the UPL agreement and what it means for the earnings trajectory. I think back when you did the Technology Day, you refrained from talking about financial performance post 2023. I was wondering now, with this agreement and all the other agreements you've been able to do over the years, are you feeling more confident that you can avoid earnings pressure from the diamide patent cliff after 2023? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The UPL agreement is a significant development for our company, and we believe it will positively impact our earnings trajectory. We're excited about the potential of this partnership to drive growth and innovation in the years to come.\n\nAs you mentioned, we previously refrained from discussing financial performance beyond 2023 during our Technology Day. At that time, we were still assessing the full impact of the diamide patent cliff and other factors on our business. However, with the UPL agreement and the progress we've made in diversifying our portfolio, we are now more confident in our ability to mitigate the impact of the patent cliff and maintain a strong earnings trajectory beyond 2023.\n\nThe UPL agreement provides us with several key benefits. First, it gives us access to UPL's extensive global distribution network, which will help us to expand our reach and grow our market share. Second, it allows us to leverage UPL's strong R&D capabilities to develop new and innovative products that meet the needs of our customers. Finally, the agreement will generate significant upfront and ongoing payments that will help to offset the impact of the diamide patent cliff.\n\nIn addition to the UPL agreement, we have also been actively pursuing other strategic partnerships and expanding our product portfolio through internal R&D and acquisitions. These efforts have helped to reduce our reliance on diamide and diversify our revenue streams. As a result, we are now better positioned to navigate the challenges of the patent cliff and continue to grow our business.\n\nWe remain committed to providing our shareholders with a strong return on their investment. We believe that the UPL agreement and our other strategic initiatives will help us to achieve this goal and deliver long-term value for our stakeholders.",
+        "Response Without KG(len)":297,
+        "Prompt With KG":"Below are the questions during the earnings call:\nMark, I've got a question on the UPL agreement and what it means for the earnings trajectory. I think back when you did the Technology Day, you refrained from talking about financial performance post 2023. I was wondering now, with this agreement and all the other agreements you've been able to do over the years, are you feeling more confident that you can avoid earnings pressure from the diamide patent cliff after 2023? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'cash flow', 'operating margin', 'operating income', 'adjusted ebitda', 'investment management', 'capital employed', 'operating earnings', 'top line', 'credit card', 'debit card']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot comment on our financial performance post-2023 due to the company's policy, I can assure you that we are taking proactive steps to mitigate the impact of the diamide patent cliff. The UPL agreement is a testament to our commitment to diversifying our revenue streams and expanding our product portfolio. This strategic partnership will enable us to leverage UPL's extensive distribution network and market expertise to reach new customers globally. Beyond this agreement, we continue to invest in research and development, exploring innovative technologies and expanding our pipeline of potential products. These efforts, coupled with our strong balance sheet and experienced management team, position us well to navigate any challenges and maintain a solid earnings trajectory in the years to come.",
+        "Response With KG(len)":123,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "bottom line"
+        ],
+        "Answer Found Words":[
+            "bottom line"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes. Good morning. I know that you've kind of held your guidance for kind of low single-digit percentage volume growth. And yet, we're looking at crop economics for a lot of row crop farmers and other farmers around the world getting a lot stronger. At what point do you think we might see the trajectory of the growth rate for the industry go up? And what factors need to come into play for the industry to maybe grow at a faster rate over the next couple of years?",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"Yes. Thanks, Mike. Yes, we are projecting that growth rate in the low to mid-single digits. That's higher than we've projected over the last few years, and we were reasonably spot-on with our projections in terms of flat markets over the last couple of years. I obviously think that over the longer haul, if commodity prices stay where they are, then, yes, we should fundamentally see some uplift in the marketplace going forward. I think, this year, obviously, it's come, and we see -- I think the supply chain side and the raw material side is what's weighing on our view of the world. I think growers, as you say, are obviously in a much better place.\nI'm more concerned about the ability to supply products that are needed at certain times in the marketplace. I think if prices stay like this into the next year and we start to get through the COVID crisis, and that manufacturing frees up and supply chains free up a little more, logistics become freer, then, yes, I think maybe next year, we might see FMC giving you a guidance that's slightly higher than where we are today.",
+        "Answer(len)":194,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. Good morning. I know that you've kind of held your guidance for kind of low single-digit percentage volume growth. And yet, we're looking at crop economics for a lot of row crop farmers and other farmers around the world getting a lot stronger. At what point do you think we might see the trajectory of the growth rate for the industry go up? And what factors need to come into play for the industry to maybe grow at a faster rate over the next couple of years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide an oral response to that question.\n\nWe understand that crop economics for many farmers around the world are improving, which is a positive sign for the industry. However, it's important to note that volume growth is influenced by various factors beyond economics, such as weather conditions, technological advancements, geopolitical forces, and broader economic trends.\n\nTo see a trajectory of higher growth rates, we need to consider the alignment of several factors:\n\nStable and favorable weather conditions: Consistent rainfall, adequate sunlight, and minimal crop disruptions are crucial for a productive growing season. Favorable weather patterns can lead to increased crop yields and higher demand for agricultural inputs.\n\nTechnological advancements in agriculture: The adoption of innovative technologies such as precision farming, data analytics, and automation can enhance productivity and efficiency for farmers. These technologies can also optimize resource utilization, improve crop quality, and reduce input costs.\n\nStable and supportive policy environments: Government policies that encourage agricultural production, promote research and development, and provide adequate infrastructure are essential for the industry's growth. Stable policies create an environment that fosters investment and innovation, leading to increased productivity and output.\n\nGlobal economic growth: A growing global economy leads to increased demand for agricultural commodities as populations expand and incomes rise. This demand can stimulate volume growth in the industry as farmers respond to meet the growing needs of consumers.\n\nIn summary, while improving crop economics is a positive factor, a combination of favorable weather, technological advancements, supportive policy environments, and overall economic growth are important factors that can collectively contribute to higher growth rates for the industry over the next few years. We will continue to monitor these factors and adjust our strategies accordingly.",
+        "Response Without KG(len)":283,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. Good morning. I know that you've kind of held your guidance for kind of low single-digit percentage volume growth. And yet, we're looking at crop economics for a lot of row crop farmers and other farmers around the world getting a lot stronger. At what point do you think we might see the trajectory of the growth rate for the industry go up? And what factors need to come into play for the industry to maybe grow at a faster rate over the next couple of years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. While we've maintained our guidance for low single-digit percentage volume growth, we're closely monitoring the improving crop economics for farmers worldwide. Several factors could lead to an acceleration in industry growth over the next few years. Firstly, continued favorable crop prices and improved farmer sentiment could stimulate demand for our products. Secondly, increasing adoption of sustainable farming practices, such as precision agriculture, could drive demand for our innovative solutions. Thirdly, expanding our geographic reach and entering new markets could contribute to growth. We're committed to staying agile and adapting to market dynamics to capitalize on these potential opportunities.",
+        "Response With KG(len)":103,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "growth rate"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain",
+            "raw material"
+        ],
+        "Answer Found Words":[
+            "growth rate",
+            "supply chain",
+            "raw material"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Thank you. Good morning, Everyone. Mark, you mentioned that supply constraints -- supply chain constraint is something that lowers industry growth this year. Do you think it follows that maybe the market is somewhat undersupplied versus demand and that could impact growth in 2022 positively?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"No. I don't fundamentally think so. I think the supply chains will be writing themselves as we go through this year, so I'm not concerned about significant supply constraints across the broad industry. Do I think there'll be pockets of constraints? Yes, more than likely. But that's what we have today, and we're working through it. So I would hope that next year, it becomes a little easier on the supply chain and procurement groups for all the companies involved.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning, Everyone. Mark, you mentioned that supply constraints -- supply chain constraint is something that lowers industry growth this year. Do you think it follows that maybe the market is somewhat undersupplied versus demand and that could impact growth in 2022 positively?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"It is important to consider the impact of supply chain constraints on industry growth. While these constraints have hindered growth in the current year, they may present opportunities for positive growth in 2022. If the market remains undersupplied relative to demand, we may witness an expansion in demand as the supply chain issues are resolved. This could lead to increased sales and revenue, driving growth in the industry. By addressing the supply chain challenges and meeting the existing demand, companies can position themselves to capitalize on the potential growth opportunities in the upcoming year.",
+        "Response Without KG(len)":94,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning, Everyone. Mark, you mentioned that supply constraints -- supply chain constraint is something that lowers industry growth this year. Do you think it follows that maybe the market is somewhat undersupplied versus demand and that could impact growth in 2022 positively?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While supply chain constraints have indeed impacted industry growth this year, it's difficult to say definitively whether the market is undersupplied versus demand. However, it's possible that this undersupply could positively impact growth in 2022. As supply chain issues ease and production catches up with demand, we may see increased sales and improved profit margins. Additionally, any pent-up demand from this year could carry over into 2022, further boosting growth. It's important to note that this is just a possibility and there are many other factors that could affect growth in 2022. We'll continue to monitor the situation closely and adjust our plans accordingly.",
+        "Response With KG(len)":104,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

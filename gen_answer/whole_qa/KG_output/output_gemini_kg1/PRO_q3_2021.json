@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"Got it. Okay, that's helpful. And then just one follow-up, Stefan, just on the free cash flow and profitability profile. Obviously, strong and you guys have been able to find a lot of -- you've always had a lot of leverage to pull and it sounds like you're pulling some of those on the operating expense side. So just curious, does this represent a paradigm shift in terms of process [Phonetic] for you guys, so we can expect to focus on free cash flow and profitability going forward, and then of the operating expense improvements that you cited, should we assume that those are more sustainable even as we emerge from the COVID situation? Thanks a lot.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Yeah. So, there has been a lot of work that's taking place by the teams around the company, and I think the ones that really impact our free cash flow, really have to do with the folks and teams that are working on the collections, and building a much better process around how we work with our customers on timely collections, and we've made a lot of improvements there. That's one area.\nThe other area is, I commented on, our gross revenue retention rates. So as those continue to get better, and as we guide into the 90s this quarter and 91% and then we move deeper into the 90s, going to 93% in Q4, that's also driving more cash. So, from a cash standpoint, we're executing on the cash opportunities better. But then the third dimension to that is, how we're doing on expense management and being more efficient, to your point, and that's also driving the EBITDA performance. And yeah, I think it's something that you see us working on -- as far up the income statement line is the cost of subscription. That has been an area that we've really focused on this year, and we've seen those margins improve throughout the year. But we're also looking at ways in which we can operate our business in a more efficient way. So, I think we want to continue to see progress on that.\nBut I will stop and say, we don't want to do anything that's going to hamper our growth opportunities. We still feel like there's a tremendous amount of growth ahead of us and we will continue to make those investments, a la what we're doing with our quota carrying personnel, and really going beyond where we were thinking we'd be at the end of the year, and making the investments where we see there's an opportunity. So, we'll continue to make those investments to fuel that top line, but always with an eye on making improvements on the bottom line as well.",
+        "Answer(len)":338,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Okay, that's helpful. And then just one follow-up, Stefan, just on the free cash flow and profitability profile. Obviously, strong and you guys have been able to find a lot of -- you've always had a lot of leverage to pull and it sounds like you're pulling some of those on the operating expense side. So just curious, does this represent a paradigm shift in terms of process [Phonetic] for you guys, so we can expect to focus on free cash flow and profitability going forward, and then of the operating expense improvements that you cited, should we assume that those are more sustainable even as we emerge from the COVID situation? Thanks a lot.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Our focus on free cash flow and profitability is not a paradigm shift but a continuation of our long-standing commitment to financial discipline. We have always strived to operate efficiently and generate strong cash flow, and we believe that this focus has been instrumental in our success. The operating expense improvements we have made are sustainable and will continue to benefit us as we emerge from the COVID-19 pandemic. We are confident that our strong cash flow and profitability will allow us to continue to invest in our business, drive growth, and reward our shareholders.",
+        "Response Without KG(len)":100,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Okay, that's helpful. And then just one follow-up, Stefan, just on the free cash flow and profitability profile. Obviously, strong and you guys have been able to find a lot of -- you've always had a lot of leverage to pull and it sounds like you're pulling some of those on the operating expense side. So just curious, does this represent a paradigm shift in terms of process [Phonetic] for you guys, so we can expect to focus on free cash flow and profitability going forward, and then of the operating expense improvements that you cited, should we assume that those are more sustainable even as we emerge from the COVID situation? Thanks a lot.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let me address your questions regarding free cash flow, profitability, and operating expenses. It's true that we've been able to find leverage and pull on various expense levers. This does reflect a shift in our paradigm, as we're now placing greater emphasis on free cash flow and overall profitability going forward. The operating expense improvements we've made are largely sustainable, even as we emerge from the challenges posed by COVID-19.",
+        "Response With KG(len)":71,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "bottom line",
+            "top line"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "bottom line",
+            "top line"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Okay, great. And then moving on with the cash flow question. How are you thinking about -- and I know it's early, but how are you thinking about cash flow next year as travel returns? Is there any chance for breakeven free cash flow next year, or maybe give us a sense of what are the puts and takes that could kind of get you into that kind of key breakeven level next year?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Yeah. So Josh, I don't think we'll be getting quite to breakeven next year but what we have signaled in the past is that, we'll be approaching that by the time we end 2022 and looking for a free cash flow breakeven year in 2023. But, our goal is to consistently improve, to show progress from last year to this year and then this year to next year. But I don't think we'll get all the way there in 2022.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, great. And then moving on with the cash flow question. How are you thinking about -- and I know it's early, but how are you thinking about cash flow next year as travel returns? Is there any chance for breakeven free cash flow next year, or maybe give us a sense of what are the puts and takes that could kind of get you into that kind of key breakeven level next year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll address the cash flow question. While it's still early to make definitive statements, we're optimistic about our cash flow prospects as travel rebounds in the coming year. The resurgence of travel demand will undoubtedly bolster our revenue streams, leading to improved cash flow. While breakeven free cash flow is certainly a possibility, it depends on various factors, including the pace of the travel recovery, cost optimization initiatives, and strategic investments.\n\nOur cost optimization efforts have been instrumental in reducing expenses and improving our financial resilience. We anticipate continuing these initiatives to maintain our cost structure as we scale up operations. Additionally, we'll focus on optimizing our pricing strategy to maximize revenue generation while delivering value to our customers.\n\nStrategic investments will also play a role in determining our cash flow trajectory. We'll continue to invest in our network, technology, and customer experience to enhance our competitive position and drive long-term growth. While these investments may impact cash flow in the short term, they're essential for securing our future success.\n\nOverall, we're cautiously optimistic about achieving breakeven free cash flow in the coming year. We'll remain agile in our approach, monitoring market conditions and adjusting our strategies as needed to optimize our financial performance.",
+        "Response Without KG(len)":205,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, great. And then moving on with the cash flow question. How are you thinking about -- and I know it's early, but how are you thinking about cash flow next year as travel returns? Is there any chance for breakeven free cash flow next year, or maybe give us a sense of what are the puts and takes that could kind of get you into that kind of key breakeven level next year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. It is still too early for us to provide specific guidance on our cash flow for next year. However, we can share some of the factors that will impact our cash flow. We expect travel demand to continue to recover in 2023, which will drive an increase in our revenue. We are also focused on improving our cost structure, which will help to offset some of the impact of higher fuel prices. We also plan to continue investing in our business, including new aircraft and technology. As a result, we expect our cash flow to improve in 2023, but we are not yet in a position to say whether we will achieve breakeven free cash flow.",
+        "Response With KG(len)":121,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,48 @@
+{
+  "OXM_q4_2020.txt": {
+    "0": {
+      "question": "Good afternoon, and thanks for taking our questions. So with inventory being down about 19%, I'm wondering how much of that is planned versus, how much is due to any impact from the supply chain disruptions? And similarly, how are you thinking about inventory orders and levels through '21?",
+      "answer": [
+        "We've had very little interruption. I know there's been a lot of things going on the supply chain out there, but we've had very minor delays. A lot of Lilly's product comes from the East Coast, which has been less impacted. And Tommy actually get some shifting of products, and we were really bringing a lot less for spring. So that really has not been a major issue for us so far, and we're watching that situation. We believe with our enterprise order management systems and some really more disciplined inventory management that we can operate during the year at lower inventories than we have in the past, and still generate a healthy sales. So I think we just expect to be more efficient on the inventory going forward."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "price target",
+        "market share",
+        "operating margin",
+        "public sector"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Got it. And then I believe that in 2019, the Tommy operating margin was 8.3%; Lilly, I think at 18.3%; Southern Tide, is just under 13%. Is there anything that prevents you from getting back to those levels?",
+      "answer": [
+        "No. We certainly would expect especially in Tommy and Southern Tide's case to get above those, not in '21. '21, we're doing -- the top line is just something that -- brands don't have the top line getting there yet. But when the top line gets back to '19 levels, we would certainly expect higher operating margins, especially both the Tommy Bahama and Southern Tide. And not saying it's not possible at Lilly, but Lilly is already very, very high."
+      ],
+      "KG_terms": [
+        "operating income",
+        "tax rate",
+        "operating profit"
+      ],
+      "question_terms": [
+        "operating margin"
+      ],
+      "answer_terms": [
+        "top line"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "top line"
+      ]
+    }
+  }
+}

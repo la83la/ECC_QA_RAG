@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hey, good afternooon, guys. Congrats on the quarter. I guess, Britt, my question is the medical segment operating income raise was pretty significant even if you back out COVID. Can you just dissect for us that outperformance and how should we be thinking about the sustainability of earnings in that segment past 2022?",
+        "KG":"['goodwill impairment', 'asset management', 'cash flow', 'operating profit']",
+        "Answer":"Yeah. Thanks for the question, Brian. Maybe I'll just start. Just to remind you, since fiscal '19, this business has grown at 10% from an adjusted operating profit perspective on the core basis outside of COVID programs.\nSo we've seen strong growth in this business now for a number of years. It's one of our higher-margin segments. We have very strong positions across the primary care segment of the business. And across all alternate sites, our Extended Care business has grown nicely over time as well.\nWe've added a lot of capabilities and investment over time, whether that be acquisitions to position us well in the lab. We've seen private brand be an important component, and we've seen growth in Rx as well. So we've got a lot of capabilities across the entire alternate site. We've invested in these capabilities over time.\nIt's positioned us well not only from a core perspective, but certainly now, as COVID has taken on, we've been in a really good position to handle the kitting and the storage programs as well.",
+        "Answer(len)":177,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good afternooon, guys. Congrats on the quarter. I guess, Britt, my question is the medical segment operating income raise was pretty significant even if you back out COVID. Can you just dissect for us that outperformance and how should we be thinking about the sustainability of earnings in that segment past 2022?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. Our medical segment's operating income growth was indeed impressive, even excluding COVID-19's impact. This outperformance can be attributed to several key factors. Firstly, our focus on innovation and new product launches has been paying off. Several of our recently introduced products have gained traction in the market, contributing to revenue growth. Secondly, our cost management initiatives have been effective in optimizing our operations and driving efficiency. We've also benefited from a favorable product mix, with higher-margin products gaining traction. As for the sustainability of these earnings, we are confident in the long-term prospects of our medical segment. The demand for medical products and services is expected to grow steadily in the coming years. We will continue to invest in research and development to maintain our innovative edge and expand our product portfolio. We are also focusing on expanding our geographic reach and exploring new markets for our products. Furthermore, we are committed to operational excellence and maintaining a lean cost structure. While the exact level of earnings growth may vary quarter-to-quarter, we believe that the medical segment is well-positioned for continued success and sustainable earnings in the years to come.",
+        "Response Without KG(len)":195,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good afternooon, guys. Congrats on the quarter. I guess, Britt, my question is the medical segment operating income raise was pretty significant even if you back out COVID. Can you just dissect for us that outperformance and how should we be thinking about the sustainability of earnings in that segment past 2022?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['goodwill impairment', 'asset management', 'cash flow', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question regarding the medical segment's operating income growth. The outperformance in this segment can be attributed to several factors. Firstly, we witnessed a healthy demand for our medical devices and equipment, driven by the resumption of elective procedures and the ongoing need for COVID-19-related products. Additionally, our cost control initiatives, including strategic sourcing and operational efficiency improvements, contributed positively to profitability. Looking ahead, we expect the medical segment's earnings to remain robust. The aging population and increasing prevalence of chronic diseases will continue to drive demand for our products. Furthermore, we are committed to investing in research and development to introduce innovative products and expand our market presence.",
+        "Response With KG(len)":112,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating profit"
+        ],
+        "Answer Found Words":[
+            "operating profit"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

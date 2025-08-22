@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Great, that's really helpful. If I could just sneak one more in, Leslie, I know expenses has always been a little bit volatile, especially with comp and other moving pieces. Outside of technology spend which I get that is an important investment for the bank. Is this kind of one 18.5% a good run rate? Or should we expect something a little bit higher going forward?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"I would say, overtime, that's probably going to creep up a little bit. Tom and Raj both refer to, hiring we're doing of some producers. Do I think that's going to materially move the needle on that run rate in the near-term? No. But we are seeing that. However, on the flipside, that should also lead to more than that much.\nThese people, if they're under keeper, they're not going to be here long so that should lead to an increase in revenue offsetting it. But I would say there is going to be a little bit of upward pressure on comp because we are actively hiring.\nAnd I think the other thing that's going on in the comp number right now. Our variable compensation accruals have been increased over the prior year, again, in anticipation of a strong second half and a pickup in revenue. So that's actually great news.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat, that's really helpful. If I could just sneak one more in, Leslie, I know expenses has always been a little bit volatile, especially with comp and other moving pieces. Outside of technology spend which I get that is an important investment for the bank. Is this kind of one 18.5% a good run rate? Or should we expect something a little bit higher going forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. It's important to note that our expense structure can vary due to several factors, including compensation, technology investments, and other operational costs. While we are committed to managing our expenses prudently, it's difficult to provide a precise run rate for the future.\n\nOur technology investments are a strategic priority, and we believe they are essential for driving long-term growth and efficiency. These investments may impact our expense structure in the short term, but we expect them to generate significant benefits over time.\n\nIn terms of compensation, we are committed to attracting and retaining top talent to support our business goals. This may result in fluctuations in our compensation expenses. Additionally, external factors such as market conditions and regulatory changes can also impact our expense structure.\n\nOverall, we believe that our current expense level is appropriate given our strategic priorities and the current market environment. We will continue to monitor our expenses closely and make adjustments as needed to ensure that we are operating efficiently and effectively.",
+        "Response Without KG(len)":171,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat, that's really helpful. If I could just sneak one more in, Leslie, I know expenses has always been a little bit volatile, especially with comp and other moving pieces. Outside of technology spend which I get that is an important investment for the bank. Is this kind of one 18.5% a good run rate? Or should we expect something a little bit higher going forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly. Our expenses have indeed shown some volatility, particularly with compensation and other variables. Excluding technology-related investments, the 18.5% mark should not be considered a definite run rate. We anticipate some fluctuations in the future. We remain committed to managing expenses prudently while continuing to invest in strategic initiatives that drive growth and enhance customer satisfaction. Our goal is to achieve a balance that supports both profitability and long-term success.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. And then Raj, in terms of maybe a high-level commentary, you mentioned that the runoff I guess in the New York multifamily is probably nearing an end point here. A broader view of that as an asset class here or do you think that will eventually begin to grow again? And maybe just your view of just New York multifamily in general at this point.",
+        "KG":"['structured finance', 'investment grade', 'cash management']",
+        "Answer":"I mean it's a very wholesale lease asset class. And it's very hard to generate deposits. And you would think it will be easier than it really is. And we just saw it compete with some banks that for them, that's the only asset class, which makes it hard to compete with. It is -- overall, the New York market obviously has suffered more in this downturn than, let's say, Florida, which also applies to this asset class. So I'm still not very bullish on New York multifamily as a class in class. I would not want it to grow, but at least not very meaningfully.\nWhat we will be left with are core relationships where we have deposits, we have the entire relationship and it's not just loans that we bought from our broker. So if we can grow that business, of course, we would want to grow it. But it is such a wholesale broker-driven industry that to have real sort of substantive growth measured in billions of dollars, you really have to go through the broker channel and really think of this as almost buying bonds. That's the only way you can really get a lot of growth. So I don't suspect that we will end up with a lot of growth in the New York multifamily, but I think it will always happen as an asset class and stable in kind of the form that it is in right now.",
+        "Answer(len)":244,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then Raj, in terms of maybe a high-level commentary, you mentioned that the runoff I guess in the New York multifamily is probably nearing an end point here. A broader view of that as an asset class here or do you think that will eventually begin to grow again? And maybe just your view of just New York multifamily in general at this point.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. The runoff in the New York multifamily market has been a significant factor in our recent performance. The combination of rent regulation, rising costs, and changing tenant preferences has created a challenging environment for landlords. As a result, we've seen a decline in the number of available units and an increase in vacancy rates. However, we believe that the market is nearing an inflection point. The recent passage of the rent regulation reform bill is a positive step, and we're seeing signs that the market is starting to stabilize. In addition, the continued growth of the city's population and economy should support demand for rental housing in the long term. While we remain cautious in the near term, we're optimistic about the future of the New York multifamily market. We believe that the current challenges are temporary and that the market will eventually return to growth. In the meantime, we're focused on managing our portfolio effectively and taking advantage of opportunities as they arise.",
+        "Response Without KG(len)":165,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then Raj, in terms of maybe a high-level commentary, you mentioned that the runoff I guess in the New York multifamily is probably nearing an end point here. A broader view of that as an asset class here or do you think that will eventually begin to grow again? And maybe just your view of just New York multifamily in general at this point.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['structured finance', 'investment grade', 'cash management']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the context does not mention anything about structured finance, investment grade, or cash management, so I cannot extract an appropriate answer to your question.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "asset class"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "asset class"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

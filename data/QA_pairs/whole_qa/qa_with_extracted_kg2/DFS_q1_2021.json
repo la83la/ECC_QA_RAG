@@ -1,0 +1,34 @@
+{
+  "DFS_q1_2021.txt": {
+    "0": {
+      "question": "Okay. And if I could squeeze one in for, John. You mentioned in answer to the prior question or two ago around the total expense outlook that you're thinking about for the full-year 2021. And I think you mentioned that you're expecting 2021 to come in similar to the end of '20 and then from there as we look to '22 and beyond, migrate back toward like the high-30s. Could you just give us some color as to the end of '20 expense ratio that you're thinking about? Because there's a couple of different ways you could place based on one-timers? Is that a run rate that's north of 40% on the efficiency side, maybe you can help us understand your sizing there?",
+      "answer": [
+        "Yeah. So, we used a GAAP basis on that. And so, the one-timers that were included in an underlying number that actually we didn't publish but we called out the underlying numbers. It was about $200 million. So, the operating efficiency is going to be dependent upon what we see in terms of loan growth, payment rate and new account generation, which, as Roger said, and I'll echo the comments, we're very positive about how we're positioned to drive growth in -- especially in the second half of the year as the payment rate abates a bit. So, what you can expect here and I'm trying to provide as much details as I can, is that, outside of the marketing investments we talked about, some select investments in data and analytics we're looking to keep all other costs flat. And we're going to manage that envelope as we see opportunities, but we'll be able to use that as a jumping off point to drive further improvements and efficiencies in '22 and beyond."
+      ],
+      "KG_terms": [
+        "profit margin",
+        "pretax profit margin",
+        "operating income",
+        "operating earnings",
+        "combined ratio",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "expense ratio",
+        "run rate"
+      ],
+      "answer_terms": [
+        "operating efficiency"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "operating efficiency"
+      ]
+    }
+  }
+}

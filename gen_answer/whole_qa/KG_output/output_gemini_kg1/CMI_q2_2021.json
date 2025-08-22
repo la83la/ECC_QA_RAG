@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hi. Good morning. I'm trying to think about the supply chain and your ability to react to with pricing. When you look at the second half of the year, and you sort of made a comment we should expect continued constraints through the end of the year. What are you hearing from the supply chain about the early part of 2022 that makes you feel more comfortable, and your ability to price into that market in 2022?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yeah David, Jennifer here. I'll comment a little bit about, what we're seeing right now. Mark and Tom, and it's happening across the industry, supply chain and really ramping up to keep up with the demand we see in this aftermarket has paced our ability to supply it. Just -- our teams have done a phenomenal job working closely with customer's suppliers and to minimize that impact to deliver the results that we did in the second quarter. We see that easing in many places quarter-over-quarter, so improving through the back half of the year and into 2022. Microprocessors, like others in our industry and other industries continues to be the biggest constraint. Our demands are relatively small in the broader picture of microprocessor supply. And we had expected to see some improvement in June. With COVID in Malaysia, that's delayed slightly. But that, we think, will ease in the second half of the year. So we're -- see an improvement in the second half end markets as we see the supply chains ease. From a price perspective, right now, we're anticipating our price to cost to be 30 basis points favorable for this year. And that is down from 40 basis points to 50 basis points positive in our prior guidance really because of those increased costs that we're seeing in materials, logistics and premium freight. And we are working to mitigate that with some of our contractual things on the material side, hedging and also looking at pricing and surcharges where possible and first and aftermarket. So we won't comment more on 2022 at this point, but we do expect to see some improvements both in cost coming down and getting some more recovery into the second half of the year.",
+        "Answer(len)":293,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning. I'm trying to think about the supply chain and your ability to react to with pricing. When you look at the second half of the year, and you sort of made a comment we should expect continued constraints through the end of the year. What are you hearing from the supply chain about the early part of 2022 that makes you feel more comfortable, and your ability to price into that market in 2022?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Looking towards the second half of this year and beyond, we anticipate ongoing supply chain constraints, potentially extending through the end of the year. However, as we move into early 2022, there are positive indications and signals from our supply chain partners that give us increased confidence. We are actively engaging with our suppliers to secure the necessary components and materials, and we are exploring alternative sourcing options to mitigate potential disruptions. By diversifying our supply chain and implementing proactive strategies, we aim to minimize the impact of these challenges and ensure a steady flow of products to meet the evolving demands of our customers. Additionally, we are evaluating pricing adjustments to reflect fluctuating costs and market dynamics, ensuring that we strike a balance between affordability and the sustainability of our operations. We remain committed to providing our customers with the highest quality products and services while navigating these supply chain complexities.\"",
+        "Response Without KG(len)":152,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning. I'm trying to think about the supply chain and your ability to react to with pricing. When you look at the second half of the year, and you sort of made a comment we should expect continued constraints through the end of the year. What are you hearing from the supply chain about the early part of 2022 that makes you feel more comfortable, and your ability to price into that market in 2022?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our ability to respond to supply chain challenges through pricing in the second half of the year is contingent upon several factors. While constraints are expected to persist, we are monitoring market trends closely. We are actively engaging with suppliers to secure necessary resources and adjust our pricing strategies accordingly. Although the early part of 2022 might still pose some supply chain uncertainties, we remain optimistic about our ability to adapt and mitigate their impact. By maintaining open communication with our suppliers and continuously evaluating market conditions, we aim to maintain a competitive position and minimize disruptions to our operations.",
+        "Response With KG(len)":100,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

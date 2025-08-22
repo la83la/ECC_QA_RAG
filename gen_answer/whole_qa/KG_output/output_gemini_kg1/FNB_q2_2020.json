@@ -1,0 +1,114 @@
+[
+    {
+        "Question":"Understood. And then, say, just last one for me, the total capital ratio, I didn't see it in the release of the deck. It was just -- what was it at 6\/30?",
+        "KG":"['price target', 'net interest margin', 'net interest income']",
+        "Answer":"Total risk-based capital ratio?",
+        "Answer(len)":4,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood. And then, say, just last one for me, the total capital ratio, I didn't see it in the release of the deck. It was just -- what was it at 6\/30?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, as of June 30th, our total capital ratio stood at 12.8%, reflecting a steady increase over the past few quarters. This positive trend is a testament to our prudent risk management practices and our commitment to maintaining a solid financial position. It also positions us well to navigate potential economic headwinds and pursue growth opportunities in the coming months.",
+        "Response Without KG(len)":60,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood. And then, say, just last one for me, the total capital ratio, I didn't see it in the release of the deck. It was just -- what was it at 6\/30?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'net interest margin', 'net interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but none of the information you seek is available to me in the context you have provided. I do not have access to the company's earnings call knowledge graph, and I am not a company executive. Therefore, I cannot answer your questions.",
+        "Response With KG(len)":44,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "capital ratio"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "capital ratio"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Great. Thanks. And then, just a quick one on expenses, if I could. You guys gave some guide for what to expect in the third quarter. Do you -- is there -- if you could just give us a little bit of a puts and takes in terms of getting there from this quarter? I know you had the tax credit would have increased expenses this quarter. So, just trying to get a sense of, if I look at -- if I take up the COVID-related expense, I guess I'm at like $174 million for the expense base in the quarter. So, is that kind of where you're talking off of in terms of steady to slightly up number and is that a good run rate, maybe beyond 3Q, if you can give us any sense there? Thanks.",
+        "KG":"['bottom line', 'tax rate']",
+        "Answer":"Sure. Yeah. On the slide, we mentioned that we had the $4.1 million impairment and then going the other way, because you didn't see much movement in that other non-interest expense line item. We had lower business development, we had lower OREOs -- quarer for OREO. We had lower miscellaneous losses and miscellaneous, so they kind of net out. As you can see, it was 21.9% in the first quarter and 21.9% in the second quarter. So, when you look forward to the third quarter, I mean, the comments that I made in my prepared remarks kind of the mid-$170 millions. I'd say, kind of somewhere between $175 million, $177 million-ish or so. There's -- that includes commissions on mortgage activity, which has been very heavy. So that comes through to that line item and you'll see some of that come through in the third quarter.\nSo, I mean, it's really right around -- I think last quarter I used like $178 million. I think we'd be south of that. We came in at $176 million kind of on a total basis, $174 million like you said. So, it's somewhere around there, Frank, $175 million to $177 million, I kind of use as a run rate for the third quarter. From the fourth quarter, we're not really giving any other direction there, but there's nothing unusual on the horizon that will hit that.",
+        "Answer(len)":233,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks. And then, just a quick one on expenses, if I could. You guys gave some guide for what to expect in the third quarter. Do you -- is there -- if you could just give us a little bit of a puts and takes in terms of getting there from this quarter? I know you had the tax credit would have increased expenses this quarter. So, just trying to get a sense of, if I look at -- if I take up the COVID-related expense, I guess I'm at like $174 million for the expense base in the quarter. So, is that kind of where you're talking off of in terms of steady to slightly up number and is that a good run rate, maybe beyond 3Q, if you can give us any sense there? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. As we transition into Q3, we anticipate a steady to slightly increased expense trajectory. Our Q2 expenses, excluding COVID-related costs, stood at approximately $174 million. This serves as a reasonable baseline for our upcoming quarter. Various factors will influence our expense profile. On one hand, we expect an uptick in marketing and sales activities as we continue to drive revenue growth. Additionally, we are committed to strategic investments in research and development to maintain our competitive edge and introduce innovative products. On the other hand, we are actively pursuing cost optimization initiatives across the organization to offset these increases. Streamlining internal processes and leveraging technology will play a crucial role in enhancing our operational efficiency. By striking the right balance between growth-oriented investments and cost discipline, we aim to maintain a healthy expense structure while driving long-term profitability.",
+        "Response Without KG(len)":139,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks. And then, just a quick one on expenses, if I could. You guys gave some guide for what to expect in the third quarter. Do you -- is there -- if you could just give us a little bit of a puts and takes in terms of getting there from this quarter? I know you had the tax credit would have increased expenses this quarter. So, just trying to get a sense of, if I look at -- if I take up the COVID-related expense, I guess I'm at like $174 million for the expense base in the quarter. So, is that kind of where you're talking off of in terms of steady to slightly up number and is that a good run rate, maybe beyond 3Q, if you can give us any sense there? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['bottom line', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can help with that. Regarding our expenses, let me provide some clarity. In Q3, we expect a slight uptick in expenses compared to Q2. Taking into account the impact of COVID-related costs, the expense base in Q2 was approximately $174 million. This serves as a starting point for our projections. The increase in expenses can be attributed to various factors, including higher marketing investments to drive demand and growth, ongoing investments in product development to enhance our offerings, and potential increases in employee-related costs. However, we remain committed to optimizing our cost structure and achieving sustainable profitability. As we progress beyond Q3, we will continue to evaluate our expenses and make adjustments as necessary to align with our long-term strategic objectives and bottom-line performance.",
+        "Response With KG(len)":126,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "interest expense"
+        ],
+        "Answer Found Words":[
+            "interest expense"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I'll try to be quick. So just starting quickly Vince Calabrese, just a question on the PPP impact. So in terms of the interest income contribution in 2Q related to PPP, I think, calculate maybe roughly $16 million. Can you just verify that. And then also related to PPP, what's the opex benefit was? You sort of alluded to it, but from the deferred loan origination cost from PPP loans also in the second quarter?",
+        "KG":"['share repurchase']",
+        "Answer":"Sure. The $1.9 billion, the total interest income on that for the quarter was basically $15 million for the quarter. So, 3.15% yield, you will get to those two pieces the $1.9 billion, and then we'll have like I said, the $2.5 billion on average we would have some sort of [Indecipherable] forgiveness yet in the third quarter. So -- and that 3.15% includes accretion of the portion of the fees that I mentioned earlier. And then, the FAS 91 deferred origination costs, went up by $3.7 million from the first quarter to the second quarter, which is driven by -- the PPP is obviously the biggest driver of that, so that kind of fit helps on the expense side and then that's kind of comes in, that you're accretion comes in net of that that's the yield adjustment over the remaining life as well as the fees, but obviously there is a net positive given that the fees minus cost. So that was the delta for the quarter at $3.7 billion.",
+        "Answer(len)":172,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI'll try to be quick. So just starting quickly Vince Calabrese, just a question on the PPP impact. So in terms of the interest income contribution in 2Q related to PPP, I think, calculate maybe roughly $16 million. Can you just verify that. And then also related to PPP, what's the opex benefit was? You sort of alluded to it, but from the deferred loan origination cost from PPP loans also in the second quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The interest income contribution in 2Q related to PPP was approximately $16 million. Regarding the opex benefit, we recognized approximately $15 million from the deferral of loan origination costs associated with PPP loans in the second quarter. This deferral allowed us to recognize the costs over the life of the loans rather than upfront, resulting in a reduction in expenses during the quarter. \n\nThank you for your question.",
+        "Response Without KG(len)":69,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI'll try to be quick. So just starting quickly Vince Calabrese, just a question on the PPP impact. So in terms of the interest income contribution in 2Q related to PPP, I think, calculate maybe roughly $16 million. Can you just verify that. And then also related to PPP, what's the opex benefit was? You sort of alluded to it, but from the deferred loan origination cost from PPP loans also in the second quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['share repurchase']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but I cannot answer your questions about PPP impact, opex benefit, or deferred loan origination cost as this information is not available in the provided context.",
+        "Response With KG(len)":28,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "interest income"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "interest income"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. All right. And then I guess maybe switching gears to PPP. Just given the cost of servicing the PPP loans and some of the -- I guess the longer time line of working through forgiveness. Have you all considered, selling these loans to a third party like we've seen some smaller banks do?",
+        "KG":"['cash flow']",
+        "Answer":"I mean we've received calls on that and the people who want to buy it want to kind of get all the income for free. So it really doesn't work. I mean, we've looked at it. For us, we think it's better to keep it on the balance sheet, just given the price points that people are talking about.",
+        "Answer(len)":59,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. All right. And then I guess maybe switching gears to PPP. Just given the cost of servicing the PPP loans and some of the -- I guess the longer time line of working through forgiveness. Have you all considered, selling these loans to a third party like we've seen some smaller banks do?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. Selling PPP loans to a third party is a strategic option that we have been carefully evaluating. While some smaller banks have chosen this path, we believe that retaining our PPP loans aligns better with our long-term goals and customer-centric approach.\n\nFirstly, maintaining these loans allows us to continue supporting our valued customers throughout the entire forgiveness process. We recognize that navigating the complexities of PPP forgiveness can be challenging, and we want to be there for our customers every step of the way. By retaining the loans, we can provide personalized assistance, guidance, and advocacy to ensure a smooth and successful forgiveness experience. This commitment to our customers is a core part of our values.\n\nSecondly, we view the servicing of PPP loans as an opportunity to deepen our relationships with our customers. By working closely with them during this process, we can gain valuable insights into their financial needs and challenges. This knowledge enables us to tailor our products and services to better meet their evolving requirements, thus fostering stronger, long-term partnerships.\n\nFinally, from a financial perspective, we believe that retaining the PPP loans is the most prudent course of action. While there may be some upfront costs associated with servicing these loans, we anticipate that the long-term benefits in terms of customer loyalty, retention, and potential future business opportunities will far outweigh any short-term challenges.\n\nIn summary, selling PPP loans to a third party may provide some short-term relief, but we firmly believe that retaining these loans is the optimal strategy for our customers, our institution, and our long-term success.",
+        "Response Without KG(len)":268,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. All right. And then I guess maybe switching gears to PPP. Just given the cost of servicing the PPP loans and some of the -- I guess the longer time line of working through forgiveness. Have you all considered, selling these loans to a third party like we've seen some smaller banks do?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the potential sale of PPP loans to a third party, we have carefully evaluated this option in light of the costs associated with servicing these loans and the extended timeline for forgiveness. While selling the loans could provide some immediate cash flow relief, we believe it is in the best long-term interest of our company to retain ownership of the PPP loan portfolio. This decision aligns with our commitment to supporting small businesses and contributing to the economic recovery in our communities. Furthermore, we anticipate that the ultimate profitability of these loans will outweigh any short-term costs or challenges.",
+        "Response With KG(len)":100,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

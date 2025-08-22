@@ -1,0 +1,56 @@
+{
+  "AN_q3_2020.txt": {
+    "0": {
+      "question": "Got it. So it seems like you're suggesting that you might be -- you might be moving toward a slightly higher gross profit per unit level on both new and used just -- just structurally just given how strong demand is expected to be. Is that -- is that fair?",
+      "answer": [
+        "I think that's fair. It's not going to be what it is right this moment, but just like on the cost side, where we've, with our digital efforts, have gotten to a new cost basis and that's a couple of years -- several years under way, and we've publicly committed to run below 68%. So there is -- there is -- for this foreseeable future, there is higher retail demand, there is lower interest rates and we're on a better cost basis, and we're more productive and efficient."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "operating income",
+        "operating profit",
+        "operating margin",
+        "operating expense",
+        "risk management",
+        "operating leverage",
+        "profit margin"
+      ],
+      "question_terms": [
+        "gross profit"
+      ],
+      "answer_terms": [
+        "cost basis"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cost basis"
+      ]
+    },
+    "1": {
+      "question": "Right, right. Just as this follow-up, on the AutoNation USA plan, the detail in the slide deck is really helpful. So, you talked about achieving a $2.4 million initial run rate. Could you give us a sense of like what you're expecting these stores to run at just from a maturity perspective? Like what's the -- what's the long-term potential within like these individual stores? I'm assuming it's higher than the $2.4 million. Any color on that would be helpful.",
+      "answer": [
+        "Yeah. So at $2.4 million, it's an outstanding internal rate of return, and one of the best investments we can make at a company leveraging on our brand, our pre-owned one price process, and the way that we think about these USA stores is very much as point of sale delivery centers and speed to market reconditioning centers. It's very cost effective rather than moving everything around and doing the reconditioning centrally. Our speed to market is -- is a real strength. So what we're saying and what we're publically committing to is this number, which we're already achieving today as well above our return threshold of 15% internal rate of return, and therefore that's what we went public with. Obviously, we're ambitious and a continuous improvement organization, and ultimately we will see if we can do more. But as far as a green light to build another 100 stores, we're there.",
+        "Got it. Got it. That's helpful. Sorry, just one last one from me on the SG&A side. Just looking at like the dollar amount of the SG&A, it looks -- it went up significantly from the second quarter to the third quarter, and looks like it's only slightly down year-over-year, say, like a couple of percent. But based on what you've announced in the past around like 3,500 to 4,000 permanent reduction, it seems like the dollar number for the SG&A should have been a little lower than that. Just curious as to like -- it's like all those -- this is like a good run rate to use or there is still more cost cutting measures that are in place that are fully not reflected on the SG&A side yet. That would be all. Thanks so much."
+      ],
+      "KG_terms": [
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "run rate"
+      ],
+      "in_A_in_Q": [
+        "run rate"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

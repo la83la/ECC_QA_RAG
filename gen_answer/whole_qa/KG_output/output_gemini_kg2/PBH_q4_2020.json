@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Hi, good morning, everyone. Thanks for taking our question. The first one we wanted to unpack was just the A&P investment. You've certainly been fueled by your gross margin expanding over time. Help us think through how much more opportunity is there in gross margin, and therefore, how much opportunity to continue to advance A&P. And can you talk a little bit about what you're seeing in the channel in terms of private label versus branded? How much are you willing to put A&P on the table to really defend your branded position?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"So Chris, why don't you take the gross margin part of the question, and then I'll follow up with the private label question.",
+        "Answer(len)":23,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning, everyone. Thanks for taking our question. The first one we wanted to unpack was just the A&P investment. You've certainly been fueled by your gross margin expanding over time. Help us think through how much more opportunity is there in gross margin, and therefore, how much opportunity to continue to advance A&P. And can you talk a little bit about what you're seeing in the channel in terms of private label versus branded? How much are you willing to put A&P on the table to really defend your branded position?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Let's unpack our A&P investment and gross margin expansion. Our gross margin has been on a steady upward trajectory, and we see continued opportunities for improvement. This gives us the flexibility to strategically increase our A&P spending.\n\nRegarding the channel dynamics, we're witnessing a rise in private label offerings. However, our branded products continue to hold a strong position. We're committed to defending our position and are willing to invest in A&P to maintain our brand's strength and loyalty. Our goal is to ensure that consumers continue to recognize the value and differentiation of our branded products.\n\nIn summary, we see ample opportunities to expand our gross margin, which will fuel our A&P investments. We're closely monitoring the private label versus branded dynamics and are confident in our ability to defend our position through strategic A&P allocation.",
+        "Response Without KG(len)":142,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning, everyone. Thanks for taking our question. The first one we wanted to unpack was just the A&P investment. You've certainly been fueled by your gross margin expanding over time. Help us think through how much more opportunity is there in gross margin, and therefore, how much opportunity to continue to advance A&P. And can you talk a little bit about what you're seeing in the channel in terms of private label versus branded? How much are you willing to put A&P on the table to really defend your branded position?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to address your question about A&P investment and gross margin.\n\nOur gross margin has been expanding over time, and we believe there is still opportunity for further improvement. We are committed to investing in A&P to defend our branded position and drive growth. We will continue to monitor the channel dynamics and adjust our A&P spend accordingly.\n\nIn terms of the competitive landscape, we are seeing increased competition from private label brands. However, we believe that our strong brand equity and product quality will continue to resonate with consumers. We are confident that we can maintain our market share and grow our business over the long term.\n\nThank you for your question.",
+        "Response With KG(len)":116,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I appreciate the commentary. And if I could ask one more. I know you guys touched on capital allocation quite a bit. I just wanted to reiterate, given the obvious focus on maintaining cash on the balance sheet and staying conservative, would you say the likelihood of M&A has gone down over the past few months, both in terms of your appetite and the quality of potential targets? Or is it something that you would still consider if the opportunity was right?",
+        "KG":"['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']",
+        "Answer":"So in the near term, without great visibility in terms of what to expect, clearly, M&A is going to be on the back burner for the near term as we understand what the business environment is going to be like going forward.",
+        "Answer(len)":42,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI appreciate the commentary. And if I could ask one more. I know you guys touched on capital allocation quite a bit. I just wanted to reiterate, given the obvious focus on maintaining cash on the balance sheet and staying conservative, would you say the likelihood of M&A has gone down over the past few months, both in terms of your appetite and the quality of potential targets? Or is it something that you would still consider if the opportunity was right?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our capital allocation strategy, we prioritize maintaining a strong cash position and a conservative financial posture. We acknowledge the ongoing market uncertainties and the impact they may have on potential M&A opportunities. While our appetite for M&A remains, we are cautious in our approach. We will thoroughly evaluate any potential targets based on strategic fit, financial viability, and alignment with our long-term objectives. We are open to exploring opportunities that meet these criteria and contribute to the sustainable growth of our business. However, in the current climate, we believe it is prudent to maintain a measured approach to M&A and focus on organic growth initiatives that align with our strategic priorities.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI appreciate the commentary. And if I could ask one more. I know you guys touched on capital allocation quite a bit. I just wanted to reiterate, given the obvious focus on maintaining cash on the balance sheet and staying conservative, would you say the likelihood of M&A has gone down over the past few months, both in terms of your appetite and the quality of potential targets? Or is it something that you would still consider if the opportunity was right?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we remain focused on maintaining a conservative financial position, we still believe in pursuing Merger and Acquisition (M&A) opportunities that align with our strategic goals and create long-term value for our shareholders. Our appetite for M&A has not diminished, but we will be highly selective in identifying and evaluating potential targets. We will continue to assess the quality of potential targets, the strategic fit, and the overall financial impact before making any decisions. We will also consider the current economic environment and market conditions to ensure that any M&A transaction is in the best interests of our company and our shareholders.",
+        "Response With KG(len)":102,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "near term"
+        ],
+        "Answer Found Words":[
+            "near term"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. And then last question for me is, you said that you successfully transitioned to your third-party logistics provider. Can you just remind us as to what your expected benefits will be from this new logistics provider? And also how should we think about the benefit from a gross margin perspective as well?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"I'll take that. Yes. I'll take that one, Anthony. So the expected benefit, we talked about a two- to three-year payback period and about $10 million in onetime costs, and you see those stripped out in our fiscal 2020. As Ron mentioned earlier, we largely completed this at year-end, but the expected timing of the cost savings really doesn't begin to the second half of fiscal 2021 as you really get ramped in terms of the efficiencies.",
+        "Answer(len)":77,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then last question for me is, you said that you successfully transitioned to your third-party logistics provider. Can you just remind us as to what your expected benefits will be from this new logistics provider? And also how should we think about the benefit from a gross margin perspective as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to provide more context. Transitioning to our third-party logistics provider was a strategic decision driven by several factors. Firstly, it allows us to benefit from their expertise in supply chain management and logistics, enabling us to enhance our efficiency and reliability. Secondly, by leveraging their extensive network and infrastructure, we can optimize our transportation costs and gain access to a wider range of shipping options. Thirdly, this partnership will free up our internal resources, allowing us to focus on our core competencies and drive innovation within our business.\n\nFrom a gross margin perspective, we anticipate a positive impact. While there may be some initial costs associated with the transition, the long-term benefits are expected to outweigh these. By reducing our logistics overhead and optimizing our supply chain, we can improve our cost structure and increase our profitability. We believe that this partnership will contribute to our overall financial performance and position us for sustained growth.",
+        "Response Without KG(len)":159,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then last question for me is, you said that you successfully transitioned to your third-party logistics provider. Can you just remind us as to what your expected benefits will be from this new logistics provider? And also how should we think about the benefit from a gross margin perspective as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Transitioning to our new third-party logistics provider has brought several benefits to our company. Firstly, we have experienced enhanced efficiency in our supply chain operations. The optimized routes and improved inventory management systems have reduced our logistics costs significantly. Secondly, we have gained access to a broader network and resources, allowing us to reach new markets and customers more effectively. Thirdly, the partnership has enabled us to improve customer satisfaction by providing faster delivery times, better tracking capabilities, and a more seamless overall experience. From a gross margin perspective, we anticipate an improvement as a result of reduced transportation costs, optimized inventory levels, and operational efficiencies. These factors will contribute to an overall positive impact on our profitability and bottom line.",
+        "Response With KG(len)":122,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "payback period"
+        ],
+        "Answer Found Words":[
+            "payback period"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

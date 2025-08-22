@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Just a follow-up on the balance sheet, which you noted is in a very strong position, 4.8 times at the end of June. How should we expect that to trend? And where do you see capital going? And as a kind of a side question, how much in proceeds should we expect from the 17 assets that are now being marketed for disposition?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"So the 17 assets that are being marketed for disposition are over $200 million. In terms of where we expect to spend our next dollar or where we expect to borrow, I think it will depend on the opportunities to invest. I think that we'll look at the cheapest cost of capital, whether that's debt. I think that we typically want to operate in that 5.5 to 6 times. Today, we're sub-five. So we do have a lot of capacity there. And I think depending on the size of the deal, you would also consider equity at times. But right now, we do have a leverage capacity.",
+        "Answer(len)":107,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJust a follow-up on the balance sheet, which you noted is in a very strong position, 4.8 times at the end of June. How should we expect that to trend? And where do you see capital going? And as a kind of a side question, how much in proceeds should we expect from the 17 assets that are now being marketed for disposition?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, I'll address your questions regarding the balance sheet, capital allocation, and proceeds from asset dispositions.\n\nOur balance sheet remains robust, with a solid debt-to-equity ratio of 4.8 times as of June. We anticipate maintaining a conservative approach to our capital structure and managing our debt levels responsibly.\n\nIn terms of capital allocation, we will prioritize organic growth opportunities within our existing businesses, aiming to enhance our core competencies and expand into new markets. We will also evaluate strategic acquisitions that align with our long-term vision and create value for our shareholders.\n\nRegarding the 17 assets being marketed for disposition, we expect to generate significant proceeds, although the exact amount is subject to various factors, including market conditions and the final terms of each transaction. We will provide updates on the progress and expected proceeds as we move forward with these divestitures.\n\nOur focus remains on optimizing our portfolio, strengthening our financial position, and driving sustainable growth for the future. We are committed to allocating capital wisely and creating long-term value for our stakeholders.",
+        "Response Without KG(len)":174,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJust a follow-up on the balance sheet, which you noted is in a very strong position, 4.8 times at the end of June. How should we expect that to trend? And where do you see capital going? And as a kind of a side question, how much in proceeds should we expect from the 17 assets that are now being marketed for disposition?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our balance sheet remains very strong, with net debt at 4.8 times at the end of June. This financial strength results from our disciplined and prudent risk management practices. We expect our balance sheet to remain resilient and well-positioned as we navigate the evolving economic environment.\n\nRegarding capital allocation, we will continue to prioritize investments in our wealth management and investment banking businesses. These focus areas align with our strategy of expanding our client base and providing them with innovative solutions to meet their financial needs. Additionally, we will continue to invest in technology and digital platforms to enhance client experiences and drive operational efficiency.\n\nAs for the 17 assets that are up for disposition, we expect to realize proceeds to strengthen our balance sheet further. However, I cannot provide specific numbers at this time, as the proceeds depend on various factors, including market conditions and the terms of each individual transaction.",
+        "Response With KG(len)":152,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cost of capital"
+        ],
+        "Answer Found Words":[
+            "cost of capital"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

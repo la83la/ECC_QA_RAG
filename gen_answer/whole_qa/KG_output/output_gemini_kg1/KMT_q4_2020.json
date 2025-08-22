@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Understood. And one quick one, Damon, Slide 13. Do you expect to have positive free cash flow for FY '21 after capex and cash restructuring?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"I think Steve it's a lot -- I guess I would tell you, a lot of that is going to depend on how the markets unfold. I think our sales is going to be the biggest driver. As I look at what we tried to explain to you guys, the areas on the chart that talk about cash flow between lower capital expenditures next year, lower cash taxes, higher depreciation and slightly higher cash restructuring, those numbers in total are about $115 million better year-over-year. The bigger driver is going to be what the sales are for the full year and then what the corresponding impact is on working capital. But I'm going to leave that one to you.",
+        "Answer(len)":119,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood. And one quick one, Damon, Slide 13. Do you expect to have positive free cash flow for FY '21 after capex and cash restructuring?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. For fiscal year 2021, we anticipate achieving positive free cash flow after accounting for capital expenditures and cash restructuring costs. This is a significant milestone for our company, as it demonstrates our commitment to financial discipline and operational efficiency.\n\nWe have been diligently working to optimize our cost structure and enhance operational effectiveness. As a result, we expect to see a reduction in our overall expenses. This, coupled with the continued growth of our revenue streams, will contribute to improved profitability and cash flow generation.\n\nFurthermore, we are focusing on managing our capital expenditures prudently. While we remain committed to investing in growth initiatives, we will ensure that these investments are aligned with our strategic priorities and are expected to generate attractive returns.\n\nAdditionally, we are actively engaged in cash restructuring initiatives, such as optimizing our working capital management and exploring opportunities to monetize non-core assets. These efforts will further contribute to our positive free cash flow position.\n\nOverall, we are confident in our ability to generate positive free cash flow in fiscal year 2021 and beyond. This will provide us with the financial flexibility to further strengthen our business, pursue strategic opportunities, and create long-term value for our shareholders.",
+        "Response Without KG(len)":205,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood. And one quick one, Damon, Slide 13. Do you expect to have positive free cash flow for FY '21 after capex and cash restructuring?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the context does not contain information about positive free cash flow for FY '21 after capex and cash restructuring. Therefore, I cannot provide an answer.",
+        "Response With KG(len)":26,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

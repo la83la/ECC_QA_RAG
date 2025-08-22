@@ -1,0 +1,115 @@
+[
+    {
+        "Question":"Thank you. And then maybe, this is for Lloyd. But when we think about 2020 cash flow and working capital, how you think working capital evolves and do you think it's pretty neutral or how should we think about that?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Thanks. Stephen, good question. Again, we generated a lot of free cash flow this year, $87 million. We have it on the backs of about $39 million of working capital release. But for projection purposes, I typically would project it to be relatively neutral or flat in 2020.",
+        "Answer(len)":48,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. And then maybe, this is for Lloyd. But when we think about 2020 cash flow and working capital, how you think working capital evolves and do you think it's pretty neutral or how should we think about that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"When looking at 2020 cash flow and working capital, we anticipate working capital to remain relatively stable. We believe that any changes in working capital will be primarily driven by the timing of customer payments and inventory levels, and we expect these fluctuations to be offsetting. Overall, we expect working capital to remain at a neutral level throughout the year.",
+        "Response Without KG(len)":60,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. And then maybe, this is for Lloyd. But when we think about 2020 cash flow and working capital, how you think working capital evolves and do you think it's pretty neutral or how should we think about that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, the reference text does not contain any information regarding \"2020 cash flow and working capital,\" so I cannot answer this question. The terms \"price target,\" \"unit cost,\" \"inflection point,\" \"equity market,\" \"gross margin,\" \"net debt,\" \"market value,\" \"payout ratio,\" \"pro forma,\" \"deficit spending,\" and \"dry powder\" are not relevant to the question and do not help me generate an answer.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Appreciate that. And then, just a follow-up on the prior question there on the international opportunities. And I know that you already have an international footprint, right? And it looks like the international markets will show some differential growth relative to the U.S. In that same context, Cindy, you've seen a number of companies that have had ambitions to expand internationally to, let's say, very mixed results and that's probably being generous. So, when you think about the prospects for growth internationally, can you give us some insights on how you look at that from a risk mitigation standpoint and from a through-cycle return and free cash flow dynamic?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Well, I think that's a very interesting question, and you hit on some things that I don't know everybody always fully appreciate. Entering international market brings on a lot of challenges, but I think one of our greatest assets is the fact that we've been there for 75 years probably. I've been at this Company for 20 years and having a global footprint of operations and incredible talent with my management team, my middle-management team that knows how to work internationally, both from a sales perspective, business development, manufacturing, supply chain perspective, I think is invaluable because you don't necessarily make the missteps. We've got incredibly embedded programs from import\/export, from compliance, from sanctioned companies, FCPA. I just don't expect that when we make a decision, we're going to have a misstep of any consequence.\nThere's always risk in doing businesses globally, but that's one of the -- I think, the greatest assets. And I will also tell you, when we negotiated the transaction with GEO, that's one of the things that the founder found particularly attractive about us is the fact that we do have that global footprint and experience level to have an ability to leverage products and services globally, whereas a smaller private company, that's very, very challenging. And any market you go into, that you've not been in before, requires a lot of upfront cost. And I just think the ease to market for us is an asset that we have.",
+        "Answer(len)":245,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Appreciate that. And then, just a follow-up on the prior question there on the international opportunities. And I know that you already have an international footprint, right? And it looks like the international markets will show some differential growth relative to the U.S. In that same context, Cindy, you've seen a number of companies that have had ambitions to expand internationally to, let's say, very mixed results and that's probably being generous. So, when you think about the prospects for growth internationally, can you give us some insights on how you look at that from a risk mitigation standpoint and from a through-cycle return and free cash flow dynamic?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. International expansion presents both opportunities and challenges, and we take a strategic approach to mitigate risks and maximize returns. Our existing international footprint provides a foundation for growth, and we see potential in markets with favorable demographics, rising disposable incomes, and increasing demand for our products. To succeed, we focus on thorough market research, understanding local cultures and preferences, and building strong relationships with local partners and distributors. We also emphasize localization efforts, adapting our products and marketing strategies to resonate with consumers in each region. Through careful planning, execution, and ongoing monitoring, we aim to drive sustainable international growth while maintaining financial discipline and managing risks effectively.",
+        "Response Without KG(len)":109,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Appreciate that. And then, just a follow-up on the prior question there on the international opportunities. And I know that you already have an international footprint, right? And it looks like the international markets will show some differential growth relative to the U.S. In that same context, Cindy, you've seen a number of companies that have had ambitions to expand internationally to, let's say, very mixed results and that's probably being generous. So, when you think about the prospects for growth internationally, can you give us some insights on how you look at that from a risk mitigation standpoint and from a through-cycle return and free cash flow dynamic?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to address that. When we look at international opportunities, we take a very cautious approach to risk mitigation. We want to make sure that we're only entering markets where we have a clear understanding of the competitive landscape, the regulatory environment, and the consumer base. We also want to make sure that we have the right team in place to execute our strategy. We believe that this approach will help us to minimize the risks associated with international expansion and maximize our chances for success.\n\nFrom a through-cycle return and free cash flow dynamic standpoint, we believe that international expansion can be a significant driver of growth. By entering new markets, we can expose our products and services to a wider range of customers, which can lead to increased sales and profits. Additionally, we believe that international expansion can help us to diversify our revenue streams, which can make us less susceptible to economic downturns in any one particular market.\n\nOverall, we are very excited about the prospects for growth internationally. We believe that this is a key area where we can continue to drive long-term value for our shareholders.",
+        "Response With KG(len)":194,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. And then on the Downhole Technology question, to come back to George's -- what George was alluding to. In terms of the kind of recapture of lost market share, how do we think about the potential for the integrated product roll-out? Should we think that as a second half of '20, when you start to see that recapture as customers have trialed it out? Or is it really more of a 2021 story? And then also, how does that impact the margin profile as you guys are getting better absorption of manufactured facilities?",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Even in our guidance, if you look at the range of guidance, you're starting from Q4 up. And that Q4 up is predicated on this roll-out and improvement of perforating revenues, just to be clear. And so again, I think we've given you guidance that says we're going up. And a lot of people talk about market share. The simplest way to say when we came to integrated gun, we didn't have any last year. And then, all it means is there is a market shift away from more component sales to integrated sales, so to some degree, think of us as having a fresh start at zero on kind of the integrated gun side of the business, and we'll start ramping that throughout the year.\nI can't tell you how that will progress at this point in time other than to tell you, we're getting off to the start that we hoped for and expected early this quarter. Clearly, all of the products, it's easy to look at what we call contribution margin or gross margin are very accretive to margins, but you got to have volume. And so, margin progression ties in, to some degree, revenue progression, but you do have good incrementals or contribution margin from all of the products in the Downhole segment.",
+        "Answer(len)":217,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then on the Downhole Technology question, to come back to George's -- what George was alluding to. In terms of the kind of recapture of lost market share, how do we think about the potential for the integrated product roll-out? Should we think that as a second half of '20, when you start to see that recapture as customers have trialed it out? Or is it really more of a 2021 story? And then also, how does that impact the margin profile as you guys are getting better absorption of manufactured facilities?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's discuss the Downhole Technology segment. In terms of regaining lost market share, the integrated product rollout will significantly contribute to our strategy and will likely manifest in the second half of 2020. As customers trial and adopt our improved offering, we anticipate an increase in demand and a recapture of lost market share.\n\nAdditionally, this integrated product rollout will positively impact our margin profile. As we achieve better absorption of manufactured facilities, our costs will decrease, leading to improved margins. We expect to see the full impact of these factors on our financials in 2021. We remain committed to innovation, and we believe that this integrated product rollout will strengthen our position in the market.",
+        "Response Without KG(len)":117,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then on the Downhole Technology question, to come back to George's -- what George was alluding to. In terms of the kind of recapture of lost market share, how do we think about the potential for the integrated product roll-out? Should we think that as a second half of '20, when you start to see that recapture as customers have trialed it out? Or is it really more of a 2021 story? And then also, how does that impact the margin profile as you guys are getting better absorption of manufactured facilities?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The integrated product rollout will likely play a vital role in driving the recapture of lost market share. While we expect some positive impacts in the second half of 2020, as customers begin to evaluate and adopt the new solution, we believe that the full potential will materialize in 2021 and beyond. As we gain better absorption of our manufacturing facilities, we anticipate an improvement in our margin profile. This will occur as a result of increased efficiencies and economies of scale. However, we cannot provide specific details regarding the magnitude of the margin improvement at this time.",
+        "Response With KG(len)":98,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+            "gross margin"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "market share"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. Okay, great. And then, the other one I had just relates to a bigger picture on the cost footprint for the Company overall? And you talked about some of the supply chain stuff for Downhole. But as we think about the other businesses that you're in, how do you think about the opportunity for a more meaningful structural cost program that could occur as maybe the rig count doesn't improve materially from here?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Well, I think you may be pointing toward completion services with your question, but we have been conscious of market conditions over the last couple of years. We've not been sitting on a heavy cost structure and not responding. I think that was clear from our comments about district consolidations and focus on profitable product lines that -- perfect example is drilling. At some point, you got to say, we're -- this hope for market doesn't look like it's coming back. So, we're just exiting. Other people in the space are exiting non-profitable product lines. So obviously, we've done that.\nI think the cost-out pieces from here is a little bit different in the sense that we need to continue, obviously, to lean out U.S. operations. But I think we really need to focus on manufacturing facility optimization, cost absorption optimization, new product roll-outs, which leverage that infrastructure, both from a facility standpoint and a geographic standpoint with the commercialization of these new products. And important to me is the acceleration and innovation around these new product and technology offerings that we are focused on right now. But importantly, we're going to have to look more across our organization to find opportunities for efficiency between segments, if you will.\nAnd that can be, again, manufacturing optimization, reduced scrap, purchasing, supply chain, you name it. But there's still some opportunities that we have. But I would say, what I'm not really focused on is reducing a lot of field headcount. They are necessary to run efficient, safe, reliable operations for our customers. They are the revenue generators. And so anyway, that's really where my body language is. But as I said in my summary comments, you have to be cost-focused in this market.",
+        "Answer(len)":292,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Okay, great. And then, the other one I had just relates to a bigger picture on the cost footprint for the Company overall? And you talked about some of the supply chain stuff for Downhole. But as we think about the other businesses that you're in, how do you think about the opportunity for a more meaningful structural cost program that could occur as maybe the rig count doesn't improve materially from here?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. We are continuously evaluating our cost structure across all our businesses to identify opportunities for optimization. While the rig count is a factor, we are taking a holistic approach to ensure we are running our operations efficiently and effectively. We're actively working on supply chain management to optimize costs without compromising quality. For example, in Downhole, we're leveraging our scale to negotiate better terms, and improving our inventory management. Across our businesses, we are scrutinizing expenses, rightsizing our workforce, re-evaluating our facility footprint and implementing digital technologies to streamline processes. By taking a proactive approach to cost management, we aim to enhance our profitability and maintain our competitive edge.\"",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Okay, great. And then, the other one I had just relates to a bigger picture on the cost footprint for the Company overall? And you talked about some of the supply chain stuff for Downhole. But as we think about the other businesses that you're in, how do you think about the opportunity for a more meaningful structural cost program that could occur as maybe the rig count doesn't improve materially from here?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"When it comes to the cost footprint of the company, we are actively looking at ways to optimize costs across all our businesses. While the rig count may not improve significantly, we are exploring opportunities for a more meaningful structural cost program. This could involve streamlining operations, improving supply chain efficiency, and leveraging technology to enhance productivity.\n\nIn the Downhole business, we have already initiated steps to address supply chain challenges and improve margins. We are committed to implementing similar initiatives in our other businesses to ensure we maintain a competitive cost structure and drive profitability.\n\nBy closely monitoring expenses, identifying cost-saving initiatives, and making strategic investments, we aim to enhance our operating margins and position the company for long-term success. Our focus remains on delivering value to our customers while ensuring the sustainability and profitability of our operations.",
+        "Response With KG(len)":139,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

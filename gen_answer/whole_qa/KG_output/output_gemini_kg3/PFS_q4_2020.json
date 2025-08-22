@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Got you. Okay. That helps square that up. And then looking at the run rate for expenses headed into 2021, if I back out the -- I guess, about $3.2 million in merger-related expenses in 4Q that, kind of, gets into the mid-50s [Phonetic] range or so, which was maybe a little lower than I had been expecting prior. Is that a good run rate heading into 2021? Or are there other factors and inflationary pressures that might kind of drive that higher? What are your expectations there?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"Yes. I think it's more like 60 [Phonetic] to 61 [Phonetic] in the first part of the year per quarter, the normal increases, the payroll tax stuff that we talked about. But also you had an unusual reversal of the credit provisions on off-balance sheet commitments this quarter that was $3.9 million favorable. We wouldn't expect to see that recur.",
+        "Answer(len)":60,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you. Okay. That helps square that up. And then looking at the run rate for expenses headed into 2021, if I back out the -- I guess, about $3.2 million in merger-related expenses in 4Q that, kind of, gets into the mid-50s [Phonetic] range or so, which was maybe a little lower than I had been expecting prior. Is that a good run rate heading into 2021? Or are there other factors and inflationary pressures that might kind of drive that higher? What are your expectations there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Our run rate for expenses headed into 2021 is estimated to be in the mid-50s range, excluding the merger-related expenses in Q4. While this is slightly lower than initial expectations, we believe it is a reasonable run rate given the current economic climate. However, there are a few factors that could potentially drive expenses higher, such as inflationary pressures and unexpected costs.\n\nWe are closely monitoring these factors and taking steps to mitigate their impact on our expenses. For example, we are negotiating with our suppliers to secure favorable pricing and implementing cost-saving measures throughout the organization. Additionally, we are exploring opportunities to increase revenue and improve margins. We believe that these efforts will help us maintain a healthy expense structure and achieve our financial goals.\n\nOverall, we are confident that our run rate for expenses heading into 2021 is sustainable and will allow us to continue executing on our strategic initiatives. We will continue to monitor our expenses closely and make adjustments as needed to ensure that we are operating efficiently and effectively.\n\nThank you for your question.",
+        "Response Without KG(len)":180,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you. Okay. That helps square that up. And then looking at the run rate for expenses headed into 2021, if I back out the -- I guess, about $3.2 million in merger-related expenses in 4Q that, kind of, gets into the mid-50s [Phonetic] range or so, which was maybe a little lower than I had been expecting prior. Is that a good run rate heading into 2021? Or are there other factors and inflationary pressures that might kind of drive that higher? What are your expectations there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the run rate of expenses heading into 2021, excluding the approximately $3.2 million in merger-related expenses incurred in Q4, we expect to be in the mid-$50 million range. This is slightly lower than initial estimates, but aligns with our focus on cost discipline and operational efficiency.\n\nWhile there may be inflationary pressures and other factors that could potentially drive expenses higher, we are confident in our ability to manage costs effectively and maintain a healthy adjusted EBITDA margin. Our management fee is expected to remain relatively stable, and we are actively exploring expense reduction opportunities across the organization.\n\nWe believe that our current expense run rate is sustainable and will allow us to continue investing in our business and driving long-term growth.",
+        "Response With KG(len)":123,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "payroll tax"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "payroll tax"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"That's great, guys. I appreciate the thoughts there. And then the last one for me is just a follow-up. Tom, you mentioned the expense item that you wouldn't expect to run rate. Could you just clarify what that was? I apologize, I missed it.",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"Sure. That's the provision for credit losses on off-balance sheet credit exposure, so the commitments to extend credit. Again, with the favorable economic forecast that we saw coming out of Moody's, we had a fairly significant decrease in that. We could see some additional decrease if conditions continue to improve. But I wouldn't expect to see anything of that magnitude.",
+        "Answer(len)":60,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's great, guys. I appreciate the thoughts there. And then the last one for me is just a follow-up. Tom, you mentioned the expense item that you wouldn't expect to run rate. Could you just clarify what that was? I apologize, I missed it.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The expense item that I mentioned, which we would not expect to run rate, is primarily related to the acquisition of talent. We have been actively investing in our team, hiring top-tier talent to support our ongoing growth and expansion. As we scale our operations, we anticipate that these expenses will moderate, allowing us to maintain a more normalized cost structure going forward. We believe that these investments are essential in building a strong foundation for long-term success, and we are confident that they will ultimately contribute to our overall profitability.",
+        "Response Without KG(len)":91,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's great, guys. I appreciate the thoughts there. And then the last one for me is just a follow-up. Tom, you mentioned the expense item that you wouldn't expect to run rate. Could you just clarify what that was? I apologize, I missed it.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The expense item that we don't expect to run rate is a one-time management fee related to the acquisition of a new business. This fee was expensed in the current quarter, but it will not be a recurring expense. Adjusted EBITDA excludes this one-time fee, so our adjusted EBITDA margin is still on track to improve in the coming quarters.",
+        "Response With KG(len)":61,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

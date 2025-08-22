@@ -1,0 +1,36 @@
+{
+  "RCL_q2_2021.txt": {
+    "0": {
+      "question": "OK. Understood. And then let me ask this maybe a little bit of a different way. But if you stay on the path that you are right now, and let's say the variant stuff doesn't take you guys down at all, but then you get, let's say, 80% of your capacity back in service by the end of year, I mean, is there any way you can help us think about when the overall company might be able to get to that very important breakeven level, whether that's in terms of EBITDA or free cash flow? Just because I think investors are -- continue to be concerned about potential raises down the road if something doesn't go right.",
+      "answer": [
+        "Sure, sure. That is a very fair question. And of course, it is very kind of early. But based on what we're seeing, the ramp-up of our business, I think we see ourselves being at cash flow positive in about six months as we ramp up the business.\nAnd keep in mind, when we say 80% of the fleet is back up and running at the end of the year, some of those ships are just going to be returning into service and there's a ramp-up period for those. But more or less, we kind of see ourselves about six months out from that breakeven point on a cash flow standpoint."
+      ],
+      "KG_terms": [
+        "price target",
+        "unit cost",
+        "inflection point",
+        "equity market",
+        "gross margin",
+        "net debt",
+        "market value",
+        "payout ratio",
+        "pro forma",
+        "deficit spending",
+        "dry powder"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "cash flow",
+        "ramp up"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": [
+        "ramp up"
+      ]
+    }
+  }
+}

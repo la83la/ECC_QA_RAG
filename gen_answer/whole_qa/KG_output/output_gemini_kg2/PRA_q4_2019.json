@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Last question and I'll requeue. In your opening remarks and in the slides, you talk about accretion to EPS, etc. Is there any way you can talk about what you would view this NORCAL book are running at, post everything? I'm just curious, do you think it turns an underwriting profit down the road, or is it more of an investment income play? Thanks.",
+        "KG":"['net investment', 'operating income', 'operating earnings', 'non-operating income', 'interest expense', 'business insurance', 'after-tax income', 'underwriting income', 'net expense']",
+        "Answer":"We absolutely think that over the long term, the performance of that book of business will line up with the performance of the existing ProAssurance book of business. And the objective across that entire book is to return an underwriting profit and get to that 10%, 700 basis point above the 10-year treasury. I guess that's a little less than 10% right now, return for our shareholders. And we're very confident in our ability to do that.",
+        "Answer(len)":77,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nLast question and I'll requeue. In your opening remarks and in the slides, you talk about accretion to EPS, etc. Is there any way you can talk about what you would view this NORCAL book are running at, post everything? I'm just curious, do you think it turns an underwriting profit down the road, or is it more of an investment income play? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can try to provide some color on the Norcal book. We're excited about the potential of this acquisition to contribute to our earnings per share. We believe that the Norcal book has the potential to generate an underwriting profit over time. However, it is important to note that the book is still in its early stages and there are a number of factors that could impact its profitability, such as the overall state of the economy and the competitive landscape. \n\nWe also believe that the Norcal book provides us with an opportunity to generate investment income. The book consists of a portfolio of long-term fixed-income investments, which we believe will provide us with a steady stream of income. \n\nOverall, we are confident that the Norcal book will be a beneficial acquisition for our company. We believe that it has the potential to generate both underwriting profit and investment income, and we look forward to integrating it into our operations.",
+        "Response Without KG(len)":161,
+        "Prompt With KG":"Below are the questions during the earnings call:\nLast question and I'll requeue. In your opening remarks and in the slides, you talk about accretion to EPS, etc. Is there any way you can talk about what you would view this NORCAL book are running at, post everything? I'm just curious, do you think it turns an underwriting profit down the road, or is it more of an investment income play? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net investment', 'operating income', 'operating earnings', 'non-operating income', 'interest expense', 'business insurance', 'after-tax income', 'underwriting income', 'net expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can address that.\n\nWe anticipate the NORCAL book will generate a positive operating income post-transaction. The book is well-positioned in a growing market with a strong customer base. We believe the combination of our expertise and the NORCAL book's strengths will create a powerful platform for future growth.\n\nWhile we expect the NORCAL book to contribute positively to our bottom line, it's important to note that integration will take some time. In the short term, we may see some dilution of earnings as we work to combine operations and realize the full potential of the combined entity. However, we are confident that the long-term benefits of this transaction will far outweigh any short-term challenges.\n\nIn summary, we believe the NORCAL book has the potential to be a significant contributor to our future growth and profitability. We are excited to welcome the NORCAL team to our organization and look forward to working together to achieve great things.",
+        "Response With KG(len)":158,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "long term"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yeah. I had a question about the earn out, so to speak. If in fact the reserves prove out in favor of NORCAL, in essence the reserve estimates that NORCAL -- NORCAL's position, will that be additional purchase price, the payment of some or all of the earn out?",
+        "KG":"['net debt', 'gross margin', 'debt financing', 'interest expense', 'intangible asset', 'common stock', 'u.s. treasury', 'private placement', 'cash flow']",
+        "Answer":"Yeah. I believe that will be additional purchase price with contingent consideration. Again, three years later, after the deal closes, paid six months thereafter. And, yeah, it would be contingent consideration on additional purchase price.",
+        "Answer(len)":35,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah. I had a question about the earn out, so to speak. If in fact the reserves prove out in favor of NORCAL, in essence the reserve estimates that NORCAL -- NORCAL's position, will that be additional purchase price, the payment of some or all of the earn out?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Regarding the earn-out structure, if the reserve estimates provided by NORCAL are proven accurate and favorable, it could potentially impact the purchase price and earn-out payments. The earn-out is tied to the performance of the acquired assets and is designed to incentivize NORCAL to manage and develop the assets effectively. If the reserves exceed expectations, it could lead to additional compensation for NORCAL through the earn-out mechanism.\"",
+        "Response Without KG(len)":67,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah. I had a question about the earn out, so to speak. If in fact the reserves prove out in favor of NORCAL, in essence the reserve estimates that NORCAL -- NORCAL's position, will that be additional purchase price, the payment of some or all of the earn out?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'gross margin', 'debt financing', 'interest expense', 'intangible asset', 'common stock', 'u.s. treasury', 'private placement', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the provided text does not contain any information regarding the earn-out conditions between NORCAL and the acquiring company. Therefore, I cannot answer your question about the potential impact of reserve estimates on the purchase price or earn-out payments.",
+        "Response With KG(len)":41,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "purchase price"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "purchase price"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

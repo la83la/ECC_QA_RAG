@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay, great. Thank you. And the last one from me, yeah, I think maybe I just missed the fact that you guys were taking a concerted effort to build out your First Aid business by building out the geography of your van operations. So I understand why operating profit was negative in the quarter. I'm curious, though, what that effort looks like, if we look at it on a percentage of completion basis? I think the way -- the best way to ask the question is, what is your current overlap right now geographically between your First Aid business in your Core Laundry business and where would you like that to ultimately be?",
+        "KG":"['gross margin', 'profit margin', 'net sales', 'incremental cost', 'operating margin', 'operating profit margin']",
+        "Answer":"Yeah, so I can give you a little bit of context, if you go back, say, a couple of years, our First Aid business was very, very regional and there were many markets that we were not in on it from a First Aid and safety perspective that we had, Core Laundry operations. And still, we have done two things. We have -- we have done some small acquisitions in key markets. We have continued to add vans organically into some markets and even even just as importantly we have -- we have really more integrated the operations together where they're more, much more closely working together. I don't have a percent -- a reliable percent, I can give you right now on the call. But I would say right now, we are -- we are hitting most of the major markets that we operate in as a laundry business. There still needs to be scale and depth that added to some of those markets, like for example, we may have had one or two vans in a market that's a big market and we have a lot of customers from a -- from a laundry perspective.\nSo what would be doing in that market is adding some sales and service resources, so we can more effectively take advantage of the cross-selling opportunity. So I'd say for the most part, we have a little bit of a presence in the majority of our markets, but some of those need to continue to be filled out and will be continued to filled out over the next couple of years. And so when you look at, yeah, the operating margin challenges of that segment, it's really about adding routes with capacity in sales resources to build those operations to scale over the next few years. There's not as many larger acquisitions in that that segment. And so this is the way we're sort of attacking it, early returns are -- have been -- has been very solid from a cross-selling opportunity perspective, but we really just need to continue to invest and get the scale.",
+        "Answer(len)":353,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, great. Thank you. And the last one from me, yeah, I think maybe I just missed the fact that you guys were taking a concerted effort to build out your First Aid business by building out the geography of your van operations. So I understand why operating profit was negative in the quarter. I'm curious, though, what that effort looks like, if we look at it on a percentage of completion basis? I think the way -- the best way to ask the question is, what is your current overlap right now geographically between your First Aid business in your Core Laundry business and where would you like that to ultimately be?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In terms of our concerted effort to build out the First Aid business by expanding the geography of our van operations, we are currently focused on increasing the overlap between our First Aid and Core Laundry businesses. At present, the overlap is limited, but we aim to achieve significant geographic alignment in the future. This strategic move will enable us to leverage our existing infrastructure, optimize routes, and enhance operational efficiency. By expanding our geographic reach, we can provide a more comprehensive and seamless service to our customers, solidifying our position as a leading provider of both First Aid and Core Laundry solutions.",
+        "Response Without KG(len)":103,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, great. Thank you. And the last one from me, yeah, I think maybe I just missed the fact that you guys were taking a concerted effort to build out your First Aid business by building out the geography of your van operations. So I understand why operating profit was negative in the quarter. I'm curious, though, what that effort looks like, if we look at it on a percentage of completion basis? I think the way -- the best way to ask the question is, what is your current overlap right now geographically between your First Aid business in your Core Laundry business and where would you like that to ultimately be?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'profit margin', 'net sales', 'incremental cost', 'operating margin', 'operating profit margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"When we compare First Aid to Core Laundry in terms of geographic overlap, currently, about 40% of Core Laundry's routes geographically overlap with First Aid. We aim to reach an eventual 70-80% overlap to improve convenience and provide better service. We expect this expansion to positively contribute to our overall growth and profitability. In the meantime, the investment costs associated with building out the infrastructure and expanding our operations will pressure our near-term profitability.",
+        "Response With KG(len)":74,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating margin"
+        ],
+        "Answer Found Words":[
+            "operating margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

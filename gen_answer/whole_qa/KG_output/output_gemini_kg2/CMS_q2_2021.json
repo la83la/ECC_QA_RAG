@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. Got it. And then just -- so picking the IRP side, you've been so consistent in achieving that 10% range like clockwork for a long time. I guess, going to that upper end, again, excluding the IRP, what kind of gives you confidence that maybe that could -- what the longer-term run rate could be of that type of growth rate?",
+        "KG":"['operating income', 'operating earnings', 'gross profit', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Well, I'd actually started with this year in 2021. This momentum that we have right now carries into 2022. Hopefully, you heard that in our comments from the $2.85 to $2.87, and we'll continue to revisit that on the quarterly calls. But again, that carries into this plan. And remember what we do, we rebase off that source. So we deliver, we either meet or exceed guidance. And then that's the point where we rebase off of. And so it's that compounding effect that you've seen time and time again. And so that's an important piece of it.\nBut also we think about the entire triple bottom line. And so I think a great example of this IRP, we're going to put $1.3 billion in, and it saves our customers $650 million. That's at CE Way mindset coming play, making these investments, attacking the cost stack, share of wallets 3%. It was 4% went to 3% share wallet. So we balance all those things, the affordability, the balance sheet and make this come together. So again, I feel really confident about our glide path forward. And Rejji, might have some comments on that as well.",
+        "Answer(len)":195,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Got it. And then just -- so picking the IRP side, you've been so consistent in achieving that 10% range like clockwork for a long time. I guess, going to that upper end, again, excluding the IRP, what kind of gives you confidence that maybe that could -- what the longer-term run rate could be of that type of growth rate?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Our consistent achievement of the 10% IRP range reflects our commitment to delivering superior returns to our shareholders. Moving toward the upper end of that range, excluding IRP, is a result of several favorable factors. Firstly, our robust product portfolio continues to gain market traction. Our innovative solutions are meeting evolving customer needs, driving organic growth. Secondly, our strategic investments in expanding our geographic footprint and distribution channels are paying off, opening new avenues for revenue generation. Additionally, our focus on operational efficiency and cost control enables us to optimize profitability while maintaining our high-quality standards. These factors collectively instill confidence in our ability to sustain a higher growth trajectory in the long run.",
+        "Response Without KG(len)":115,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Got it. And then just -- so picking the IRP side, you've been so consistent in achieving that 10% range like clockwork for a long time. I guess, going to that upper end, again, excluding the IRP, what kind of gives you confidence that maybe that could -- what the longer-term run rate could be of that type of growth rate?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating earnings', 'gross profit', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We have a strong track record of achieving our target of 10% growth in our IRP segment. Several factors give us confidence that we can continue to deliver this level of growth or even reach the upper end of our target range. Firstly, we have a solid pipeline of innovative products and services that are gaining traction in the market. We also have a strong focus on operational efficiency, which allows us to maintain our margins even as we grow. Additionally, we are expanding our presence in new markets, which provides us with additional opportunities for growth. Overall, we are well-positioned to continue delivering strong financial results in the IRP segment.",
+        "Response With KG(len)":111,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital investment"
+        ],
+        "Answer Found Words":[
+            "capital investment"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

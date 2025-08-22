@@ -1,0 +1,46 @@
+{
+  "CSL_q4_2020.txt": {
+    "0": {
+      "question": "Definitely guys, Another solid quarter. I wanted to start with a question on free cash outlook. Really, really strong performance in 2019. You are actually $1 million off from our 2020 estimate for free cash flow. So that's pretty impressive. Yes. Recognizing there are some near-term headwinds in smaller segments and maybe some offsets elsewhere, CCM's positioning implies pretty strong profit growth next year. You've guided 120% conversion. That nets to continued ramp in free cash flow from our perspective. Is there anything that we're not thinking about that could offset that trajectory? Or is that a fair assumption for the year?",
+      "answer": [
+        "No, I think that's fair. I mean we -- the 120% is certainly within where we expect to be. We do -- it's going from 130 to 120. Some of that relates to a little higher capex we're seeing in 2020. As you know, we had a slowdown in some of the programs, spent a lot over the last '17 and '18, it was a little slow down in '19, but we expect to pick that up a little bit in '20. So now continued free cash flow conversion."
+      ],
+      "KG_terms": [
+        "net cash"
+      ],
+      "question_terms": [
+        "free cash"
+      ],
+      "answer_terms": [
+        "free cash"
+      ],
+      "in_A_in_Q": [
+        "free cash"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Hey, guys, thanks for taking my question. Just the first question on the CIT outlook, I suppose. I suppose the 737 MAX is a big component of your outlook for 2020. I was just wondering if there's any other moving parts within this guidance, for example. I think in 2019, you talked a little bit about some rationalization in net devices. Is this expected to impact 2020 numbers as well or it is, for the most part, completed?",
+      "answer": [
+        "I think we do -- we had an initiative on the SKU rationalization, but I think that's relatively complete. We do always go through -- there's always product line rationalization as we move through things. But I think the MAX is the biggest issue. Then obviously, it's the integration of the two acquisitions and how they perform and how much we're able to drive there through COS savings and things like that. I think industrial, we'll have some -- I still think some negative impact on the business as the industrial -- global industrial customers are impacted. Hopefully, that starts to wane in the end of the second quarter and gets better in the third quarter. Those would be the big impacts.\nI mean, there might be some impact that we haven't completely calculated related to the coronavirus and the global GDP as well as the importing of product from Dongguan, and I have yet to see how that's going to affect us. So that's still to unfold. But I think that pretty much covers -- the one other thing I would add, and we talked about it in the commentary, is I don't think we can underestimate the impact on other business in the in-flight entertainment and connectivity related to the 737 MAX issue that planes are just not being taken out of services like they were. And so that has some negative impact. And then lastly, I think there's the question hanging around the 787 and the reduction of that content in June by, I think,two planes. So we estimate that would be, if it happens, around $10 million for the year. So I think that pretty much covers all the..."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "as well",
+        "product line"
+      ],
+      "in_A_in_Q": [
+        "as well"
+      ],
+      "in_A_not_in_Q": [
+        "product line"
+      ]
+    }
+  }
+}

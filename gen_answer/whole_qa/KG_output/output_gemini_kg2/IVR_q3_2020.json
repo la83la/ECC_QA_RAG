@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. Okay, that helps. And then last question, last quarter we talked a little bit about you guys exploring ways to optimize the capital structure. Can you give any update on that? And if you continue to evaluate things like preferred share exchanges or preferred buybacks? And how you're thinking about that currently? Thanks.",
+        "KG":"['balance sheet', 'interest rate', 'cash flow']",
+        "Answer":"Yeah, this is John. Yeah, we're continuing to evaluate that. I think our goal was to first reallocate the portfolio and get a more normalized earnings stream, and to have -- a little bit more clarity for investors in terms of where our dividends are going to be. And so I think we grew well in the path there. So we continue to evaluate either exchanges, more likely or buybacks, and I think as we've seen book value improvement, obviously as book value improves and hopefully commensurate with that will be an improvement in the price to book that gives us a lot more flexibility. On the capital side, the better we are trading the more flexibility. So, we continue to evaluate that and that's going to be a focus in the next couple of quarters.",
+        "Answer(len)":136,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Okay, that helps. And then last question, last quarter we talked a little bit about you guys exploring ways to optimize the capital structure. Can you give any update on that? And if you continue to evaluate things like preferred share exchanges or preferred buybacks? And how you're thinking about that currently? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to provide an update on our efforts to optimize the capital structure. We are continuously evaluating various options to enhance our financial flexibility and efficiency. Regarding preferred share exchanges or buybacks, we are closely monitoring market conditions and analyzing potential opportunities. However, at this time, we have not made any definitive decisions.  We will consider all available options, including preferred share exchanges and buybacks, and make decisions that are in the best long-term interests of our shareholders. We will provide updates as appropriate.",
+        "Response Without KG(len)":87,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Okay, that helps. And then last question, last quarter we talked a little bit about you guys exploring ways to optimize the capital structure. Can you give any update on that? And if you continue to evaluate things like preferred share exchanges or preferred buybacks? And how you're thinking about that currently? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['balance sheet', 'interest rate', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to discuss our efforts to optimize the capital structure. As you know, we've been actively exploring various options to improve our financial flexibility and reduce our overall cost of capital.\n\nIn terms of preferred share exchanges or buybacks, we are continuously evaluating the feasibility and potential benefits of such transactions. These options can be effective in reducing our cost of capital and enhancing our balance sheet efficiency. We carefully consider factors such as the current interest rate environment, market conditions, and their impact on our cash flow before making any decisions.\n\nOur primary goal is to create a capital structure that supports our long-term growth objectives. We are committed to making prudent financial decisions that maximize shareholder value and position the company for sustainable success. We will keep you updated as we progress in our efforts to optimize our capital structure.",
+        "Response With KG(len)":145,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "book value"
+        ],
+        "Answer Found Words":[
+            "book value"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

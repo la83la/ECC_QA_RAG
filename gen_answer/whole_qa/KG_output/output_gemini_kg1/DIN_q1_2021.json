@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got you. And then you mentioned the cash usage, obviously, you did a big debt paydown in March. I think in the release you're now the way you calculate your leverage is sitting at roughly seven turns. I'm just wondering where you target that to go in the short or long term? And you mentioned your allocation options, but just wondering how you prioritize once that paydown is at more desired levels, how would you prioritize the repurchase versus dividend versus other alternatives?",
+        "KG":"['price target', 'organic growth', 'net interest income']",
+        "Answer":"We really have a quantitative goal. We're in a very strong cash position. We have shown adjusted free cash flow. So we're quite happy with where we are right now in terms of our financial flexibility.",
+        "Answer(len)":36,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you. And then you mentioned the cash usage, obviously, you did a big debt paydown in March. I think in the release you're now the way you calculate your leverage is sitting at roughly seven turns. I'm just wondering where you target that to go in the short or long term? And you mentioned your allocation options, but just wondering how you prioritize once that paydown is at more desired levels, how would you prioritize the repurchase versus dividend versus other alternatives?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll address your questions about our cash usage and allocation priorities. Firstly, we recognize the importance of maintaining a healthy leverage ratio. Our current leverage is approximately seven turns, and we aim to bring it down further over time. This will provide us with increased financial flexibility and reduce our interest expenses.\n\nAs for our allocation options, we prioritize them based on our strategic goals and current circumstances. Once our debt is reduced to desired levels, we will consider various alternatives, including share repurchases, dividend payments, and investments in growth initiatives. Our primary focus will be on driving long-term shareholder value.\n\nShare repurchases can be an effective way to return capital to shareholders and enhance earnings per share. However, we will carefully weigh this option against other potential investments and ensure it aligns with our overall strategy.\n\nDividend payments represent a consistent and reliable source of income for our shareholders. We understand the importance of maintaining a sustainable dividend policy, and we will consider increasing dividends as our financial position strengthens.\n\nAdditionally, we will continue to evaluate opportunities for investing in our business. This may include expanding into new markets, developing new products, or acquiring complementary businesses. We believe that strategic investments can drive future growth and profitability.\n\nUltimately, our allocation decisions will be guided by our commitment to delivering sustainable growth and enhancing shareholder value over the long term. We will maintain a balanced approach, considering all options and making choices that align with our strategic priorities.",
+        "Response Without KG(len)":249,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you. And then you mentioned the cash usage, obviously, you did a big debt paydown in March. I think in the release you're now the way you calculate your leverage is sitting at roughly seven turns. I'm just wondering where you target that to go in the short or long term? And you mentioned your allocation options, but just wondering how you prioritize once that paydown is at more desired levels, how would you prioritize the repurchase versus dividend versus other alternatives?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'organic growth', 'net interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The question is about the company's target leverage ratio and the prioritization of capital allocation once the debt paydown reaches desired levels. I apologize, but I cannot answer this question as the context mentions nothing about price target, organic growth, or net interest income, so I cannot infer the information requested from the provided context.",
+        "Response With KG(len)":55,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

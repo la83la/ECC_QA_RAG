@@ -1,0 +1,91 @@
+{
+  "VSH_q4_2019.txt": {
+    "0": {
+      "question": "Good morning, thank you for taking my questions. Dr. Paul, your guidance for gross margins for the first quarter has a range which is slightly higher than what you typically guide. Instead of 100 bps, I think it's like 140 bps.\nYou said there were some onetime items that impacted gross margins in the fourth quarter. Are some of those continuing in the first quarter? Why is there -- what are some of the things that are causing that higher range of gross margins?",
+      "answer": [
+        "First of all, I think it's the same range. We have always had plus-minus 20 million in sales and both resulted in 24% gross margin, so I don't see a deviation from previous quarters, maybe. So but again, yes, the fourth quarter was burdened with singularities, and most of them, absolutely, most of them will go away in the first quarter. We are very confident this will not repeat itself.\nIt was very specific, so we could pinpoint what has happened quite a number of these cases, and we are really confident that this will not happen again in the first quarter."
+      ],
+      "KG_terms": [
+        "interest expense"
+      ],
+      "question_terms": [
+        "which is"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "sales and"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "gross margin",
+        "sales and"
+      ]
+    },
+    "1": {
+      "question": "OK. Thanks for that. My comment on the range was on the gross margins? Because I think you're saying 24% plus-minus 70 basis points versus typically, you guide for 100 basis points range. But anyway, I mean, that's fine.\nOne thing you mentioned on the diodes, you said that ASPs were pressured in the fourth quarter. Do you see ASPs improving in that segment, as well as overall? Do you think that the first quarter ASPs will be better?",
+      "answer": [
+        "I think the 7% is not typical for diodes. The normal price decline historically for diodes is more like 3%, 3 and a half percent, but we enjoyed two years of practically no price decline or a very little price decline, and this is all in the face of a restart, kind of. I believe diodes would -- there's no question for me that this will enter into the same historical range of 3% per year price decline which we always are able to offset by cost reduction and innovation."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "offset by"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "offset by"
+      ]
+    },
+    "2": {
+      "question": "I appreciate that. With regard to pricing, you know, it seems pricing declines are more in line with historical rates. However, does your March quarter outlook imply an improvement in pricing from passive components following the volcano in the Philippines that is perceived to have an impact on the global electronic supply chain?",
+      "answer": [
+        "Yeah. I think on passives, we are back to normal. It was always very low price decline historically, because of the high share of specialty products in all our passives, really, not only in capacitors, but in all the passives. More critical, of course, is commodity products, and this predominantly is diodes and MOSFETs.\nAnd in this case, it's really true. We have seen quite heavy price decline in the fourth quarter, which I believe is the starting effect of things getting normal. I believe there's no reason why this would not end up in a trend, which we have seen since years, which is about 3% for diodes and say, 5% for the MOSFETs. I'm quite confident that this will come to the point.\nWhether this will be exactly in quarter one or a little later, but we have cost reduction anyway. We have cost reduction efforts ongoing, so we can cope with that. But long-term, I do believe that the old trend, which is, as I said, approximately 3% for diodes, say 5%, maybe a little more, for MOSFET, would come back."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "gross profit",
+        "net cash",
+        "net sales",
+        "operating margin",
+        "gross profit margin",
+        "profit margin",
+        "operating income",
+        "purchase price",
+        "operating activities",
+        "adjusted ebitda",
+        "operating profit",
+        "cash flow",
+        "advance payment",
+        "capital expenditure",
+        "holding costs",
+        "non-cash charge",
+        "interest expense",
+        "tax benefit",
+        "days sales outstanding",
+        "capital benefit",
+        "intangible asset",
+        "long-term debt",
+        "capitalized interest",
+        "net of tax",
+        "unit sales"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "which is",
+        "decline in"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is",
+        "decline in"
+      ]
+    }
+  }
+}

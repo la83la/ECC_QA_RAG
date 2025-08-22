@@ -1,0 +1,64 @@
+[
+    {
+        "Question":"Hi, thank you. Do you intend to let all of the tax benefit drop to the bottom line or do you see opportunity to either accelerate investment or adjust product pricing can boost growth?",
+        "KG":"['tax rate', 'income tax', 'effective tax rate', 'tax expense', 'income tax benefit', 'income tax expense', 'deferred tax asset', 'income tax rate', 'federal income', 'operating activities', 'net cash', 'net loss', 'net of tax', 'intrinsic value', 'discontinued operations', 'taxable income', 'tax credit', 'deferred income tax', 'asset valuation', 'additional paid-in capital', 'cash flow', 'paid-in capital', 'deferred tax asset valuation', 'accelerated depreciation', 'interest expense', 'corporate tax', 'tax liability', 'restricted stock', 'accrued interest', 'marginal tax rate', 'withholding tax', 'net tax', 'financial statements', 'unrealized loss', 'weighted average', 'tax refund', 'goodwill impairment', 'financial accounting', 'holding company', 'noninterest expense', 'administrative expenses', 'local tax', 'operating income', 'deferred tax liability', 'deferred income tax expense', 'future taxable', 'state income tax', 'total income tax', 'ended december', 'discontinuing operations', 'comprehensive income', 'fair value', 'equity method', 'tax deduction', 'stock option', 'investment management', 'long-term debt', 'net interest income', 'deferred income tax liability', 'deferred income tax benefit']",
+        "Answer":"We obviously have multiple initiatives in place in order to drive growth as Fred outlined and that is pushing up our expense ratio and have -- that's been in play for the last couple of years and we see that ongoing. So generally I would characterize this benefit as dropping to the bottom line.",
+        "Answer(len)":54,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thank you. Do you intend to let all of the tax benefit drop to the bottom line or do you see opportunity to either accelerate investment or adjust product pricing can boost growth?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thank you for your question. We are pleased with our recent financial performance, and we are committed to maximizing shareholder value. We intend to use the tax benefit to drive growth and profitability. We are evaluating various options, including accelerating investments in research and development, increasing marketing and sales efforts, and adjusting product pricing. We believe that these actions will enable us to capitalize on market opportunities and deliver long-term value for our shareholders. We will continue to assess the competitive landscape and market conditions to ensure that we are making the best use of the tax benefit.",
+        "Response Without KG(len)":99,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thank you. Do you intend to let all of the tax benefit drop to the bottom line or do you see opportunity to either accelerate investment or adjust product pricing can boost growth?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['tax rate', 'income tax', 'effective tax rate', 'tax expense', 'income tax benefit', 'income tax expense', 'deferred tax asset', 'income tax rate', 'federal income', 'operating activities', 'net cash', 'net loss', 'net of tax', 'intrinsic value', 'discontinued operations', 'taxable income', 'tax credit', 'deferred income tax', 'asset valuation', 'additional paid-in capital', 'cash flow', 'paid-in capital', 'deferred tax asset valuation', 'accelerated depreciation', 'interest expense', 'corporate tax', 'tax liability', 'restricted stock', 'accrued interest', 'marginal tax rate', 'withholding tax', 'net tax', 'financial statements', 'unrealized loss', 'weighted average', 'tax refund', 'goodwill impairment', 'financial accounting', 'holding company', 'noninterest expense', 'administrative expenses', 'local tax', 'operating income', 'deferred tax liability', 'deferred income tax expense', 'future taxable', 'state income tax', 'total income tax', 'ended december', 'discontinuing operations', 'comprehensive income', 'fair value', 'equity method', 'tax deduction', 'stock option', 'investment management', 'long-term debt', 'net interest income', 'deferred income tax liability', 'deferred income tax benefit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Good question. We intend to make strategic use of our tax savings. While some of the benefits will enhance our bottom line, we also see opportunities to accelerate investments and adjust product pricing to stimulate growth. Our focus is on optimizing our financial position and driving long-term success.",
+        "Response With KG(len)":48,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "effective tax rate",
+            "corporate tax rate",
+            "our effective tax"
+        ],
+        "Answer Found Words":[
+            "effective tax rate",
+            "corporate tax rate",
+            "our effective tax"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Good morning and thank you for taking my questions. My first question is related to the expenses in Japan. I heard that you talked about the JPY1.7 billion for the COVID related expenses in the quarter and then also, there were JPY2 billion related to the paperless initiatives. But just looking at the sequential increase in expenses as to those two pieces only have explained half of the increase. So I was just wondering, what's the other driver for the much higher expenses in the quarter?",
+        "KG":"['credit facility', 'interest expense']",
+        "Answer":"Indeed the main driver continues to be in terms of the expense ratio is the decline in revenues. So you have the increased spending, but also the function of lower revenues is impacting the expense ratio.",
+        "Answer(len)":36,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning and thank you for taking my questions. My first question is related to the expenses in Japan. I heard that you talked about the JPY1.7 billion for the COVID related expenses in the quarter and then also, there were JPY2 billion related to the paperless initiatives. But just looking at the sequential increase in expenses as to those two pieces only have explained half of the increase. So I was just wondering, what's the other driver for the much higher expenses in the quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The increase in expenses in Japan was primarily driven by three factors: COVID-19 related expenses, our paperless initiatives, and increased promotional investments. The JPY1.7 billion in COVID-related expenses were associated with various measures taken to protect the health and safety of our employees and customers. This included the provision of necessary resources like masks, hand sanitizers, and protective gear, as well as the implementation of enhanced cleaning and disinfection protocols. Regarding our paperless initiatives, the JPY2 billion investment is part of our continuous efforts to transform our business and enhance customer convenience. We are investing in digital technologies and solutions to reduce our reliance on paper-based processes, resulting in greater efficiency and a more sustainable operation. Additionally, we recognize the importance of promotional activities to drive brand awareness and customer engagement. The increase in promotional expenses is aimed at capturing market opportunities and expanding our customer base. These investments are strategic and aligned with our long-term vision of delivering value to our customers while ensuring the sustainable growth of our business.",
+        "Response Without KG(len)":176,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning and thank you for taking my questions. My first question is related to the expenses in Japan. I heard that you talked about the JPY1.7 billion for the COVID related expenses in the quarter and then also, there were JPY2 billion related to the paperless initiatives. But just looking at the sequential increase in expenses as to those two pieces only have explained half of the increase. So I was just wondering, what's the other driver for the much higher expenses in the quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the COVID-19 related expenses and paperless initiatives have contributed to the increase in our expenses in Japan, there are other factors that have also played a role. One of these is the higher interest expense due to the increase in our credit facility. We have been expanding our operations in Japan and this has led to an increase in our borrowing. The higher interest rates have resulted in increased interest expense.",
+        "Response With KG(len)":72,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "expense ratio",
+            "decline in"
+        ],
+        "Answer Found Words":[
+            "expense ratio",
+            "decline in"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

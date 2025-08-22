@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Just thinking about -- it sounded like from your commentary, Mike, that positive operating leverage is important in 2020. And I just want to -- so you guys -- it sounds like you anticipate delivering positive operating leverage. And then to me then given your comments around margin and loan growth and expense, it seems to me that that fee income growth is going to have to be quite or would need to be quite strong in 2020 high-single-digits or so. So just is that doable? And just back on the positive operating leverages is that important to deliver for 2020?",
+        "KG":"['ebitda margin', 'cash flow', 'operating expense']",
+        "Answer":"As Jim alluded to that's in our plan. And I think as we think about our plan, similar trajectory 6% or so non-interest income growth as part of that positive operating leverage.",
+        "Answer(len)":32,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJust thinking about -- it sounded like from your commentary, Mike, that positive operating leverage is important in 2020. And I just want to -- so you guys -- it sounds like you anticipate delivering positive operating leverage. And then to me then given your comments around margin and loan growth and expense, it seems to me that that fee income growth is going to have to be quite or would need to be quite strong in 2020 high-single-digits or so. So just is that doable? And just back on the positive operating leverages is that important to deliver for 2020?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Positive operating leverage is a key priority for us in 2020. We believe that by continuing to grow our revenue streams and by managing our expenses effectively, we can achieve positive operating leverage and improve our profitability. \n\nFee income growth is a key driver of our positive operating leverage. We see a number of opportunities to grow our fee income in 2020, including by expanding our lending business, growing our asset management business, and increasing our wealth management business. \n\nWe believe that our focus on fee income growth, combined with our disciplined expense management, will allow us to achieve positive operating leverage in 2020 and improve our profitability.",
+        "Response Without KG(len)":109,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJust thinking about -- it sounded like from your commentary, Mike, that positive operating leverage is important in 2020. And I just want to -- so you guys -- it sounds like you anticipate delivering positive operating leverage. And then to me then given your comments around margin and loan growth and expense, it seems to me that that fee income growth is going to have to be quite or would need to be quite strong in 2020 high-single-digits or so. So just is that doable? And just back on the positive operating leverages is that important to deliver for 2020?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['ebitda margin', 'cash flow', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Yes, delivering positive operating leverage is a key priority for us in 2020. We believe that by focusing on growing fee income, managing expenses, and improving our EBITDA margin, we can achieve this goal. While fee income growth will play a significant role in driving positive operating leverage, it is important to note that we are also focused on controlling expenses and improving efficiency. We believe that by taking these steps, we can deliver solid financial results and enhance value for our shareholders.",
+        "Response With KG(len)":83,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating leverage"
+        ],
+        "in_A_not_in_Q":[
+            "interest income"
+        ],
+        "Answer Found Words":[
+            "interest income",
+            "operating leverage"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"So I have first question more on the supply chain. So we would really appreciate any details you could provide about where the exact bottleneck might be? I know you mentioned the component costs were rising, but could you drill down a little bit more into that? I would appreciate any color. Thanks.",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"So the component constraints are pretty pervasive. It's not any one commodity in particular, it's pretty pervasive across the supply base. From our perspective, costs go up as we pass those costs on to our customers. Unfortunately, our customers have to bear the cost of the unfavorable variances. And we are seeing some sizable variances coming through from the supply base. But again, we have to pass those costs on to our customers. But it's not only one commodity, Angela, it's spread across several commodities, and it's also across all industries. If anything, I think maybe optical is a little bit less prone to it than automotive. We have a small amount of automotive business, let's call it traditional automotive business. That supply chain tends to run quite lean anyway. So maybe here's a little bit worse on the automotive side with maybe a little bit more bigger room in the optical space. But it's still -- it's affecting every customer, every product. And I'm afraid I don't have any great wisdom, or any great insight as to when it's going to improve. We see it continuing for the foreseeable future. And it's certainly, from our perspective, we have not seen it improve. It's continuing, there about 25, I think, we sized it last quarter, about $25 million to $30 million in potential headwind for the quarter. It came in at the low end of that range. And I think we've baked in about the same headwind, $25 million to $30 million headwind into this quarter. So it's continuing, and it's maybe stabilized a little bit, but it certainly has not improved.",
+        "Answer(len)":272,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo I have first question more on the supply chain. So we would really appreciate any details you could provide about where the exact bottleneck might be? I know you mentioned the component costs were rising, but could you drill down a little bit more into that? I would appreciate any color. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The exact bottleneck in our supply chain is primarily attributed to the global semiconductor shortage. This shortage has been impacting various industries, and we are not immune to its effects. The scarcity of semiconductors has resulted in longer lead times and increased costs for these components, which has put pressure on our production and profitability. We are actively monitoring the situation and working closely with our suppliers to mitigate the impact of this shortage. Additionally, we are exploring alternative sourcing options and implementing cost-saving measures to minimize the overall impact on our business. We believe that these efforts will help us navigate the current supply chain challenges and ensure the long-term sustainability of our operations.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo I have first question more on the supply chain. So we would really appreciate any details you could provide about where the exact bottleneck might be? I know you mentioned the component costs were rising, but could you drill down a little bit more into that? I would appreciate any color. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the supply chain bottleneck, the primary constraint lies in the procurement of specific electronic components crucial for our products. The surge in demand for these components, coupled with global supply chain disruptions, has led to extended lead times and, unfortunately, rising costs. We are actively working with our suppliers to mitigate these challenges and secure a steady supply of these components.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

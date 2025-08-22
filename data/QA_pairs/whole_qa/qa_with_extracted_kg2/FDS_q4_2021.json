@@ -1,0 +1,105 @@
+{
+  "FDS_q4_2021.txt": {
+    "0": {
+      "question": "Thank you. Good morning. So, I just had a question on the analytics business. It's been, I guess that could go 6%, 7% growth for the last couple of years. Is that the right growth rate for this business? Or is there any initiative embedded to probably get that higher?",
+      "answer": [
+        "Hey, Manav, thanks for the question. We certainly think analytics can do better. We did get off to a bit of a choppy start with analytics in the last fiscal year and we attributed that to I think sort of everyone getting their feet under them as we learn how to work through the pandemic. Analytics had a much stronger second-half, a very good performance with our front office solutions, which include our portfolio management platform, as well as our trading solutions. And analytics is setting up much better for next year. So we see like good pipeline for the first-half, and good pipeline within the buy side, which is you know, is where most of our analytics solutions are pointed."
+      ],
+      "KG_terms": [
+        "operating earnings",
+        "gross profit"
+      ],
+      "question_terms": [
+        "growth rate"
+      ],
+      "answer_terms": [
+        "portfolio management",
+        "front office"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "portfolio management",
+        "front office"
+      ]
+    },
+    "1": {
+      "question": "Got it. And just regarding removing the wealth disclosure in the future, I guess, why are you doing that? And how much is related to research versus CTS? And if you could sort of give the growth rates of the pieces so that we know how much to impact each of those segments by, that'd be helpful. Thank you.",
+      "answer": [
+        "Yeah, so it's just we've realigned our business. So the wealth business, which was run by Goran Skoko, has now become research and advisory, which he'll be leading, once Kristi moved into the Chief Product officer role about a quarter ago. So really, there were two pieces to wealth, there was the web or workstation business, which lines up nicely with our research business line. And then, there's the digital part of wealth, which lines up very nicely with CTS. So there were really good synergies on the product and workflow side that we can capture, by organizing things this way.\nAnd the digital piece of wealth, some new really good capabilities have been built there, called FactSet Widgets, which is in line with our open strategies. So I believe after the call, you'll get all of the numbers that show you what the growth rates would have been this year for those three business lines, which I'm sure Rima will be happy to review with you later today."
+      ],
+      "KG_terms": [
+        "adjusted ebitda",
+        "organic growth"
+      ],
+      "question_terms": [
+        "growth rates"
+      ],
+      "answer_terms": [
+        "growth rates"
+      ],
+      "in_A_in_Q": [
+        "growth rates"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "2": {
+      "question": "Thanks. And then for my follow-up, I mean, we've seen a lot of large M&A in the financial services space in general. Maybe you can just talk about what your willingness is to participate in a larger M&A? And specifically, are there any synergies with assets that are currently not in your portfolio today? And then are there any significant scale advantages today that you might be lacking?",
+      "answer": [
+        "Well, I think our answer has been consistent regarding M&A. So we feel that we have the scale we need. We're one very well integrated platform. And we're very good at doing tuck-in acquisitions for a unique content and technology, which we demonstrated this year. So we're really happy with our platform and our ability to be a central player in the ecosystem, and be really agnostic to the data that's on our platform, whether it's ours or us integrating third-party content. We do have a very healthy balance sheet. And we've said historically, that if the right transaction comes around that's larger, we're in a position to execute on it. But we don't feel that it's something we need to do to be successful and we've demonstrated that this year."
+      ],
+      "KG_terms": [
+        "tax return"
+      ],
+      "question_terms": [
+        "financial services"
+      ],
+      "answer_terms": [
+        "balance sheet"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet"
+      ]
+    },
+    "3": {
+      "question": "Okay. No, no, that's helpful. Just wanted to make sure there wasn't anything super chunky. That seems like two larger things. And then just as a follow-up to a question earlier, I think you said that you think the environment added about a third of the growth. So I guess a little bit over 2% or so. So I guess as we look into 2022, what type of environment is kind of factored into your guidance from an overall industry perspective because you can't ignore as you just said yourself, that there's been a lot of tailwind in capital markets that have helped you. So just curious what you expect, if you expect us to persist or what kind of environment we should be thinking about?",
+      "answer": [
+        "So just to be clear, I would say a third of the outperformance versus our guidance was due to those trends, not a third of our overall performance as a company. And as I mentioned in an earlier question, the buy side is setting up very nicely for us next year. We see a very healthy pipeline, good trends on the buy side. So even though there are some tough conditions out there for asset managers, our investment in our platform, our content, opening it up, really allow us to take market share and really help them with some of the challenges, which is managing data better, which CTS does a great job of, and then really being plug and play in terms of the workflow solutions. So, we feel good about the buy side going into next year. Of course, continued health on the sell side will help us, but we don't need that to be successful and to meet our guidance."
+      ],
+      "KG_terms": [
+        "investment banking",
+        "balance sheet",
+        "commercial real estate",
+        "private equity",
+        "pension plan",
+        "net investment",
+        "long-term debt",
+        "commercial paper",
+        "fixed income",
+        "blended rate",
+        "investment income",
+        "real estate",
+        "market share",
+        "credit facility",
+        "rollover risk",
+        "non-interest income",
+        "maturity date",
+        "marketable securities",
+        "asset allocation",
+        "revolving credit",
+        "private bank",
+        "term debt"
+      ],
+      "question_terms": [
+        "capital markets"
+      ],
+      "answer_terms": [
+        "market share"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "market share"
+      ]
+    }
+  }
+}

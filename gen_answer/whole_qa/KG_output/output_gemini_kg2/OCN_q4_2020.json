@@ -1,0 +1,87 @@
+[
+    {
+        "Question":"Thank you. You've provided a tremendous amount of information here as I have spent some time digesting it, but I congratulate you. Based upon everything you've said, it seems very positive. I'm a little confused and I have a feeling that has to do with time frame.\nOn Page 3 of the presentation, you talk about low-digit -- low double-digit to mid-teen after-tax return on equity. And then on Page 8, you talk about $10 to $12.10 a share in earnings. Number one, what is the pro forma book value now after the second transaction with Oaktree? What are we looking in terms of book value?",
+        "KG":"['unrealized investment', 'tax rate', 'net sales', 'fair value', 'variable annuity', 'effective tax rate', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']",
+        "Answer":"Yeah, Lee, based on the current $414 million of equity capital at Ocwen, our current book value per share and this is on Page 27 of the presentation for future reference is $47.65. And after execution of all the warrants that were granted to Oaktree, and again, assuming the proceeds from those warrants come into the company related to executing those warrants, we would expect the diluted book value per share to be $44.87, again, starting with the $414 million.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. You've provided a tremendous amount of information here as I have spent some time digesting it, but I congratulate you. Based upon everything you've said, it seems very positive. I'm a little confused and I have a feeling that has to do with time frame.\nOn Page 3 of the presentation, you talk about low-digit -- low double-digit to mid-teen after-tax return on equity. And then on Page 8, you talk about $10 to $12.10 a share in earnings. Number one, what is the pro forma book value now after the second transaction with Oaktree? What are we looking in terms of book value?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your kind words and astute observations. Regarding the time frame for our financial projections, our low-digit to mid-teen after-tax return on equity target is a long-term aspiration that may take multiple years to achieve as we continue to execute our growth strategy and realize the full benefits of our recent acquisitions. \n\nNow, as for the second question on the pro forma book value post-Oaktree transaction, the exact figure depends on the final closing adjustments, which are still being finalized. Once these adjustments are complete, we will disclose the updated book value in our upcoming financial statements. We will keep you informed accordingly. \n\nPlease note that our earnings per share guidance of $10 to $12.10 takes into account the impact of both the first and second Oaktree transactions. We are confident in our ability to deliver these results and create long-term value for our shareholders.",
+        "Response Without KG(len)":147,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. You've provided a tremendous amount of information here as I have spent some time digesting it, but I congratulate you. Based upon everything you've said, it seems very positive. I'm a little confused and I have a feeling that has to do with time frame.\nOn Page 3 of the presentation, you talk about low-digit -- low double-digit to mid-teen after-tax return on equity. And then on Page 8, you talk about $10 to $12.10 a share in earnings. Number one, what is the pro forma book value now after the second transaction with Oaktree? What are we looking in terms of book value?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['unrealized investment', 'tax rate', 'net sales', 'fair value', 'variable annuity', 'effective tax rate', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'balance sheet', 'organic growth', 'interest expense', 'fixed debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for the question. While I cannot provide specific financial figures during the earnings call, I can offer some insights.\n\nThe pro forma book value has changed since the second transaction with Oaktree, but I do not have the exact figure at this time. Our earnings per share for the year are estimated to be in the range of $10 to $12.10.\n\nWe are aiming for a low double-digit to mid-teen after-tax return on equity. However, it is important to note that this is a long-term goal, and we may not achieve it immediately.\n\nI understand your confusion regarding the timeframe, and I apologize if I did not make it clear in the presentation. We are committed to providing our shareholders with a clear understanding of our financial performance and goals.\n\nMoving forward, we will strive to provide more detailed information and ensure that our communication is easy to understand. Thank you for your question.",
+        "Response With KG(len)":156,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "book value"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "book value"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Last question really revolves around cost of capital. You know, people like PFSI and COOP are financing at around 4.5% without warrants. We're taking 12.5% money and giving warrants. Are we cost competitive vis-a-vis our competition, given our cost of capital?",
+        "KG":"['invested capital']",
+        "Answer":"You know, Lee, look, based on where return -- leverage returns are in the MSR environment today and the fact that we're not growing solely through on book capital. We're using MAV, for example, to create additional fee income which enhances our base level of return on equity, I think we are. You know, one of the things that we've done in the business to drive our improved competitiveness is we just relentlessly focused on cost and operational execution and they go hand-in-hand. So just cutting costs without improving operational execution just creates cost in a different way.\nSo, you know, look, we will continue to be passionate and resolute in driving an industry best practice cost structure in the business which helps offset our cost of capital as it exists today. But look, Lee, as the business improves and as profit improves, we expect it'll produce -- it'll help us lower our cost of capital over time.",
+        "Answer(len)":158,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nLast question really revolves around cost of capital. You know, people like PFSI and COOP are financing at around 4.5% without warrants. We're taking 12.5% money and giving warrants. Are we cost competitive vis-a-vis our competition, given our cost of capital?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We understand the importance of cost of capital and are actively working to manage it effectively. While it's true that some of our competitors may have lower financing costs, we believe that the benefits of our 12.5% financing, coupled with the issuance of warrants, outweigh the potential drawbacks.\n\nFirstly, the 12.5% interest rate is a reflection of the current market conditions and the perceived risk associated with our business. We believe that this rate is fair and reasonable, given the current economic climate.\n\nSecondly, the issuance of warrants provides us with additional upside potential. If our company performs well, the value of the warrants will increase, providing us with a potential source of additional capital.\n\nFinally, we believe that our cost of capital is competitive with other companies in our industry. We are constantly monitoring the market and are committed to finding ways to reduce our cost of capital over time.\n\nIn summary, we believe that our current cost of capital is manageable and that the benefits of our financing structure outweigh the potential drawbacks. We are committed to managing our costs effectively and to delivering long-term value to our shareholders.",
+        "Response Without KG(len)":196,
+        "Prompt With KG":"Below are the questions during the earnings call:\nLast question really revolves around cost of capital. You know, people like PFSI and COOP are financing at around 4.5% without warrants. We're taking 12.5% money and giving warrants. Are we cost competitive vis-a-vis our competition, given our cost of capital?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['invested capital']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"When it comes to financing, we must ensure the competitiveness of our cost of capital in relation to our competitors. While PFSI and COOP can secure financing at around 4.5% without warrants, our current financing arrangement involves 12.5% interest and the issuance of warrants. We need to carefully assess whether this cost of capital is competitive in the market and consider strategies to optimize our financing terms to remain cost-competitive vis-\u00e0-vis our competition. It is crucial to strike a balance between the cost of capital and the potential dilution associated with warrant issuance to maximize shareholder value.",
+        "Response With KG(len)":97,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cost of capital"
+        ],
+        "in_A_not_in_Q":[
+            "cost structure"
+        ],
+        "Answer Found Words":[
+            "cost of capital",
+            "cost structure"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Right. And just as an observation, it's far off into the future, it's not now. But given where the stock trades and your pro forma book value and the anticipated $10 to $12 of incremental earnings, are we going to generate the free cash flow to take advantage or miss the Market where we could shrink equity to offset some of this dilution that we're creating through the warrants?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'unrealized investment', 'net sales', 'interest expense', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'fair value', 'variable annuity', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'organic growth', 'fixed debt', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Yeah, Lee, one of the benefits of having this incremental capital come in to support on-book MSR investments is on-book MSR has generated great cash flow. They have very strong cash flow dynamics. So, you know, as we continue to invest and scale up our operation and take advantage of our scalable and efficient platform, we expect cash flow will improve along with the earnings of the company and EBITDA, so to speak, will improve with earnings of the company. And under the current Holdco note structures, as I mentioned earlier, we -- you know, assuming the refinancing gets done, we'll have structurally increased flexibility to execute share repurchases as long as we're on target with our growth expectations and profit expectations.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nRight. And just as an observation, it's far off into the future, it's not now. But given where the stock trades and your pro forma book value and the anticipated $10 to $12 of incremental earnings, are we going to generate the free cash flow to take advantage or miss the Market where we could shrink equity to offset some of this dilution that we're creating through the warrants?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We acknowledge that the current stock price may not fully reflect the company's intrinsic value and the potential future earnings. However, it's essential to recognize that stock market fluctuations are influenced by various factors, and it's difficult to predict precise timing for a potential recovery. Our focus remains on executing our long-term strategy, delivering on our financial commitments, and enhancing shareholder value over time.\n\nRegarding the potential generation of free cash flow to offset dilution, we are diligently working to improve operational efficiency, drive revenue growth, and optimize our cost structure. We believe that by executing on these initiatives, we can create a sustainable business model that generates strong cash flow. This will allow us to consider various capital allocation strategies, including debt reduction, share repurchases, and potential acquisitions, which may contribute to enhancing shareholder returns.\n\nIt's important to note that we are committed to maintaining a healthy balance sheet and preserving financial flexibility. While we recognize the potential benefits of reducing equity dilution through warrant exercises, we will carefully evaluate all options and make decisions that align with our long-term goals and the best interests of our shareholders. Our focus is on creating sustainable value and delivering consistent returns over time, rather than making short-term decisions that may compromise the company's future prospects.",
+        "Response Without KG(len)":214,
+        "Prompt With KG":"Below are the questions during the earnings call:\nRight. And just as an observation, it's far off into the future, it's not now. But given where the stock trades and your pro forma book value and the anticipated $10 to $12 of incremental earnings, are we going to generate the free cash flow to take advantage or miss the Market where we could shrink equity to offset some of this dilution that we're creating through the warrants?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'unrealized investment', 'net sales', 'interest expense', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'fair value', 'variable annuity', 'retail sales', 'operating margin', 'operating income', 'growth rates', 'organic growth', 'fixed debt', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"It's premature to discuss the impact of future earnings on our capital structure. However, our strong cash flow generation should enable us to pursue opportunities that enhance shareholder value, including potential share repurchases in the future. Ultimately, our capital allocation decisions will be guided by our commitment to disciplined financial management and creating long-term value for our shareholders.",
+        "Response With KG(len)":58,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

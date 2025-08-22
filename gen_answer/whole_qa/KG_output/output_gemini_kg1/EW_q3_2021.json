@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Yes, it is. And maybe one for Scott. This is another quarter where we saw the financial leverage potential of the business. Where do you think -- you talked about spending more in fourth quarter, but where do you think we are maybe from a gross margin and operating expense. Perspective versus a no COVID environment. So maybe said another way, if you fast forward and there's no more COVID, does this gross margin have room to improve from here? And maybe how much impaired is the SGNA and RND versus what you would like to spend in unrestrained environment.",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"We do think gross margin has room to improve from, as does operating margin, keep in mind we're already starting from relatively strong margins compared to our industry. So, our priority has been investing aggressively on internal growth more so than on trying to expand margins. But I do think there's going to be opportunity for those margins to gradually, incrementally, slowly expand over time. And it's something that we try to think carefully about. Short-term though, to your question about COVID, it's been remarkable, our margins have remained pretty stable despite the fact that sales are down relative to pre-Covid levels.\nBecause expenses are down as well, largely driven by things that are happening out in the field. So, travel, meetings, attendance at various different societies and events. And so, it's been kind of a natural hedge against the sales headwinds that we've seen from COVID. and we're benefiting from that. To be honest though, we'd like to see expenses go back up along with sales because it's an indication that the environment is more normalized, that we're able to invest aggressively that we can enroll our clinical trials at the higher rates that we saw pre-COVID. And so that's the way we're thinking about margins overall.",
+        "Answer(len)":208,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, it is. And maybe one for Scott. This is another quarter where we saw the financial leverage potential of the business. Where do you think -- you talked about spending more in fourth quarter, but where do you think we are maybe from a gross margin and operating expense. Perspective versus a no COVID environment. So maybe said another way, if you fast forward and there's no more COVID, does this gross margin have room to improve from here? And maybe how much impaired is the SGNA and RND versus what you would like to spend in unrestrained environment.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Regarding the financial leverage potential of our business, we've witnessed consistent progress. As we move forward, our focus remains on optimizing gross margin and operating expenses. In a post-COVID scenario, we anticipate potential for gross margin improvement. However, it's important to note that certain factors, such as input costs and competitive dynamics, will influence the exact trajectory.\n\nAs for SGNA and RND, we acknowledge that the current environment affects our spending. However, we believe these investments are crucial for long-term growth and innovation. In an unrestrained environment, we would aim to allocate more resources towards these areas, recognizing the importance of striking a balance between profitability and strategic investments.\n\nOur goal is to navigate the evolving landscape while maintaining a keen focus on operational efficiency and driving sustainable growth. We are confident that our ongoing efforts will position us for continued success in the years to come.",
+        "Response Without KG(len)":148,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, it is. And maybe one for Scott. This is another quarter where we saw the financial leverage potential of the business. Where do you think -- you talked about spending more in fourth quarter, but where do you think we are maybe from a gross margin and operating expense. Perspective versus a no COVID environment. So maybe said another way, if you fast forward and there's no more COVID, does this gross margin have room to improve from here? And maybe how much impaired is the SGNA and RND versus what you would like to spend in unrestrained environment.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding financial leverage, we're seeing its potential unfold. While we expect to increase investments in the final quarter, a COVID-free environment invites speculation about gross margin and operating expense trajectory. If COVID were to vanish, there's room for gross margin improvement. SG&A and R&D would also see normalization of spending, aligning them with our unrestrained projections.",
+        "Response With KG(len)":56,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "operating margin"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "operating margin"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

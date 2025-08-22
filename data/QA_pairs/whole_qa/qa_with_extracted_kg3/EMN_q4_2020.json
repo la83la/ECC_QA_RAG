@@ -1,0 +1,61 @@
+{
+  "EMN_q4_2020.txt": {
+    "0": {
+      "question": "Got it. That's helpful. Thank you. And then at your third quarter call, it seems you're putting the brakes on a little bit of your working capital and production levels trying to lean out into the end of the year. Do you have any sense or can you help us quantify what that fixed cost absorption pain might have been, and when that might release, as you go through '20? Is the recovery of that an advantage to that, as you go through the year?",
+      "answer": [
+        "Yeah, the way I'd characterize it, where you are seeing that right now is kind of in the margin. So while we were able to implement the cost reduction actions, those cost reduction actions are harder to see COGS and our margins, is because we had to slow down our plans. We don't give our specific utilization rates etc, but when you get our 10-K, you'll see that our finished goods in intermediate products in inventory declined 5%. Some of that is value, but also some of its --- some of the slowdown we did in our production rates. [Multiple Speakers]. And Bob, I'd just add that we're going to be careful about how we run our plants as we go into the first half of this year. So that volume growth is a way to sort of move inventory down and continue -- making progress on that. It's a great opportunity for us to release a lot of cash as we go forward."
+      ],
+      "KG_terms": [
+        "net sales",
+        "operating profit",
+        "gross margin",
+        "operating income",
+        "gross profit",
+        "adjusted ebitda",
+        "ebitda margin",
+        "operating margin",
+        "net loss",
+        "expense ratio"
+      ],
+      "question_terms": [
+        "fixed cost"
+      ],
+      "answer_terms": [
+        "production rates"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "production rates"
+      ]
+    },
+    "1": {
+      "question": "Yes, best wishes Curt, and welcome Willie. I assume most of the lower raw materials for the overall company are purchased, paraxylene and glycols, but could you talk a little bit about acetyls and propylene? Did the Advanced Materials in fiber segment benefit from the lower acetyls prices? And how does lower propylene play out between C&I and AFP?",
+      "answer": [
+        "So you're correct polyester benefited from lower PX prices. The olefins benefited from lower ethane and propane prices, as well as a propylene supply contract that's formulated to propane. So we saw a raw material benefits in the olefin chain. On the asset yield chain, we are coal-based on how we make our our asset yields with our gasifier, coal prices have been relatively stable, so there wasn't any tailwind there."
+      ],
+      "KG_terms": [
+        "net cash",
+        "gross margin",
+        "adjusted ebitda",
+        "gross profit",
+        "net sales",
+        "operating activities",
+        "production costs",
+        "operating earnings",
+        "obsolete inventory",
+        "replacement cost",
+        "promissory note"
+      ],
+      "question_terms": [
+        "raw materials"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    }
+  }
+}

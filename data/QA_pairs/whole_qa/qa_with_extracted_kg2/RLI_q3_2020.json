@@ -1,0 +1,40 @@
+{
+  "RLI_q3_2020.txt": {
+    "0": {
+      "question": "Okay. Thank you for the clarification there. I guess just one more, as long as I have it, just on the investment income. Is that -- was there unusual items in that this quarter or is this -- are we kind of seeing a run rate around this level of yield?",
+      "answer": [
+        "Randy, this is Aaron. A couple of moving parts there. This year we've just had a little higher cash balance in the portfolio out of conservatism that's weighed on things a bit. We do have a floating rate component to the portfolio as well. And as LIBOR has come down, that has an influence and overall reinvestment rates are obviously in play here as well. So a number of moving parts there. We're trying to -- we're in the markets every single day putting marginal cash flow to work in the best opportunities we see out there. So, growing the portfolio is an important component of maintaining investment income as much as rates are as well. So hopefully that stems the tide a bit."
+      ],
+      "KG_terms": [
+        "net investment",
+        "operating income",
+        "operating earnings",
+        "interest expense",
+        "non-operating income",
+        "business insurance",
+        "after-tax income",
+        "underwriting income",
+        "net expense",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "investment income",
+        "run rate"
+      ],
+      "answer_terms": [
+        "investment income",
+        "cash flow"
+      ],
+      "in_A_in_Q": [
+        "investment income"
+      ],
+      "in_A_not_in_Q": [
+        "cash flow"
+      ]
+    }
+  }
+}

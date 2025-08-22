@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Yeah, that's helpful. So basically, it sounds like you're expecting free cash flow to really ramp up in 2023 onwards and that will be somewhat contingent on kind of diversifying the funding sources. Am I summarizing that correctly?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'operating profit', 'operating income', 'gross margin', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'operating margin', 'operating expense', 'foreign exchange', 'tax credit', 'cash dividend', 'unrestricted cash', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Correct. That is correct. Both growing capital to grow the ROA side, plus we're going to have a higher level of earnings. We've -- as Jim mentioned, we're going to be at 4% once we are fully deployed -- deployed in terms of portfolio yield, and then they grow from there -- if we grow the next $10 billion in private assets, and portfolio yield goes north of 4%, that's also going to be higher earnings power coming in. We don't think we are going to need much capital from retained earnings to fund sales growth when you look at 2023 and 2024. And that is very powerful because the earnings power of private assets plus the earnings power of ROA through recurring fees, which is a very high quality of earnings because that balance number, by the way, that you see on page 12, that's not market-sensitive, that's not decrement sensitive, that's locked and loaded for the next six years to seven years, right? That frankly should have a double-digit, significant double-digit multiple on it. So, that earnings power will drive the capital return.",
+        "Answer(len)":185,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, that's helpful. So basically, it sounds like you're expecting free cash flow to really ramp up in 2023 onwards and that will be somewhat contingent on kind of diversifying the funding sources. Am I summarizing that correctly?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Yes, you have summarized that correctly. We anticipate a significant surge in free cash flow starting in 2023 and beyond, and this growth will be contingent upon our efforts to expand and vary our funding sources. By tapping into a wider range of financial avenues, we aim to fortify our financial position and bolster our capacity to generate cash. This diversification strategy will encompass exploring new funding mechanisms, optimizing our capital structure, and extending our investor base. Through these initiatives, we strive to unlock the full potential of our operations, enhance profitability, and ultimately drive long-term shareholder value.",
+        "Response Without KG(len)":98,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, that's helpful. So basically, it sounds like you're expecting free cash flow to really ramp up in 2023 onwards and that will be somewhat contingent on kind of diversifying the funding sources. Am I summarizing that correctly?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'operating profit', 'operating income', 'gross margin', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'operating margin', 'operating expense', 'foreign exchange', 'tax credit', 'cash dividend', 'unrestricted cash', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Yes, that's a fair summary. We anticipate a significant increase in free cash flow starting in 2023 and beyond. This growth will be partly dependent on our efforts to diversify our funding sources. Our plans include drawing down our revolving credit facility, issuing term loans, and potentially issuing common stock to further strengthen our balance sheet. These strategic moves will not only enhance our financial flexibility but also position us to capture new growth opportunities.",
+        "Response With KG(len)":75,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "quality of earnings",
+            "retained earnings"
+        ],
+        "Answer Found Words":[
+            "quality of earnings",
+            "retained earnings"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

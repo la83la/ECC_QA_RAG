@@ -1,0 +1,24 @@
+{
+  "THG_q3_2020.txt": {
+    "0": {
+      "question": "And good morning. Thanks for the call. I was hoping you could just kind of review with us the math behind your capital management and how you got to the $100 million of accelerated buyback? Just to give us a sense of kind of where you are from a capital perspective, as well as how you're thinking about it, if there has any material changes as well?",
+      "answer": [
+        "Thanks, Paul. As we've talked about before, we have a number of different capital metrics we use, we have our own economic capital, which is sort of our TrueNorth [Phonetic], S&P has a capital model and then Moody's has a framework around gross underwriting leverage and PMLs, etc. But we always keep a set of redundancy in terms of our cushion to keep plenty of capital and also have plenty of opportunities for growth.\nIn the current year, our earnings were very strong and we had more modest or subdued growth, so that created a substantial capital redundancy that we feel we had to do something with. So through, let's say, today we probably had already bought a little over $100 million of capital and we felt very comfortable with $100 million in an ASR. That coupled with the valuation levels provides an extraordinarily low payback period in terms of buying back the stock."
+      ],
+      "KG_terms": [
+        "invested capital",
+        "expected return"
+      ],
+      "question_terms": [
+        "capital management"
+      ],
+      "answer_terms": [
+        "payback period"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "payback period"
+      ]
+    }
+  }
+}

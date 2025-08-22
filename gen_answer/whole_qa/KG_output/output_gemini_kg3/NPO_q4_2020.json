@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"OK. That's helpful. On the capital allocation front, I mean, should we expect repurchases to be part of the 2020 capital allocation, now that the window has reopened? Or is there still a strong preference to do additional acquisitions? And if so, sort of where is the current focus, if it's changed at all from sort of the prior focus?",
+        "KG":"['common stock']",
+        "Answer":"Well, the answer to the first question is, our stated intention is to go back into the market and we certainly anticipate that we would likely finish out that authorization this year unless something change, but that's our intention right now. And we do have a really healthy pipeline of opportunities. So, we would continue to look in semiconductor. We will continue to look in aerospace.\nWe continue to look in food and pharma for the types of deals that we've expressed that we have an interest in, particularly ones where the margin profile fits what we'd like to look like in the future, as well as having some real technology or material science deal to those companies.",
+        "Answer(len)":118,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. That's helpful. On the capital allocation front, I mean, should we expect repurchases to be part of the 2020 capital allocation, now that the window has reopened? Or is there still a strong preference to do additional acquisitions? And if so, sort of where is the current focus, if it's changed at all from sort of the prior focus?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. In terms of capital allocation, we are carefully considering all options, including share repurchases and acquisitions. While we have a strong track record of successful acquisitions, we are also mindful of the current market conditions and the need to maintain a strong balance sheet. \n\nOur primary focus for acquisitions remains on businesses that complement our existing operations and that can help us drive growth and innovation. We are continually evaluating potential targets and will make decisions based on what we believe is in the best long-term interests of our shareholders.\n\nRegarding share repurchases, we have the authorization to repurchase shares and will consider this option alongside other capital allocation priorities. We will make decisions based on factors such as our financial performance, the valuation of our shares, and the availability of other investment opportunities.\n\nOur goal is to allocate capital in a way that maximizes shareholder value, and we will continue to be disciplined and thoughtful in our approach.",
+        "Response Without KG(len)":164,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. That's helpful. On the capital allocation front, I mean, should we expect repurchases to be part of the 2020 capital allocation, now that the window has reopened? Or is there still a strong preference to do additional acquisitions? And if so, sort of where is the current focus, if it's changed at all from sort of the prior focus?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding capital allocation, share repurchases may be considered as part of our 2020 strategy now that the window has reopened. However, we still have a strong preference for pursuing additional acquisitions. Our current focus remains on identifying and acquiring companies that align with our long-term growth objectives and contribute to our overall strategic direction.",
+        "Response With KG(len)":54,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

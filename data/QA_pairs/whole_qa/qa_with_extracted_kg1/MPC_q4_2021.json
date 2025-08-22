@@ -1,0 +1,62 @@
+{
+  "MPC_q4_2021.txt": {
+    "0": {
+      "question": "Thank you. Good morning, everyone. Mike, Maryann, I think this is the first time you've spoken, so happy new year. Great start to the year with your earnings.\nBut I got a couple of questions, if I may. The first one, Maryann, is maybe for you on the dividend policy going forward. And I guess the way I want to frame the question is when you're done with your buybacks, the absolute dividend burden is going to be quite a bit lower than it is today and quite a bit lower than the distribution you get from MPLX, your share. So what are you thinking -- with the yield now down around 3%, what are you thinking in terms of the appropriate payout ratio, if you like, or dividend policy going forward? How should we think of that evolving?",
+      "answer": [
+        "Yeah. Good morning, Doug. So maybe a couple of things. First, as you've seen from the capital framework that we've been sharing this morning, the dividend obviously remains an important piece of the capital allocation strategy.\nAs you look, you're right, as we continue to complete our capital program -- share repurchase program, the amount of capital that's allocated toward the dividend, obviously, will be declining. We think that's somewhere -- if you look at the current dividend versus where it's been, that's somewhere in the range of $200 million to $300 million right now. We continue to think that share repurchase in the short term is an appropriate allocation of that. As we get to what we would consider to be a capital structure in a more normal environment, meaning we complete that share repurchase, we'll continue to evaluate the timing of any dividend change.\nBut again, when you look at the difference in that dividend payment, we certainly think that we're providing that allocation in an appropriate manner.",
+        "And, Doug, it's Mike. Let me just add a little bit to Mary's comments. One of the things that I think may be getting misconstrued is we are still committed to the dividend, as Mary just said. However, we're in a little bit of a different situation than normal operating cash flow.\nI mean we're sitting with about $11 billion on the balance sheet in a large return program. And as you just saw, we did about $3 billion since the last call. So as far as order of magnitude, we're committed to returning capital. But right now, the size of the share repurchase relative to the dividend is just out of proportion until we get to a more normal balance sheet.\nSo I don't want people to think we're not committed to the dividend. We are going to evaluate it, as Mary just said. But right now, we're putting a lot of the effort in the return into the buyback program. I hope that helps."
+      ],
+      "KG_terms": [
+        "price target"
+      ],
+      "question_terms": [
+        "payout ratio"
+      ],
+      "answer_terms": [
+        "cash flow",
+        "balance sheet",
+        "share repurchase"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow",
+        "balance sheet",
+        "share repurchase"
+      ]
+    },
+    "1": {
+      "question": "Perfect. And Mike, my follow-up question, obviously, here is when you took over, the focus kind of changed internally to optimization, cost cuts, and everything is falling in place. I mean you're almost generating $1 billion post dividend free cash on a quarterly basis. So I'm just trying to understand, when you start looking at this kind of cash level buildup, even with your buybacks, like what's the -- like what is the optimum debt level? Or is this a dry powder where you could actually go out and make a strategic acquisition at some point given the way the cash is building on the balance sheet now?",
+      "answer": [
+        "So I'll let Mary talk about the balance sheet and debt, obviously, an important part, but I'll give you a big picture look, is part of the way we looked at this business is we want all of our assets to generate free cash. So you're pointing out something that we've been working on over the last couple of years. You make portfolio adjustments, you adjust commercial activity, do all those things so that you end up in a position where we like -- where we are right now. And it was mentioned earlier, we haven't abandoned the dividend.\nWe've kind of put that a little on hold as we return a lot of capital via share buybacks. But I'm still a big believer in you got to be in this position, so you got to put the business in this position so that you can then have really good discussions about return of capital and return on capital. We do want to grow the business. We've been very selective in where we're going to put some of that money and we'll continue to be that way.\nAnd when we are selective, we'll have cash that we'll return to shareholders. When we are selective, and we think we have a good investment, we're going to put it there. And we're going to continue to challenge all of our teams to tie the technical side of this business to the commercial side of this business, such that at the end of the day, we put ourselves in a position where we have the choices that you're talking about. So we have some thoughts going forward.\nI don't want to get ahead of ourselves, but at the same time, I'm happy that the team has embraced the concept, the philosophical concept of putting ourselves in a position where all assets contribute free cash, will generate that -- as you know, I've said many, many times, we don't control the market. So we're a price taker in a large part of refining. So that will make some of our business volatile. And then we want to have the balance sheet in a good position as well.\nSo I don't know if Mary wants to comment on that. But at the end of the day, I think you pointed out the good end game, which is generate a lot of cash in the business, have some flexibility, and then make some good decisions on what's the best way to create value.",
+        "It's Maryann. I'll just add maybe a few additional comments. We've been looking over the last several quarters and talking about the balance sheet. We continue to say that that investment-grade profile for us is critically important.\nThat means we need to stay in and around gross debt-to-capital range of about 30%. We're below that, as I shared with you today. But keep in mind, we've got $9.5 billion of share repurchase remaining and all other things being consistent as we continue to do that share repurchase, right? We'll see that ratio improve. We've done quite a bit of work to ensure we've got the right liquidity.\nWe'll sit with $1 billion on the balance sheet, which is somewhat lower than we had initially contemplated a few quarters ago and we think that's certainly a positive step. Mike already mentioned that returning to the more, I'll say, normal capital structure. We have outlined our capital priorities, obviously, sustaining capital, the dividend being important and then we'll use share repurchase opportunistically to return that capital as we see the outlook for 2020. I hope that helps."
+      ],
+      "KG_terms": [
+        "net interest income",
+        "price target",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "net debt",
+        "deferred revenue",
+        "dividend yield"
+      ],
+      "question_terms": [
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "share repurchase",
+        "capital structure"
+      ],
+      "in_A_in_Q": [
+        "balance sheet"
+      ],
+      "in_A_not_in_Q": [
+        "share repurchase",
+        "capital structure"
+      ]
+    }
+  }
+}

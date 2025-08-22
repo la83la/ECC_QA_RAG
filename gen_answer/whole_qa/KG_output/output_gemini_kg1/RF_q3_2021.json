@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. Thanks, David. And then, on the capital markets business specifically, I know, given that you're still investing in that business heavily, what is -- and -- but also given the size it is now, what is the efficiency ratio you're achieving where the comp ratio that you're seeing in that business right now?",
+        "KG":"['money market']",
+        "Answer":"Well, Capital markets is full of about four or five different sub-businesses. Some of them have quite nicely efficiency ratios, others not so hot. We don't really think of it that way. We think of it as much as the capability we need to have that leverages all the other things that we're doing in our Business Services segment. So we really look at that together. Fee-based businesses generally aren't as efficient, but that's OK. And I think as long as they're complementary, and we're making sure we're as efficient and delivering those products and services, then we'll be OK. And if you look at our efficiency ratio over time, this quarter, we're the second best in terms of efficiency ratio at 56.6% and looking to improve that over time, even though we're adding some of these other businesses that are less efficient.",
+        "Answer(len)":143,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks, David. And then, on the capital markets business specifically, I know, given that you're still investing in that business heavily, what is -- and -- but also given the size it is now, what is the efficiency ratio you're achieving where the comp ratio that you're seeing in that business right now?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our capital markets business, while we continue to invest heavily in its growth, it has reached a significant scale. In terms of efficiency, we've been able to achieve a commendable ratio. Our compensation ratio in this business is also well-managed. We are pleased with the progress made and believe these ratios reflect the effective utilization of resources and our commitment to driving operational efficiency.",
+        "Response Without KG(len)":65,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks, David. And then, on the capital markets business specifically, I know, given that you're still investing in that business heavily, what is -- and -- but also given the size it is now, what is the efficiency ratio you're achieving where the comp ratio that you're seeing in that business right now?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['money market']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to the earnings call knowledge graph and cannot provide the requested information. Therefore, I am unable to respond to the question.",
+        "Response With KG(len)":25,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "efficiency ratio"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "efficiency ratio"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

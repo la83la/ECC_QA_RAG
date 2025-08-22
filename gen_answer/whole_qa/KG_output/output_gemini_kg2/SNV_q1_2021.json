@@ -1,0 +1,119 @@
+[
+    {
+        "Question":"I guess, first and foremost, congratulations on pulling off what has been one of the most remarkable turnarounds in banks post-financial crisis. A job well done. I guess in terms of the question, I'm just trying to reconcile what Jamie talked about in terms of loan growth and the impact from stimulus and savings, both on the commercial and consumer side. And I think, Kevin, you mentioned about like pipeline and production levels back to pre-pandemic levels.\nJust talk to us -- I mean I think there's a fair amount of debate around whether or not the banks will see a pickup in loan growth. Give us a sense of given that a wide swath of the economy in your footprint is already open, are you seeing a pickup in loan demand? And I guess, I understand the second half-weighted loan growth, but should we start expecting better sort of color from you in terms of loan growth picking up over the next few months? Just give us the puts and takes on that.",
+        "KG":"['labor market']",
+        "Answer":"Ebrahim, it's interesting when you think about the puts and takes, as you state, when you look at the liquidity that exists in the marketplace today -- we were talking about this yesterday, the average balance per checking account in commercial is up 40% year ove year. On the consumer side, it's up 25% year over year. So when you think about the headwinds that exist that are leading to lower loan growth, it's really the amount of liquidity that's sitting on the customers' balance sheet. Now we know that over time, that will abate a bit.\nBut the things that we're seeing that give us confidence, first and foremost, as I mentioned, our pipelines are increasing. They were up 20% in the first quarter versus the fourth quarter of last year. We know that our bankers are becoming more active. They're going on prospect calls, they're having discussions with customers who are starting to plan capital expenditures for the second half of the year.\nWe also know that there's a tremendous amount of opportunity with some of the new tools that we're rolling out through our smart tool. It does give us insights into opportunities, where we have lending opportunities, where in the past we may not have known that with existing customers. And then when you think about our footprint and you look at some of the data, unemployment in our five-state footprint is all below 5.2%. Every state is below 5.2% with the national average of 6.2%.\nYou look at the net population inflows, all five states are in the top 15 in the country. So when you take into consideration that there could be some demand coming from infrastructure, coming from second half of the year, economic activity, combine that with where we see our footprint growing and then you add in it -- add into that the increases in talent and the productivity gains we're making, we feel like the second half of the year is going to be constructive. But again, the biggest wildcard there will be the liquidity that sits on the balance sheet and how long that sticks around.",
+        "Answer(len)":357,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI guess, first and foremost, congratulations on pulling off what has been one of the most remarkable turnarounds in banks post-financial crisis. A job well done. I guess in terms of the question, I'm just trying to reconcile what Jamie talked about in terms of loan growth and the impact from stimulus and savings, both on the commercial and consumer side. And I think, Kevin, you mentioned about like pipeline and production levels back to pre-pandemic levels.\nJust talk to us -- I mean I think there's a fair amount of debate around whether or not the banks will see a pickup in loan growth. Give us a sense of given that a wide swath of the economy in your footprint is already open, are you seeing a pickup in loan demand? And I guess, I understand the second half-weighted loan growth, but should we start expecting better sort of color from you in terms of loan growth picking up over the next few months? Just give us the puts and takes on that.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question and the kind words. While we are encouraged by the economic recovery, we remain cautious in our outlook on loan growth. The rapid deployment of stimulus and the accumulation of savings have supported consumer and business spending, but it is unclear how sustainable these trends will be. In addition, the ongoing pandemic continues to create uncertainty for many businesses and consumers.\n\nIn terms of our loan pipeline and production levels, they have returned to pre-pandemic levels. However, this does not necessarily translate into an immediate pickup in loan growth. We expect loan growth to be modest in the near term, with a more pronounced pickup in the second half of the year as the economy continues to recover and businesses and consumers become more confident in the outlook.\n\nWe will continue to monitor the economic data and adjust our lending strategy as needed. We are committed to providing our customers with the financial solutions they need to succeed, and we believe that we are well-positioned to benefit from the economic recovery.\n\nThank you for your question.",
+        "Response Without KG(len)":181,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI guess, first and foremost, congratulations on pulling off what has been one of the most remarkable turnarounds in banks post-financial crisis. A job well done. I guess in terms of the question, I'm just trying to reconcile what Jamie talked about in terms of loan growth and the impact from stimulus and savings, both on the commercial and consumer side. And I think, Kevin, you mentioned about like pipeline and production levels back to pre-pandemic levels.\nJust talk to us -- I mean I think there's a fair amount of debate around whether or not the banks will see a pickup in loan growth. Give us a sense of given that a wide swath of the economy in your footprint is already open, are you seeing a pickup in loan demand? And I guess, I understand the second half-weighted loan growth, but should we start expecting better sort of color from you in terms of loan growth picking up over the next few months? Just give us the puts and takes on that.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['labor market']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding loan growth, we have observed pockets of strength in certain sectors such as commercial real estate and non-revolving consumer loans. However, the overall loan demand remains subdued due to the uncertain labor market and ongoing economic challenges. We anticipate loan growth to gradually improve as the economy recovers and consumer and business confidence strengthens. However, the timing and magnitude of this improvement are subject to external factors such as the pandemic's trajectory and the pace of economic recovery.",
+        "Response With KG(len)":79,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "checking account",
+            "economic activity"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "checking account",
+            "economic activity"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"OK. That's helpful. And then this is my follow-up. Adjusted expenses were down maybe a little less than $5 million year over year.\nI think if you talk about $40 million being in the run rate at this point. Is sort of the delta there mortgage commissions or other commissions that you might see reverse out or do you need to think about maybe you spend some of those savings in other areas? Just trying to kind of bridge the gap in expenses with the numbers you're talking about with Synovus Forward.",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Yes, you are exactly right. As mortgage revenues remain elevated, you will see elevated commission expense associated with that. But I'll also just point to the seasonal impact of normal personnel expenses in the first quarter that remained elevated. That was also a component of the first quarter.",
+        "Answer(len)":48,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. That's helpful. And then this is my follow-up. Adjusted expenses were down maybe a little less than $5 million year over year.\nI think if you talk about $40 million being in the run rate at this point. Is sort of the delta there mortgage commissions or other commissions that you might see reverse out or do you need to think about maybe you spend some of those savings in other areas? Just trying to kind of bridge the gap in expenses with the numbers you're talking about with Synovus Forward.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We anticipate some fluctuation in deferred revenue commissions. We may also consider reallocating some of these funds to other areas to optimize our financial position. Our goal is to strike a balance between revenue generation and cost management to ensure long-term sustainability and growth. We will continue to monitor the situation closely and make necessary adjustments as we move forward.",
+        "Response Without KG(len)":60,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. That's helpful. And then this is my follow-up. Adjusted expenses were down maybe a little less than $5 million year over year.\nI think if you talk about $40 million being in the run rate at this point. Is sort of the delta there mortgage commissions or other commissions that you might see reverse out or do you need to think about maybe you spend some of those savings in other areas? Just trying to kind of bridge the gap in expenses with the numbers you're talking about with Synovus Forward.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"During the last year, our adjusted expenses decreased by approximately $5 million. We currently have a $40 million run rate. The difference between these figures can be attributed to mortgage commissions or other commissions that may reverse in the future. Additionally, we might consider investing a portion of these savings in various areas. Our Synovus Forward initiative is a key factor in explaining the expenses gap. However, I'd like to emphasize that this is a dynamic situation, and our expense management strategy will be responsive to changing circumstances. We are committed to driving efficiency and optimizing our cost structure while continuing to invest in areas that align with our strategic priorities and deliver value to our customers.",
+        "Response With KG(len)":117,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "commission expense"
+        ],
+        "Answer Found Words":[
+            "commission expense"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. So that was just simply -- OK. And Kevin, you had mentioned that the Synovus Board will -- you're going to start shifting more toward the revenue side with some of that coming from net interest income. So is that essentially meaning that it's coming from increased loan growth looking forward?",
+        "KG":"['income statement']",
+        "Answer":"It's really all of the above, Steve. When we look at our revenue initiatives, we talked about the $10 million that we had accomplished in the quarter, about $6 million of that came from our treasury repricing and then another $3 million from deposit repricing, and we had $1 million in some of our ancillary fee income. As we look to the future revenue initiatives, there will be an expansion through our analytics program where if you just break it down, analytics is providing insights to our frontline bankers who then are also able to go out and proactively sell new solutions. Some of those solutions are going to be lending.\nSome of it are going to be the money market and our savings accounts, which obviously have an impact on the margin. Others are going to be related to treasury and payment solutions, and so that will show up more on the fee income line. So we haven't given a specific mix in where those are coming in because part of it is as we execute on leads, we'll have a better recognition of where the revenue is coming from. But what we have seen from the pilot phases of the smart tool, the majority of the leads in this first round are coming on the fee income side.\nSo we're seeing it more on the treasury side. Now as we go forward these -- in some of the revenue initiatives that we have in play into 2022, it will be bringing on new specialty lending teams, it will be adding new products and solutions to the lending platform. So there will be additional NII that comes from that. And I think as we execute on those revenue initiatives, we'll provide a better delineation of the geography of where it's hitting the P&L.",
+        "Answer(len)":304,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. So that was just simply -- OK. And Kevin, you had mentioned that the Synovus Board will -- you're going to start shifting more toward the revenue side with some of that coming from net interest income. So is that essentially meaning that it's coming from increased loan growth looking forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. A key component of our strategy is to prioritize revenue growth, with a particular focus on expanding our net interest income. This will largely be driven by increasing our loan portfolio. We believe that there are significant opportunities for growth in our core markets, and we are actively pursuing strategies to capture these opportunities. By expanding our loan portfolio, we aim to generate higher levels of interest income, which will contribute to overall revenue growth. Additionally, we are exploring other avenues to enhance our revenue streams, such as expanding our fee-based services and optimizing our product mix.",
+        "Response Without KG(len)":98,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. So that was just simply -- OK. And Kevin, you had mentioned that the Synovus Board will -- you're going to start shifting more toward the revenue side with some of that coming from net interest income. So is that essentially meaning that it's coming from increased loan growth looking forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['income statement']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the net interest income will contribute to increased revenue, we aim to achieve growth in other areas as well. This includes enhancing the overall client experience, expanding our product offerings, and exploring new markets. We are committed to driving sustainable, long-term growth for Synovus.",
+        "Response With KG(len)":45,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "money market"
+        ],
+        "Answer Found Words":[
+            "money market"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Two questions really quick. Kevin, you mentioned you'd likely be hiring specialty teams over the next one or two years. Can you give us some more color around that? And my second question is, if you look at the submarkets across the Synovus footprint, which ones seem particularly ripe for more market share gains for you right now? Thanks.",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Yes. Thanks, Jennifer. Look, as you think about specialty, it really come out of two forms: one would be industry type specialties, focusing on specific industries. And I throw things out there like of QSRs, transportation, logistics, things that fit within our footprint, where today we're covering them, and not always covering them with specialists, but with general.\nWe're looking to build out our capability there. We've proven that when you bring in specialty teams, it provides a value to our customers and it generates growth. So we're looking at industry. And then the second would be on product.\nAnd as you think about the products that we offer today, we don't have a full set of asset classes. So we may look to expand into leasing or equipment finance or accelerate some of our specialty lending areas into new forms of asset-based lending. So those are the two areas we would look. And then in terms of growth, I mean, look, I would start with the markets that we're already strong at.\nSo you look at markets like Atlanta where we have a strong market share. When you have that sort of density, it provides you with an opportunity to continue to grow. We think the underlying market is growing. And as you know, there's some disruption in that market.\nBut I would also look at the Florida market, like I mentioned earlier, South Florida, Central Florida, tremendous opportunity when you see the number of businesses and the amount of population growth that's happened in Florida, we need to make sure that we continue to exercise our right to win in that footprint. And then I wouldn't really leave out some of these secondary markets that we often talk about, Greenville, Charleston, Augusta, Georgia, and places where we feel like we have an opportunity to win, and we're picking up the market share there. And it's probably not on the radar of some of the large bulge bracket firms.",
+        "Answer(len)":330,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nTwo questions really quick. Kevin, you mentioned you'd likely be hiring specialty teams over the next one or two years. Can you give us some more color around that? And my second question is, if you look at the submarkets across the Synovus footprint, which ones seem particularly ripe for more market share gains for you right now? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. The specialty teams we plan to bring on are essential for further strengthening our customer relationships and enabling us to tailor our offerings to meet their evolving needs. These teams will comprise experienced professionals specializing in areas like investment banking, treasury management, international banking, and specialized lending.\n\nRegarding market share gains, we're enthusiastic about several submarkets within our footprint. The Atlanta metropolitan area, for example, offers substantial potential as a vibrant financial hub with a diverse customer base and growing businesses. Additionally, the Florida Panhandle and the Carolinas present attractive opportunities given their expanding populations and dynamic economies. Our focus on these markets aligns with our strategic objective of expanding our reach and deepening our presence in key regions.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nTwo questions really quick. Kevin, you mentioned you'd likely be hiring specialty teams over the next one or two years. Can you give us some more color around that? And my second question is, if you look at the submarkets across the Synovus footprint, which ones seem particularly ripe for more market share gains for you right now? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding the hiring of specialty teams, we aim to strengthen our expertise in specific areas and enhance our service offerings to clients. By bringing on professionals with specialized knowledge, we can cater to the unique requirements of different industries and provide tailored solutions. This strategic move complements our commitment to organic growth and allows us to stay competitive in the market.\n\nAs for the submarkets with potential for market share gains, we have identified several regions within our footprint that present attractive opportunities. Our focus is on markets with favorable economic conditions, growing populations, and industries that align with our strengths. By leveraging our existing relationships and expanding our presence in these areas, we aim to capture a larger market share and drive sustainable growth.",
+        "Response With KG(len)":126,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+            "asset-based lending"
+        ],
+        "Answer Found Words":[
+            "market share",
+            "asset-based lending"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

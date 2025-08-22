@@ -1,0 +1,25 @@
+{
+  "FIX_q1_2021.txt": {
+    "0": {
+      "question": "Good morning. How do you think your service business progresses throughout the year? Should the growth rate outpace new construction or maybe how much of the overall revenue mix the service make up in 2021?",
+      "answer": [
+        "Service has been hovering around 20% to 25%. I think you'll see it outpace construction. We continue to grow it. It's very methodical. We will continue to invest in it, while doing hiring people and training. We're seeing some good opportunities come out the indoor air quality front in terms of volume. And I think that will continue to be a great steady growth in cash flow opportunity for us over a long period of time.",
+        "Yeah. You know what's interesting about service, is that, they -- service has -- even though service has been shrinking as a percentage of revenue, it's never gone down. It's done nothing, but grown for us and it's twice as big as it was just a few years ago, but it's 3 or 4 times as profitable, which is what we really care about. And at the end of the day, it's got really good prospect. If you think about it, it had more organic growth than construction, right? Construction, a lot of that growth is coming from acquisitions, although we've grown in construction, especially in industrial, we've really developed a new sort of level of capability, but services done great overall. It's just that our acquisitions have been a lot of industrial project companies and things like that."
+      ],
+      "KG_terms": [
+        "operating earnings",
+        "gross profit"
+      ],
+      "question_terms": [
+        "growth rate"
+      ],
+      "answer_terms": [
+        "organic growth"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "organic growth"
+      ]
+    }
+  }
+}

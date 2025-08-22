@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great, OK. And then, I think you still have a lot more capacity on your share repurchase authorization. Any reason you wouldn't do that and if you already addressed that, let us know?",
+        "KG":"['weighted average', 'fully diluted shares', 'common stock', 'cash flow', 'tax rate', 'effective tax rate', 'payout ratio', 'capital investment', 'balance sheet', 'net proceeds', 'credit facility', 'purchase price', 'marketable securities', 'revolving credit', 'cash dividend', 'operating income', 'net debt', 'restricted stock', 'open market', 'holding company', 'top line', 'economic cycle', 'interest expense', 'excess cash flow', 'preferred equity']",
+        "Answer":"Well, we do have that capacity at the right thing. The one of the key drivers behind what we did in the first quarter was kind of kept it leverage neutral, so we're able to define sources of capital to fund it. I think, certainly we're very, very mindful of our balance sheet metrics. As Tom touched on, with the slide of income in Q4 into Q1 and Q2 of 2021, that creates a little bit of an upward pressure on our targeted range from an EBITDA standpoint.\nSo, I think John, we're going to be going through the algorithm of figuring out what's the best way to deploy capital, keep forward capital capacity strong, keep our balance sheet strong. So we stopped at the net $55 million, because that we had full complete confidence in the coverage of that from a liquidity standpoint. To the extent, certainly that some of these potential other sales or joint ventures would proceed, which again is uncertain. I think we would certainly look at the current stock pricing level as a recipient of some of those proceeds.",
+        "Answer(len)":184,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat, OK. And then, I think you still have a lot more capacity on your share repurchase authorization. Any reason you wouldn't do that and if you already addressed that, let us know?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We've been actively repurchasing shares under our authorization. In the last quarter alone, we repurchased over $1 billion worth of shares. We believe that share repurchases are an efficient way to return value to our shareholders, and we'll continue to evaluate opportunities to repurchase shares in the future. However, we also have a number of other priorities for our capital, including investing in growth initiatives and reducing debt. We'll continue to balance these priorities and make decisions that we believe are in the best long-term interests of our shareholders.",
+        "Response Without KG(len)":89,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat, OK. And then, I think you still have a lot more capacity on your share repurchase authorization. Any reason you wouldn't do that and if you already addressed that, let us know?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['weighted average', 'fully diluted shares', 'common stock', 'cash flow', 'tax rate', 'effective tax rate', 'payout ratio', 'capital investment', 'balance sheet', 'net proceeds', 'credit facility', 'purchase price', 'marketable securities', 'revolving credit', 'cash dividend', 'operating income', 'net debt', 'restricted stock', 'open market', 'holding company', 'top line', 'economic cycle', 'interest expense', 'excess cash flow', 'preferred equity']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, addressing the possibility of share repurchases, we have indeed considered utilizing our remaining share repurchase capacity. However, at this juncture, we are strategically prioritizing investments in expanding our business operations, bolstering our research and development initiatives, and exploring new market opportunities. These pursuits align with our long-term growth objectives and position us to enhance our competitive edge and drive sustainable profitability. By investing in these endeavors, we seek to generate substantial returns for our shareholders in the years ahead. While share repurchases may offer value in certain circumstances, we believe that allocating our resources towards these growth-oriented initiatives is a more prudent strategy for delivering superior value to our investors.",
+        "Response With KG(len)":111,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

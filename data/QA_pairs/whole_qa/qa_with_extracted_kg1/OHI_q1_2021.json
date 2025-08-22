@@ -1,0 +1,24 @@
+{
+  "OHI_q1_2021.txt": {
+    "0": {
+      "question": "OK. Last for me is you had a lot of movement around in terms of your capital raising and so on swaps. Do you have a thought in mind about where interest expense could sort of run rate to, given all that movement that happened in the first quarter?",
+      "answer": [
+        "It's Bob here. If you look at the $700 million we issued, we paid off $350 million and a savings of about 100 basis points, but we also paid off $350 million of LIBOR-based borrowings that were 100 basis points less. So it should even out borrowing -- any credit facility borrowings to do a deal or something like that, pretty close to where it is now."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "operating income"
+      ],
+      "question_terms": [
+        "interest expense"
+      ],
+      "answer_terms": [
+        "credit facility"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "credit facility"
+      ]
+    }
+  }
+}

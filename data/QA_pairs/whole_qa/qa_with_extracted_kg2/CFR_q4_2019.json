@@ -1,0 +1,27 @@
+{
+  "CFR_q4_2019.txt": {
+    "0": {
+      "question": "Yeah, thanks for taking my question. Just want to follow up on the consumer loan portfolio. I know it's a pretty small part of the overall portfolio. But if we go back a few years ago, the consumer portfolio had some pretty strong growth and it's since slowed down quite a bit.\nSo can you just talk more about that portfolio? What drove the growth a few years ago and what's driven the slowdown more recently? And we have seen some higher charge-offs in that book more recently. Anything to note there? Thanks.",
+      "answer": [
+        "Yeah, it's -- the main component of the portfolio that is slowing, in fact is declining some year-over-year has been in the personal lines of credit, unsecured lines of credit. The losses that you're seeing there really related to some loans to some individuals whose companies had some issues and we've tightened up in that area on PLC's and in the underwriting there. And so you've seen that drop.\nAnd so we don't expect that to be a systemic or a recurring issue. We've actually had really good growth as it relates to the consumer real estate part of that portfolio, which includes home equity loans, home improvement loans etc. and that continues to grow and we were happy with that.\nSo really what you're seeing is really an offset on one side of the portfolio being in personal lines of credit offsetting what is good growth in the consumer real estate and which has extremely great credit metrics and great performance."
+      ],
+      "KG_terms": [
+        "net interest margin",
+        "net interest income",
+        "interest margin"
+      ],
+      "question_terms": [
+        "consumer loan"
+      ],
+      "answer_terms": [
+        "real estate",
+        "home equity"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "real estate",
+        "home equity"
+      ]
+    }
+  }
+}

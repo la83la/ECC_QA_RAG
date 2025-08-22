@@ -1,0 +1,54 @@
+{
+  "CFG_q2_2020.txt": {
+    "0": {
+      "question": "Very good. And then just quickly, Bruce, what's the biggest -- in your interpretation of the federal reserves results versus the CCAR and DFAST numbers versus the -- your internal models, where do you see the big glaring differences? And are you hopeful or confident that you can maybe get the Fed to think your guide as well?",
+      "answer": [
+        "Well, I'd say the biggest one that we've referenced over the years has been how they model PPNR, which, if you have to view us in a historical context where we were owned by RBS which had its challenges and Citizens was forced to shrink its balance sheet, which in a high fixed cost base, causes profitability to fall dramatically. And so when they were picking up data, they picked up -- initially, they overweighed at that period right after the Great Recession which really harmed us. And the banks who got TARP actually got a benefit that, when you play it forward and look at when you get into a stress environment the next time, we wouldn't be forced to shrink our balance sheet. We've made a lot of improvements to our profitability, and the other banks wouldn't get that TARP benefit. So, it was kind of a double whammy. We had some banks with inflated estimates on PPNR and we did a -- decided negative one.\nThe Fed announced that they have retriggered their model and are now putting more weight on recent periods, but we think it's still picking up some of that past period. And so, our principal argument would be for us given the journey that we've been on given all the improvements. We've releveraged the balance sheet. We've invested in our fee-based businesses. We've done acquisitions like Franklin that's it's not providing an accurate picture of who we are. And that's worth a lot of basis points in terms of the kind of keep this -- trough draw down and the impact it has on SCP [Phonetic]. And then further, the things that John mentioned. There are some specific things like credit, like the loss sharing on these merchant portfolios that aren't getting picked up as well. So, I can't tell you, I think they're listening. And I think we put good arguments forward. I think if truth and justice prevail, we should get something, but to try to say, today whether I'm confident or not, I'd say -- I'd just say I don't know because it's too early to tell."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "fixed cost",
+        "as well"
+      ],
+      "in_A_in_Q": [
+        "as well"
+      ],
+      "in_A_not_in_Q": [
+        "balance sheet",
+        "fixed cost"
+      ]
+    },
+    "1": {
+      "question": "Yeah. No. Thanks for that. Just a final quick one then on the reserves, even without the sales of loan, you kind of moved reserves around where consumer books, resi, auto, I think --reserve ratio seemed down and -- really buttressed around CRE and C&I, is that -- is that just a function of the consumer books just performing better than you expected and took that as an opportunity to maybe shore up your commercial reserves? How do we read that sort of recalibration there?",
+      "answer": [
+        "Yeah, I mean I think that's right. I mean I think with all of the forbearance and stimulus that's been out there. I think without improvement, I mean consumers and customers have become very flushed with cash. And we've done a pretty granular analysis of our customer bases' balance sheet and what their cash levels are. And it's showing up in all of our DDA and everything else. And the credit quality of our backlog and consumer has improved at the end of the second quarter as compared with the end of the first quarter. So that has been really an offset to the fact that the macro has actually worsened. So we have on the one hand macro worsening which all else equal, we have caused the need to increase reserves in consumer has been more than offset by those factors that I just described. And separately, the commercial customer base is actually -- we're seeing some stress and strain there. So that's actually additive to the worsening -- worsening macro environment and therefore we had a meaningful increase in commercial build required as a result of that."
+      ],
+      "KG_terms": [
+        "nominal value"
+      ],
+      "question_terms": [
+        "reserve ratio"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "increase in",
+        "offset by",
+        "macro environment"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet",
+        "increase in",
+        "offset by",
+        "macro environment"
+      ]
+    }
+  }
+}

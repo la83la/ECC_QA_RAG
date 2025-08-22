@@ -1,0 +1,119 @@
+[
+    {
+        "Question":"Thank you. All right. And my follow-up is around your customer acquisition cost. As you lean into advertising, you talked about Apple's privacy changes.\nAre you seeing customer acquisition costs go up, down, sideways? And how should we think about those going forward?",
+        "KG":"['acquisition cost ratio', 'purchase price', 'expense ratio', 'income property', 'loss ratio', 'cash flow']",
+        "Answer":"It's Felix. Thanks for the question. The digital advertising environment has always been dynamic and competitive. But what -- I guess, what we have the competitive advantages is that we have invested over the years in our in-house measurement lab, which is staffed with our own data scientists and mathematicians.\nAnd we also have our own in-house campaign managers who work side-by-side on developing the right audience. We measure results across our spend, leveraging our proprietary tool set. So even as the prices fluctuate, we're able to quickly identify the high ROI programs. And secondly, we've always been performance marketers, which means our spend has come on marketing vehicles we can measure and tie directly to our top line and our bottom line.\nAnd then I guess, lastly, we have the advantage is that we centrally manage our marketing budgets. And so Laura and I have the advantage to look across our portfolio. We test and learn across our brands. And when we find best practices, we can roll it out to our brands.\nSo despite the dynamics of the marketplace, we feel we're better suited than others in our space.",
+        "Answer(len)":191,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. All right. And my follow-up is around your customer acquisition cost. As you lean into advertising, you talked about Apple's privacy changes.\nAre you seeing customer acquisition costs go up, down, sideways? And how should we think about those going forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding customer acquisition costs, we're closely monitoring the impact of Apple's privacy changes. While it's true that these changes have affected the digital advertising landscape, we haven't seen a significant increase in customer acquisition costs. Our team has been proactively adapting to the new privacy guidelines, exploring alternative channels, and optimizing our targeting strategies. As a result, we've been able to maintain a steady customer acquisition rate without compromising our overall marketing efficiency. Moving forward, we expect customer acquisition costs to remain relatively stable. We're constantly evaluating the effectiveness of our marketing campaigns and adjusting our strategies accordingly to ensure we continue to acquire customers cost-effectively. We believe our focus on data-driven insights and personalized messaging will help us navigate the changing privacy landscape successfully.",
+        "Response Without KG(len)":125,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. All right. And my follow-up is around your customer acquisition cost. As you lean into advertising, you talked about Apple's privacy changes.\nAre you seeing customer acquisition costs go up, down, sideways? And how should we think about those going forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['acquisition cost ratio', 'purchase price', 'expense ratio', 'income property', 'loss ratio', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While our customer acquisition costs are an important metric, we don't discuss specific financial details during earnings calls. However, it is important to note that Apple's privacy changes have indeed impacted our ability to target and acquire new customers through personalized advertising. These changes have led to an overall increase in customer acquisition costs for many companies in our industry. Hence, we are continuously evaluating our marketing strategies and exploring alternative channels to reach and engage with potential customers in a privacy-compliant manner. We believe that by adapting to these changes and leveraging our brand strengths, we can effectively manage our customer acquisition costs and maintain a sustainable growth trajectory.",
+        "Response With KG(len)":110,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "top line"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "top line"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Yeah, that's what I'm getting at. OK, great. And then just on occupancy, $183 million, you addressed the increase. Is that a good run rate to use sort of quarterly going forward? Or should we expect that to come down as you renegotiate leases, closed stores, etc.?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"Yeah. I mean that's always a tough one to nail with precision. I mean, yes, last quarter, it was relatively in line with this quarter. In Q4, there's a lot more variable occupancy that goes into play.\nAnd remember that we have a lot more of our capital projects that go in, and we're spending more on capital projects. So there's a depreciation play within occupancy. And we've put in place the new East Coast distribution, which is fantastic news because it supports our strong growth. On the flip side, which is fantastic, is that we've been really strong with our retail optimization efforts.\nAnd so we brought down the costs associated with rent on our stores. And so we're able to mute the growth of occupancy to be below sales growth, and that is what we expect to continue and why we can continue to drive leverage and occupancy. But to give you an exact growth rate, it's difficult. So because it's going to move around a little bit by quarter for those reasons.",
+        "Answer(len)":175,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, that's what I'm getting at. OK, great. And then just on occupancy, $183 million, you addressed the increase. Is that a good run rate to use sort of quarterly going forward? Or should we expect that to come down as you renegotiate leases, closed stores, etc.?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding occupancy, the increase to $183 million is a temporary situation. As we renegotiate leases and close underperforming stores, we expect this expense to decrease in the coming quarters. Our focus on optimizing our store portfolio and lease terms will help us reduce occupancy costs over time. While I cannot provide a specific run rate for future quarters, we are committed to managing our expenses efficiently and believe that the current level of occupancy is not sustainable in the long term.",
+        "Response Without KG(len)":81,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, that's what I'm getting at. OK, great. And then just on occupancy, $183 million, you addressed the increase. Is that a good run rate to use sort of quarterly going forward? Or should we expect that to come down as you renegotiate leases, closed stores, etc.?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our occupancy costs are expected to remain around $183 million, quarterly, moving forward. As a portion of our revenue, it should continue to decline. We've made significant strides in renegotiating leases and closing underperforming stores. As we achieve additional traction in these areas, we expect occupancy costs to further decrease. This should result in improved profit margins and overall profitability.",
+        "Response With KG(len)":60,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, good afternoon. Let me add my congrats as well here. My question was about the outlook here for the holiday season. And obviously, you've given very explicit guidance for how we should think about sales and margins as it's implied for 4Q.\nBut I was a little bit more curious about how you're thinking about seasonal merchandise and how it performs versus the core business? How you're thinking about perhaps some pull forward that may have occurred if consumers are anticipating shipping delays? And how confident you are in your ability to deliver this given I believe you said inventory hands up about 3%? Congrats on the great results, and I would love to hear some color on this.",
+        "KG":"['net sales', 'operating margin', 'operating profit', 'distribution channel']",
+        "Answer":"It's so exciting to be able to get together with family and friends for the holidays. Remember, Thanksgiving last year, as like Thanksgiving turkey for two. And so this year, we're sold out of all the big turkeys. I mean they're gone, I'm so sorry.\nAnd that goes for a lot of other products, too, that we planned high and the exuberance of the customer to get together with their family friends has just begun. We're in the entertaining stage of the holidays, the gift-giving as much as we all want to move it early, they wait, they wait until later. But the entertaining and decorating stage is well underway. And as I said, I'm thrilled that we got our seasonal stuff in and stacked.\nIt's in our stores, it looks gorgeous, and it's flying, flying. Our core business is also super strong. I said in my prepared remarks how strong our core furniture franchise business is. And so that's something that we continue to see as an opportunity, particularly as we finally get back in stock because as we get more and more in stock, the customer lead times go down, they do buy more.\nSo we're doing this well with a lot less inventory than we'd like. The inventory in transit is nice in stout. So we do see some recovery on its way, and we'll see some nice backwater fill coming as well.",
+        "Answer(len)":236,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good afternoon. Let me add my congrats as well here. My question was about the outlook here for the holiday season. And obviously, you've given very explicit guidance for how we should think about sales and margins as it's implied for 4Q.\nBut I was a little bit more curious about how you're thinking about seasonal merchandise and how it performs versus the core business? How you're thinking about perhaps some pull forward that may have occurred if consumers are anticipating shipping delays? And how confident you are in your ability to deliver this given I believe you said inventory hands up about 3%? Congrats on the great results, and I would love to hear some color on this.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. We're excited about the upcoming holiday season and believe we're well-positioned to capitalize on the opportunities it presents. We've been preparing for this season for months, ensuring we have a wide assortment of seasonal merchandise in stock to meet the demands of our customers. We're also working closely with our suppliers and logistics partners to ensure that we can deliver orders quickly and efficiently.\n\nWe believe that our seasonal merchandise will perform well this year. We've seen strong demand for these items in the past, and we expect that trend to continue. We're also offering a variety of promotions and discounts on these items to make them even more appealing to customers.\n\nWe're aware of the concerns about shipping delays, and we're taking steps to mitigate them. We've increased our inventory levels by 3% compared to last year, and we're working with our logistics partners to ensure that orders are delivered on time. We're also offering a variety of shipping options to give customers more flexibility.\n\nWe're confident in our ability to deliver a successful holiday season for our customers. We have a strong team in place that is focused on executing our plans and meeting the needs of our customers. We're also excited about the products and promotions we have to offer, and we believe that they will resonate with our customers.",
+        "Response Without KG(len)":228,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good afternoon. Let me add my congrats as well here. My question was about the outlook here for the holiday season. And obviously, you've given very explicit guidance for how we should think about sales and margins as it's implied for 4Q.\nBut I was a little bit more curious about how you're thinking about seasonal merchandise and how it performs versus the core business? How you're thinking about perhaps some pull forward that may have occurred if consumers are anticipating shipping delays? And how confident you are in your ability to deliver this given I believe you said inventory hands up about 3%? Congrats on the great results, and I would love to hear some color on this.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'operating margin', 'operating profit', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your congratulations and question. Regarding the holiday season, we expect sales to be strong, driven by continued demand for our products and effective marketing campaigns. Our guidance implies a moderate increase in sales compared to last year, with margins remaining healthy.\n\nSeasonal merchandise typically performs well during the holiday season, and we have a strong assortment of products in this category. We've also taken steps to ensure we have adequate inventory levels to meet customer demand.\n\nWe're aware of the potential for shipping delays due to supply chain disruptions. However, we've been working closely with our suppliers and logistics partners to minimize these risks. We're confident in our ability to deliver products to customers on time and in full.\n\nOverall, we're optimistic about the upcoming holiday season and believe we're well-positioned to capitalize on the opportunities it presents.",
+        "Response With KG(len)":141,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good evening, everyone. Thanks for taking my question. I had a question on the supply chain. Could you talk a little about your ability to diversify the supply team just as sourcing continues to be a pain point into next year, maybe a little bit worse than you're anticipating? And then I guess the other topic -- other question related to supply chain is just you've probably been dealing with some elevated container costs and some of our transportation costs.\nIs there an opportunity to recoup some of those costs as we get into next year?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'fair value', 'interest rate', 'dividend yield', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Thank you for the great question. We're vertically integrated. As I said earlier, we designed -- we sourced -- we have, I think, 800 people in our Asia operations. We've been at this for a while.\nWe have strong relationships with our vendors, and we are nimble. You watched us cover the really difficult tariff that people couldn't believe we could cover. I mean that was -- that's no small situation. And so yes, there's always a new challenge around the corner.\nI mean you just wait for it. But the great news is our team is so strong, and they usually see it coming before anybody else and they work to mitigate it. We're already thinking about next year and what it might be on the horizon and how we get in front of some of those things. It's also an advantage that we have multiple distribution points in the United States, so we can bring goods into multiple ports, which a lot of people can't do without spending a lot of money on dray.\nAnd so that's something that will serve us well, I think, next year. And we're also opening up and sourcing in other parts of the world that we've never sourced in large quantity in. And so whether it's Mexico or Brazil, we're looking at those markets very strongly and see opportunity in those markets. So I see our supply chain as a competitive advantage that allows us to really bring in great product and to deliver great quality.\nIn terms of next year and the cost pressure, as Julie mentioned, we did spend more money this quarter that we just announced with bringing in our goods so that they'd be ready for the holidays. And while we improved our operating margin better than anyone thought we would, that money was in there. And that is an opportunity for next year because we don't see that continuing even into Q4. We see that going forward, we will not have the same amount of cost.\nWe'll have higher costs in some cases for the general contract on transportation, but we won't see the spot rate be as big a percent of our total containers in as we did for Q3 and Q2.",
+        "Answer(len)":376,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood evening, everyone. Thanks for taking my question. I had a question on the supply chain. Could you talk a little about your ability to diversify the supply team just as sourcing continues to be a pain point into next year, maybe a little bit worse than you're anticipating? And then I guess the other topic -- other question related to supply chain is just you've probably been dealing with some elevated container costs and some of our transportation costs.\nIs there an opportunity to recoup some of those costs as we get into next year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"First of all, thank you for joining the call and for your questions.\n\nAs for our supply chain, we're actively working to diversify our supplier base to minimize the impact of any potential disruptions. We are also exploring new sourcing options and working closely with our existing suppliers to improve efficiency and reduce costs.\n\nRegarding the elevated container and transportation costs, we believe that these costs will gradually normalize as the global economy recovers. In the meantime, we are implementing various cost-saving initiatives, such as optimizing our logistics operations and renegotiating contracts with our shipping partners, to mitigate the impact of these increased costs.\n\nWe are confident that our efforts to diversify our supply chain and manage our costs will enable us to navigate the current challenges and emerge stronger in the long run.\n\nThank you for your continued support. We appreciate your trust in our company.",
+        "Response Without KG(len)":147,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood evening, everyone. Thanks for taking my question. I had a question on the supply chain. Could you talk a little about your ability to diversify the supply team just as sourcing continues to be a pain point into next year, maybe a little bit worse than you're anticipating? And then I guess the other topic -- other question related to supply chain is just you've probably been dealing with some elevated container costs and some of our transportation costs.\nIs there an opportunity to recoup some of those costs as we get into next year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'fair value', 'interest rate', 'dividend yield', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding supply chain diversification, we are actively exploring alternative sourcing options to mitigate potential disruptions and enhance our resilience. We are evaluating new suppliers, expanding our supplier base, and strengthening relationships with existing suppliers. By diversifying our supply chain, we aim to reduce reliance on any single supplier or region, improving our ability to navigate supply chain challenges.\n\nAs for elevated container and transportation costs, we expect some moderation in these costs as global supply chain disruptions ease. However, we are actively exploring cost-saving measures, such as optimizing shipping routes, consolidating shipments, and negotiating favorable terms with logistics providers. We believe these efforts will help us mitigate the impact of these elevated costs and potentially recoup some of the expenses incurred in the coming year.",
+        "Response With KG(len)":125,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "spot rate",
+            "operating margin"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "spot rate",
+            "operating margin"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

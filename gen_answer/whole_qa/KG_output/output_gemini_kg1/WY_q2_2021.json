@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Thank you. Maybe just first, carrying on the last question. The current dividend yield is a little over 2% because obviously, you'd cut the ordinary dividend and then increase it but not nearly back to the prior level. So large supplemental dividend. Can you kind of relay again sort of what would be the thought process on the core dividend? How much upside might there be to the core dividend? And do you think that investors haven't yet really embraced the new framework that you're using and you're getting hurt by the fact that your core dividend level is low.",
+        "KG":"['price target', 'total return', 'long term']",
+        "Answer":"Well, again, Mark, I think it's a relatively new dividend structure, and so the market is digesting it. I would say with respect to the base dividend, a couple of things. As we've said, we certainly do intend to grow the base dividend over time. That's a core part of our overall dividend philosophy and framework. We want that base dividend to be sustainable and supportable from the cash that we generate across our businesses, over business cycles.\nSo the growth in the base dividend is largely going to be driven from the growth in our more stable Timberlands and ENR businesses. And that can come from a variety of different angles, the organic growth in the business, taking costs out, disciplined acquisitions. The key is incremental cash flow that's sustainable across the bottom of market cycles. But certainly, we intend to grow that over time. And I'd note, just as you think about the overall dividend framework, obviously, when the pricing environment is strong or even reasonable, we're going to generate significant cash flow that will get distributed out to the shareholders over and above that base dividend.\nSo I think the short answer to your question is the market is still digesting how this is going to work. I think as they start to see the variable dividend come into play, as they start to see the base dividend grow over time, there will be an increased appreciation for how this is going to work over time.",
+        "Answer(len)":249,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Maybe just first, carrying on the last question. The current dividend yield is a little over 2% because obviously, you'd cut the ordinary dividend and then increase it but not nearly back to the prior level. So large supplemental dividend. Can you kind of relay again sort of what would be the thought process on the core dividend? How much upside might there be to the core dividend? And do you think that investors haven't yet really embraced the new framework that you're using and you're getting hurt by the fact that your core dividend level is low.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be glad to address that. First off, let's acknowledge that we understand the concerns some investors may have regarding the current dividend yield. The dividend cut and subsequent increase, coupled with the large supplemental dividend, have indeed resulted in a yield that's lower than before. However, we believe that our new dividend framework is a sustainable and prudent approach that will enable us to continue delivering value to our shareholders while also ensuring the company's long-term health.\n\nIn terms of the core dividend, it's important to note that we're committed to maintaining a competitive core dividend that reflects the company's earnings and cash flow generation. While we can't provide specific guidance on the quantum of increase, we're confident that there's potential for upside as the company continues to perform well.\n\nIt's possible that some investors may not have fully embraced the new dividend framework yet, and that could be contributing to the current undervaluation of our shares. However, we believe that as investors gain a better understanding of the framework and its benefits, they'll come to appreciate the long-term value proposition that our company offers.\n\nOverall, we're confident in our dividend policy and believe that it strikes the right balance between providing attractive returns to shareholders and preserving the company's financial flexibility. We remain committed to communicating effectively with investors to ensure they understand and appreciate the rationale behind our dividend decisions.",
+        "Response Without KG(len)":234,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Maybe just first, carrying on the last question. The current dividend yield is a little over 2% because obviously, you'd cut the ordinary dividend and then increase it but not nearly back to the prior level. So large supplemental dividend. Can you kind of relay again sort of what would be the thought process on the core dividend? How much upside might there be to the core dividend? And do you think that investors haven't yet really embraced the new framework that you're using and you're getting hurt by the fact that your core dividend level is low.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'total return', 'long term']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The core dividend is a critical component of our overall dividend strategy, and we are committed to maintaining a sustainable and growing core dividend over time. The level of the core dividend will depend on a number of factors, including our financial performance, our capital needs, and our commitment to returning cash to shareholders. We believe that our current core dividend level is appropriate given our current financial position and our long-term growth prospects. We are confident that we can continue to grow the core dividend over time as we continue to execute on our strategic plan. We believe that investors will eventually embrace our new dividend framework and recognize the value of our long-term commitment to returning cash to shareholders.",
+        "Response With KG(len)":121,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow",
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "organic growth"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. And so you mentioned kind of housing builders still quite optimistic. And certainly, they got a lot of backlog and a lot of homes to build. That said, that they're confronting supply chain issues, etc. Are those supply chain issues creating any impact do you think on the demand that you're seeing, maybe stretching things out as opposed to killing it, but are you seeing negative impact because of the supply chain issues affecting the builders?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes. I think that's been the primary issue. To the extent that you've seen slowdown in building, I think the largest reason behind that has been the building products, supply chain issues. And so when you go and talk to the builders, what we hear is they're having troubles getting everything from appliances to paint to windows, really just it runs the gamut. And I think on some level, they've slowed the sales activity a little bit to try to catch up with some of that.\nBut again, as we talk to those customers, they're optimistic for the back half of the year. The demand is there, notwithstanding some of the affordability challenges, I think, from the buyer community, but the demand for housing still is incredibly strong. And we think based on those conversations and other discussions we've had with customers in the supply chain that we're still going to build a lot of houses in the U.S. this year.",
+        "Answer(len)":161,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And so you mentioned kind of housing builders still quite optimistic. And certainly, they got a lot of backlog and a lot of homes to build. That said, that they're confronting supply chain issues, etc. Are those supply chain issues creating any impact do you think on the demand that you're seeing, maybe stretching things out as opposed to killing it, but are you seeing negative impact because of the supply chain issues affecting the builders?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, the supply chain challenges that home builders are facing are having an impact on the demand that we're seeing. While builders still have a significant backlog of homes to build, the supply chain issues are creating delays and disruptions that are stretching out the construction process. This, in turn, is leading to some prospective buyers becoming frustrated and hesitant to enter the market, resulting in a slight dampening of demand.\n\nFor instance, the shortage of certain building materials, such as lumber and appliances, has caused delays in the completion of homes, leading to longer wait times for buyers. Additionally, the rising costs of these materials and labor have made it more expensive for builders to construct homes, which has put upward pressure on prices. This has priced some buyers out of the market, further contributing to the decline in demand.\n\nWe are closely monitoring the situation and working with our builder partners to mitigate the impact of these supply chain challenges. We are also exploring alternative sourcing options and working with suppliers to secure a steady flow of materials. However, we believe that these challenges will persist in the near term and may continue to have some impact on demand.",
+        "Response Without KG(len)":201,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And so you mentioned kind of housing builders still quite optimistic. And certainly, they got a lot of backlog and a lot of homes to build. That said, that they're confronting supply chain issues, etc. Are those supply chain issues creating any impact do you think on the demand that you're seeing, maybe stretching things out as opposed to killing it, but are you seeing negative impact because of the supply chain issues affecting the builders?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the supply chain issues have affected the builders, the impact on demand has been relatively muted. The strong demand for housing is helping to offset any negative consequences. We believe that the supply chain issues are more likely to delay completions rather than reduce the overall demand for homes. In fact, we see the supply chain issues as a potential opportunity to gain market share as some of our competitors may struggle to meet their commitments. We are working closely with our suppliers to mitigate the impact of the supply chain issues and ensure that we continue to meet the needs of our customers.",
+        "Response With KG(len)":105,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

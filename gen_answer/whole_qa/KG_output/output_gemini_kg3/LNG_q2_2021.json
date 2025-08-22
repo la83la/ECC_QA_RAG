@@ -1,0 +1,94 @@
+[
+    {
+        "Question":"Great. Appreciate all that color. Maybe to pivot to capital allocation and just a follow-up on CCL Stage three. It seems to suggest that you're close to FID at this point if you can get the necessary contracts. Just in the overall scheme of things, with the desire to become IG and with the recent positive outlooks of the credit agencies, how does growth in leverage reduction effectively impact your desire around buybacks and dividend initiation at this point?",
+        "KG":"['common stock']",
+        "Answer":"Sure. I mean, put it this way, we're going to have $3 billion of DCF per year. And now with how the markets have improved and the curves have improved, around $13 billion of available cash through 2025. And the equity check for something like Stage three which, let's say, it's around the mid-$3 billion range for the whole thing is only about $800 million per year once funded 50-50 with debt and equity pro rata over time. So as you can see in the results, we're pretty much at a point in our life cycle where we can undertake a project of the scale of Stage three and not be limited whatsoever from also meeting all of our balance sheet and shareholder capital return goals over the coming years. So nothing's really holding us back at this point.",
+        "Answer(len)":139,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Appreciate all that color. Maybe to pivot to capital allocation and just a follow-up on CCL Stage three. It seems to suggest that you're close to FID at this point if you can get the necessary contracts. Just in the overall scheme of things, with the desire to become IG and with the recent positive outlooks of the credit agencies, how does growth in leverage reduction effectively impact your desire around buybacks and dividend initiation at this point?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"As we navigate our capital allocation strategy, we remain focused on achieving a balanced approach that optimizes leverage reduction, growth, and shareholder returns. Our commitment to becoming investment grade remains paramount, and we view it as a critical milestone in our journey towards long-term financial strength and stability. The recent positive outlooks from credit agencies are encouraging and affirm our progress in this direction.\n\nIn terms of leverage reduction, we are pleased with the progress we have made in recent quarters. Our disciplined approach to capital allocation has enabled us to make significant strides in deleveraging our balance sheet. As we approach the potential FID for CCL Stage 3, we will carefully consider the impact on our leverage profile. Our goal is to maintain a prudent level of leverage that supports our investment-grade aspirations while allowing for continued growth and investment in our business.\n\nRegarding buybacks and dividend initiation, we understand the importance of returning value to our shareholders. However, we believe it is essential to prioritize deleveraging and strengthening our financial foundation before implementing these actions. By maintaining a strong balance sheet, we can better position ourselves to withstand economic headwinds and seize growth opportunities when they arise.\n\nOur commitment to disciplined capital allocation and prudent financial management will enable us to achieve our long-term strategic objectives and create sustainable value for all our stakeholders.",
+        "Response Without KG(len)":226,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Appreciate all that color. Maybe to pivot to capital allocation and just a follow-up on CCL Stage three. It seems to suggest that you're close to FID at this point if you can get the necessary contracts. Just in the overall scheme of things, with the desire to become IG and with the recent positive outlooks of the credit agencies, how does growth in leverage reduction effectively impact your desire around buybacks and dividend initiation at this point?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As we progress towards achieving an investment-grade credit rating and with the recent positive outlooks from credit agencies, we are carefully considering the balance between growth, leverage reduction, and shareholder returns. While we recognize the attractiveness of initiating buybacks and dividends, our primary focus remains on maintaining a strong financial position. We believe that reducing our leverage is crucial to establishing a solid foundation for long-term growth and stability. By prioritizing debt reduction, we can enhance our financial flexibility, improve our interest coverage ratios, and reduce our overall risk profile. This strategic approach will ultimately position us for sustainable growth and create value for our shareholders in the long run.",
+        "Response With KG(len)":110,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "capital return",
+            "pro rata"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "capital return",
+            "pro rata"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Thanks for those comments, Jack. And then to finish off here, I know you don't have formal guidance for '22 yet, but just how attractive margins like you're saying, Zach, have become, I know Train 6's already starting commissioning activities here in July, would you guys be able to provide some preliminary commentary on how you see earnings trending in 2022 versus your run rate guidance?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"Sure. I'll give you a little bit, but we plan to present that to you really on the next call in November after we go through the 2022 budget process. But it's really going to come down to where margins are going to be for the winter, and then just timing with how Train six commissioning comes along in the first half of the year. But at the rate SPL construction is going and with margins for 2022 right now above $6 for the winter and over $3 for the rest of next year, it's looking likely that EBITDA should be over $5 billion for 2022 if things don't move too much from here. So we're obviously getting closer and closer to run rate.",
+        "Answer(len)":124,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks for those comments, Jack. And then to finish off here, I know you don't have formal guidance for '22 yet, but just how attractive margins like you're saying, Zach, have become, I know Train 6's already starting commissioning activities here in July, would you guys be able to provide some preliminary commentary on how you see earnings trending in 2022 versus your run rate guidance?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"It's too early to give formal guidance for 2022, but we can share some preliminary observations, which are subject to further developments.\n\nWith Train 6 commissioning activities starting in July, we foresee a positive trajectory for our earnings in 2022, building on the strong run rate we guided earlier. Train 6 will significantly enhance our production capacity, contributing to increased revenue and improved margins.\n\nThe rising prices for lithium and its derivatives create a favorable market environment for our business. We expect to leverage this opportunity to drive revenue growth and improve profitability.\n\nOur operational efficiency initiatives are ongoing, and we'll continue to implement cost-saving measures across our operations. Combined with the benefits from Train 6, these efforts will further improve our margins.\n\nOn the demand side, we anticipate continued growth in the electric vehicle and battery storage markets, fueled by increasing consumer adoption and supportive government policies. This growing demand will provide a solid foundation for our products.\n\nOverall, we are optimistic about the prospects of our business in 2022, driven by improved production capacity, favorable market conditions, and consistent operational improvement initiatives. We'll provide more detailed financial guidance once we have greater visibility into the year's progression.\n\nThank you for your interest in our company.",
+        "Response Without KG(len)":207,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks for those comments, Jack. And then to finish off here, I know you don't have formal guidance for '22 yet, but just how attractive margins like you're saying, Zach, have become, I know Train 6's already starting commissioning activities here in July, would you guys be able to provide some preliminary commentary on how you see earnings trending in 2022 versus your run rate guidance?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As we don't have formal guidance for '22, it's challenging to provide specific figures right now. However, with the increasing attractiveness of margins and the commissioning of Train 6 in July, we expect to see a positive trend in earnings for 2022 compared to our previous run rate guidance. This improvement will be influenced by the ramp-up of Train 6, which will contribute to increased production and revenue. Additionally, the focus on cost control and operational efficiency will continue to be central to our strategy, helping to drive profitability and enhance margins. While we cannot provide precise numbers at this time, we are confident that the combination of these factors will result in solid earnings growth in 2022.",
+        "Response With KG(len)":118,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Jack, I like your quote earlier that you're in the business of making money, not in the FID business, which is relatively appropriate. So along those lines, and then maybe this is a better question for Anatol. I'm curious how term pricing -- taking the netback deals kind of aside because there is actually some term pricing deals that are getting done, have we seen any kind of lift in terms of term pricing dynamics right now, just given the ramp out of COVID and the kind of homogeneous degree of supply slippage we've been seeing? Are you getting any support in terms of where that long-term FDA level actually sits?",
+        "KG":"['interest expense']",
+        "Answer":"Yes. I would say -- thanks, Michael. We have a lot more appetite engagement traction. I mean, it is only six, nine months ago where -- when there was a, I would say, a cadre of the industry that was thinking about remaining open for its sort of fundamental requirements and relying on the spot market. That started to fade a quarter after that. And I think that, that strategy has now been largely forgotten. So now it's about portfolio management, engaging and structuring a portfolio of midterm and long-term volumes. And as a result of those conversations, the economics are stabilizing and firming. And you've seen that relatively openly in the slopes that you see on the Brent side, that's an easier one to track where we come off those very low levels. And obviously, the economics are stabilizing now for term commitments out of the NYMEX market as well.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJack, I like your quote earlier that you're in the business of making money, not in the FID business, which is relatively appropriate. So along those lines, and then maybe this is a better question for Anatol. I'm curious how term pricing -- taking the netback deals kind of aside because there is actually some term pricing deals that are getting done, have we seen any kind of lift in terms of term pricing dynamics right now, just given the ramp out of COVID and the kind of homogeneous degree of supply slippage we've been seeing? Are you getting any support in terms of where that long-term FDA level actually sits?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll take that question. It's a great question. We have seen some lift in term pricing dynamics. The ramp out of COVID has definitely helped, and the supply slippage we've been seeing has also contributed to this. We're getting some support in terms of where the long-term FDA level actually sits. However, we're still seeing a lot of variability in the market, and we're not sure how long this will last. We're cautiously optimistic that the term pricing dynamics will continue to improve, but we're also prepared for the possibility that they could remain volatile.",
+        "Response Without KG(len)":96,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJack, I like your quote earlier that you're in the business of making money, not in the FID business, which is relatively appropriate. So along those lines, and then maybe this is a better question for Anatol. I'm curious how term pricing -- taking the netback deals kind of aside because there is actually some term pricing deals that are getting done, have we seen any kind of lift in terms of term pricing dynamics right now, just given the ramp out of COVID and the kind of homogeneous degree of supply slippage we've been seeing? Are you getting any support in terms of where that long-term FDA level actually sits?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to real-time information or the specific knowledge graph of the earnings call in question, therefore I'm unable to provide a response to your query about interest expense.",
+        "Response With KG(len)":32,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "spot market",
+            "portfolio management",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "spot market",
+            "portfolio management",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

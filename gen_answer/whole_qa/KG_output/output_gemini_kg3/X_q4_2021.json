@@ -1,0 +1,34 @@
+[
+    {
+        "Question":"Good morning. Thanks for the time. Just interested in the capital allocation updates that you provided around the 3 to 3.5 times leverage target. Interested in your thoughts on how you arrived at that and any steel price assumptions that we should bake in for that target? Where I'm coming from here is, when you think about your EBITDA floor going forward, the asset improvements you've made, that's I think, significantly higher than it was in prior cycles.\nSo potentially that implies a bit more debt for the business as you make this transition? Just interested in any thoughts there. Thanks.",
+        "KG":"['common stock']",
+        "Answer":"Well, thanks for the question. As you can imagine, we put a lot of time in thinking through this how to better reward stockholders and provide more certainty as to how we're thinking about this. So there's a whole lot of research and study that goes into each one of these lines on that capital allocation with the three to three and a half leverage ratio as an important one, right? Because we are a cyclical business. And you ask, how do we think about the through-cycle number we do our modeling.\nAnd while we get, of course, input from rating agencies, banks and other folks to help us hone in on all these things. But as you look through the through-cycle, we looked at the last -- the average of steel prices on a very conservative basis, which was something like $616. I personally don't think it's going to go that low for a whole host of reasons we could get into a longer discussion. But we try to look at things in a conservative way so that we have some optimism to manage the flows through this.\nSo when we look at the strength of the balance sheet, we think that's a good level for us to get through a full cycle. And then, as far as the investments that we've already identified, mini mill 2, the galva, the NGO, all those things are identified, and we're going to get through those. And then, if there's other opportunities at 15%. We can pick and choose on those as we go forward.\nBut we don't have anything else that we see that we're ready to talk about to announce that we have to raise money or get additional debt. We're heads down executing this best for all strategy and making sure that when you're flush with cash and the obligation is and when you're confident on where you are, the obligation is to return to stockholders. That's with that additional $500 million is. So there's a lot of modeling that went through all this.\nWe tried to condense it down to its simplest form that we think should be able to resonate with you guys as you do your analysis and also the folks that are buying our shares. And we hope people see that we're spending a lot more time on that and rewarding stockholders more. Kevin, do you have something to add?",
+        "Answer(len)":405,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Thanks for the time. Just interested in the capital allocation updates that you provided around the 3 to 3.5 times leverage target. Interested in your thoughts on how you arrived at that and any steel price assumptions that we should bake in for that target? Where I'm coming from here is, when you think about your EBITDA floor going forward, the asset improvements you've made, that's I think, significantly higher than it was in prior cycles.\nSo potentially that implies a bit more debt for the business as you make this transition? Just interested in any thoughts there. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Regarding the capital allocation updates and the 3 to 3.5 times leverage target, we arrived at this target through careful consideration of various factors. We believe it strikes a balance between maintaining financial flexibility and optimizing our capital structure. As for steel price assumptions, we have incorporated conservative estimates in our projections to ensure our target remains achievable even in challenging market conditions.\n\nRegarding our EBITDA floor, we acknowledge that the asset improvements we've made have positively impacted it. However, we also recognize the cyclical nature of our industry and the potential for fluctuations in steel prices. Therefore, we believe it's prudent to maintain a leverage target that provides us with ample headroom to navigate these cycles.\n\nIn summary, our 3 to 3.5 times leverage target is a well-thought-out decision that considers both our current position and potential future scenarios. We believe it positions us for sustainable growth while maintaining financial discipline.",
+        "Response Without KG(len)":153,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Thanks for the time. Just interested in the capital allocation updates that you provided around the 3 to 3.5 times leverage target. Interested in your thoughts on how you arrived at that and any steel price assumptions that we should bake in for that target? Where I'm coming from here is, when you think about your EBITDA floor going forward, the asset improvements you've made, that's I think, significantly higher than it was in prior cycles.\nSo potentially that implies a bit more debt for the business as you make this transition? Just interested in any thoughts there. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The 3 to 3.5 times leverage target is not an outcome of any particular steel price assumptions. Rather, it is a risk management tool that we believe will help us maintain a strong financial position through various market cycles. Our EBITDA floor is certainly higher than it has been in the past, but we also believe that it is important to be cautious in our approach to debt. We are still in a relatively early stage of our transformation, and we want to make sure that we have the financial flexibility to continue investing in our business and executing our strategy. While we may have the capacity to take on more debt, we believe that it is prudent to maintain a conservative leverage profile at this time.",
+        "Response With KG(len)":127,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "near term",
+            "capital structure"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "near term",
+            "capital structure"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"A few hundred basis points impact on gross margin?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Yes. Yes a couple of hundred -- let me clarify a couple of hundred basis points on gross margin and obviously on EBIT or EBITDA margins also.",
+        "Answer(len)":27,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nA few hundred basis points impact on gross margin?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, here is an oral response:\n\n\"Thank you for your question regarding the impact on gross margin. As you know, we have been experiencing some inflationary pressures in recent months, which have led to an increase in our costs. As a result, we saw a few hundred basis points impact on our gross margin. We understand that this is a concern for our investors, and we are taking steps to address it. We are working with our suppliers to negotiate lower prices, and we are also looking at ways to improve our efficiency. We believe that these measures will help us to mitigate the impact of inflation on our margins. In the meantime, we remain committed to providing our customers with the high-quality products and services that they have come to expect from us.\"\n\nThis response is in English narrative format, without paragraphs. It addresses the question directly and provides relevant information to the investor. It also demonstrates an understanding of the issue and a commitment to addressing it.",
+        "Response Without KG(len)":169,
+        "Prompt With KG":"Below are the questions during the earnings call:\nA few hundred basis points impact on gross margin?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I cannot answer your question as the context does not provide information regarding \"a few hundred basis points impact on gross margin\". Therefore, I do not have the necessary data to provide an accurate response.",
+        "Response With KG(len)":38,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

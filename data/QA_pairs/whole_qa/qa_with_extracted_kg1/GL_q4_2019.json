@@ -1,0 +1,54 @@
+{
+  "GL_q4_2019.txt": {
+    "0": {
+      "question": "Hey, good morning. Just sticking with that guidance, EPS guidance question. So the new midpoint of your guidance is a mere $0.02 lower than previous. And I think you've just cited that it's the lower discount rate.\nI just want to make sure, could you give us a sense of how many cents per share that impacted your outlook? And if there were any other contributors to the revised guidance? And how much?",
+      "answer": [
+        "Sure. Yeah. As I noted in the comments, really, the kind of the primary causes for the reduction in the midpoint was kind of higher employee costs in general, including our pension and health insurance costs. The combination of those is right at that $0.02 per share.\nThere are some offsetting items that are impacting the overall guidance. But as we look at the lower interest rates, we did have a little bit lower excess investment income expectations from what our previous guidance was, but lot of that was due to some higher than previously anticipated acquisition of municipal investments. So while that's driving down our excess investment income, we're also seeing a little lower effective tax rate because of that, those largely offset each other. In addition, higher share price had some impact.\nWe're getting less of an impact of our overall buyback program, but we're also seeing higher excess tax benefits, which impact the stock compensation expense. And again, those are roughly offsetting each other. So kind of net-net, we really look to the kind of the higher pension expense and, to some degree, our higher health insurance cost for our employees as being the primary contributors."
+      ],
+      "KG_terms": [
+        "price target"
+      ],
+      "question_terms": [
+        "discount rate"
+      ],
+      "answer_terms": [
+        "tax rate",
+        "health insurance"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "tax rate",
+        "health insurance"
+      ]
+    },
+    "1": {
+      "question": "Got it. OK. And then just in terms of the $375 million to $395 million excess cash flow you mentioned. Can you talk about just priorities there? I know you said share buybacks would probably continue to be the primary method.\nI know you guys have looked at acquisitions in the past. I mean, is that something you guys are still entertaining?",
+      "answer": [
+        "Yes. Yeah, absolutely. So we spread those buybacks out, intend to spread it out ratably over the course of the year. So it gives us the flexibility to redirect those later in the year, throughout the year, if we find other alternatives that provide a greater return to the shareholders.\nOne of those is clearly M&A. We are interested in M&A. We're very focused on wanting to target an organization that would be strategically accretive to us, and it helps us to right protection-oriented products to the middle market and to have a controlled distribution. And so we continue to look for opportunities, and we'll continue to do so.\nAnd if we come across good opportunity during the year, then clearly, we would clearly look at redirecting some of that free cash flow into that type of an opportunity."
+      ],
+      "KG_terms": [
+        "price target",
+        "unit cost",
+        "inflection point",
+        "equity market",
+        "gross margin",
+        "net debt",
+        "market value",
+        "payout ratio",
+        "pro forma",
+        "deficit spending",
+        "dry powder"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

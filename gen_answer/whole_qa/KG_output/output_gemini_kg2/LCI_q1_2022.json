@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"This is Tim Smith [Phonetic] calling on behalf of Elliott Wilbur. And I'd like to ask a few questions. First, are you facing any potential delays to reaching target gross margin above 30% within your previous target within the next three to five years?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"So the gross margin that we have talked about toward the end of our strategic plan in 2025 are clearly driven by the emergence into our in line from our current pipeline, the bespoke and larger durable assets. To the extent those products are successfully launched, their in-market margins are quite a bit higher than 30s, but we, of course, have -- were expected to be higher -- well higher than the 30s. But we, of course, have margin sharing agreements with those partners, which brings it back down into that sort of range. So while the pressures on our near-term portfolio are being reflected in our near-term results, most of those products would have had lower margin and significantly lower margins by the time we launch. So our overall expectations for 2025 have not changed a great deal from last quarter. It's the near-term results that we're facing those pressures, and we remain optimistic about our pipeline in the out years.",
+        "Answer(len)":162,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThis is Tim Smith [Phonetic] calling on behalf of Elliott Wilbur. And I'd like to ask a few questions. First, are you facing any potential delays to reaching target gross margin above 30% within your previous target within the next three to five years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, here is my oral response as a company executive:\n\n\"Thanks for your question, Tim. We remain confident in our ability to achieve a gross margin above 30% within the next three to five years. We have a strong track record of innovation and cost control, and we are committed to driving efficiencies across our business. We continue to invest in our people, processes, and technology to ensure that we can deliver high-quality products and services at a competitive cost. While there may be potential headwinds in the near term, we are confident in our long-term strategy and our ability to reach our target gross margin.\"",
+        "Response Without KG(len)":106,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThis is Tim Smith [Phonetic] calling on behalf of Elliott Wilbur. And I'd like to ask a few questions. First, are you facing any potential delays to reaching target gross margin above 30% within your previous target within the next three to five years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding our target of achieving a gross margin above 30% within the next three to five years, we do not foresee any potential delays. Our team is diligently working towards optimizing our operations and enhancing productivity across all aspects of the business. We are confident in our ability to drive gross margin expansion through strategic initiatives focused on cost control, revenue growth, and operational efficiency. We remain committed to reaching and surpassing our gross margin target within the specified timeframe.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

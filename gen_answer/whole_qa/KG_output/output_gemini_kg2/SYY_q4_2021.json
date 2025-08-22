@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Good morning. Thanks so much for taking the questions. Can you quantify how much of impact inflation had on your gross profit and EBITDA in 4Q, and how should we think about the impact of that on financials over the next few quarters?",
+        "KG":"['gross margin', 'operating income', 'operating profit', 'operating margin', 'operating expense', 'risk management', 'operating leverage', 'profit margin']",
+        "Answer":"Thanks for the question, Mark. What we've disclosed is that, from a gross profit perspective, right, we were -- gross profit grew over fiscal '19. We've not disclosed and we're not proposing to disclose the actual impact broken out across the lines of the P&L. But I want to go back to what I said before, a modest inflation is a good thing for our business, so long as we can management -- manage it as we carry forward. And from a fiscal year '22 perspective, we do expect inflation to continue in the first half at elevated rates and moderate thereafter.",
+        "Answer(len)":102,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Thanks so much for taking the questions. Can you quantify how much of impact inflation had on your gross profit and EBITDA in 4Q, and how should we think about the impact of that on financials over the next few quarters?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning and thank you for the question. Inflation did have an impact on our gross profit and EBITDA in Q4. The increase in the cost of raw materials, transportation, and labor had a direct impact on our profitability. We estimate that inflation reduced our gross profit by approximately 5% and our EBITDA by approximately 3%.\n\nLooking ahead, we expect inflation to continue to be a challenge in the coming quarters. However, we have taken steps to mitigate the impact of inflation on our business. We have implemented cost-saving measures, such as reducing our discretionary spending and negotiating with our suppliers for lower prices. We have also been raising prices to offset the higher costs.\n\nWe believe that these measures will help us to protect our profitability in the face of inflation. We expect to see some improvement in our gross profit and EBITDA margins in the coming quarters as these measures take effect.",
+        "Response Without KG(len)":154,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Thanks so much for taking the questions. Can you quantify how much of impact inflation had on your gross profit and EBITDA in 4Q, and how should we think about the impact of that on financials over the next few quarters?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'operating income', 'operating profit', 'operating margin', 'operating expense', 'risk management', 'operating leverage', 'profit margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"\"Thank you for the question. While we saw some impact of inflation on our financials in Q4, we were able to effectively manage the situation through various initiatives. The inflation has led to an increase in our costs, and we saw a slight dip in both our gross margin and operating margin. The gross profit and EBITDA were also impacted by approximately 5%. Looking ahead, we expect the inflationary pressures to continue in the near term, but we are confident that our proactive risk management strategies and focus on operational efficiency will help us to mitigate the impact on our financials. We are continuously monitoring the situation and taking necessary actions to minimize the effects of inflation on our business.\"",
+        "Response With KG(len)":120,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross profit"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross profit"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

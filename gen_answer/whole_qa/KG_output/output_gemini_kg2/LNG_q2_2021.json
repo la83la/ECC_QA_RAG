@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thanks for those comments, Jack. And then to finish off here, I know you don't have formal guidance for '22 yet, but just how attractive margins like you're saying, Zach, have become, I know Train 6's already starting commissioning activities here in July, would you guys be able to provide some preliminary commentary on how you see earnings trending in 2022 versus your run rate guidance?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Sure. I'll give you a little bit, but we plan to present that to you really on the next call in November after we go through the 2022 budget process. But it's really going to come down to where margins are going to be for the winter, and then just timing with how Train six commissioning comes along in the first half of the year. But at the rate SPL construction is going and with margins for 2022 right now above $6 for the winter and over $3 for the rest of next year, it's looking likely that EBITDA should be over $5 billion for 2022 if things don't move too much from here. So we're obviously getting closer and closer to run rate.",
+        "Answer(len)":124,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks for those comments, Jack. And then to finish off here, I know you don't have formal guidance for '22 yet, but just how attractive margins like you're saying, Zach, have become, I know Train 6's already starting commissioning activities here in July, would you guys be able to provide some preliminary commentary on how you see earnings trending in 2022 versus your run rate guidance?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"2022 is shaping up to be an exciting year for our company. With Train 6's commissioning activities starting in July, we expect to see a significant boost in our earnings. While we don't have formal guidance for 2022 yet, we can provide some preliminary commentary on our expectations.\n\nTrain 6 is our most advanced and efficient train to date, and it will be a major contributor to our earnings growth. The train is expected to produce 60,000 tons of purified terephthalic acid (PTA) per year, which is a key raw material in the production of polyester. The PTA market is expected to grow significantly in the coming years, and we are well-positioned to meet this demand.\n\nIn addition to Train 6, we are also investing in other projects that will help us to improve our margins and increase our earnings. For example, we are constructing a new cogeneration facility, which will allow us to generate our own electricity and steam. This will reduce our energy costs and make us more efficient.\n\nWe are also expanding our global reach. We recently opened a new sales office in China, and we are planning to enter other new markets in the coming years. This will help us to diversify our revenue streams and reduce our exposure to any one market.\n\nOverall, we are confident that we are taking the right steps to ensure that 2022 is a successful year for our company. We expect to see strong earnings growth, driven by Train 6 and our other strategic initiatives. We look forward to updating you on our progress throughout the year.",
+        "Response Without KG(len)":267,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks for those comments, Jack. And then to finish off here, I know you don't have formal guidance for '22 yet, but just how attractive margins like you're saying, Zach, have become, I know Train 6's already starting commissioning activities here in July, would you guys be able to provide some preliminary commentary on how you see earnings trending in 2022 versus your run rate guidance?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"At this time, we do not have formal guidance for 2022, but we can provide some preliminary commentary on how we see earnings trending. We expect earnings to increase in 2022 compared to our run rate guidance, primarily driven by increased sales volume and improved margins. Train 6's commissioning activities, which began in July, are expected to contribute to higher sales volume. In addition, we expect to see improved margins as a result of cost-cutting initiatives and operating leverage. We will provide more detailed guidance when we report our fourth-quarter and full-year 2021 results.",
+        "Response With KG(len)":94,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

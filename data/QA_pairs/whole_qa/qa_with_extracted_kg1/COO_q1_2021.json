@@ -1,0 +1,35 @@
+{
+  "COO_q1_2021.txt": {
+    "0": {
+      "question": "Thank you. Good afternoon, guys.I think most of the questions, the big topics, have been covered now. But Brian, maybe you can just help us, does interest expense and tax rate still kind of offset this year? Is that still the right way to think about it? And what was the currency benefit to the bottom line in the quarter and expected now in the full-year guide?",
+      "answer": [
+        "Sure. Yeah, sure, Jeff. Yeah, for the full year, I would expect interest expense is going to be down from last year, probably in the neighborhood of 23 million. Your tax rate is going to bounce around a little bit, but I'd say it's probably going to be somewhere in the neighborhood of 12.5%.\nAs it relates to FX for the quarter, FX to revenues was $15.9 million, and it was $0.20 favorable to EPS."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "bottom line",
+        "operating income",
+        "share repurchase",
+        "pro forma",
+        "operating leverage",
+        "organic growth",
+        "price target",
+        "gross margin"
+      ],
+      "question_terms": [
+        "tax rate",
+        "interest expense",
+        "bottom line"
+      ],
+      "answer_terms": [
+        "tax rate",
+        "interest expense"
+      ],
+      "in_A_in_Q": [
+        "tax rate",
+        "interest expense"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

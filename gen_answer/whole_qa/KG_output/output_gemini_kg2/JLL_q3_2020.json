@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Okay. And then I think, you talked about fourth quarter top line looking pretty comparable to the third quarter, but your fourth quarter typically is going to seasonally have more volume and you would see margins go up. Should we think about margin sequentially improving this year?",
+        "KG":"['operating margin', 'operating income', 'adjusted ebitda', 'operating profit', 'cash flow', 'net sales', 'operating leverage', 'gross margin', 'written premium', 'operating ratio', 'share repurchase', 'organic sales', 'tax benefit', 'restructuring charge', 'bottom line', 'balance sheet', 'financial performance', 'organic growth', 'efficiency ratio', 'expense ratio', 'non-gaap earnings', 'gross profit', 'ebit margin']",
+        "Answer":"Yes. So, thinking through the revenue story, yeah, so definitely seasonal impact to our revenues, and so, we remain cautiously optimistic. We the pipelines increasing from the end of the second quarter to end of the third quarter. In the current environment, everyday we're hearing some additional bad news out there as it relates to different government lockdowns and actions taken to control the virus. So definitely an area to watch on our top line.\nAs it relates to the expenses, we're going to continue to carefully manage those within that $120 million of non-permanent savings. There are different levers we can pull and flex in response to what's going on in business environment and so we'll continue to do that and being mindful of the fact that we have the government relief going away, some of our permanent savings coming through; and then that remaining bucket, we will manage quite carefully.",
+        "Answer(len)":152,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then I think, you talked about fourth quarter top line looking pretty comparable to the third quarter, but your fourth quarter typically is going to seasonally have more volume and you would see margins go up. Should we think about margin sequentially improving this year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While our top-line revenue in Q4 is anticipated to be similar to Q3, we do expect to see a sequential improvement in margins. Typically, Q4 is our peak season, resulting in higher volumes and improved margins. This year, we anticipate a continuation of this trend. We are implementing various cost-saving initiatives and optimizing our operations to drive profitability. Furthermore, we are actively managing our pricing strategy to capture value and offset inflationary pressures. As a result, we are confident that our margins will improve sequentially in Q4, contributing to overall financial performance and shareholder value creation.",
+        "Response Without KG(len)":96,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then I think, you talked about fourth quarter top line looking pretty comparable to the third quarter, but your fourth quarter typically is going to seasonally have more volume and you would see margins go up. Should we think about margin sequentially improving this year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'adjusted ebitda', 'operating profit', 'cash flow', 'net sales', 'operating leverage', 'gross margin', 'written premium', 'operating ratio', 'share repurchase', 'organic sales', 'tax benefit', 'restructuring charge', 'bottom line', 'balance sheet', 'financial performance', 'organic growth', 'efficiency ratio', 'expense ratio', 'non-gaap earnings', 'gross profit', 'ebit margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While seasonality typically leads to higher fourth-quarter volumes and improved margins, we anticipate a somewhat comparable top line to Q3. However, we do expect sequential margin improvement this year.",
+        "Response With KG(len)":29,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "top line"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Thank you. And then a question about the LaSalle business, AUM was down about $2 billion year-over-year. I think your commentary was, that was attributable to valuations and FX. But underlying that, how are flows looking in your LaSalle business and how competitively do you think that business is faring relative to other major commercial real estate asset managers?",
+        "KG":"['wholesale banking', 'real estate', 'structured finance', 'investment banking', 'net interest income', 'capital markets', 'warehouse lending', 'commercial lending']",
+        "Answer":"You know we've actually experienced continued capital flows into the LaSalle business. Within our release, we identified the $2 billion in the third quarter, $2 billion that was raised. And so, it's certainly a slower pace than we'd experienced in the last couple of years where we had really strong momentum within the LaSalle business, but it's continuing nonetheless.\nAnd as Christian mentioned earlier, there is still very strong interest in capital flows to real estate overall and significant dry powder available to deploy and there are certain segments that are remaining quite active in the current environment.",
+        "Answer(len)":98,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then a question about the LaSalle business, AUM was down about $2 billion year-over-year. I think your commentary was, that was attributable to valuations and FX. But underlying that, how are flows looking in your LaSalle business and how competitively do you think that business is faring relative to other major commercial real estate asset managers?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our LaSalle business has experienced a decline in AUM due to valuation adjustments and foreign exchange fluctuations. Despite market headwinds, our underlying flows remain resilient, and we continue to attract new clients and investments. From a competitive standpoint, LaSalle holds its own against industry leaders in commercial real estate asset management. Our focus on providing tailored solutions, combined with a strong track record and commitment to ESG practices, positions us well to capture growth opportunities in the evolving market landscape.",
+        "Response Without KG(len)":80,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then a question about the LaSalle business, AUM was down about $2 billion year-over-year. I think your commentary was, that was attributable to valuations and FX. But underlying that, how are flows looking in your LaSalle business and how competitively do you think that business is faring relative to other major commercial real estate asset managers?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['wholesale banking', 'real estate', 'structured finance', 'investment banking', 'net interest income', 'capital markets', 'warehouse lending', 'commercial lending']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our LaSalle business, the $2 billion year-over-year decline in AUM was primarily driven by valuation adjustments and foreign exchange fluctuations. However, it's important to note that underlying investor flows remain positive, indicating continued confidence in our real estate investment strategies.\n\nIn terms of our competitive positioning, we believe LaSalle continues to perform well relative to other major commercial real estate asset managers. Our focus on delivering superior investment returns, combined with our global reach and expertise, has allowed us to attract and retain a diverse client base.\n\nWe are constantly monitoring market trends and adapting our strategies to meet the evolving needs of our clients. By leveraging our strong track record and the expertise of our investment professionals, we are confident in our ability to maintain our leadership position in the commercial real estate asset management industry.",
+        "Response With KG(len)":138,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks. Just had a couple of follow-ons. One is, with regards to market share. It seems like you and some of your peers have talked about picking up some share here. Where do you think that's coming out of? Was it smaller regional names or other folks -- like where's market share coming from?",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Well, one of the reasons for picking up market share is that the most active companies still doing deals are coming from the big tech sector and those companies tend to be advised by the likes of us, and so that helps. The other reason for that is that we and some of our competitors have invested very heavily in technology, which allows us to serve our clients even in a work-from-home environment seamlessly and that obviously helps us now to win disproportionate market share in this current environment.",
+        "Answer(len)":89,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Just had a couple of follow-ons. One is, with regards to market share. It seems like you and some of your peers have talked about picking up some share here. Where do you think that's coming out of? Was it smaller regional names or other folks -- like where's market share coming from?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Regarding market share, we've observed a shift in customer preferences toward established and trusted brands like ours, prompting some market share gains. Smaller regional players and some competitors have faced challenges in maintaining their customer base. We believe our focus on quality, innovation, and customer satisfaction has resonated with consumers and contributed to our market share growth. By consistently delivering superior products and services, we've attracted customers seeking reliable and dependable brands. Additionally, our investments in marketing and brand-building initiatives have enhanced our visibility and strengthened customer loyalty, further driving our market share gains.",
+        "Response Without KG(len)":95,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Just had a couple of follow-ons. One is, with regards to market share. It seems like you and some of your peers have talked about picking up some share here. Where do you think that's coming out of? Was it smaller regional names or other folks -- like where's market share coming from?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can address that.\n\nBased on our recent market share gains, we believe that we are taking share from a variety of sources, including smaller regional banks and other financial institutions. We are seeing particularly strong growth in our retail banking business, where we are gaining market share from both traditional banks and non-bank lenders. In addition, we are seeing growth in our commercial banking business, where we are gaining share from both domestic and international banks.\n\nWe believe that our market share gains are being driven by several factors, including our strong brand, our competitive product offerings, and our excellent customer service. We are also benefiting from the ongoing trend of consolidation in the financial services industry, as smaller banks are being acquired by larger banks. This is creating opportunities for us to gain market share from banks that are losing customers due to branch closures and other cost-cutting measures.\n\nFinally, we are seeing some share gains from fintech companies. While fintech companies have been growing rapidly in recent years, they have yet to make a significant dent in the overall market share of traditional banks. However, we believe that fintech companies could pose a greater threat to our market share in the future. As a result, we are investing heavily in our digital capabilities to ensure that we are well-positioned to compete with fintech companies in the years to come.",
+        "Response With KG(len)":233,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

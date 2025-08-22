@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"150,000 a quarter of it. So who do you -- I guess, how do you expect to take market share otherwise domestically if you want to grow beyond that 100k? Are there other projects [Phonetic] currently planned or are you going to have to actually go out and take customers in competitive situations?",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Well, our focus is to be a long-term reliable supplier, no different than what we have with our integrated customers. If we make a quality product and we do so reliably and we're cost efficient, market share will naturally come to us. Customers, whether it's steel customers, whether it's foundry coke customers, they look for diversity in their supply base for a variety of good reasons, and we'll stand ready to really be a preeminent supplier. We've made the investments. So we've got good balance sheet. We have the ability to commit ourselves through this market for the long-term, no different than the integrated blast furnace market. So we're going to earn our way by, again, producing a reliable high quality coke product in the cost-efficient manner.",
+        "Answer(len)":127,
+        "Prompt Without KG":"Below are the questions during the earnings call:\n150,000 a quarter of it. So who do you -- I guess, how do you expect to take market share otherwise domestically if you want to grow beyond that 100k? Are there other projects [Phonetic] currently planned or are you going to have to actually go out and take customers in competitive situations?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"To capture a larger market share domestically and exceed 100k quarterly sales, we are actively pursuing several strategic initiatives. Firstly, we are investing heavily in research and development to create innovative products that cater to the evolving needs of our customers. By offering unique and compelling solutions, we aim to stand out from competitors and attract new customers. \n\nSecondly, we recognize the importance of expanding our distribution channels. We are exploring partnerships with key retailers and distributors to ensure our products are widely accessible. Additionally, we are enhancing our online presence through targeted digital marketing campaigns to reach a broader audience.\n\nThirdly, we are focusing on delivering exceptional customer service. By providing personalized support and addressing customer inquiries promptly, we aim to build strong relationships that foster loyalty and encourage repeat purchases. We believe that by combining these strategies, we can effectively take market share from competitors and achieve sustainable growth beyond 100k units per quarter.",
+        "Response Without KG(len)":156,
+        "Prompt With KG":"Below are the questions during the earnings call:\n150,000 a quarter of it. So who do you -- I guess, how do you expect to take market share otherwise domestically if you want to grow beyond that 100k? Are there other projects [Phonetic] currently planned or are you going to have to actually go out and take customers in competitive situations?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to the context from which the question was generated and, therefore, cannot provide an oral response to the question regarding market share growth.",
+        "Response With KG(len)":28,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "market share"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

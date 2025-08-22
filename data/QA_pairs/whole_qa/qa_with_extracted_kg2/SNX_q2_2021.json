@@ -1,0 +1,90 @@
+{
+  "SNX_q2_2021.txt": {
+    "0": {
+      "question": "Okay, great. If I can just squeeze in one more. Just, Marshall, on the -- on your capital allocation plan, I know the transaction is expected to close later this year. In the meantime, are you -- do you still have a share repurchase authorization list? How much is left on that? And just your thoughts on your inorganic growth versus spending on buybacks till that transaction happens.",
+      "answer": [
+        "Ruplu, yeah, right now as we said in our March discussion with you in regards to not only our results, but the merger, our overall goal right now is to ensure that we keep our leverage ratios appropriate as we enter into the transaction. We do have an open repurchase program in place. But we anticipate that to be more anti-dilutive than it is actually going beyond that. So that would be our intent heading into the merger.\nAnd just in terms of the overall just allocation of dividends, we're happy to announce another $0.20 this quarter. That won't change as we move forward. But we really are thinking about keeping the position of strength we have on a real strong current and long-term capital structure really well laid out as we go into the merger."
+      ],
+      "KG_terms": [
+        "weighted average",
+        "fully diluted shares",
+        "cash flow",
+        "common stock",
+        "tax rate",
+        "effective tax rate",
+        "payout ratio",
+        "capital investment",
+        "balance sheet",
+        "net proceeds",
+        "credit facility",
+        "purchase price",
+        "marketable securities",
+        "revolving credit",
+        "cash dividend",
+        "operating income",
+        "net debt",
+        "restricted stock",
+        "open market",
+        "holding company",
+        "top line",
+        "economic cycle",
+        "interest expense",
+        "excess cash flow",
+        "preferred equity",
+        "invested capital"
+      ],
+      "question_terms": [
+        "share repurchase",
+        "inorganic growth"
+      ],
+      "answer_terms": [
+        "capital structure"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "capital structure"
+      ]
+    },
+    "1": {
+      "question": "Okay. Thanks for that clarity. In terms of supply chain constraints, where are the biggest constraints? Any color would be helpful.",
+      "answer": [
+        "Yeah, really, Vince, across the board. Yeah, it's in client devices constraints, networking, certainly CPUs, even displays and some print products. So there wasn't a major product category that we serve that has not been affected by supply chain challenges, certainly over the last quarter, but really frankly over the last 15 to 18 months."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "cash flow",
+        "organic sales",
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "gross profit",
+        "operating expense",
+        "deferred revenue",
+        "pro forma",
+        "organic growth",
+        "profit margin",
+        "production costs",
+        "operating activities",
+        "foreign exchange",
+        "bottom line",
+        "long term",
+        "unit sales",
+        "net sales",
+        "net cash",
+        "run rate",
+        "capital improvement",
+        "aggregate demand"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

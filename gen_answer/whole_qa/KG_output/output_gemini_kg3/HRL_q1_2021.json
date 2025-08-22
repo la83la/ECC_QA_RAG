@@ -1,0 +1,101 @@
+[
+    {
+        "Question":"Okay, that's very helpful. Thank you. My second question is related to the supply chain and obviously you've made a number of investments over the last several years, you've gotten a few capacity expansions stood up here in this first quarter. And Jim Sheehan you made some comments that you expect some of the freight -- higher freight headwinds to be offset by supply chain improvements? Can you talk about the -- as you get through some of these enhancements that you've made with Orion, some of the capacity expansions starting to mature in terms of fixed cost absorption. The benefit that affords you on the supply chain cost equation relative to any cost inflation you might see? That would be helpful.",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating income', 'operating profit', 'operating margin', 'gross profit margin', 'profit margin', 'adjusted ebitda', 'purchase price', 'operating activities', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'ebitda margin', 'net proceeds', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales', 'net loss', 'expense ratio']",
+        "Answer":"Ben I'll go ahead and start on the freight cost, and I'll let Jim finish with Project Orion. But one of the things that we have been challenged with as our supply chain has battled over last year and early this year. And so we've had a number of any efficiencies in terms of how we're -- how we've been able to ship trucks. And so because of that, we've had some higher freight costs and haven't had the opportunity to optimize our loads like we typically do. So we have seen some higher freight costs. And while there are expectations that freight rates will increase, we see a pretty significant opportunity for us to be able to offset a good portion of those, as our supply chain continues to pick up momentum and we're able to fill trucks in a more optimized manner. So, yes, there will be some flip freight inflation, but again we think there is going to be a really good opportunity for us to offset that with some internal efficiencies.",
+        "Answer(len)":175,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, that's very helpful. Thank you. My second question is related to the supply chain and obviously you've made a number of investments over the last several years, you've gotten a few capacity expansions stood up here in this first quarter. And Jim Sheehan you made some comments that you expect some of the freight -- higher freight headwinds to be offset by supply chain improvements? Can you talk about the -- as you get through some of these enhancements that you've made with Orion, some of the capacity expansions starting to mature in terms of fixed cost absorption. The benefit that affords you on the supply chain cost equation relative to any cost inflation you might see? That would be helpful.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. As we move forward, we anticipate that the investments we've made in our supply chain, including the implementation of Orion and the expansion of our capacity, will help to mitigate the impact of higher freight costs. Our Orion initiative is aimed at optimizing our supply chain network, reducing lead times, and improving agility. The capacity expansions will allow us to produce more products closer to our customers, reducing transportation costs and improving responsiveness. We believe that these initiatives will help us to offset some of the inflationary pressures we are seeing in the supply chain.\n\nIn addition, we are continuously working to identify and implement cost-saving measures throughout our supply chain. These efforts include negotiating favorable terms with our suppliers, exploring alternative sourcing options, and leveraging technology to improve efficiency. We believe that our ongoing focus on supply chain optimization will help us to maintain our competitive advantage and deliver value to our customers.",
+        "Response Without KG(len)":155,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, that's very helpful. Thank you. My second question is related to the supply chain and obviously you've made a number of investments over the last several years, you've gotten a few capacity expansions stood up here in this first quarter. And Jim Sheehan you made some comments that you expect some of the freight -- higher freight headwinds to be offset by supply chain improvements? Can you talk about the -- as you get through some of these enhancements that you've made with Orion, some of the capacity expansions starting to mature in terms of fixed cost absorption. The benefit that affords you on the supply chain cost equation relative to any cost inflation you might see? That would be helpful.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating income', 'operating profit', 'operating margin', 'gross profit margin', 'profit margin', 'adjusted ebitda', 'purchase price', 'operating activities', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'ebitda margin', 'net proceeds', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales', 'net loss', 'expense ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding supply chain improvements and freight headwinds, our ongoing investments in initiatives like Orion and capacity expansions will provide substantial benefits in offsetting higher freight costs. As these enhancements mature, we anticipate improved fixed cost absorption, leading to a more favorable supply chain cost equation. This will help mitigate any potential inflationary pressures we may face, ultimately preserving our margins and profitability. These investments demonstrate our commitment to operational excellence and long-term competitiveness.",
+        "Response With KG(len)":73,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "costs and"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "costs and"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Yes. Thank you, everyone. Thanks for taking the question. So, Jim Sheehan, quick question for you. You talked about the financing rates for Planters. And just for clarification, is that 1.5% just on the incremental debt that you are going to borrow? Or is it the blended rate between the percentage of cash and debt that you're going to use to finance the transaction?",
+        "KG":"['tax rate', 'effective tax rate', 'income tax', 'tax expense', 'federal income', 'deferred income tax', 'deferred income tax expense', 'interest expense']",
+        "Answer":"It's a blended rate of the debt, including the $1 billion that I took out in June of last year. For instance, we will be retiring $250 million worth of debt in April that has afford a quarter rate. So if you think about that interest -- in the current interest rates will be retiring some reasonably high level interest rate debt and replace it of the much lower interest rate.",
+        "Answer(len)":71,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. Thank you, everyone. Thanks for taking the question. So, Jim Sheehan, quick question for you. You talked about the financing rates for Planters. And just for clarification, is that 1.5% just on the incremental debt that you are going to borrow? Or is it the blended rate between the percentage of cash and debt that you're going to use to finance the transaction?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. The 1.5% financing rate for Planters applies specifically to the incremental debt that we intend to borrow as part of the transaction. This rate represents the additional cost of borrowing associated with the acquisition and is not a blended rate that includes the percentage of cash we plan to utilize. We believe this financing arrangement provides us with attractive terms that align well with our overall financial strategy and long-term objectives.",
+        "Response Without KG(len)":76,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. Thank you, everyone. Thanks for taking the question. So, Jim Sheehan, quick question for you. You talked about the financing rates for Planters. And just for clarification, is that 1.5% just on the incremental debt that you are going to borrow? Or is it the blended rate between the percentage of cash and debt that you're going to use to finance the transaction?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['tax rate', 'effective tax rate', 'income tax', 'tax expense', 'federal income', 'deferred income tax', 'deferred income tax expense', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I cannot answer your question. The excerpt you provided does not contain any information about tax rates, effective tax rates, income tax, tax expense, federal income, deferred income tax, deferred income tax expense, or interest expense. Therefore, I do not have the necessary information to provide an accurate answer.",
+        "Response With KG(len)":52,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "blended rate"
+        ],
+        "in_A_not_in_Q":[
+            "lower interest",
+            "interest rate"
+        ],
+        "Answer Found Words":[
+            "blended rate",
+            "lower interest",
+            "interest rate"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Okay. No, thank you, both. That's very helpful. I guess just two quick clarifying questions here. One on Grocery Products just -- there was an acceleration, right? And some of that was capacity unlock, but I just wanted to make sure, was there any inventory like retailer inventory rebuild in that first quarter number? And then on the investment income the rabbi trust that was up quite a bit, but how do we think about that maybe in 2Q and for the rest of the year. Does it reverse just we have put something in the model? Thanks very much.",
+        "KG":"['net investment', 'tax rate', 'operating income', 'effective tax rate', 'net cash', 'operating activities', 'net loss', 'net operating income', 'cash flow', 'life insurance', 'deferred compensation', 'retained earnings', 'net of tax', 'underwriting income', 'gross income', 'restricted cash', 'financial statements', 'cash equivalents', 'health insurance', 'realized gain', 'operating earnings', 'net proceeds', 'interest expense', 'third party', 'corporation tax', 'real estate', 'long-term investments', 'common stock', 'adjusted ebitda', 'fair value', 'administrative expenses', 'pro forma', 'bad debt expense', 'transaction costs', 'annual report', 'foreign exchange', 'accrued income', 'carried interest', 'non-interest income', 'fixed income', 'bad debt', 'financial performance', 'alternative investment', 'loss recognition']",
+        "Answer":"Yes. Yes, Peter, I would say that no, they really hasn't been any retailer inventory rebuild, and I'd say that just based on the demand we're seeing in -- and our ability to build that demand. And so if you think it, obviously, there is still very strong consumer demand, but then it also speaks to the fact that at some point we are going to have the opportunity to fill the pipeline as well.",
+        "Answer(len)":75,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. No, thank you, both. That's very helpful. I guess just two quick clarifying questions here. One on Grocery Products just -- there was an acceleration, right? And some of that was capacity unlock, but I just wanted to make sure, was there any inventory like retailer inventory rebuild in that first quarter number? And then on the investment income the rabbi trust that was up quite a bit, but how do we think about that maybe in 2Q and for the rest of the year. Does it reverse just we have put something in the model? Thanks very much.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address those questions. Firstly, regarding Grocery Products, the acceleration in the first quarter was predominantly driven by capacity unlock, which is commendable. However, it's essential to note that there was no significant inventory build-up at the retailer level contributing to this growth.\n\nNow, let's discuss the investment income from the rabbi trust. The increase you observed in Q1 was exceptional, and we anticipate a moderation in the coming quarters. It's crucial to understand that this income stream can fluctuate based on market conditions and other factors. Therefore, we advise against extrapolating the Q1 performance for the rest of the year in your financial modeling.\n\nI hope these clarifications are helpful. Thank you for your questions.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. No, thank you, both. That's very helpful. I guess just two quick clarifying questions here. One on Grocery Products just -- there was an acceleration, right? And some of that was capacity unlock, but I just wanted to make sure, was there any inventory like retailer inventory rebuild in that first quarter number? And then on the investment income the rabbi trust that was up quite a bit, but how do we think about that maybe in 2Q and for the rest of the year. Does it reverse just we have put something in the model? Thanks very much.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net investment', 'tax rate', 'operating income', 'effective tax rate', 'net cash', 'operating activities', 'net loss', 'net operating income', 'cash flow', 'life insurance', 'deferred compensation', 'retained earnings', 'net of tax', 'underwriting income', 'gross income', 'restricted cash', 'financial statements', 'cash equivalents', 'health insurance', 'realized gain', 'operating earnings', 'net proceeds', 'interest expense', 'third party', 'corporation tax', 'real estate', 'long-term investments', 'common stock', 'adjusted ebitda', 'fair value', 'administrative expenses', 'pro forma', 'bad debt expense', 'transaction costs', 'annual report', 'foreign exchange', 'accrued income', 'carried interest', 'non-interest income', 'fixed income', 'bad debt', 'financial performance', 'alternative investment', 'loss recognition']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding Grocery Products' acceleration in the first quarter, the increase was primarily driven by our successful capacity expansion efforts. We did not experience any significant retailer inventory rebuild during this period.\n\nAs for the investment income from the rabbi trust, the increase in the first quarter is unlikely to be sustained throughout the year. We anticipate that the investment income may fluctuate in subsequent quarters based on market conditions and investment performance. We will provide further updates on this during our upcoming earnings calls.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "rabbi trust",
+            "investment income"
+        ],
+        "in_A_not_in_Q":[
+            "interest expense",
+            "deferred compensation",
+            "net of",
+            "increase in",
+            "financial statements"
+        ],
+        "Answer Found Words":[
+            "interest expense",
+            "deferred compensation",
+            "rabbi trust",
+            "investment income",
+            "increase in",
+            "net of",
+            "financial statements"
+        ],
+        "Answer Found Words(len)":7
+    }
+]

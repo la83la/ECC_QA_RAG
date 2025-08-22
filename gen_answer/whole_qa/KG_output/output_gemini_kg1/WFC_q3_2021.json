@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"OK. Got it. And just last quick one. Just long-term debt, you've been meaningfully reducing the footprint and helped by the mix improving on the balance sheet.\nJust how much more of an opportunity is that to continue to lower the long-term debt footprint and reduce the cost of it? Thanks, Mike.",
+        "KG":"['net debt', 'net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yes, yes. No. It's a good question. And I think our constraint is going to be TLAC, how much TLAC we have to hold.\nAnd I think you can probably model that out a little bit. So we have a little bit more room to go to continue to optimize the mix here and bring the long-term debt down. But it's likely at some point -- it's likely at some point next year, that will start to change.",
+        "Answer(len)":78,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. Got it. And just last quick one. Just long-term debt, you've been meaningfully reducing the footprint and helped by the mix improving on the balance sheet.\nJust how much more of an opportunity is that to continue to lower the long-term debt footprint and reduce the cost of it? Thanks, Mike.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, Mike. We've certainly made significant progress in reducing our long-term debt footprint, and we're committed to continuing this trend. Our improved balance sheet mix has definitely helped in this regard. As we move forward, we see even more opportunities to further lower our long-term debt and reduce associated costs. We're actively exploring various strategies, including optimizing our debt portfolio, refinancing at favorable rates, and maintaining a disciplined approach to capital allocation. By executing on these initiatives, we aim to enhance our financial flexibility and position the company for long-term success.",
+        "Response Without KG(len)":91,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. Got it. And just last quick one. Just long-term debt, you've been meaningfully reducing the footprint and helped by the mix improving on the balance sheet.\nJust how much more of an opportunity is that to continue to lower the long-term debt footprint and reduce the cost of it? Thanks, Mike.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I don't have the specific details about our long-term debt reduction plans, I can assure you that we are committed to continuously exploring opportunities to optimize our balance sheet, including further lowering our long-term debt footprint and reducing its associated costs. This aligns with our broader strategy of maintaining financial flexibility and enhancing shareholder value. Our track record of successful debt reduction speaks for itself, and we remain focused on executing this strategy going forward.",
+        "Response With KG(len)":76,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "long-term debt"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "long-term debt"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

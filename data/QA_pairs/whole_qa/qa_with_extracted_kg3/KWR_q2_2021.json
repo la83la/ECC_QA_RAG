@@ -1,0 +1,97 @@
+{
+  "KWR_q2_2021.txt": {
+    "0": {
+      "question": "All right. Maybe on a question on the free cash flow from then, it sounds like a lot of the working capital investments in the first half are not going to continue in the second half. So should we expect that free cash flow number to be better than the $160 million you did last year?",
+      "answer": [
+        "Mike, this is Shane. I wouldn't comment against last year, but certainly it's going to be better than the first half. As I think about the working capital drain. We will have some release of the working capital that we spent in the first half, but I don't really want to comment compared to the prior year."
+      ],
+      "KG_terms": [
+        "net cash"
+      ],
+      "question_terms": [
+        "free cash"
+      ],
+      "answer_terms": [
+        "compared to"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "compared to"
+      ]
+    },
+    "1": {
+      "question": "Okay. And then you mentioned the aerospace business and the kind of lagged recovery that you've seen there. What we're starting to hear is that the narrow-body production is picking up but widebody production is still going to remain pretty depressed. Do you guys have relatively stronger positions in narrow bodies such that that's going to help drive recovery or do we really need to see this widebody production rates recover before your business gets back to pre-pandemic levels?",
+      "answer": [
+        "I would say it's, we're in all the aircraft and I would say that the main by-the-say what has been a main driver for us in the past has been, for example, something like the Sub 37 Max, that's been a big, big part of -- if I look at the 2019 sales and that type of production that they had. And we're seeing the same thing that they are beginning to produce more certainly it was essentially down and nothing last year and now it's coming up and it's probably a little better this year than maybe we had expected, but still nowhere near where it was in 2019. But we would expect based on what Boeing said for that to come back over time. So again, I think that will be -- it's relatively small piece of our overall business maybe 4% points of our sales or something like that, But it is, we do see that going to be above market growth probably for us over the next couple of years."
+      ],
+      "KG_terms": [
+        "production costs"
+      ],
+      "question_terms": [
+        "production rates"
+      ],
+      "answer_terms": [
+        "sales and"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "sales and"
+      ]
+    },
+    "2": {
+      "question": "Hey, good morning guys. Wanted to just ask you guys highlighted the market share gains. So, is it just the typical market share gain that you get year-in, year-out, or with the challenges across the supply chain. Have you been able to maybe service some customers competitors were challenged to service?",
+      "answer": [
+        "Sure. It's a great question Garo. I would say there are more of the typical gains that we have. We have actually had some opportunities like you pointed out to kind of step and at times, but given how the supply chain is and how short things are, we feel it's really been important to continue to service our existing customers. So I don't really see it, I don't think any of us-4% is really due to anything that is picking up new opportunistic business at this time."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "gross profit",
+        "net sales",
+        "net cash",
+        "operating margin",
+        "gross profit margin",
+        "operating income",
+        "profit margin",
+        "purchase price",
+        "common stock",
+        "operating activities",
+        "adjusted ebitda",
+        "operating profit",
+        "cash flow",
+        "advance payment",
+        "capital expenditure",
+        "holding costs",
+        "non-cash charge",
+        "interest expense",
+        "tax benefit",
+        "days sales outstanding",
+        "capital benefit",
+        "crude oil",
+        "hsa custodian",
+        "spot price",
+        "intangible asset",
+        "long-term debt",
+        "capitalized interest",
+        "net of tax",
+        "unit sales",
+        "product line",
+        "fair value",
+        "operating revenue",
+        "rule 10b5-1",
+        "organic sales",
+        "duty free"
+      ],
+      "question_terms": [
+        "supply chain",
+        "market share"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "CPF_q2_2020.txt": {
+    "0": {
+      "question": "I mean, can you help us think about it? That is, I mean that's one of the lowest in the country. And maybe too, if you've got the LTV, you're a 100% real estate secured. What is the LTV on your hotel book and any other color you can give us around that? Thanks.",
+      "answer": [
+        "Yeah. Our hotel book is relatively small, as you mentioned, it's about $60 million. Our weighted average loan-to-value is at 50%, 1.2% of our total loan book. We feel comfortable with the hotel names that we have on our books which strong sponsorship and strong access to liquidity and support. So, yeah, it's just a couple of loans on the books."
+      ],
+      "KG_terms": [
+        "purchase price"
+      ],
+      "question_terms": [
+        "real estate"
+      ],
+      "answer_terms": [
+        "weighted average"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "weighted average"
+      ]
+    },
+    "1": {
+      "question": "Okay, same question on restaurants. So your $142 million book or $77 million excluding your PPP, you are 20% real estate secured. Do you have the LTV on that?",
+      "answer": [
+        "Yes, our restaurant on a combined weighted average LTV is at 64%."
+      ],
+      "KG_terms": [
+        "purchase price"
+      ],
+      "question_terms": [
+        "real estate"
+      ],
+      "answer_terms": [
+        "weighted average"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "weighted average"
+      ]
+    }
+  }
+}

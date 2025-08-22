@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"A few hundred basis points impact on gross margin?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Yes. Yes a couple of hundred -- let me clarify a couple of hundred basis points on gross margin and obviously on EBIT or EBITDA margins also.",
+        "Answer(len)":27,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nA few hundred basis points impact on gross margin?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question regarding the impact on our gross margin. The decline in gross margin was primarily driven by a couple of factors. Firstly, we experienced a rise in input costs due to inflationary pressures, which directly impacted the cost of goods sold. Additionally, there was a shift in our product mix towards lower-margin products, as consumer preferences changed during the quarter. However, we are actively implementing cost-saving initiatives and working on optimizing our product portfolio to mitigate these margin pressures moving forward.\"",
+        "Response Without KG(len)":85,
+        "Prompt With KG":"Below are the questions during the earnings call:\nA few hundred basis points impact on gross margin?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, here is an oral response in English narrative format, without paragraphs, assuming the role of a company executive:\n\n\"Our gross margin was impacted by a few hundred basis points due to a combination of factors. Firstly, we experienced an increase in the cost of raw materials, which put pressure on our margins. Secondly, we made strategic investments in marketing and sales initiatives to drive long-term growth, which also contributed to the margin decline. However, we are confident that these investments will pay off in the future and help us gain market share. We are also exploring ways to optimize our operations and reduce costs, and we expect to see improvements in our gross margin in the coming quarters.\"",
+        "Response With KG(len)":119,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

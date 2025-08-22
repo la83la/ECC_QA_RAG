@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Hey, thanks very much. I'm sorry, I'm wondering if we could come back to the Verizon situation real quick. And maybe if you could help me this way. At this point, if we look relative to sort of the interim peak, your revenue with that customer is down like over 50%. I guess that they're still wrestling with is, what is the baseline if we can call it that with this customer relative to the unfavorable contract stuff that sounds like you're kind of in the late stages of working through here. So, can you maybe tease those things part, like how much left before we get to a run rate with that customer? Or is kind of the whole 13% deemed stuff that you need to work out?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"Well, Jon, there's really three elements. So there is a portion of the work that we're working through that has been challenging. There is another portion of the work which is around their small cell deployment and network extensions, that is the work through their C-band priorities is slow this year. And that was the portion of the program that last year was more supportive because there was more work there. And then there is the BAU portions. The challenged portion is not all of the work, but it's a significant part of the work, but it's coming down sequentially as we work through the year and the cost associated with it, to a degree our operating costs, but they're really more focused around the closeout costs. And it's just something that we got to work through.",
+        "Answer(len)":137,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, thanks very much. I'm sorry, I'm wondering if we could come back to the Verizon situation real quick. And maybe if you could help me this way. At this point, if we look relative to sort of the interim peak, your revenue with that customer is down like over 50%. I guess that they're still wrestling with is, what is the baseline if we can call it that with this customer relative to the unfavorable contract stuff that sounds like you're kind of in the late stages of working through here. So, can you maybe tease those things part, like how much left before we get to a run rate with that customer? Or is kind of the whole 13% deemed stuff that you need to work out?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. The situation with our Verizon contract has been challenging, and we recognize the significant impact it has had on our revenue. While we've made progress in addressing the unfavorable terms, there are still some outstanding issues that need to be resolved.\n\nIn terms of the baseline revenue, it's difficult to provide a precise estimate as the final outcome of the negotiations is still uncertain. However, we anticipate that once we reach a resolution, the baseline revenue will be significantly lower than the interim peak we experienced.\n\nAs for the 13% deemed stuff, it remains a key area of focus in our discussions with Verizon. We are committed to finding a mutually agreeable solution that addresses their concerns while also ensuring fair compensation for our services.\n\nOur goal is to emerge from this process with a stable and sustainable relationship with Verizon. We believe that reaching a resolution will unlock future growth opportunities and allow us to continue delivering value to both companies.\"",
+        "Response Without KG(len)":167,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, thanks very much. I'm sorry, I'm wondering if we could come back to the Verizon situation real quick. And maybe if you could help me this way. At this point, if we look relative to sort of the interim peak, your revenue with that customer is down like over 50%. I guess that they're still wrestling with is, what is the baseline if we can call it that with this customer relative to the unfavorable contract stuff that sounds like you're kind of in the late stages of working through here. So, can you maybe tease those things part, like how much left before we get to a run rate with that customer? Or is kind of the whole 13% deemed stuff that you need to work out?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of our revenue with Verizon, we've indeed experienced a significant decline of over 50% compared to the interim peak. We acknowledge the unfavorable contract situation and are currently in the late stages of resolving these issues. \n\nTo clarify, the 13% deemed stuff refers to a specific portion of the contract that is undergoing negotiation and adjustment. While we cannot provide an exact timeline for when we will reach a stable run rate with Verizon, we are actively working towards a resolution that will establish a more favorable baseline for our ongoing relationship.\n\nIn the meantime, we are focused on maximizing our performance with other customers and continuing to grow our business. We appreciate your patience and understanding as we navigate through this transition.",
+        "Response With KG(len)":125,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. And then, what's your expectation for backlog growth going forward in terms, I mean normally the way I'd look at your business, obviously, revenues aren't going to -- are going to trail the backlog growth. When do you expect to start seeing some of these contracts that you're talking about with fiber? Or do you expect them just to come through regular maintenance contracts and what you have in terms of, let's say, for example, increase in AT&T or others that will just be in your normal geographic geographic position?",
+        "KG":"['credit facility', 'interest expense']",
+        "Answer":"Well, certainly Alan, there is a portion that just flows through the master agreement. So for example, the projects that we've received around C-band, I mean, they're just blowing through the standard turf agreement that we have, and so that'll reflect in backlog as the run rates increase.\nWith respect to the fiber, again we had a pretty strong quarter last quarter. As an example, with AT&T, we announced a number of states where we extended our master agreements and included the scope of work to cover the fiber deployment. And so that's subject to estimate revisions as we go through that three-year period, but it's essentially reflected in the backlog now. There may be some opportunities to grow geographically. And when those are booked, then we'll add to backlog.\nI think the other thing, Alan, and again we've had this discussion about backlog before. It is not highly correlated to our growth rates in the near-to-intermediate term. And there are certain elements in the industry that are going to be a little bit different than the traditional top five customers. So for example, in all the rural work we're doing, they typically issue work in phases. We put the phase when we receive it in backlog. We completed, they give us another one. But there is not a contractual commitment to do that. We could book a big number if we wanted to torture the way we think about the definition. But I mean, we've got north of $1 billion in the pipeline just on the rural stuff that's not reflected in backlog. They may never be reflected in backlog as it just come through the business.",
+        "Answer(len)":278,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then, what's your expectation for backlog growth going forward in terms, I mean normally the way I'd look at your business, obviously, revenues aren't going to -- are going to trail the backlog growth. When do you expect to start seeing some of these contracts that you're talking about with fiber? Or do you expect them just to come through regular maintenance contracts and what you have in terms of, let's say, for example, increase in AT&T or others that will just be in your normal geographic geographic position?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our backlog growth is expected to continue in the coming quarters. We anticipate that the fiber contracts will contribute significantly to this growth, as we are seeing strong demand for our fiber-based solutions from both new and existing customers. Additionally, we expect to see growth in our maintenance contracts and other service offerings. Our geographic expansion plans will also contribute to backlog growth, as we enter new markets and increase our presence in existing ones. We are confident that our diverse range of solutions and our commitment to customer satisfaction will continue to drive strong backlog growth in the future.",
+        "Response Without KG(len)":100,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then, what's your expectation for backlog growth going forward in terms, I mean normally the way I'd look at your business, obviously, revenues aren't going to -- are going to trail the backlog growth. When do you expect to start seeing some of these contracts that you're talking about with fiber? Or do you expect them just to come through regular maintenance contracts and what you have in terms of, let's say, for example, increase in AT&T or others that will just be in your normal geographic geographic position?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer your question because the information is not provided in the context.",
+        "Response With KG(len)":14,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "growth rates"
+        ],
+        "Answer Found Words":[
+            "growth rates"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

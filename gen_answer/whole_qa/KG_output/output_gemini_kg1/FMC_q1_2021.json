@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thank you. Good morning, Everyone. Mark, you mentioned that supply constraints -- supply chain constraint is something that lowers industry growth this year. Do you think it follows that maybe the market is somewhat undersupplied versus demand and that could impact growth in 2022 positively?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"No. I don't fundamentally think so. I think the supply chains will be writing themselves as we go through this year, so I'm not concerned about significant supply constraints across the broad industry. Do I think there'll be pockets of constraints? Yes, more than likely. But that's what we have today, and we're working through it. So I would hope that next year, it becomes a little easier on the supply chain and procurement groups for all the companies involved.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning, Everyone. Mark, you mentioned that supply constraints -- supply chain constraint is something that lowers industry growth this year. Do you think it follows that maybe the market is somewhat undersupplied versus demand and that could impact growth in 2022 positively?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, the supply chain constraints we're facing this year have indeed created a situation where demand outstrips supply. This undersupply in the market could potentially have a positive impact on growth in 2022.\n\nAs the supply chain issues gradually ease, we anticipate a release of pent-up demand, leading to a surge in sales and potentially driving positive growth. Moreover, the lessons learned and adaptations made during this period, such as the adoption of innovative technologies and the diversification of supply sources, could enhance our resilience and efficiency in the long run, further contributing to growth in 2022 and beyond. We remain optimistic and will continue to navigate the current challenges while positioning ourselves to capitalize on the opportunities that lie ahead.",
+        "Response Without KG(len)":121,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning, Everyone. Mark, you mentioned that supply constraints -- supply chain constraint is something that lowers industry growth this year. Do you think it follows that maybe the market is somewhat undersupplied versus demand and that could impact growth in 2022 positively?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I do not have access to the context or knowledge of the earnings call, which prevents me from accurately inferring the answers to these questions based on the provided terms.",
+        "Response With KG(len)":31,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

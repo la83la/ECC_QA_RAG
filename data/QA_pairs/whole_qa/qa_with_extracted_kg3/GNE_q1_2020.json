@@ -1,0 +1,24 @@
+{
+  "GNE_q1_2020.txt": {
+    "0": {
+      "question": "Okay. And I realize that you -- I saw the -- and you mentioned the sharp increase in your working capital. I didn't see anything about any share buybacks. I'm looking at your results and the share price and thinking that if -- maybe if I was in management, I would consider to bargain. Are you considering doing any more share buybacks? I know, on the last call, you said that you were looking to increase your working capital and that it might -- share buybacks might take a back seat, but I'm wondering if that has changed?",
+      "answer": [
+        "So we still have approval from the Board to buyback more shares if we decide the prices are right. We wanted to return more capital to shareholders in general, which is part of the reason why we increased the dividend, and we feel very confident about our short-term and long-term future. So I guess -- I'll leave it at that. It's always on the table."
+      ],
+      "KG_terms": [
+        "credit facility",
+        "interest expense"
+      ],
+      "question_terms": [
+        "increase in"
+      ],
+      "answer_terms": [
+        "which is"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    }
+  }
+}

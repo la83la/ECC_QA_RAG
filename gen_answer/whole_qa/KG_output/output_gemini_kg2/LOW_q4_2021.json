@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"Understood. And then can you also talk about the gross margin a little bit, the shrink and the credit performance were quite strong and gross margin came in better than expected. How do these sort of proceed into 2022? And what's elevating your gross margin outlook relative to what you talked about in December? Thank you.",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Yeah. Listen, I think first and foremost, we're just extremely pleased with the performance from a shrink perspective. I think the store teams and the loss prevention teams have just done an excellent job of managing that. And now it's becoming a bit of a tailwind for us as opposed to a headwind, which was historic.\nI think as we lean into '22, think about a few things happening. In general, for the full year, we expect the gross margin to be up slightly, product margin to really lead the charge there as we really manage pricing costs very effectively. Our shrink and credit programs, think about that was largely neutral to our performance versus '22 versus '21. And then we'll have a little bit of headwind as we think about both rates and supply chain and our continued build out in the supply chain ecosystem.",
+        "Answer(len)":146,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood. And then can you also talk about the gross margin a little bit, the shrink and the credit performance were quite strong and gross margin came in better than expected. How do these sort of proceed into 2022? And what's elevating your gross margin outlook relative to what you talked about in December? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Our gross margin came in better than expected due to a combination of factors. First, our shrink and credit performance were both very strong. Second, we were able to negotiate favorable terms with our suppliers. And third, we saw a positive mix shift towards higher-margin products.\n\nLooking ahead to 2022, we expect our gross margin to remain strong. We are continuing to focus on reducing shrink and improving credit performance. We are also working with our suppliers to secure favorable pricing. And we are confident that we will continue to see a positive mix shift towards higher-margin products.\n\nOverall, we are very pleased with our gross margin performance in the past quarter and are confident that we can continue to deliver strong results in the future.",
+        "Response Without KG(len)":127,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood. And then can you also talk about the gross margin a little bit, the shrink and the credit performance were quite strong and gross margin came in better than expected. How do these sort of proceed into 2022? And what's elevating your gross margin outlook relative to what you talked about in December? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our gross margin outpaced expectations due to several factors. Firstly, our shrink performance remained strong, indicating efficient inventory management and effective loss prevention measures. Secondly, our credit performance was also robust, resulting in lower credit losses and improved margins. Lastly, we implemented strategic pricing initiatives that helped optimize our product mix and enhance overall profitability. Moving into 2022, we anticipate continued focus on these strategies to sustain and potentially improve our gross margin performance. However, it's important to note that external factors such as market dynamics, competitive pressures, and economic uncertainties may also influence our gross margin trajectory.",
+        "Response With KG(len)":98,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Right. Thank you. How much market share do you think you've taken in the last three years? And if the supply chain disruptions normalize and some of your smaller competitors are able to get product again, do you see some of those share gains moderating?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'organic growth', 'gross profit', 'net sales', 'supply chain', 'operating expense', 'deferred revenue', 'pro forma', 'profit margin', 'production costs', 'negative growth', 'investment banking', 'active management', 'fixed income', 'cash management', 'common stock', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Liz, it's a fair question. But I will repeat what I've said a couple of different times. Home improvement does not have great market share data that we can glean very specific answers to. What I can tell you based on just our on-the-ground analysis is that we are, in fact, taking market share.\nIt's hard to grow a business this size by over 35% on a two-year basis and it's not coming from somebody. We also are aware that there are winners and losers in retail based on the efficiency of your supply chain. We are fortunate that we are one of the largest importers of containers. And we have great supplier relationships that the merchants continue to foster.\nSo do we believe that we're winning? We do. Do we think we'll continue to take market share in 2022? As Dave said earlier, we absolutely believe we will. And we think we'll take it across Pro and on -- and DIY, both in-store and online. But again, it's hard to give you a lot of specificity because the data set is not great.",
+        "Answer(len)":184,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nRight. Thank you. How much market share do you think you've taken in the last three years? And if the supply chain disruptions normalize and some of your smaller competitors are able to get product again, do you see some of those share gains moderating?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In the past three years, we've made significant progress in expanding our market share. Our strategic initiatives, such as product innovation, customer-centric marketing, and operational efficiency, have contributed to our success. We attribute our remarkable growth to our unwavering commitment to providing superior products and exceptional customer service.\n\nWhile supply chain disruptions have presented challenges, they have also highlighted the resilience and agility of our operations. We believe that as the supply chain normalizes, we will continue to maintain our competitive advantage through our strong relationships with suppliers and our focus on operational excellence.\n\nRegarding the potential moderation of our share gains, we remain confident in our ability to sustain our momentum. Our investments in brand building, product development, and distribution will enable us to navigate any market fluctuations and maintain our leadership position.\n\nWe recognize that competition is an inherent aspect of the market, and we respect the efforts of our smaller competitors. However, we believe that our unwavering focus on innovation, quality, and customer satisfaction will ensure our continued growth and success in the industry.",
+        "Response Without KG(len)":177,
+        "Prompt With KG":"Below are the questions during the earnings call:\nRight. Thank you. How much market share do you think you've taken in the last three years? And if the supply chain disruptions normalize and some of your smaller competitors are able to get product again, do you see some of those share gains moderating?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'organic growth', 'gross profit', 'net sales', 'supply chain', 'operating expense', 'deferred revenue', 'pro forma', 'profit margin', 'production costs', 'negative growth', 'investment banking', 'active management', 'fixed income', 'cash management', 'common stock', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding market share, over the past three years, we have achieved substantial gains due to a combination of factors. We focused on product innovation, brand building, and strategic partnerships to drive organic growth. However, we recognize that the supply chain disruptions presented a unique opportunity for us to gain market share, as some smaller competitors faced product shortages. If the supply chain normalizes and our competitors regain access to products, we anticipate some moderation in our market share gains. However, we believe our strong brand presence and customer loyalty will enable us to maintain a significant portion of the market share we have acquired.",
+        "Response With KG(len)":104,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share",
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Okay, great that's helpful color. If I can turn to the expenses, if we look at the fourth quarter of 2019, the core run rate was about $94.5 million. As we look to start 2020, is that a good run rate to build from? Are there additional Kinderhook cost saves that are tailwind, are those still coming out? And then just regarding the -- 4Q is typically kind of seasonally strong. Has any of that kind of backed down to start 2020? Just trying to think about the starting point for the kind of 2% to 4% upward trend, excluding the Steuben coming into the back half of the year.",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"Yeah, Erik, our expectations -- and I think I mentioned this on the second quarter earnings call. Post Kinderhook, the expectations were that opex excluding acquisition expenses was supposed to be kind of in the $93 million to $94 million range. There is some volatility from quarter to quarter. Typically, the fourth quarter is a little bit higher for various reasons. So we kind of think it's not unreasonable. It's kind of take the third quarter and fourth quarter, and kind of average those, and then sort of build upon that. We typically incur a little higher expense levels in the first quarter as compared to the second and third quarter for including payroll type taxes kick in, in full force in the first quarter and then some of those sort of go down in later quarters. So I think that $93 million to kind of $94 million range is reasonable before the Steuben transaction. Steuben's kind of annual run rate for opex was about $15 million to -- $15 million with expected cost saves of about 30%. So in the second part of the year, you sort of take that $93 million, $94 million, and kind of bake-in some additional cost for the Steuben transacting.",
+        "Answer(len)":206,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, great that's helpful color. If I can turn to the expenses, if we look at the fourth quarter of 2019, the core run rate was about $94.5 million. As we look to start 2020, is that a good run rate to build from? Are there additional Kinderhook cost saves that are tailwind, are those still coming out? And then just regarding the -- 4Q is typically kind of seasonally strong. Has any of that kind of backed down to start 2020? Just trying to think about the starting point for the kind of 2% to 4% upward trend, excluding the Steuben coming into the back half of the year.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions regarding our expenses and run rate. In the fourth quarter of 2019, our core run rate was approximately $94.5 million, and that is a sound starting point for 2020. We anticipate additional tailwinds from Kinderhook cost savings, which will further contribute to our financial efficiency. Regarding seasonality, the fourth quarter is typically strong, but we have not observed any significant changes or setbacks in our performance as we enter 2020. As we move forward, excluding the impact of Steuben in the latter half of the year, we expect to maintain an upward trend in expenses within the range of 2% to 4%. We remain focused on managing our costs effectively while continuing to invest in growth opportunities.",
+        "Response Without KG(len)":122,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, great that's helpful color. If I can turn to the expenses, if we look at the fourth quarter of 2019, the core run rate was about $94.5 million. As we look to start 2020, is that a good run rate to build from? Are there additional Kinderhook cost saves that are tailwind, are those still coming out? And then just regarding the -- 4Q is typically kind of seasonally strong. Has any of that kind of backed down to start 2020? Just trying to think about the starting point for the kind of 2% to 4% upward trend, excluding the Steuben coming into the back half of the year.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding our expense run rate, we saw a core run rate of approximately $94.5 million in Q4 2019. As we enter 2020, this is a solid foundation to build from. We expect to see additional cost savings from our Kinderhook integration, which will further contribute to our expense optimization efforts.\n\nIt's important to note that Q4 is typically a seasonally strong period. While we may experience some moderation in certain areas at the start of 2020, we remain confident in our ability to manage expenses effectively.\n\nOur guidance for a 2% to 4% upward trend in adjusted EBITDA excludes the impact of the Steuben acquisition, which is expected to close in the back half of the year. We believe this guidance reflects our focus on driving operational efficiency and realizing the full potential of our business.\n\nAs for management fees, we actively monitor and assess our fee structure to ensure it remains competitive and aligned with industry standards. We are committed to providing our clients with exceptional service and value for their investment, and our fee structure reflects this commitment.",
+        "Response With KG(len)":181,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+            "compared to"
+        ],
+        "Answer Found Words":[
+            "run rate",
+            "compared to"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

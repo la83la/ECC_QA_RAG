@@ -1,0 +1,65 @@
+{
+  "MFA_q1_2020.txt": {
+    "0": {
+      "question": "Great, thanks. And just one follow-up if I may. And it sounds like we would see interim financing facility as well as the capital raise. The liquidity position and the general resiliency of the Company has been improved significantly, but wondering with 60% of the EBIT portfolio as you mentioned now being financed through a non-mark-to-market, is there any way you could just sort of give us a sense or better yet frame how strong this liquidity position is in terms of being able to withstand any kind of potential market volatility going forward? Thanks.",
+      "answer": [
+        "Sure. Well, we think it's a substantially more bulletproof financing structure. Given additional liquidity and given the non-mark-to-market nature, we think it is very durable. To your point about the securitizations, I think as some of these securitizations occur, those are loans that will go off those lines because they will be part of the securitization and even at current levels, which are 25 basis points or maybe 30 basis points wider than where they were in early March, they're still very attractive levels, given how low swap rates are. So, I think -- and obviously the securitization is completely non-recourse non-mark-to-market. So, I think we're in a substantially better situation. Also, keep in mind that as I said, there were $800 million of margin calls over a two-week period and $600 million of that was mortgage-backed securities and our mortgage-backed securities portfolio at this point is very small. So, it really was the securities portfolio ironically, because so much of the pain rather than the loans, and yes, the loans did decline in value, but the loan value decline happened over a much longer period of time and it was nowhere near deep as the securities value declines."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "decline in"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "decline in"
+      ]
+    },
+    "1": {
+      "question": "Got it. That's helpful detail. I'm wondering how you guys are thinking about the shape of the capital structure here. I think the intention when you guys raised the preferred in February was to retire the baby bond and maybe some of the crafts or maybe have that backwards. But I mean, what's the plan here? Is there still some capacity to be able to do that or just your overall thoughts on, I guess, the shape of the capital structure?",
+      "answer": [
+        "So, I think we're pretty happy with the shape of the capital structure. I think the timing of that Series C was such that the world changed very quickly in the course of a few days. And so we did not end up calling the baby bond. So, I think we'll look at that over time. But like I say, we're not unhappy with our capital structure at this point. I don't think it's overly heavily weighted toward preferred certainly. So, we'll just sort of take it quarter-by-quarter and see."
+      ],
+      "KG_terms": [
+        "common stock",
+        "interest expense",
+        "additional paid-in capital",
+        "paid-in capital",
+        "deferred tax asset",
+        "discount rate",
+        "real estate",
+        "cash flow",
+        "equity method",
+        "purchase price",
+        "par value",
+        "wholly owned subsidiary",
+        "term loan",
+        "third party",
+        "cost of capital",
+        "net cash",
+        "preferred stock",
+        "long term",
+        "long-term debt",
+        "limited liability",
+        "unrestricted cash",
+        "net proceeds",
+        "first mortgage"
+      ],
+      "question_terms": [
+        "capital structure"
+      ],
+      "answer_terms": [
+        "capital structure"
+      ],
+      "in_A_in_Q": [
+        "capital structure"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Okay. Yes. Thank you for that. And then just last question for me here. So looking at the different supply chain constraints that are out there, which have been certainly well publicized, for you guys specifically, where are you guys seeing the greatest pressure points in terms of the supply chain?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Anthony, this is Steve. I would tell you, certainly, our vendors are having the same hurdles that we are hiring people. And being able to have staff and be able to handle the production at the volume that we're right in the business right now to keep up with that pace. First quarter was impacted, as we said, with the winter storm. The upholstery side of the business got hurt more because of that because of the foam supply that got pushed out, and that had certainly an impact on that. But as we still deal with the container capacity, I think that's still going to be an issue for us as we move through the quarter and into the third quarter, but hopefully, that will resolve itself as we move toward the end of the year and toward fourth quarter, but we do expect that to be because of the increased demand that's out there. And then from our side here, in our world, is staffing that I told you about in distribution, that's what we're focused on. That would be our biggest thing. We've got the orders out. Our supply chain team has them out with the vendors. And we're programmed out for six months on orders to have the flow coming in to be able to meet the demand.",
+        "Answer(len)":222,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Yes. Thank you for that. And then just last question for me here. So looking at the different supply chain constraints that are out there, which have been certainly well publicized, for you guys specifically, where are you guys seeing the greatest pressure points in terms of the supply chain?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. We are indeed experiencing supply chain challenges like many other companies. The semiconductor shortage has been a significant pain point for us, especially in procuring chips for our electronic products. Lead times have been extended, and we have had to work closely with our suppliers to secure the necessary components. We have also been impacted by disruptions in logistics and transportation, including port congestion and shipping delays. These issues have led to higher costs and longer lead times for our products. To mitigate these challenges, we have been exploring alternative sourcing options, implementing cost-saving measures, and working closely with our logistics partners to optimize our supply chain. We believe that these efforts will help us navigate the current supply chain constraints and ensure that we continue to deliver our products to our customers in a timely manner.",
+        "Response Without KG(len)":138,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Yes. Thank you for that. And then just last question for me here. So looking at the different supply chain constraints that are out there, which have been certainly well publicized, for you guys specifically, where are you guys seeing the greatest pressure points in terms of the supply chain?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"At the moment, we are facing the greatest pressure points in terms of the supply chain from the following aspects:\n\n1. **Raw Material Shortages**: We are experiencing difficulties in securing a stable supply of certain raw materials, leading to production delays and increased costs.\n\n2. **Transportation Delays**: Disruptions in global shipping and logistics have resulted in longer lead times and higher transportation costs, impacting our ability to meet customer demand efficiently.\n\n3. **Labor Constraints**: The ongoing labor shortages have affected our manufacturing operations, making it challenging to maintain optimal production levels.\n\n4. **Component Availability**: The semiconductor chip shortage has significantly impacted our industry, causing delays in the procurement of essential components for our products.\n\n5. **Supplier Reliability**: Some of our suppliers have been affected by the supply chain disruptions, resulting in inconsistent supply and quality issues.\n\nWe are actively working to mitigate these challenges by diversifying our supply base, exploring alternative sourcing options, and collaborating with our suppliers to improve their production capacities. We are also investing in technology and automation to enhance our operational efficiency and reduce our reliance on manual labor.",
+        "Response With KG(len)":183,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "meet the"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "meet the"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

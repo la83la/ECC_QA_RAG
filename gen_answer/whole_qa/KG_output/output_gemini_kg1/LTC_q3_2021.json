@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thank you and good morning. So I just wanted to dig in a little bit deeper, trying to understand the run rate and the trajectory. So -- but more specifically on HMG. Any insight you can offer in terms of what that cash flow contribution might be? I know they're paying rent based on cash flows. I assume you're assuming nothing in the fourth quarter. But maybe just if you could sort of point to how that cash flow contribution -- cash flow base rent contribution might flow through next year, that would be helpful.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Sure. You're correct for the fourth quarter, there will be no rent included in that. So I'll give you some numbers here, Jordan, just for context. And again, this is the reason why we did a cash flow lease because performance has declined. So I'll give you the numbers as of August for different run rate timeframes and I'll give you comparable numbers back to 2018 and 2019 on an EBITDAR basis. So for context, the trailing 12 EBITDAR for August this year was $10.4 million. On a trailing three annualized basis, it was $6.5 million. And on T2 it's $3 million. And then we obviously transferred on August -- on October 1. Historically, going back to 2018 and 2019, at that point in time Senior Care was in the process of the first bankruptcy.\nThe T12 EBITDAR back in 2018 was $17.5 million and $17.3 million in 2019. And so what we've done is we've positioned ourselves with a strong regional operator in Texas whose management team has members that are familiar with these assets. And we've positioned ourselves in a cash flow lease during this first year to participate in improvement as it happens. So that's sort of some context of what is done recently and historically.",
+        "Answer(len)":209,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you and good morning. So I just wanted to dig in a little bit deeper, trying to understand the run rate and the trajectory. So -- but more specifically on HMG. Any insight you can offer in terms of what that cash flow contribution might be? I know they're paying rent based on cash flows. I assume you're assuming nothing in the fourth quarter. But maybe just if you could sort of point to how that cash flow contribution -- cash flow base rent contribution might flow through next year, that would be helpful.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide some insight into HMG's cash flow contribution. As you mentioned, they are paying rent based on cash flows, so any contribution will depend on their performance.\n\nWe don't have any specific guidance to share for the fourth quarter or next year. However, we are optimistic about HMG's potential. They have a strong track record and a solid business plan. We expect them to be a meaningful contributor to our cash flow in the future.\n\nWe will continue to monitor their performance and provide updates as appropriate. In the meantime, we are confident that HMG is a valuable addition to our portfolio and will generate significant returns over time.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you and good morning. So I just wanted to dig in a little bit deeper, trying to understand the run rate and the trajectory. So -- but more specifically on HMG. Any insight you can offer in terms of what that cash flow contribution might be? I know they're paying rent based on cash flows. I assume you're assuming nothing in the fourth quarter. But maybe just if you could sort of point to how that cash flow contribution -- cash flow base rent contribution might flow through next year, that would be helpful.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I am unable to answer this question due to the absence of information on HMG's cash flow contribution and rent payments in the provided context.",
+        "Response With KG(len)":25,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

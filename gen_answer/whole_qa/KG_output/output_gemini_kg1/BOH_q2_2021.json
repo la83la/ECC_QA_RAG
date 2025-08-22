@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"I guess, maybe the first question just on capital, Dean mentioned plans to resume share buybacks. Give us a sense of, one, as you think about going through that authorization, how -- is there a certain level in terms of overall capital payout that you are targeting and what's the binding constraint when you think about the Tier 1 leverage ratio? What's -- where are you trying to maintain those ratios, as you think about capital return, also just a possibility of a dividend hike in the back half of the year?",
+        "KG":"['cash flow', 'balance sheet']",
+        "Answer":"Yeah. So the cut of the measurements that we look at are the -- is the Tier 1 leverage ratio. We've stated in the past that we'd like to stay above 7%. So we'll probably keep a little bit of a room above that, but that would be one measurement that would be kind of in consideration for how much we do in buybacks. In terms of the dividends, we have stated in the past that we like to be roughly 50% of our net income and dividends over the long term. So that's kind of a target that we would head toward.",
+        "Answer(len)":103,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI guess, maybe the first question just on capital, Dean mentioned plans to resume share buybacks. Give us a sense of, one, as you think about going through that authorization, how -- is there a certain level in terms of overall capital payout that you are targeting and what's the binding constraint when you think about the Tier 1 leverage ratio? What's -- where are you trying to maintain those ratios, as you think about capital return, also just a possibility of a dividend hike in the back half of the year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thanks for the question. As you know, we announced plans to resume share buybacks during our earnings call. Our goal is to maintain a balanced approach to capital allocation, focusing on a combination of strategic investments, share repurchases, and potential dividend increases. The specific level of capital payout will depend on various factors, including our financial performance, capital requirements, and regulatory considerations.\n\nRegarding the Tier 1 leverage ratio, we aim to maintain a ratio that is consistent with our strong credit ratings and allows us to continue supporting our growth initiatives. We believe that our current ratio is appropriate and provides us with the necessary flexibility to navigate various economic conditions.\n\nAs for the possibility of a dividend hike in the back half of the year, we will evaluate this option as we progress through the year. We are committed to returning capital to shareholders through a combination of dividends and share repurchases, and we will consider a dividend increase if our financial performance and outlook support such a move.\n\nOur priority is to allocate capital in a manner that maximizes shareholder value over the long term. We will continue to monitor market conditions, assess our capital needs, and make decisions that we believe are in the best interests of our shareholders.",
+        "Response Without KG(len)":213,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI guess, maybe the first question just on capital, Dean mentioned plans to resume share buybacks. Give us a sense of, one, as you think about going through that authorization, how -- is there a certain level in terms of overall capital payout that you are targeting and what's the binding constraint when you think about the Tier 1 leverage ratio? What's -- where are you trying to maintain those ratios, as you think about capital return, also just a possibility of a dividend hike in the back half of the year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'balance sheet']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your questions regarding capital allocation. Let me address each aspect in turn.\n\nFirstly, on share buybacks, we aim to utilize our authorization judiciously. We consider various factors, including our capital position, earnings outlook, and investment opportunities, when determining the appropriate level of buybacks. Our objective is to strike a balance between returning capital to shareholders and investing in the long-term growth of the company.\n\nRegarding the binding constraint, we closely monitor our Tier 1 leverage ratio to ensure we maintain regulatory compliance and financial flexibility. We target a ratio that allows us to absorb potential shocks while providing sufficient headroom for growth.\n\nAs for a dividend hike in the back half of the year, we regularly review our dividend policy in light of our financial performance, earnings outlook, and capital needs. We are committed to maintaining a sustainable dividend payout while considering the interests of our shareholders and the company's long-term prospects.\n\nOverall, our capital allocation strategy is guided by a prudent and balanced approach. We aim to optimize returns for our shareholders while preserving the company's financial strength and long-term growth potential. We will continue to monitor economic conditions, assess investment opportunities, and adjust our capital allocation strategy as needed.",
+        "Response With KG(len)":204,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "leverage ratio"
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "leverage ratio",
+            "long term"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

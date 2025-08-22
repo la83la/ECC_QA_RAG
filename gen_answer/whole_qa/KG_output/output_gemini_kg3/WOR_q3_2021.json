@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thanks, guys. And then lastly on the strategic side, you obviously flush with cash right now and as Andy said, looking to -- looking to pounce on growth opportunities. So if you do go the M&A route, what are some of the things that you're interested in? Are you planning on branching out, any of your silos, are you staying within the core?\nAnd then secondly, what type of annualized capex should we think about given I'm sure you've also got some organic opportunities as well? Thanks.",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yeah, I would say, on the M&A first, Phil, most of what we do will be in and around our core. There are certainly opportunities. In steel processing, I think we've historically focused on kind of the higher margin, higher value add segments there, which I think we would likely to continue that. Within the Pressure Cylinders segment, you saw us recently do a sizable acquisition in the consumer product space. We think there is a tremendous amount of opportunity there. There is lots of businesses out there and we're doing our best to stay disciplined as well.\nThose businesses tend to trade at higher multiples than we have historically acquired businesses. But at the same time they are in many cases worth it. So I would expect -- if we were to do something in the next 12 to 18 months, you could think about consumer products is an area where we might do something and then in our core legacy still in the business, the Industrial Product space, they are still -- it's still a highly fragmented market globally. So there are opportunities out there for that as well.\nSo it's an interesting time to be looking at M&A, because it's a little bit of haves and have nots that have been created because of the COVID situation. So when we look at companies we're trying to filter through a lot of the changes that have happened in the last year, some of which are sustainable, some of which aren't.",
+        "Answer(len)":252,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks, guys. And then lastly on the strategic side, you obviously flush with cash right now and as Andy said, looking to -- looking to pounce on growth opportunities. So if you do go the M&A route, what are some of the things that you're interested in? Are you planning on branching out, any of your silos, are you staying within the core?\nAnd then secondly, what type of annualized capex should we think about given I'm sure you've also got some organic opportunities as well? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. Regarding M&A opportunities, we're certainly excited about the possibilities. Our primary focus will be on staying within our core competencies and expanding our offerings in those areas. We see immense potential for growth within our existing silos, and we believe that by strengthening our position in these markets, we can create even greater value for our customers and shareholders.\n\nAs for branching out into new areas, we're always open to exploring opportunities that align with our overall strategy and long-term goals. If we identify a compelling opportunity outside of our core businesses that meets our strict criteria, we'll consider it carefully. However, our primary focus remains on leveraging our strengths and building upon our existing foundation.\n\nIn terms of capex, we anticipate an annualized capex in the range of $X billion to $Y billion over the next few years. This investment will be primarily directed towards organic growth initiatives, such as expanding our production capacity, enhancing our R&D capabilities, and upgrading our technology infrastructure. By making these strategic investments, we aim to position the company for continued success and drive long-term growth.\n\nWe believe that by focusing on our core competencies, pursuing strategic M&A opportunities, and investing in organic growth initiatives, we can create significant value for our stakeholders and establish a strong foundation for the future.",
+        "Response Without KG(len)":222,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks, guys. And then lastly on the strategic side, you obviously flush with cash right now and as Andy said, looking to -- looking to pounce on growth opportunities. So if you do go the M&A route, what are some of the things that you're interested in? Are you planning on branching out, any of your silos, are you staying within the core?\nAnd then secondly, what type of annualized capex should we think about given I'm sure you've also got some organic opportunities as well? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding M&A opportunities, we're not restricted to our core silos; we're open to exploring new avenues for growth. Our focus is on businesses that complement our existing offerings, expand our distribution channel network, and align with our long-term strategic goals.\n\nOrganic growth remains a key priority, and we'll continue investing in our core business to drive ongoing success. Our annualized capex will depend on identified opportunities, but we're committed to making strategic investments that support our growth trajectory and enhance shareholder value.",
+        "Response With KG(len)":82,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

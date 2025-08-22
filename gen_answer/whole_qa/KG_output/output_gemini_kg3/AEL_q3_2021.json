@@ -1,0 +1,90 @@
+[
+    {
+        "Question":"Hi, thank you. So you just have a nice deployable capital cushion today which will certainly support your near-term capital return plans, I was just hoping you could talk a little bit about where AEL sits today in terms of organic free cash flow generation and how that will build over time?",
+        "KG":"['common stock', 'net cash']",
+        "Answer":"Hi, Erik. Good morning. It's an [Indecipherable] start, I'll let the others chime in. You're right. We have freed up a good amount of capital like in my answer to Ryan, north of $600 million with our reinsurance transactions and reserve financing. Going forward, what you will see is this migration to ROA assets and you'll see on page 12 of the financial supplement, we've got an addition of notional value subject to recurring fees. As we grow that ROA business, I think a good question you'll ask us over time is how do you make that $3.9 billion, $10 billion, $15 billion or bigger, and as that grows, that is lower earnings on a GAAP basis, because you have to amortize the GAAP gain over the expected life of the policy of let's just say 16 years, 17 years, 18 years, but you're earning those cash fundings over six years to seven years, so a long way in it [Phonetic] we are seeing earnings translation of ROA will be in excess of 100% because cash earnings are higher than GAAP earnings in excess of 100%. And then we look to redeploy, not only grow ROA but write new business where a lot of the capital is coming from third-party sources. So we keep 25% in the ROE side of the house, buy private assets on a nice spread revenue, put 75% in the ROA side of the house on 100 basis points, 150 basis points, 170 basis points, by the way, the Brookfield deal is around 170 basis points as you can see. And that's what will translate into very limited capital, if any needed, from earnings, future earnings, 2023 onwards kind of earnings to fund growth of the liability origination, and therefore, a very high translation into cash generation. It's a very long answer to your simple question, but I'm going to pause and let you ask a follow-on and the do another one, if you want.",
+        "Answer(len)":329,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thank you. So you just have a nice deployable capital cushion today which will certainly support your near-term capital return plans, I was just hoping you could talk a little bit about where AEL sits today in terms of organic free cash flow generation and how that will build over time?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. AEL's organic free cash flow generation is a key strength of our business and a major contributor to our ability to return capital to shareholders. In recent years, we have consistently generated strong organic free cash flow, and we expect this trend to continue in the future.\n\nLooking ahead, we are confident in our ability to continue to generate strong organic free cash flow. We have a number of initiatives in place that will help us to achieve this goal, including:\n\n* Increasing our focus on cost control and efficiency.\n* Expanding our product portfolio into new and growing markets.\n* Continuing to invest in our sales and marketing efforts.\n\nWe believe that these initiatives will help us to continue to grow our revenue and profitability, and as a result, our organic free cash flow. We are committed to returning capital to shareholders through dividends and share repurchases, and we believe that our strong organic free cash flow generation will allow us to do so in a sustainable manner.",
+        "Response Without KG(len)":174,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thank you. So you just have a nice deployable capital cushion today which will certainly support your near-term capital return plans, I was just hoping you could talk a little bit about where AEL sits today in terms of organic free cash flow generation and how that will build over time?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our focus at AEL remains on generating substantial free cash flow, which allows us to pursue a balanced approach to capital allocation through dividends and strategic investments. We have successfully navigated challenges and adapted to market dynamics, enabling us to maintain a strong financial position. Currently, we have ample deployable capital and a solid net cash balance. These resources provide a cushion and flexibility to execute our near-term capital return plans, including share repurchases and potential acquisitions that align with our growth strategy. Additionally, our organic free cash flow generation is projected to rise over time as we optimize our operations and enhance revenue streams. These factors contribute to our ongoing commitment to deliver value to our shareholders and position AEL for long-term profitability and growth.",
+        "Response With KG(len)":126,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "notional value"
+        ],
+        "Answer Found Words":[
+            "notional value"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yeah, that's helpful. So basically, it sounds like you're expecting free cash flow to really ramp up in 2023 onwards and that will be somewhat contingent on kind of diversifying the funding sources. Am I summarizing that correctly?",
+        "KG":"['net interest income', 'net cash', 'cash flow', 'administrative expenses', 'gross margin', 'operating activities', 'operating margin', 'tax expense', 'income tax', 'realized gain', 'operating earnings', 'non-cash charge', 'tax benefit', 'adjusted ebitdar']",
+        "Answer":"Correct. That is correct. Both growing capital to grow the ROA side, plus we're going to have a higher level of earnings. We've -- as Jim mentioned, we're going to be at 4% once we are fully deployed -- deployed in terms of portfolio yield, and then they grow from there -- if we grow the next $10 billion in private assets, and portfolio yield goes north of 4%, that's also going to be higher earnings power coming in. We don't think we are going to need much capital from retained earnings to fund sales growth when you look at 2023 and 2024. And that is very powerful because the earnings power of private assets plus the earnings power of ROA through recurring fees, which is a very high quality of earnings because that balance number, by the way, that you see on page 12, that's not market-sensitive, that's not decrement sensitive, that's locked and loaded for the next six years to seven years, right? That frankly should have a double-digit, significant double-digit multiple on it. So, that earnings power will drive the capital return.",
+        "Answer(len)":185,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, that's helpful. So basically, it sounds like you're expecting free cash flow to really ramp up in 2023 onwards and that will be somewhat contingent on kind of diversifying the funding sources. Am I summarizing that correctly?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Yes, that's a fair assessment. We anticipate a significant increase in free cash flow from 2023 onward, which will depend in part on our efforts to diversify our funding sources. By exploring a wider range of financing options, we aim to enhance our financial flexibility and mitigate the risks associated with relying on a single funding source. This strategic approach will enable us to optimize our capital structure and support our long-term growth objectives.",
+        "Response Without KG(len)":79,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, that's helpful. So basically, it sounds like you're expecting free cash flow to really ramp up in 2023 onwards and that will be somewhat contingent on kind of diversifying the funding sources. Am I summarizing that correctly?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'net cash', 'cash flow', 'administrative expenses', 'gross margin', 'operating activities', 'operating margin', 'tax expense', 'income tax', 'realized gain', 'operating earnings', 'non-cash charge', 'tax benefit', 'adjusted ebitdar']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Yes, that's a fair summary. We anticipate a significant increase in free cash flow from 2023 onwards. This is largely dependent on our efforts to diversify our funding sources. By doing so, we aim to reduce our reliance on traditional lending and explore alternative financing options that better align with our long-term growth strategy. This diversification will provide us with greater flexibility and control over our financial resources, enabling us to invest strategically in our core business and pursue new opportunities.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "capital return",
+            "retained earnings"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "capital return",
+            "retained earnings"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"And then, on the yield, the 4% yield in the spread target that you laid out, do both of those -- do they assume like a normal level of yield on the alternative assets in prepays or is that just like a book yield?",
+        "KG":"['net interest income']",
+        "Answer":"Yeah, Ryan. I can take the investment question. He asked a side question. That is a normal -- that would be a normalized level of any unusual income, like prepays, for example. So, that will be the core -- that'll be the core yield on the portfolio when we talk about 4%.",
+        "Answer(len)":52,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then, on the yield, the 4% yield in the spread target that you laid out, do both of those -- do they assume like a normal level of yield on the alternative assets in prepays or is that just like a book yield?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our 4% yield in the spread target assumes a normalized level of yield on alternative assets and prepayments. We believe that this is a reasonable assumption given our track record of generating strong returns in these areas. We also believe that our experienced investment team will be able to continue to identify and execute on attractive opportunities, even in a challenging environment.\n\nOf course, there is always the potential for unexpected events to occur that could impact our yield. However, we believe that our diversified portfolio and experienced team will help us to mitigate these risks. We are confident that we can continue to deliver strong returns for our shareholders over the long term.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then, on the yield, the 4% yield in the spread target that you laid out, do both of those -- do they assume like a normal level of yield on the alternative assets in prepays or is that just like a book yield?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer this question as the provided context does not contain any information about net interest income. Therefore, I cannot infer the answer to your question.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "yield on"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "yield on"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

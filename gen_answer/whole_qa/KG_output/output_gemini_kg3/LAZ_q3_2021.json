@@ -1,0 +1,94 @@
+[
+    {
+        "Question":"Good morning, guys. So Ken, I know you talked about a recovery in M&A in Europe, last time you spoke. Can you just update us on whether that has accelerated into the third quarter? And then, could you just expand a little bit on your comments around -- concerns around inflation and supply chain disruptions driving discussions with clients? Is that likely to impact M&A, restructuring or both in your view? Thanks a lot.",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Sure. So first on Europe, I think the recovery in Europe, by and large, is underestimated in the US by most observers, both from an economic standpoint as well as in terms of activity levels. We're seeing a record level of activity, at least for our business across Europe right now, which is very encouraging.\nAs far as inflation is concerned, look, there are two camps here, one which is essentially where -- this is a transitory -- inflation [Phonetic] transitory, weaker economic growth is going to alleviate some of the pressures. The supply chain issues will diminish and the Fed will be able to control it. Largely speaking, the bond market until recently, was more or less in that camp. I think the other camp is the supply chain is here to -- supply chain disruptions are going to last longer, consumer demand is driving up prices, the Fed is behind the eight-ball on this, and that we're in for a longer period of inflation. Frankly, I think the debate is wide open at the moment, and we're going to have a better feel for that as we enter into early next year. And the second quarter weakness, perhaps some weakness in China, you could argue on one hand, is going to keep it in check. On the other hand, clearly, the supply chain disruptions, as we heard last night from Amazon and Apple, are concerning.",
+        "Answer(len)":237,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, guys. So Ken, I know you talked about a recovery in M&A in Europe, last time you spoke. Can you just update us on whether that has accelerated into the third quarter? And then, could you just expand a little bit on your comments around -- concerns around inflation and supply chain disruptions driving discussions with clients? Is that likely to impact M&A, restructuring or both in your view? Thanks a lot.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the M&A recovery in Europe, we've certainly seen a continued positive trend in the third quarter. There's been a noticeable increase in cross-border transactions, driven by the improving economic outlook and the availability of financing. Additionally, the regulatory environment has become more favorable, which has further fueled M&A activity. We expect this momentum to continue in the coming quarters, as companies seek to expand their global reach and consolidate their positions in key markets.\n\nRegarding the potential impact of inflation and supply chain disruptions, it's true that these factors are causing concerns among our clients. We've been actively engaging with them to understand how these challenges are affecting their businesses and their strategic plans. While it's still too early to say definitively how these factors will impact M&A activity, we believe that they could potentially have a mixed impact. On the one hand, some companies may be forced to delay or even cancel M&A transactions due to the increased costs and uncertainties. On the other hand, other companies may see M&A as a way to mitigate the risks associated with inflation and supply chain disruptions, by acquiring complementary businesses or diversifying their operations. It's important to note that the specific impact will vary depending on the individual circumstances of each company.\n\nIn terms of restructuring, we believe that inflation and supply chain disruptions could lead to an increase in restructuring activity, as companies look to streamline their operations and reduce costs. However, we also expect to see a continued focus on growth and expansion, as companies look to take advantage of the improving economic conditions. Overall, we remain optimistic about the prospects for M&A and restructuring in the coming quarters. We believe that the underlying fundamentals are strong and that any challenges posed by inflation and supply chain disruptions will be temporary.",
+        "Response Without KG(len)":303,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, guys. So Ken, I know you talked about a recovery in M&A in Europe, last time you spoke. Can you just update us on whether that has accelerated into the third quarter? And then, could you just expand a little bit on your comments around -- concerns around inflation and supply chain disruptions driving discussions with clients? Is that likely to impact M&A, restructuring or both in your view? Thanks a lot.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding the recovery in M&A in Europe, we've seen a continued acceleration into Q3. This is largely driven by pent-up demand from companies looking to expand or consolidate their market position. Additionally, the low interest rate environment is making it more attractive for companies to finance acquisitions.\n\nAs for inflation and supply chain disruptions, these are certainly concerns that we're hearing from clients. We believe that these factors could potentially impact M&A activity in the coming months. Companies may be more hesitant to make acquisitions if they're concerned about rising costs and supply chain disruptions. However, we also believe that these factors could create opportunities for restructuring and other advisory services. Companies may need help navigating these challenges and improving their operations.\n\nOverall, we remain optimistic about the outlook for M&A and restructuring activity in Europe. We believe that the long-term fundamentals are strong and that the current challenges are temporary.",
+        "Response With KG(len)":152,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "bond market",
+            "economic growth",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "bond market",
+            "which is",
+            "economic growth",
+            "as well"
+        ],
+        "Answer Found Words(len)":5
+    },
+    {
+        "Question":"Hi, good morning. Evan, can you expand on your comments that advisory activity is at an all-time high and 4Q should be a record? So, while this quarter was a record, the third quarter revenues, it was lighter compared to peers. But then again, you had a very strong second quarter, and I think you had a similar dynamic going from the first to the second quarter. So I just wanted to assess how much of this is timing more than anything else.",
+        "KG":"['interest expense']",
+        "Answer":"Sure. Hi, Manan, it's Evan. Let me start there. Look, I think at the end of the day, what we're saying is we're -- as Ken just pointed out, we've got a high level of activity across the firm. There's lots of business activity. As you mentioned, we had a great second quarter coming in. It's a record third quarter for us. Lots of positives coming out, and we just see a terrific outlook for us on the business side. And what's shaping up, as you can see from the visible pipeline that you guys see out there, you can certainly see that things are very, very busy here, and we're expecting to have a -- at this point in time, we currently expect there to be a record for Q4 for financial advisory for us and then strength into 2022 as well. And so, I think this is just a continuation of what we've seen across the last couple of quarters. Certainly the significant strength we had in Q2 was terrific. And then Q3, again, a record quarter. We always get a little bit of some slowdown in Q3 just in terms of closings. But the pipeline we have and sort of the opportunity set that we see ahead of us across the continent, as Ken just mentioned in Europe as well, as well as the Americas, but really, on a global basis, we're just seeing very high levels of activity.",
+        "Answer(len)":242,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Evan, can you expand on your comments that advisory activity is at an all-time high and 4Q should be a record? So, while this quarter was a record, the third quarter revenues, it was lighter compared to peers. But then again, you had a very strong second quarter, and I think you had a similar dynamic going from the first to the second quarter. So I just wanted to assess how much of this is timing more than anything else.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, it's my pleasure to provide more color on the trends we're seeing in our advisory business and address the comparison to our peers.\n\nFirst, let me emphasize that we're thrilled to have achieved record advisory revenue in the third quarter. This reflects the exceptional work of our team and the trust our clients place in us.\n\nWhile our third-quarter revenue growth may have appeared lighter compared to some peers, it's important to consider the timing of our revenue recognition. We have a significant portion of our advisory revenue tied to transaction-related activities, which can be lumpy and subject to fluctuations.\n\nIt's worth noting that we had a very strong second quarter, which may have created a higher base for comparison. Additionally, we saw some seasonality in certain industries, which impacted the timing of some deals.\n\nHowever, we remain confident in the strength of our advisory practice and expect the fourth quarter to be another record-breaking period. Our pipeline is robust, and we're seeing continued demand for our services across all industries.\n\nSo, while there may be some timing differences in our revenue recognition compared to peers, we believe our business is fundamentally sound, and we're well-positioned for continued growth.",
+        "Response Without KG(len)":200,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Evan, can you expand on your comments that advisory activity is at an all-time high and 4Q should be a record? So, while this quarter was a record, the third quarter revenues, it was lighter compared to peers. But then again, you had a very strong second quarter, and I think you had a similar dynamic going from the first to the second quarter. So I just wanted to assess how much of this is timing more than anything else.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the context does not mention anything about interest expense. Therefore, I cannot extract the requested data from the provided context.",
+        "Response With KG(len)":23,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"If I can just follow up on that, in terms of cross-border M&A, with more economies opening up, are you seeing that starting to accelerate? Or do you think that's yet to pick up and we need to see supply chain issues fade before things really accelerate on that front?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"I'd say cross-Atlantic, not as much as we've seen in the past. Within Europe, for sure. A lot of that is supply chain. It's private equity, of course. And importantly, it is, I think, the beginnings of energy transition. I think we're going to see a lot more within Europe, eventually, probably more across the Atlantic. But I'm not sure that we're going to see as much as we've seen in the past for a little while.",
+        "Answer(len)":77,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nIf I can just follow up on that, in terms of cross-border M&A, with more economies opening up, are you seeing that starting to accelerate? Or do you think that's yet to pick up and we need to see supply chain issues fade before things really accelerate on that front?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. As companies become more optimistic about the global economy, we have indeed observed an increase in cross-border M&A activity. However, the recovery is happening at different rates across different regions. While some economies are showing signs of recovery, others are still grappling with the effects of the pandemic and related travel and supply chain disruptions. The full recovery of cross-border M&A activity may depend on the resolution of these issues. As the global economy continues to improve, I am optimistic that cross-border M&A activity will accelerate. We are already seeing a strong demand for our services, and we are working closely with our clients to help them capitalize on the opportunities that the current market conditions present.",
+        "Response Without KG(len)":122,
+        "Prompt With KG":"Below are the questions during the earnings call:\nIf I can just follow up on that, in terms of cross-border M&A, with more economies opening up, are you seeing that starting to accelerate? Or do you think that's yet to pick up and we need to see supply chain issues fade before things really accelerate on that front?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding cross-border M&A activity, we've observed a gradual increase in momentum as economies reopen. However, the acceleration of this trend largely depends on the resolution of supply chain disruptions. Once these issues subside, we anticipate a more pronounced surge in cross-border M&A activity.",
+        "Response With KG(len)":43,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "private equity"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "private equity"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

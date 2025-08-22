@@ -1,0 +1,117 @@
+[
+    {
+        "Question":"Good afternoon. I'm going to resist the temptation to ask about CCUS and ask about two different questions. I was just curious, I guess, with the RNG space. It seems like that's a very fragmented industry where Kinder historically has played a role in fragmented industries in being a consolidator.\nDo you see a similar opportunity set here? And I guess also, it seems like there is a good amount of competition from private equity and those with very low cost of capital to go after these types of targets. So just wondering if you could talk about the competitive landscape at this point.",
+        "KG":"['fair value', 'investment income', 'net investment', 'carried interest', 'net gain', 'discount rate', 'net cash', 'market value', 'common stock', 'financial statements', 'real estate', 'invested capital', 'promissory note', 'original cost', 'intangible asset', 'long-term debt', 'capital structure', 'cost of debt', 'price control', 'comprehensive income', 'balance sheet', 'purchase price', 'investment management', 'unrealized loss', 'private placement', 'long-term investments', 'present value', 'weighted average', 'income approach']",
+        "Answer":"Sure. It is a very fragmented market, as you point out. And that does create some -- I think, some good open fields running for us. There aren't -- as I said, this is kind of a rare platform investment.\nWe don't generally comment on M&A just because it's very hard to project results there. It's something that we'd be open to again if we can get the right returns. But we think we've got a lot of opportunity to build this business organically. And we think what we bring to the table in terms of competitive advantages, our existing network and our existing footprint.\nAnd I would describe that just in terms of the obvious physical assets, the pipelines and storage that we have, but also the customer access and customer contacts that we have that will enable us, I think, in some decent-sized chunks to develop and originate some additional business really in both categories, the voluntary market, as well as the transport market. We've got good project management expertise. We're actually looking at whether or not we can make some of the equipment that's being deployed in these areas. And so, we think we bring a lot to the table.\nWe're getting a good team as part of this acquisition. So we think we can expand this business, expand it organically and do it in a way that the returns are attractive.",
+        "Answer(len)":235,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood afternoon. I'm going to resist the temptation to ask about CCUS and ask about two different questions. I was just curious, I guess, with the RNG space. It seems like that's a very fragmented industry where Kinder historically has played a role in fragmented industries in being a consolidator.\nDo you see a similar opportunity set here? And I guess also, it seems like there is a good amount of competition from private equity and those with very low cost of capital to go after these types of targets. So just wondering if you could talk about the competitive landscape at this point.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, I'm happy to discuss our perspective on the RNG space and the competitive landscape.\n\nWe believe that the RNG industry shares similarities with other fragmented industries where Kinder has successfully pursued a consolidation strategy. The RNG market offers significant potential for growth, driven by increasing demand for renewable energy and government policies supporting the transition to cleaner energy sources.\n\nRegarding the competitive landscape, we recognize the presence of private equity and other players with low costs of capital. However, we believe that Kinder has several competitive advantages.\n\nFirstly, our strong financial position allows us to make strategic acquisitions and investments in RNG projects. Secondly, our extensive experience in the energy industry and our existing infrastructure provide us with a solid platform to integrate RNG into our operations and maximize its value.\n\nThirdly, we have a proven track record of successfully integrating and operating complex energy assets, which positions us well to manage RNG projects effectively. While competition may exist, we are confident in our ability to navigate the competitive landscape and capitalize on the opportunities in the RNG sector.",
+        "Response Without KG(len)":180,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood afternoon. I'm going to resist the temptation to ask about CCUS and ask about two different questions. I was just curious, I guess, with the RNG space. It seems like that's a very fragmented industry where Kinder historically has played a role in fragmented industries in being a consolidator.\nDo you see a similar opportunity set here? And I guess also, it seems like there is a good amount of competition from private equity and those with very low cost of capital to go after these types of targets. So just wondering if you could talk about the competitive landscape at this point.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'investment income', 'net investment', 'carried interest', 'net gain', 'discount rate', 'net cash', 'market value', 'common stock', 'financial statements', 'real estate', 'invested capital', 'promissory note', 'original cost', 'intangible asset', 'long-term debt', 'capital structure', 'cost of debt', 'price control', 'comprehensive income', 'balance sheet', 'purchase price', 'investment management', 'unrealized loss', 'private placement', 'long-term investments', 'present value', 'weighted average', 'income approach']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In the RNG industry, Kinder sees potential for consolidation, given its history of success in consolidating fragmented industries. However, competition from private equity firms with low cost of capital poses a challenge. Kinder must navigate this competitive landscape strategically to capitalize on opportunities in the RNG sector.",
+        "Response With KG(len)":47,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "project management",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "project management",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hi. Good afternoon, everyone. Maybe I'll start off on the guidance side. I definitely appreciate the color that you just provided to Jeremy's question.\nBut with respect to the guidance, it seems like it's raised by a couple of hundred million, and you sort of seem to -- indicating about exceeding or -- meeting or exceeding the top end of the range. I was wondering if you can just sort of expand on the drivers on the change. I mean, obviously, there's the Stagecoach acquisition, which you mentioned. There's the RNG acquisition as well, but it doesn't seem to account for all of it.\nIs it something related to better expectations in your refined products business? Is it on the natural gas side? I'm just curious if you can give us a little bit of color on the elements involved in the guidance update.",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes. The two primary factors other than the Stagecoach acquisition are improved refined product volumes from what we previously expected. And as we said, on the product side of the business, road fuel is now flat with 2019 compared to second quarter of this year versus second quarter of 2019. And then, the other primary driver is higher commodity prices.\nAnd I'm measuring -- those are the primary changes against the high end of the guidance of $5.3 billion.",
+        "Answer(len)":79,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good afternoon, everyone. Maybe I'll start off on the guidance side. I definitely appreciate the color that you just provided to Jeremy's question.\nBut with respect to the guidance, it seems like it's raised by a couple of hundred million, and you sort of seem to -- indicating about exceeding or -- meeting or exceeding the top end of the range. I was wondering if you can just sort of expand on the drivers on the change. I mean, obviously, there's the Stagecoach acquisition, which you mentioned. There's the RNG acquisition as well, but it doesn't seem to account for all of it.\nIs it something related to better expectations in your refined products business? Is it on the natural gas side? I'm just curious if you can give us a little bit of color on the elements involved in the guidance update.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. So, as you mentioned, we have raised our guidance for the year. This is due to a number of factors, including the Stagecoach and RNG acquisitions, as well as better-than-expected performance in our refined products business and on the natural gas side.\n\nThe Stagecoach acquisition is expected to add approximately $200 million to our revenue this year. The RNG acquisition is expected to add approximately $50 million.\n\nIn addition, our refined products business has been performing well, with margins improving in recent months. We are also seeing strong demand for natural gas, which is helping to boost our results.\n\nOverall, we are optimistic about the remainder of the year and believe that we are on track to meet or exceed the top end of our guidance range.",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good afternoon, everyone. Maybe I'll start off on the guidance side. I definitely appreciate the color that you just provided to Jeremy's question.\nBut with respect to the guidance, it seems like it's raised by a couple of hundred million, and you sort of seem to -- indicating about exceeding or -- meeting or exceeding the top end of the range. I was wondering if you can just sort of expand on the drivers on the change. I mean, obviously, there's the Stagecoach acquisition, which you mentioned. There's the RNG acquisition as well, but it doesn't seem to account for all of it.\nIs it something related to better expectations in your refined products business? Is it on the natural gas side? I'm just curious if you can give us a little bit of color on the elements involved in the guidance update.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. So, there are a few factors that contributed to the increase in our guidance. First, we have seen stronger-than-expected demand for our refined products, particularly in the Northeast and Gulf Coast regions. This has been driven by a combination of factors, including increased economic activity, favorable weather conditions, and supply disruptions.\n\nSecond, our acquisition of Stagecoach has added a significant amount of revenue to our business. Stagecoach is a leading provider of transportation and logistics services, and their operations are complementary to our own. We are confident that this acquisition will help us to grow our business and improve our profitability.\n\nThird, we have seen some benefits from our recent acquisition of RNG, which is a renewable natural gas company. RNG is a clean, sustainable fuel that can be used to generate electricity or heat homes and businesses. We believe that this acquisition will help us to reduce our carbon footprint and meet our sustainability goals.\n\nOverall, we are pleased with the progress that we have made in the first quarter, and we are confident that we are on track to achieve our goals for the full year.",
+        "Response With KG(len)":189,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "compared to"
+        ],
+        "Answer Found Words":[
+            "compared to"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you, everybody. We'd like to start off with gas macro, if we could. Would appreciate your all -- thoughts on the environment here and what that could mean for the near and medium term. Specifically, just curious how sustainable you think this price environment is.\nI'm sure you're all talking to your producers. And so, curious what they're saying about their plans and activity for growth on the gas-directed side of things. And is there something incremental you could be doing here on the LNG side as well to capture even more of that market and more of that growth?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Sure. I mean, overall, on gas, the macro look on gas is we remain, as others do, bullish on U.S. natural gas. And I think we see between now and 20 years from now, updated third-party analysis, see growth in that market of about 23 Bcf or almost 24%, a pretty nice long runway.\nAnd a lot of that is driven by exports. There's some industrial in there as well, but exports are a part of that picture. And for our business, we've tried to distinguish ourselves with our customers as a storage provider and a transport provider and a good operating partner to be able to capture as much of that business as we can. We have a very good share of that business moving through our pipes today, and we look to expand it.\nAnd the map of where those facilities are coming in is lined up very nicely with our natural gas pipeline footprint. And just to put a little more context on it. As we look at -- and this is a different time frame now, 2020 to 2030, the growth that we see in natural gas happening over that 10-year period, 80% of that is Texas and Louisiana, and a lot of that is the export market. And our assets are very well positioned for that.\nIn terms of the current natural gas pricing and the sustainability of it and how our producers are responding to that, I'll ask Tom to comment about.",
+        "Answer(len)":248,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you, everybody. We'd like to start off with gas macro, if we could. Would appreciate your all -- thoughts on the environment here and what that could mean for the near and medium term. Specifically, just curious how sustainable you think this price environment is.\nI'm sure you're all talking to your producers. And so, curious what they're saying about their plans and activity for growth on the gas-directed side of things. And is there something incremental you could be doing here on the LNG side as well to capture even more of that market and more of that growth?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"First and foremost, we acknowledge the current gas macro environment's implications for the near and medium term. While the high price environment has been beneficial to our company, we recognize its sustainability concerns.\n\nOur producers have openly discussed their growth plans and activity on the gas-directed side of things. They are committed to increasing production levels to meet growing demand. We are also exploring opportunities to capture more of the LNG market and increase our growth potential.\n\nRegarding incremental measures on the LNG side, we are actively seeking new contracts and partnerships to expand our presence in this market. We believe that investing in infrastructure development and optimizing our production processes will allow us to capture a greater share of the LNG market.\n\nWe remain optimistic about the long-term prospects of the gas industry. As the global demand for energy continues to grow, we are confident that natural gas will play a vital role in meeting this demand. We are committed to working with our partners and customers to find innovative ways to maximize the value of our natural gas resources.",
+        "Response Without KG(len)":181,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you, everybody. We'd like to start off with gas macro, if we could. Would appreciate your all -- thoughts on the environment here and what that could mean for the near and medium term. Specifically, just curious how sustainable you think this price environment is.\nI'm sure you're all talking to your producers. And so, curious what they're saying about their plans and activity for growth on the gas-directed side of things. And is there something incremental you could be doing here on the LNG side as well to capture even more of that market and more of that growth?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The current gas macro environment is certainly a topic of great interest to us. The sustainability of this price environment is a complex issue with multiple factors to consider. We are closely monitoring the situation and maintaining an ongoing dialogue with our producers to gain insights into their plans and activity for growth on the gas-directed side of things. Additionally, we are exploring opportunities to capture more of the LNG market and capitalize on the growing demand for natural gas. Our goal is to remain agile and adapt our strategies accordingly to navigate the evolving market dynamics effectively.",
+        "Response With KG(len)":98,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. I can already tell. Been in your shoes. And the other side is, it's kind of a variation on what Tristan asked is -- so CO2, we've got oil prices now back close to $70, which is probably pretty attractive economics, I assume, for that business.\nAre you anticipating maybe ramping capex back up in that business? Is there any way to kind of stem some of the more significant declines that we've seen of late as you backed off on spending?",
+        "KG":"['interest expense']",
+        "Answer":"Yes. So we'll continue to look at that like we always have, Becca, which is we'll look at it on an individual project basis, and we make our assumptions around crude pipe. It does uncover the potential for more projects to become economic. And we've got a couple that we're working on right now at both SACROC and Yates that are incremental.\nAnd so, we'll continue to look for those. We've also seen -- it's true. We are experiencing year-over-year declines in that production. But we are 5% above our plan, and that is better performance from some of our SACROC developments, as well as a lesser decline rate than what we expected on some previous developments.\nAnd so, doing well versus our plan and continuing to invest opportunistically as we always have.",
+        "Answer(len)":133,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. I can already tell. Been in your shoes. And the other side is, it's kind of a variation on what Tristan asked is -- so CO2, we've got oil prices now back close to $70, which is probably pretty attractive economics, I assume, for that business.\nAre you anticipating maybe ramping capex back up in that business? Is there any way to kind of stem some of the more significant declines that we've seen of late as you backed off on spending?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Currently, we are closely monitoring the market conditions and oil price fluctuations. The recent increase in oil prices to near $70 is encouraging for our CO2 business, as it improves the economics of the operations. However, we are taking a measured approach and carefully evaluating the long-term outlook before making any significant changes to our capex plans. We recognize the need to balance the potential upside from higher oil prices with the uncertainties in the energy landscape. Our goal is to ensure sustainable growth and profitability, while maintaining flexibility to respond to changing market dynamics. Rest assured that we will provide updates on our capex plans as we make progress in our assessments.",
+        "Response Without KG(len)":113,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. I can already tell. Been in your shoes. And the other side is, it's kind of a variation on what Tristan asked is -- so CO2, we've got oil prices now back close to $70, which is probably pretty attractive economics, I assume, for that business.\nAre you anticipating maybe ramping capex back up in that business? Is there any way to kind of stem some of the more significant declines that we've seen of late as you backed off on spending?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I don't have specific information about our capex plans for the CO2 business, I can say that we are closely monitoring the oil price environment and will adjust our spending accordingly. As you mentioned, the recent increase in oil prices makes the economics of CO2 more attractive. However, we also need to consider the long-term outlook for oil prices and the potential impact of regulations on our business. We will continue to evaluate all of these factors as we make decisions about our future capex plans.\n\nIn the meantime, we are focused on optimizing our existing CO2 operations and reducing our operating costs. We have also been working to develop new CO2 technologies that will help us to improve our efficiency and reduce our emissions. We believe that these efforts will position us well for the future, regardless of the oil price environment.",
+        "Response With KG(len)":144,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "which is"
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

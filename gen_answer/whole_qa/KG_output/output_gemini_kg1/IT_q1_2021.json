@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hey, guys. Good morning, and terrific results. I guess let me ask one about free cash flow. Craig, you introduced this concept in the last couple of quarters of a free cash flow margin. Given the higher-normalized EBITDA margin commentary you just provided, is it reasonable to think that the free cash flow margin may be somewhat better beyond this year than how you've been framing that previously?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Good morning, Gary, and great question. Yes, so I think the way that we think about the free cash flow margin is running about three points below the EBITDA margin. And so with an improved EBITDA margin outlook, the free cash flow margin outlook moves up in conjunction with that. And it's -- obviously, the EBITDA growth is sort of the primary fuel for the strong free cash flow. But clearly, our focus on managing that capex line and also our focus on making sure that our collections pacing and collections efficiency, is strong as well or the things that are driving our updated outlook on that free cash flow margin.",
+        "Answer(len)":111,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, guys. Good morning, and terrific results. I guess let me ask one about free cash flow. Craig, you introduced this concept in the last couple of quarters of a free cash flow margin. Given the higher-normalized EBITDA margin commentary you just provided, is it reasonable to think that the free cash flow margin may be somewhat better beyond this year than how you've been framing that previously?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Yes, it is reasonable to think that our free cash flow margin may improve beyond this year. Our higher normalized EBITDA margin will certainly contribute to this improvement. Additionally, we are focused on driving efficiencies throughout our operations and optimizing our working capital management. These efforts will help us generate even more cash from our operations. We are committed to delivering strong returns to our shareholders, and we believe that improving our free cash flow margin is a key part of achieving that goal.",
+        "Response Without KG(len)":89,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, guys. Good morning, and terrific results. I guess let me ask one about free cash flow. Craig, you introduced this concept in the last couple of quarters of a free cash flow margin. Given the higher-normalized EBITDA margin commentary you just provided, is it reasonable to think that the free cash flow margin may be somewhat better beyond this year than how you've been framing that previously?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The concept of free cash flow margin is a relatively new metric that we introduced in the last couple of quarters. It's a measure of how much cash is generated from operations relative to revenue and is a key indicator of financial health and stability. Given the higher-normalized EBITDA margin commentary we provided, it is reasonable to assume that the free cash flow margin may be somewhat better beyond this year than we had previously framed it. This improvement would be driven by a combination of factors, including continued cost discipline, a focus on working capital management, and an increase in the contribution from our higher-margin businesses. We remain committed to generating strong free cash flow and believe that this metric is a key measure of our success.",
+        "Response With KG(len)":128,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

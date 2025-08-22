@@ -1,0 +1,84 @@
+{
+  "SNX_q1_2021.txt": {
+    "0": {
+      "question": "Understood, and good to hear from you Rich. Just as a follow-up, maybe one for Marshall. If you could just talk about the financing of the transaction and different options that you've kicked around. One might say you're just 2.7 times net debt post close. You've got $200 million of synergies on the comp, why not use more debt in the deal?\nAnd then secondly, your debt pay down implies about $1 billion of cash generation over the next 12 months or so. Are there one timers in there like a high change or anything like that, or is that an accurate reflection of the combined entities normalized cash flow? Thank you.",
+      "answer": [
+        "Yeah, Adam. So from a pro forma basis, we do feel pretty confident about cash flow generation. One-time cost, we think will be around, we'll call it 1 times to 1.25 times just in terms of the synergies gained. And then, yeah, we did look at the optionality of how best to structure from a capital perspective and felt like the term loan combination with the unsecured bonds and then having the dry powder made the most sense for us. We expect to have 4.5 of liquidity ready and available to us and felt comfortable that the 2.7 times leverage at close being well below 3 times was a good place to start with confidence to get below or at 2 times within 12 months."
+      ],
+      "KG_terms": [
+        "net debt",
+        "share repurchase",
+        "balance sheet",
+        "marketable securities",
+        "adjusted ebitda",
+        "operating activities",
+        "short-term investments",
+        "leverage ratio",
+        "net cash",
+        "cash equivalents",
+        "invested capital",
+        "capital investment",
+        "investment income",
+        "trailing 12 months",
+        "run rate",
+        "common stock",
+        "operating profit",
+        "interest expense",
+        "cash flow",
+        "capital expenditure",
+        "term loan",
+        "long term",
+        "dividend rate",
+        "payout ratio",
+        "net proceeds",
+        "crude oil",
+        "tax rate",
+        "revolving credit",
+        "net debt-to-ebitda ratio",
+        "capital employed",
+        "long-term debt",
+        "debt ratio",
+        "adjusted ebitda ratio",
+        "cash dividend",
+        "unrestricted cash",
+        "restricted cash",
+        "holding company",
+        "loyalty program",
+        "long-term investments",
+        "bottom line",
+        "top line",
+        "income tax",
+        "tax planning",
+        "short-term debt",
+        "credit facility",
+        "reinvestment rate",
+        "total return",
+        "u.s. treasury",
+        "liquidity ratio",
+        "gross profit",
+        "book value",
+        "dividend yield",
+        "short term",
+        "capital investments",
+        "stock repurchase",
+        "net leverage"
+      ],
+      "question_terms": [
+        "net debt",
+        "cash flow"
+      ],
+      "answer_terms": [
+        "term loan",
+        "pro forma",
+        "cash flow"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": [
+        "term loan",
+        "pro forma"
+      ]
+    }
+  }
+}

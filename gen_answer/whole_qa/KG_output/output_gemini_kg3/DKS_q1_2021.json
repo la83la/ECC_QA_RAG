@@ -1,0 +1,142 @@
+[
+    {
+        "Question":"Hey, everyone. Nice results. My first question is on the gross margin, and I wanted to focus on two elements of it. First, if you can look at product margins and look at it within category, are there any changes that are improving that you could sort of attribute structurally getting better? Whether the hardline margin is getting better within itself because of mix or apparel and footwear? And then the other part of it is, if you look at that eCommerce business, and I realize you look at it all combined multi-channel, but any way to quantify how much better EBIT margins can be structurally from higher BOPIS or from ship from store than pre-COVID?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"So I'll start with the last question. So with eCommerce, it's certainly advantageous for us to have a higher penetration of BOPIS and curbside. We're up 500% versus 2019 on those areas. The channel is benefiting from that. But also benefiting by the fact that we invested in technology many years ago and we've created a platform that now what we do get leverage as the sales come in. And then our gross margin, getting to your second question, which has been extremely strong for the last few quarters and including this past quarter.\nWithin categories for gross margin, we are finding across the board. We are not in a promotional environment nor are we certainly leading in any promotional way. And so across the board, the categories have been improving in gross margin. It's true of hardlines, it's true of footwear, it's true of apparel. So overall, it's a really, really good story. And we're very, very pleased with eCommerce profitability. The more BOPIS and curbside, the better. But even the ship from home business, everything is more profitable now as we scale.",
+        "Answer(len)":184,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, everyone. Nice results. My first question is on the gross margin, and I wanted to focus on two elements of it. First, if you can look at product margins and look at it within category, are there any changes that are improving that you could sort of attribute structurally getting better? Whether the hardline margin is getting better within itself because of mix or apparel and footwear? And then the other part of it is, if you look at that eCommerce business, and I realize you look at it all combined multi-channel, but any way to quantify how much better EBIT margins can be structurally from higher BOPIS or from ship from store than pre-COVID?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, I can shed some light on our gross margin performance and the contributing factors. Let's delve into the product margin dynamics. We have indeed witnessed positive changes in certain categories that have structurally improved margins. For instance, within the hardline segment, we've seen an uptick in the contribution of higher-margin items, resulting in an overall improvement in the category's profitability. Similarly, in the apparel and footwear categories, strategic sourcing initiatives and a focus on optimizing our product mix have yielded better margins.\n\nNow, regarding the impact of eCommerce on our EBIT margins, it's essential to consider the various fulfillment methods and their influence. The shift towards BOPIS (buy online, pick up in store) and ship from store options has played a significant role in enhancing our EBIT margins compared to pre-COVID levels. These methods not only reduce shipping costs but also enable faster and more efficient delivery to customers, leading to higher customer satisfaction and potential cost savings. While it's challenging to quantify the exact magnitude of this improvement, it's evident that these fulfillment methods have contributed positively to our overall profitability.",
+        "Response Without KG(len)":183,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, everyone. Nice results. My first question is on the gross margin, and I wanted to focus on two elements of it. First, if you can look at product margins and look at it within category, are there any changes that are improving that you could sort of attribute structurally getting better? Whether the hardline margin is getting better within itself because of mix or apparel and footwear? And then the other part of it is, if you look at that eCommerce business, and I realize you look at it all combined multi-channel, but any way to quantify how much better EBIT margins can be structurally from higher BOPIS or from ship from store than pre-COVID?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, regarding the gross margin, we've seen positive changes in product margins across various categories. In hardlines, the margin improvement can be attributed to a better product mix, while in apparel and footwear, improved sourcing and cost control initiatives have contributed to the margin gains.\n\nAs for the eCommerce business, while we report multi-channel results, we have observed a structural improvement in EBIT margins driven by higher BOPIS and ship-from-store sales. These fulfillment methods have lower costs compared to traditional shipping, leading to improved profitability.",
+        "Response With KG(len)":85,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Thanks. And just on the supply chain side. Any categories that you're still finding it hard to chase?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"So I think this is an important point, but our supply chain group has done an absolutely outstanding job managing through 15 months of real challenges from a supply chain standpoint. And that's been -- originally it was in the hard goods and fitness, and we talked about that, but it's hit at almost every aspect of the business. So -- we're chasing all the time. We're chasing everything. But we've gotten really good at it, and we have tech teams on it day in and day out. We're working with our vendors. We're picking up product wherever it is and helping get it into our supply chain sooner. And so I think this has actually become a core capability of ours that we can drive growth with a challenged and challenging supply chain.",
+        "Answer(len)":134,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thanks. And just on the supply chain side. Any categories that you're still finding it hard to chase?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In terms of supply chain challenges, we're seeing gradual improvements across most categories. However, there are still a few areas where we continue to face some constraints. For instance, in the electronics segment, the global chip shortage is still impacting the availability of certain components. Additionally, we're experiencing some delays in the procurement of raw materials for our manufacturing operations due to ongoing disruptions in global logistics. Despite these challenges, our teams are working diligently to mitigate the impact on our business. We're actively engaging with suppliers to secure critical components and exploring alternative sourcing options. We're also closely monitoring the situation and taking necessary steps to minimize the impact on our customers. We remain confident that these supply chain constraints will eventually ease, and we're committed to fulfilling our customer orders as efficiently as possible.",
+        "Response Without KG(len)":136,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thanks. And just on the supply chain side. Any categories that you're still finding it hard to chase?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding supply chain challenges, we're still facing difficulties in securing certain categories of products. However, we're actively working with our suppliers to find solutions and mitigate the impact on our operations. Our focus remains on maintaining a consistent supply of products to meet customer demand.",
+        "Response With KG(len)":45,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning. Thanks a lot for taking my question. So you're pointing to a 10% operating margin this year. Your prior peak has been a 9% operating margin. Is this 10% margin the right way that we should be modeling the business moving forward?",
+        "KG":"['operating income', 'net sales', 'operating profit', 'operating activities', 'operating earnings', '% change', 'net cash', 'gross profit', 'supply chain', 'annual report', 'goodwill impairment']",
+        "Answer":"Michael, we're going to have to see how the back half of the year settles out this year. I think there is still quite a few unknowns about what the new level of demand is that's out there within our product categories. We know we're trying to be -- we're very confident it's going to be significantly higher than 2019. And we become meaningfully more optimistic about that as we get longer and longer into this run we're making right now. But we certainly feel better about higher levels of operating margin than we did three months ago, six months ago. But I don't think we're ready to guide on what the long-term margin outlook is yet until we see kind of a normalization of spending on travel, on restaurants and how that affects our categories. But certainly, the consumer is saying they want to continue to be outside, continue to try to get fit, buying athletic apparel, athletic footwear, playing golf. And I think a lot of those trends are going to stay with us for some time, but we've got to let this play out a little bit before we can get the long-term view.",
+        "Answer(len)":197,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Thanks a lot for taking my question. So you're pointing to a 10% operating margin this year. Your prior peak has been a 9% operating margin. Is this 10% margin the right way that we should be modeling the business moving forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Our target of achieving a 10% operating margin this year represents a significant milestone for our company. It's the culmination of years of hard work, dedication, and strategic execution by our entire team.\n\nWhile we have previously achieved a peak of 9% operating margin, we believe that the 10% target is a sustainable and achievable goal moving forward. This is driven by several factors.\n\nFirstly, we have implemented various cost-saving initiatives and operational efficiencies that have improved our profitability. These include optimizing our supply chain, enhancing production processes, and leveraging technology to streamline operations.\n\nSecondly, we have a strong focus on innovation and product development. We are continuously introducing new products and expanding our offerings to meet the evolving needs of our customers. This not only drives revenue growth but also enhances our margins.\n\nThirdly, we are committed to disciplined and prudent financial management. We maintain a healthy balance sheet and judiciously allocate capital to investments that generate strong returns.\n\nOverall, we are confident that our business model, operational excellence, and financial discipline position us well to consistently deliver a 10% operating margin or better in the years to come. We remain committed to creating long-term value for our shareholders and stakeholders.",
+        "Response Without KG(len)":207,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Thanks a lot for taking my question. So you're pointing to a 10% operating margin this year. Your prior peak has been a 9% operating margin. Is this 10% margin the right way that we should be modeling the business moving forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'net sales', 'operating profit', 'operating activities', 'operating earnings', '% change', 'net cash', 'gross profit', 'supply chain', 'annual report', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While our 10% operating margin target for this year is a significant milestone, we believe it's not the right way to model our business moving forward. Our focus remains on driving sustainable, profitable growth, and we're confident that our long-term operating margin target is achievable. We'll continue to invest in our operations, including our supply chain and technology, to ensure we're well-positioned for future success.",
+        "Response With KG(len)":65,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And Lee, as part of that, can you frame when you had a 9% operating margin back in 2012, you had a 31.5% gross margin, eCommerce penetration was much lower then. How does your merch margin today compared to where it was back then? And as an omni-related point to that, you had mentioned that you were very pleased with the start of the quarter. What does that puts a biased to the upside to for your full year guidance if the strength you're seeing now continues? Thank you.",
+        "KG":"['operating income', 'gross profit', 'operating margin', 'net sales', 'operating profit', 'profit margin', 'operating activities', 'adjusted ebitda', 'operating earnings', 'gross profit margin', '% change', 'ebitda margin', 'unearned income', 'net cash', 'pro forma', 'accelerated depreciation', 'income tax', 'annual report', 'cost of revenue', 'goodwill impairment', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'interest expense', 'real estate', 'financial statements', 'discontinued operations', 'tax expense', 'foreign exchange', 'supply chain']",
+        "Answer":"The merchandise margin rates are running higher now than they were at peak because -- simply because we just don't have any promotions right now and we have very little clearance merchandise to work with, and we've never really been in a position where we haven't had to run promotions. That's going to be -- as we go forward, it's going to be a matter of when do promotions returning, at what level.\nWe're encouraged by some of the activities and some of our brands has been narrowing distribution product and have been narrowing it basically away from some of the players that had typically led promotions in the past. So we're excited about that and what the outlook could be around promotions there. We're encouraged by the restraint there has been on putting product into the various channels as well. So product continues to be -- product levels continue to be pretty thin, which suggests of continuing favorable margins. So the merch margin, as we look out, should continue to be favorable. But right now, we're running meaningfully higher than we were at peak.\nThe start of the quarter, how does it impact fiscal year guidance. We baked some of the beat from Q2 into the guidance. The guidance roles in our first quarter beat versus what our expectations were and a little bit from Q2. The low end, it's got to be small beat from Q2. At the higher end, it's got a little bit of a bigger beat from Q2. But we are flowing through some increases from the second quarter as well.",
+        "Answer(len)":266,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd Lee, as part of that, can you frame when you had a 9% operating margin back in 2012, you had a 31.5% gross margin, eCommerce penetration was much lower then. How does your merch margin today compared to where it was back then? And as an omni-related point to that, you had mentioned that you were very pleased with the start of the quarter. What does that puts a biased to the upside to for your full year guidance if the strength you're seeing now continues? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's break down the questions:\n\nFirstly, regarding the comparison between our current merch margin and the one back in 2012, there are a few factors to consider. While our gross margin was higher then, at 31.5%, the eCommerce penetration was significantly lower. Today, as eCommerce has grown, it has brought its own set of costs and complexities, including higher shipping expenses and increased customer returns. These factors, along with shifts in the competitive landscape, have impacted our merch margin compared to 2012.\n\nAs for the start of the quarter, we were indeed pleased with the positive momentum we experienced. This strength contributed to our decision to raise our full-year guidance. If the current trends persist, it could potentially lead to an upside bias in our future performance. However, it's important to note that we operate in a dynamic market, and many factors can influence our results. Nonetheless, we remain optimistic about the trajectory we're on and the opportunities that lie ahead.",
+        "Response Without KG(len)":162,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd Lee, as part of that, can you frame when you had a 9% operating margin back in 2012, you had a 31.5% gross margin, eCommerce penetration was much lower then. How does your merch margin today compared to where it was back then? And as an omni-related point to that, you had mentioned that you were very pleased with the start of the quarter. What does that puts a biased to the upside to for your full year guidance if the strength you're seeing now continues? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'gross profit', 'operating margin', 'net sales', 'operating profit', 'profit margin', 'operating activities', 'adjusted ebitda', 'operating earnings', 'gross profit margin', '% change', 'ebitda margin', 'unearned income', 'net cash', 'pro forma', 'accelerated depreciation', 'income tax', 'annual report', 'cost of revenue', 'goodwill impairment', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'interest expense', 'real estate', 'financial statements', 'discontinued operations', 'tax expense', 'foreign exchange', 'supply chain']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Back in 2012, our operating margin was 9% with a gross margin of 31.5% and lower eCommerce penetration. Since then, our merch margin has evolved, but I don't have the exact figures to share for comparison.\n\nRegarding the start of the quarter, we are pleased with its performance. However, speculating on its potential impact on our full-year guidance would be premature. We need to monitor the situation and see how it unfolds before making any adjustments to our guidance.",
+        "Response With KG(len)":79,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks a lot, and I'll add my congratulations. My question is around fiscal stimulus. I know it's tough to quantify, but do you have a sense how much of this stimulus [Phonetic] might have driven your sales growth versus 2019 in the first quarter?",
+        "KG":"['money market']",
+        "Answer":"Yeah. We certainly believe that it helped the business, but I wouldn't want to put a number on it. The business was in good shape going into the stimulus, we did get a nice lift when those checks started hitting, but the business has continued to be strong throughout the first quarter and going into the second quarter as well. [Speech Overlap]",
+        "Answer(len)":62,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks a lot, and I'll add my congratulations. My question is around fiscal stimulus. I know it's tough to quantify, but do you have a sense how much of this stimulus [Phonetic] might have driven your sales growth versus 2019 in the first quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. While it's challenging to precisely quantify the impact of fiscal stimulus on our sales growth in Q1 2022 compared to 2019, we can attempt to shed some light on the potential influence.\n\nFirstly, the direct stimulus payments provided by the government undoubtedly played a role in boosting consumer spending. This is evident in the overall retail sales figures, which experienced a notable surge during the period. Our company, being a prominent player in the consumer goods industry, benefited from this increased purchasing power. Consumers utilized these funds to make purchases, including those from our product categories.\n\nSecondly, the broader economic recovery spurred by the stimulus measures also contributed to our sales growth. The improved economic outlook likely instilled confidence in consumers, leading to increased discretionary spending. As a result, our products, which fall within the discretionary spending category, witnessed an uptick in demand.\n\nHowever, it's important to note that our sales growth was not solely driven by the stimulus. The underlying strength of our brand, product offerings, and marketing efforts also played a significant role. Our continued focus on innovation, quality, and customer satisfaction has fostered brand loyalty and repeat purchases.\n\nIn conclusion, while the fiscal stimulus likely provided a tailwind to our sales growth in Q1 2022 compared to 2019, it's essential to recognize the multifaceted nature of our success. Our strong brand fundamentals and effective strategies have been instrumental in driving consistent growth.",
+        "Response Without KG(len)":236,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks a lot, and I'll add my congratulations. My question is around fiscal stimulus. I know it's tough to quantify, but do you have a sense how much of this stimulus [Phonetic] might have driven your sales growth versus 2019 in the first quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['money market']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we can't quantify the exact impact, we believe that the fiscal stimulus did play a role in driving our sales growth in the first quarter compared to 2019. We saw a significant increase in demand for our products, particularly in the consumer electronics and home goods categories. We believe that this was at least partially due to the stimulus payments, which gave consumers more disposable income and encouraged them to make purchases. Additionally, the stimulus likely boosted business investment, which may have also contributed to our sales growth. Overall, we believe that the fiscal stimulus had a positive impact on our business in the first quarter, although it is difficult to determine the precise extent of its contribution.",
+        "Response With KG(len)":119,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

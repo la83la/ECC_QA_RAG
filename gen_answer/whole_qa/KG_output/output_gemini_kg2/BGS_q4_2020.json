@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"OK. And then my last question is, as you think about your new product innovation, the investment that goes alongside that, how much incremental investment is required year over year for the new product launches investment? And is this going to be a new level of investment on a per-year basis? Is this something that you're going to -- as a base case where you're going to build onto, or is this a onetime infusion? Can you talk about how you think about the capital investment for the new product launches and how you think about this?",
+        "KG":"['cash flow', 'hurdle rate', 'capital employed', 'net debt', 'long term', 'interest expense', 'rate of return']",
+        "Answer":"No. I mean, we're not proposing a significant increase in marketing investment. We are spending a little bit more on slotting next year, but that's baked in our sales assumptions, and slotting is a gross-to-net reduction. And in terms of capital, we're not spending a lot of capital with a lot of these quick commercial -- R&D and commercialization of these items are with partners and outside manufacturers.\nSo none of what we outlined in innovation for 2020 -- correct me if I'm wrong, none of the Green Giant's going to be internally produced. And cauliflower taco shells and pizzas will be internally produced, but that wasn't a significant capital investment. So really more about R&D expertise and consumer insights than anything else.",
+        "Answer(len)":123,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. And then my last question is, as you think about your new product innovation, the investment that goes alongside that, how much incremental investment is required year over year for the new product launches investment? And is this going to be a new level of investment on a per-year basis? Is this something that you're going to -- as a base case where you're going to build onto, or is this a onetime infusion? Can you talk about how you think about the capital investment for the new product launches and how you think about this?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. Our commitment to innovation remains strong, and we are excited about the potential of our new product launches to drive future growth. The capital investment required for these launches will vary year over year, depending on the specific products and markets we are targeting. However, we expect the level of investment to be significant and ongoing. This is not a one-time infusion but rather a long-term commitment to building a sustainable and successful business. We believe that this investment is essential to maintaining our leadership position in the industry and delivering value to our customers. We are confident that the returns on this investment will be substantial and will contribute to our long-term success.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. And then my last question is, as you think about your new product innovation, the investment that goes alongside that, how much incremental investment is required year over year for the new product launches investment? And is this going to be a new level of investment on a per-year basis? Is this something that you're going to -- as a base case where you're going to build onto, or is this a onetime infusion? Can you talk about how you think about the capital investment for the new product launches and how you think about this?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'hurdle rate', 'capital employed', 'net debt', 'long term', 'interest expense', 'rate of return']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I cannot extract the requested information from the provided text. There is no mention of cash flow, hurdle rate, capital employed, net debt, long term, interest expense, or rate of return in the context. Therefore, I cannot answer your question.",
+        "Response With KG(len)":43,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "retail sales"
+        ],
+        "Answer Found Words":[
+            "retail sales"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

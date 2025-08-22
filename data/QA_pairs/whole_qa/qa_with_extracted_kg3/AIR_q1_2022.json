@@ -1,0 +1,73 @@
+{
+  "AIR_q1_2022.txt": {
+    "0": {
+      "question": "Okay. Okay. And is that, do you think, I mean just trying to get a sense, and maybe I'll feather this in. But I mean, you had really strong, I guess the implied sequential commercial growth in Aviation Services look really strong. I mean was that from some of your additional maybe international customers and maybe, I'm thinking, Air Canada specifically coming online and as some of these other markets open up, does that continue to grow and are we just looking at the top line kind of headwind all stemming from the WASS contract [Speech Overlap] specifically?",
+      "answer": [
+        "Yeah. So it was largely the demand. We had a great quarter in the commercial business across the board. The majority of it was really driven by the trading business, which is still considerably far off pre-pandemic levels, but they did have a nice sequential improvement. What we are seeing is that while we had kind of increasing levels of activity throughout the quarter, we have seen more stability and the pace of that recovery moderate in the last few weeks. And we attribute that to the pullback in the bookings that you've seen from our commercial customers.\nYour comments on Canada are right on. We're really happy that that Canada has opened up and that our customers there notably Air Canada are seeing more activity that was not a considerable contributor to this quarter. But we do expect it to contribute to results going forward."
+      ],
+      "KG_terms": [
+        "loss ratio"
+      ],
+      "question_terms": [
+        "top line"
+      ],
+      "answer_terms": [
+        "which is"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    },
+    "1": {
+      "question": "Okay, got it, got it. Just on the gross margin, I know you obviously had on the adjusted gross margin good year-over-year growth, but sequentially, it dipped down a bit and you just said, parts was actually strengthening a little bit and recovering a little bit. What else went into the gross margin sequentially declining given the strong top line. Was it just more MRO general mix or anything, any more color you can add there?",
+      "answer": [
+        "Yeah, hey, it's Sean. It was a little mix on the government side, that was down a touch sequentially. As we talked on our Q4 call, there was a few events in Q4 that drove outsized profitability on some government activity. So you saw a little bit of a decrease on that which is what drove the sequential decrease from 16.5% to 16.1% but still feel very good about the overall profitability. And as we talked about as parts continues to grow that will be accretive to the margin."
+      ],
+      "KG_terms": [
+        "gross profit",
+        "operating income",
+        "operating margin",
+        "profit margin",
+        "net sales",
+        "operating profit",
+        "adjusted ebitda",
+        "gross profit margin",
+        "operating earnings",
+        "ebitda margin",
+        "unearned income",
+        "pro forma",
+        "accelerated depreciation",
+        "income tax",
+        "cost of revenue",
+        "adjusted ebitda margin",
+        "income margin",
+        "our net",
+        "operating profit margin",
+        "our lifo",
+        "real estate",
+        "operating activities",
+        "financial statements",
+        "discontinued operations",
+        "tax expense",
+        "net cash",
+        "annual report",
+        "foreign exchange",
+        "goodwill impairment",
+        "loss ratio"
+      ],
+      "question_terms": [
+        "gross margin",
+        "adjusted gross",
+        "top line"
+      ],
+      "answer_terms": [
+        "which is"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    }
+  }
+}

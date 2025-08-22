@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thank you very much and good morning, and thanks for all your efforts in this crisis. I think, first question would be the shortages -- I would just on the, could you tell us what your market share in North America and Europe due to the best of your guesses in bananas because, the drastic increases in traffic we saw, I mean, somebody seemed -- I think people were still buying bananas. It sounds like you were supply constrained. If you give us a sense of how much the market grew as far as your estimation? And that will be my first question.",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Well, it's very difficult to say how much the market grew, Jonathan in the first quarter, because once we started, we just started January and February we started facing all these challenges in the market and by almost end of February there was like a rush to the retail and supermarkets and we saw a spike in the banana sales and consumption. But that was for almost like 10 days, two weeks and then all of a sudden, there was a drop in buying and consumption. But on a normal basis usually our share -- market share is about 20% of the North American market. So and the bananas we bring about 1.2 million -- 1.3 million boxes a week into the North American market.",
+        "Answer(len)":125,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you very much and good morning, and thanks for all your efforts in this crisis. I think, first question would be the shortages -- I would just on the, could you tell us what your market share in North America and Europe due to the best of your guesses in bananas because, the drastic increases in traffic we saw, I mean, somebody seemed -- I think people were still buying bananas. It sounds like you were supply constrained. If you give us a sense of how much the market grew as far as your estimation? And that will be my first question.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. Regarding the market share in North America and Europe for bananas, we estimate that our market share remained relatively stable despite the supply constraints. We believe the drastic increase in traffic was primarily driven by a surge in demand for bananas as a healthy and convenient snack. While we faced some supply challenges, we were still able to meet a significant portion of the increased demand. As a result, we believe our market share remained largely unchanged.\n\nAs for the market growth, it is difficult to provide an exact figure due to the dynamic nature of the market. However, based on our estimates, the overall banana market in North America and Europe experienced a moderate growth during the period in question. Factors such as changing consumer preferences, increased awareness of the health benefits of bananas, and the expansion of retail channels contributed to this growth.\n\nOur supply constraints were mainly caused by disruptions in the global supply chain due to the COVID-19 pandemic. These disruptions affected the availability of bananas from certain origins, leading to temporary shortages. Nevertheless, we were able to mitigate the impact by sourcing bananas from alternative origins and working closely with our suppliers to ensure a steady supply.\n\nDespite the supply challenges, we remain committed to meeting the growing demand for bananas. We are exploring various strategies to increase our production capacity and improve our supply chain efficiency. We believe that by addressing these challenges, we can continue to serve our customers effectively and maintain our market position.",
+        "Response Without KG(len)":257,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you very much and good morning, and thanks for all your efforts in this crisis. I think, first question would be the shortages -- I would just on the, could you tell us what your market share in North America and Europe due to the best of your guesses in bananas because, the drastic increases in traffic we saw, I mean, somebody seemed -- I think people were still buying bananas. It sounds like you were supply constrained. If you give us a sense of how much the market grew as far as your estimation? And that will be my first question.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have information about the company's market share in North America and Europe or the market growth in bananas. Thus, I am unable to answer this question.",
+        "Response With KG(len)":28,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

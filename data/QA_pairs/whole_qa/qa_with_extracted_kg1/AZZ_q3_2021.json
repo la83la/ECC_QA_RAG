@@ -1,0 +1,24 @@
+{
+  "AZZ_q3_2021.txt": {
+    "0": {
+      "question": "Okay. And is that -- any type of EBITDA color there, or is it kind of more an asset type purchase price number there that we're seeing?",
+      "answer": [
+        "That's more the asset purchase price. And as Thomas mentioned in the past here, we get in pretty quickly and we were able to integrate those facilities within the first three months. So, we've already had a team up there on day one, integrating them into our Oracle Business System and moving them into the AZZ way of doing things."
+      ],
+      "KG_terms": [
+        "price target",
+        "gross margin"
+      ],
+      "question_terms": [
+        "purchase price"
+      ],
+      "answer_terms": [
+        "purchase price"
+      ],
+      "in_A_in_Q": [
+        "purchase price"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

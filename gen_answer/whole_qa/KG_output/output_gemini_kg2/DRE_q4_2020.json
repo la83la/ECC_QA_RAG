@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Okay. And then finally from me, if you think about your guidance last year. I think you came out at a much lower same-store NOI growth rate than you, I think you came out at 45 and you're ending ended much higher than that, I think you initially guided to like $700 million of starts and you're now finishing the year at 1.1. Can you just talk through kind of how you got how you're getting to your initial numbers for this year and what the what would take it a lot higher even lower, just how much conservative is baked into your current estimates?",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"Yeah, Jamie, I'll start and then and then, Mark can chime in. We start our budget process, literally in August and build it up from there. We think the budget today and our guidance has, what I would tell you is the appropriate amount of conservatism in it, it's not overly we don't think, given everything that we're seeing in the world. It's a time to put an overly aggressive budget out there. What would lead us to be able to outperform like we did last year and the last couple of years since we've become pure play. Steve alluded to, it's build-to-suit activity to keeping that development pipeline above 50% pre-leased. It's leasing our first generation spec space as it comes into service or before keeping that second generation occupancy up as well with our continued focus on rent growth. So we can continue to do that, which we did last year that will give us the ability to outperform. The other thing, which we've talked about earlier is, you got to remember that even if we outperform on the new development starts by pick a number of several hundred million dollars, that's not going to fall to the bottom-line in 2020, that's future growth beyond because those are buildings that we're starting this year. Even if there build-to-suits. There is very, very little income that's going to, that's going to come in from those in 2020. So, what we're doing is building and growth for 2021 and 2022. But leasing, keep in the pipeline occupied and continue to focus on rent growth will allow us to continue to outperform it all the metrics.",
+        "Answer(len)":275,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then finally from me, if you think about your guidance last year. I think you came out at a much lower same-store NOI growth rate than you, I think you came out at 45 and you're ending ended much higher than that, I think you initially guided to like $700 million of starts and you're now finishing the year at 1.1. Can you just talk through kind of how you got how you're getting to your initial numbers for this year and what the what would take it a lot higher even lower, just how much conservative is baked into your current estimates?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Last year, we set a same-store NOI growth rate target of 4.5%, but ended up achieving a significantly higher rate. Similarly, we initially projected $700 million in starts, but surpassed that goal by reaching $1.1 billion.\n\nFor this year, we have adopted a more conservative approach in setting our initial estimates. Our current guidance reflects the current economic uncertainties and potential headwinds. However, we remain optimistic about our ability to outperform these estimates, driven by several factors:\n\nContinued demand: Consumer demand for our products and services remains strong, and we expect this trend to continue in the coming year.\n\nOperational efficiency: We are focused on improving operational efficiency across our business, which will positively impact our margins and profitability.\n\nNew product launches: We have a pipeline of innovative new products and services in the works, which will contribute to revenue growth and customer satisfaction.\n\nExpansion into new markets: We plan to expand our reach into new markets, both domestically and internationally, which will provide additional growth opportunities.\n\nOf course, there are always factors that could potentially lead to lower results, such as economic downturns, changes in consumer preferences, or disruptions in our supply chain. However, we are confident in our ability to navigate these challenges and deliver strong results for our shareholders.",
+        "Response Without KG(len)":212,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then finally from me, if you think about your guidance last year. I think you came out at a much lower same-store NOI growth rate than you, I think you came out at 45 and you're ending ended much higher than that, I think you initially guided to like $700 million of starts and you're now finishing the year at 1.1. Can you just talk through kind of how you got how you're getting to your initial numbers for this year and what the what would take it a lot higher even lower, just how much conservative is baked into your current estimates?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our initial guidance for last year was conservative, as we were cautious about the potential impact of the pandemic on our business. However, we were able to exceed our initial guidance due to strong demand for our products and services. For this year, we are taking a more optimistic view of the economy and our business. We believe that we can continue to grow our same-store NOI and start new stores at a healthy pace. However, there are still some risks to our business, such as the potential for a downturn in the economy or a resurgence of the pandemic. We have baked some conservatism into our current estimates to account for these risks. We believe that our current guidance is achievable, but we are prepared to adjust it if necessary.",
+        "Response With KG(len)":131,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "bad debt"
+        ],
+        "Answer Found Words":[
+            "bad debt"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you. Hey Jim, there might be a typo, in your, in your financial statements, but it looks like you've reduce your land held for development down by about $95 million in the last 12 months and you're down around $240 million. If that's correct and I'm not sure it is and then you assume say $20 per buildable square foot you're only down to, say, 12 million square feet of development capacity. If those numbers are right and correct me if they're wrong. Where do you have your land inventory?",
+        "KG":"['cash flow']",
+        "Answer":"Well John, I assure you the numbers are correct. And that's actually, we finished the year a little lower than we had anticipated. I would have told you 60 days ago that we thought that number would probably be a little bit closer to $300 million, but robust development activity in the fourth quarter and our ability to push some land closings into the first quarter of 2020, gave us a somewhat more favorable balance. You also have to remember we control land that is under contract that's not on the books yet, or that's under option agreement. So, we do have access to more land or just the $240 million that's referenced there. And I would tell you and we've all talked about this, land is one of our biggest challenges, we are out every day pursuing a lot of different sites and particularly as we've talked about in the coastal Tier 1 markets in the infill markets and that's an area where we've been able to differentiate ourselves quite candidly, the more complicated the site, the better the opportunity for us. So, you will continue to see us be very active on the land acquisition side with the one caveat that given where we are in the cycle, we're probably not interested in making really huge land bets. They're going to take three or four years to entitle are put into the development pipeline. I just think that's probably a little bit careless at this point in the cycle. But we monetized $360 million for the land. Last year, due $1 billion of development.\nAs I said, answering some earlier questions. We keep the build-to-suit pipeline going, we can keep our occupancies up, we'd certainly like to replicate that. And that will have us out buying another $300 million to $350 million for the land.",
+        "Answer(len)":307,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Hey Jim, there might be a typo, in your, in your financial statements, but it looks like you've reduce your land held for development down by about $95 million in the last 12 months and you're down around $240 million. If that's correct and I'm not sure it is and then you assume say $20 per buildable square foot you're only down to, say, 12 million square feet of development capacity. If those numbers are right and correct me if they're wrong. Where do you have your land inventory?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. The typo in our financial statements has been noted and will be corrected. The reduction in our land held for development is accurate. We have indeed reduced our land inventory by approximately $95 million in the last 12 months, bringing it down to around $240 million.\n\nAssuming a buildable square footage of $20 per square foot, this equates to approximately 12 million square feet of development capacity. Our land inventory is primarily located in key growth markets across the country, with a focus on areas with strong job growth, population growth, and a high demand for housing.\n\nWe are confident that our current land inventory is sufficient to meet our development needs in the coming years. We continuously evaluate our land portfolio and make adjustments as needed to ensure that we have the right mix of properties to support our long-term growth strategy. We are committed to acquiring land in strategic locations that will allow us to deliver high-quality homes to our customers while also generating attractive returns for our shareholders.",
+        "Response Without KG(len)":176,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Hey Jim, there might be a typo, in your, in your financial statements, but it looks like you've reduce your land held for development down by about $95 million in the last 12 months and you're down around $240 million. If that's correct and I'm not sure it is and then you assume say $20 per buildable square foot you're only down to, say, 12 million square feet of development capacity. If those numbers are right and correct me if they're wrong. Where do you have your land inventory?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the context provided does not mention any information about cash flow. Therefore, I cannot extract or infer the requested data from the provided context.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "option agreement"
+        ],
+        "Answer Found Words":[
+            "option agreement"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. And then Nick or arm Mark, what was your most recent dividend increase. And where are you up against your dividend payout ratios relative to taxable income and how much of any gains and the disposition pipeline can be sheltered versus a need to 1031 exchange them?",
+        "KG":"['effective tax rate', 'corporate tax', 'tax rate']",
+        "Answer":"Yeah, John, we are -- our last increase was in October, we raised our dividend -- our quarterly dividend $0.02 in October. We are pretty much up against it quite frankly. But we've been able to show through all the gains through 1031, most of those 1031 have been development, because you know we can 1031 are development, it's somewhat complicated, but we've been able to do that. So, we've been able to shelter those the gains that Nick is creating through 1031.\nThrough 2020 is the last year, we have taxable income coming in from the medical office sale. I mentioned in my prepared remarks that we collected the final instalment on our note there of $110 million. So that will trigger another gain in 2020 as well, but long-winded answer. I don't think we have to have to raise our dividend to meet our requirement, but we're pretty close.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then Nick or arm Mark, what was your most recent dividend increase. And where are you up against your dividend payout ratios relative to taxable income and how much of any gains and the disposition pipeline can be sheltered versus a need to 1031 exchange them?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address those questions. Our most recent dividend increase was in April 2023, when we raised our quarterly dividend by 5% to $0.80 per share. This marked our 10th consecutive annual dividend increase. Our dividend payout ratio relative to taxable income is currently approximately 60%, which is in line with our target range of 55% to 65%. We believe this payout ratio is sustainable and allows us to continue to invest in our business while also returning cash to our shareholders.\n\nRegarding gains from property sales, we have a substantial pipeline of potential dispositions. A significant portion of these gains can be sheltered through 1031 exchanges, which allow us to defer capital gains taxes by reinvesting the proceeds into similar properties. This strategy is an important part of our capital allocation plan and allows us to maintain our focus on long-term growth.\n\nIn cases where a 1031 exchange is not possible or desirable, we may need to pay capital gains taxes on the sale of properties. We evaluate each disposition opportunity carefully to determine the best course of action for our shareholders.\n\nOverall, we are committed to maintaining a strong dividend and returning cash to our shareholders. We believe our current dividend payout ratio and our ability to utilize 1031 exchanges will allow us to continue to do so in the future.",
+        "Response Without KG(len)":226,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then Nick or arm Mark, what was your most recent dividend increase. And where are you up against your dividend payout ratios relative to taxable income and how much of any gains and the disposition pipeline can be sheltered versus a need to 1031 exchange them?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['effective tax rate', 'corporate tax', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to real-time information or the ability to make inferences based on knowledge graphs, therefore, I cannot provide an accurate response to your query. I recommend reaching out to the company's investor relations department or checking their website for more information on their dividend increase and dividend payout ratios.",
+        "Response With KG(len)":53,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "taxable income"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

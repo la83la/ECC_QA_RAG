@@ -1,0 +1,27 @@
+{
+  "TPR_q1_2022.txt": {
+    "0": {
+      "question": "Hey, good morning, everyone. Congrats. I guess, Scott, I wanted to ask about, I understand three, you know, a lot of us in toplines [Phonetic] are looking at the cost of cotton and inputs like that for you guys, that's not super important. Can you talk to us about key inputs for you guys? Maybe leather specifically, is there anything inflationary on the cost side, input cost side that pops out to you guys, that's it, all impactful?",
+      "answer": [
+        "Yeah, good morning, Ike. Sure, we've seen -- we've seen elevated input costs and that's not really a new dynamic for us. And also, as we've said -- we've seen higher AURs and higher prices, right. So as we -- as we look at the overall structural gross margin and operating margin picture, we've got confidence in our ability to maintain our margins even in the face of elevated cost that we see being with us for some period of time."
+      ],
+      "KG_terms": [
+        "operating cost"
+      ],
+      "question_terms": [
+        "cost of"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "costs and",
+        "operating margin"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "gross margin",
+        "costs and",
+        "operating margin"
+      ]
+    }
+  }
+}

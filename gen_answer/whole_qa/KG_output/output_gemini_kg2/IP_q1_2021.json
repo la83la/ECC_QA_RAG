@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hey, good morning. Thanks for taking the question. On Global Cellulose Fibers, I just want to talk about the port congestion that you're experiencing and maybe how that is impacting your volumes or your supply chain in that business?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"It's a good question, Kyle. It's a big issue. We're not losing orders because of it because we're spec-ed in, in a lot of the customers. It's just creating a long, long supply chain. So customers are trying to figure out the new duration between placing an order and actually receiving it and in some cases, trying to get our help to understand whether they should change their order cycle. So there's a lot of order management changes being talked about and figured out between IP as the supplier and our customers. But it affects more than our pulp business.\nIt affects our export containerboard, and we're even seeing it in our export paper business in Brazil. I don't think there's an immediate fix to it. So it's a velocity mission on the supply chain than it looks like, we're going to have to adapt to for some period of time.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks for taking the question. On Global Cellulose Fibers, I just want to talk about the port congestion that you're experiencing and maybe how that is impacting your volumes or your supply chain in that business?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's dive into the current situation with our Global Cellulose Fibers business. As you know, we've been experiencing persistent port congestion challenges, which have certainly had an impact on our volumes and supply chain.\n\nIn terms of volumes, the congestion has caused delays in shipments, leading to a decrease in the overall volume of Cellulose Fibers we're able to deliver to our customers. This has been particularly evident in the Asian region, where port congestion has been especially severe.\n\nThe congestion has also disrupted our supply chain, causing delays in the delivery of raw materials and finished products. This has resulted in increased costs and operational inefficiencies, as we've had to adjust our logistics and production schedules to accommodate the delays.\n\nWe're actively working to mitigate the impact of port congestion by exploring alternative shipping routes, optimizing our inventory management, and collaborating closely with our suppliers and customers to find solutions that minimize disruptions.\n\nWhile the challenges are significant, we remain committed to meeting the needs of our customers and delivering high-quality Cellulose Fiber products in a timely manner. We're confident that our ongoing efforts to address the port congestion will enable us to overcome these challenges and continue to grow this important business.",
+        "Response Without KG(len)":205,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks for taking the question. On Global Cellulose Fibers, I just want to talk about the port congestion that you're experiencing and maybe how that is impacting your volumes or your supply chain in that business?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Good morning. Thank you for the question. The port congestion we're experiencing has impacted our Global Cellulose Fibers business in several ways. Firstly, it has led to delays in receiving raw materials, which has affected our production schedule and caused some disruptions. Additionally, the increased cost of shipping and logistics due to the congestion has put pressure on our margins. We are working closely with our suppliers and logistics partners to mitigate these challenges and minimize the impact on our business.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

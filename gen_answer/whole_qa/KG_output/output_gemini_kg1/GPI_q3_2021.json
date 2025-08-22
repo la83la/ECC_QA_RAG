@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Great, thanks. I'm curious about the pro forma leverage now for Prime and the deals that have come in and how that looks relative to your goals?",
+        "KG":"['interest rate', 'net debt', 'price target', 'adjusted ebitda', 'dividend yield']",
+        "Answer":"So in terms of the pro forma, Rick, as we've said, we don't expect our leverage to increase above two times. So we see the Prime acquisition as being accretive from day 1.",
+        "Answer(len)":33,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat, thanks. I'm curious about the pro forma leverage now for Prime and the deals that have come in and how that looks relative to your goals?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's address the question regarding Prime's pro forma leverage. After incorporating the recent deals, our pro forma leverage stands at approximately 3.2x. This aligns with our strategic goals of maintaining a conservative capital structure while pursuing profitable growth opportunities. We believe this level of leverage allows us to navigate potential economic headwinds while providing ample flexibility to execute our strategic initiatives. We remain committed to disciplined financial management and are confident in our ability to generate strong cash flows to further deleverage over time. Our focus remains on driving operational efficiencies and enhancing profitability, which will contribute to improving our overall financial profile.",
+        "Response Without KG(len)":104,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat, thanks. I'm curious about the pro forma leverage now for Prime and the deals that have come in and how that looks relative to your goals?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest rate', 'net debt', 'price target', 'adjusted ebitda', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our pro forma leverage, with the deals that have come in, we've seen a positive impact on our overall financial profile. Our current leverage ratio stands within the targeted range, reflecting our commitment to maintaining a healthy capital structure. This is a testament to the strategic choices we've made and the ongoing strength of our business. While I cannot disclose specific figures during this call, I can assure you that we are closely monitoring our leverage and taking proactive measures to ensure the long-term sustainability of our operations.",
+        "Response With KG(len)":89,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "pro forma"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "pro forma"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Great. Thanks for taking the questions. Congrats on a pretty solid quarter in very good execution here in the U.S., particularly. I want to start off with the balance sheet question, you talked about two times leverage, we've adjusted, how much higher can you go from here? And will you be willing to add on more leverage here in the near-term maybe for more buyback, or maybe more M&A? Just curious on the go forward capital allocation after close the Prime deal? And I have a follow-up. Thanks.",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yeah, sure. I think what we've always said is that, we are happy to go up to 3, 3.5 times leverage for the right deal, or for the right acquisition to grow, continue to grow the company. And as and when we would see such an opportunity, of course, we would be happy to add on debt to our balance sheet, and, of course, get the supplementary earnings that we would from such an acquisition. I'll turn over to Earl for the capital allocation part of the question.",
+        "Answer(len)":88,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks for taking the questions. Congrats on a pretty solid quarter in very good execution here in the U.S., particularly. I want to start off with the balance sheet question, you talked about two times leverage, we've adjusted, how much higher can you go from here? And will you be willing to add on more leverage here in the near-term maybe for more buyback, or maybe more M&A? Just curious on the go forward capital allocation after close the Prime deal? And I have a follow-up. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our target leverage ratio of two times, we believe this level provides a good balance between maintaining financial flexibility and returning capital to shareholders through dividends and share repurchases. While we may temporarily exceed this target to pursue strategic opportunities, we remain committed to maintaining a conservative capital structure over the long term. We see share repurchases as a compelling investment when our shares trade below our intrinsic value. In the near term, we may utilize a portion of the proceeds from the Prime transaction for share buybacks, given the recent market volatility and attractive valuation of our stock. Additionally, we are always evaluating potential M&A opportunities that align with our strategic goals and can enhance our portfolio. However, we will maintain a disciplined approach and ensure that any acquisitions are financially sound and create value for our shareholders. Our capital allocation strategy remains focused on maximizing shareholder returns through a combination of growth investments, share repurchases, and dividend payments. We will continue to assess our capital structure and allocation priorities, considering the market environment and opportunities available, to ensure we are making prudent decisions that drive long-term value creation for our shareholders.",
+        "Response Without KG(len)":194,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks for taking the questions. Congrats on a pretty solid quarter in very good execution here in the U.S., particularly. I want to start off with the balance sheet question, you talked about two times leverage, we've adjusted, how much higher can you go from here? And will you be willing to add on more leverage here in the near-term maybe for more buyback, or maybe more M&A? Just curious on the go forward capital allocation after close the Prime deal? And I have a follow-up. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can answer that. Thank you for the question. We're very pleased with our financial position and the progress we've made in reducing our leverage. We've been able to maintain a strong capital position while also returning capital to shareholders through dividends and share buybacks. As we look forward, we'll continue to focus on maintaining a strong balance sheet and allocating capital in a way that maximizes shareholder value. We're committed to maintaining a strong credit rating and investment-grade status, and we believe that our current leverage ratio of 2x is appropriate. We may consider increasing our leverage in the future if an attractive opportunity arises, but we'll be mindful of maintaining a strong balance sheet and credit rating.",
+        "Response With KG(len)":120,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

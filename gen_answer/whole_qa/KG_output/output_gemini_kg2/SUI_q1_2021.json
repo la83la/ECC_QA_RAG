@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"And what do you think is the best leading indicator for that demand? Is it RV shipment, which has increased significantly this past month? I think historically, it hasn't really been a high correlation between shipments and your occupancy, but I'm just wondering what your thoughts were on this?",
+        "KG":"['real estate']",
+        "Answer":"Okay. Well, you asked for it. So here it is. I think the best indicator is anecdotal indication of this individual myself and my family taking several COVID RV property inspections and vacations and what a great time we had. And that's pretty much echoed by even some people on this analyst call who have shared their experiences with us. But as we continue to do our exit surveys, we're just finding the enjoyment that John referenced as the leading indicator of why we think that it will be this residual increase post COVID to our business. And there are estimated to be around 11 million RVs registered today.\nThere are new options to be able to ramp existing RVs on an Airbnb model out there, so just continue to see increase in the consumer or guest pool available for a very limited amount of RV resorts. And I always like to point out to that the RV resorts are generally about being able to have the utility hookups, sewer water electric as opposed to boondocking where you don't have those hookups and then the amenities and the features related to those RV resorts. So we just think that it's a very, very exciting time in the RV business to be part of its growth.",
+        "Answer(len)":215,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd what do you think is the best leading indicator for that demand? Is it RV shipment, which has increased significantly this past month? I think historically, it hasn't really been a high correlation between shipments and your occupancy, but I'm just wondering what your thoughts were on this?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"It's important to consider various factors when evaluating leading indicators for campground demand. While RV shipments have shown a notable increase, historically, there hasn't been a strong correlation between shipments and occupancy. We need to look at a broader range of metrics to accurately assess demand. Some key indicators we monitor include website traffic, reservation trends, economic indicators, and industry data. By analyzing these factors collectively, we can gain a comprehensive understanding of demand patterns and make informed decisions. We continue to closely monitor these indicators to stay agile and adapt our strategies accordingly, ensuring we meet the needs of our customers and achieve our business goals.",
+        "Response Without KG(len)":107,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd what do you think is the best leading indicator for that demand? Is it RV shipment, which has increased significantly this past month? I think historically, it hasn't really been a high correlation between shipments and your occupancy, but I'm just wondering what your thoughts were on this?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['real estate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Currently, we do not see a strong correlation between RV shipments and our occupancy rates. Historically, there hasn't been a clear relationship between these two metrics. Therefore, we cannot rely on RV shipment data as a leading indicator for demand in our industry. We are continuously monitoring various factors that may impact our business, including economic trends, consumer sentiment, and industry-specific data. By considering multiple data points and conducting thorough analysis, we aim to make informed decisions regarding our operations and strategies.",
+        "Response With KG(len)":82,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "leading indicator"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "leading indicator"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

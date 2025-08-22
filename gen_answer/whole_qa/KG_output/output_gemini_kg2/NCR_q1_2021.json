@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Just a couple of questions. First, has your business been impacted in any way by all of the supply chain and logistical challenges that you can basically read about sort of every day, whether it has to do with microprocessors or again, just challenges with freight, etc.?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Yes. Matt, this is Owen. I would say to date, we have been really comfortable with our position. I think as you may recall, over the last year or so, we talked quite a bit about what we had done to reevaluate our supply chain as we reestablished our manufacturing footprint around the globe, moving more localized with the supply chains, but also creating redundancies.\nAnd quite candidly, over the last year, those redundancies were tested as COVID hit certain geographies that are in Brazil or Chennai. So we were able to put the supply chain infrastructure that we put in place to the test. We are pretty comfortable going forward that we have what we need. We have certainly looked and are aware of the microprocessor issues, but we believe that we have the supply chain and redundancy, and alternatives in place that we need.\nThat is given current conditions if things really moved in a materially bad way, and then we'd have to reassess where we are at. But right now, Adrian and his team have done a really good job getting us well-positioned.",
+        "Answer(len)":186,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJust a couple of questions. First, has your business been impacted in any way by all of the supply chain and logistical challenges that you can basically read about sort of every day, whether it has to do with microprocessors or again, just challenges with freight, etc.?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Undoubtedly, the supply chain and logistical disruptions that have captured headlines have affected our operations. The global microprocessor shortage, in particular, has been a significant challenge, affecting our ability to secure the components required for our products. As a result, we have experienced delays in the delivery of certain products to our customers and have had to adjust our production schedules accordingly.\n\nThe scarcity of shipping containers, rising freight costs, and port congestion have also impacted our operations. We have seen an increase in the lead times for our products, as well as higher transportation costs, which have put pressure on our margins. To mitigate these challenges, we have been working closely with our suppliers and exploring alternative sources for components. Additionally, we are actively engaging with our logistics partners to optimize our supply chain and minimize lead times.\n\nDespite these headwinds, we remain committed to delivering our products and services to our customers in a timely and efficient manner. We believe that the investments we are making in supply chain resilience and logistics optimization will enable us to navigate these challenges and emerge stronger in the long run.",
+        "Response Without KG(len)":189,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJust a couple of questions. First, has your business been impacted in any way by all of the supply chain and logistical challenges that you can basically read about sort of every day, whether it has to do with microprocessors or again, just challenges with freight, etc.?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. Yes, we have definitely been impacted by the global supply chain disruptions and logistical challenges that have been making headlines. We've seen increases in our production costs due to the microprocessors and freight issues, which has affected our bottom line. We've also had to deal with longer lead times and delays, which has made it more difficult to meet customer demand and ensure timely deliveries.\n\nWe are taking steps to mitigate the impact of these challenges. We are working with our suppliers to secure the necessary materials and components, and we are looking for alternative shipping and logistics options to reduce costs and improve efficiency. We are also implementing cost-saving measures and optimizing our operations to minimize the financial impact.\n\nThese challenges notwithstanding, we remain optimistic about our business prospects. We see strong organic growth opportunities, and we are investing in new products and services to drive future growth. We are also committed to working with our suppliers and customers to find solutions to the supply chain and logistical challenges we are facing.",
+        "Response With KG(len)":178,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

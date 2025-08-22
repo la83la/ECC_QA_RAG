@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Good morning. The just a question on persistency. I think I heard you say you now think the better persistency is more likely to be permanent. And if that's true, that would bode well for future premium growth in life insurance, clearly. And with the 8% to 9% you are doing this year, assuming you continue to have good persistency and sales trends remain within a reasonable range. Do you think for 2022, we would be looking at continued growth above your historic ranges for premium growth for life insurance, maybe closer to 6% or 7% at least, even if it's down a bit or how do you see that those dynamics playing out?",
+        "KG":"['operating income', 'tax benefit', 'net premiums written', 'net premiums']",
+        "Answer":"Yes, I think you are I don't know about what percentage is going to be. We will in the next call, we will give some guidance on 2022. But yes, I would anticipate we continue to have growth rates that are higher than the pre-pandemic levels.",
+        "Answer(len)":46,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. The just a question on persistency. I think I heard you say you now think the better persistency is more likely to be permanent. And if that's true, that would bode well for future premium growth in life insurance, clearly. And with the 8% to 9% you are doing this year, assuming you continue to have good persistency and sales trends remain within a reasonable range. Do you think for 2022, we would be looking at continued growth above your historic ranges for premium growth for life insurance, maybe closer to 6% or 7% at least, even if it's down a bit or how do you see that those dynamics playing out?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We're certainly encouraged by the improvement in persistency we've seen this year, and we believe that this trend is likely to continue, which bodes well for future premium growth in life insurance. Assuming we continue to have good persistency and sales trends remain within a reasonable range, we expect premium growth for life insurance to remain strong in 2022, potentially exceeding our historic ranges. While it's difficult to make a precise prediction, we are optimistic that we can achieve growth in the range of 6% to 7% for life insurance premiums next year. We will continue to monitor market conditions and adjust our strategies as needed to ensure we are well-positioned for continued growth.",
+        "Response Without KG(len)":119,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. The just a question on persistency. I think I heard you say you now think the better persistency is more likely to be permanent. And if that's true, that would bode well for future premium growth in life insurance, clearly. And with the 8% to 9% you are doing this year, assuming you continue to have good persistency and sales trends remain within a reasonable range. Do you think for 2022, we would be looking at continued growth above your historic ranges for premium growth for life insurance, maybe closer to 6% or 7% at least, even if it's down a bit or how do you see that those dynamics playing out?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'tax benefit', 'net premiums written', 'net premiums']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I don't have access to the earnings call knowledge graph or the specific details of our company's financial performance, I can provide some general insights into the factors that may influence our future premium growth in life insurance.\n\nOur improved persistency rates are indeed encouraging, and if they continue to remain strong, it could positively impact our premium growth. Persistency refers to the rate at which policyholders renew their policies, and higher persistency means a more stable and predictable stream of premiums. This can contribute to sustained premium growth over time.\n\nHowever, it's important to consider other factors as well. The overall sales trends and market conditions will also play a role in determining our premium growth. If sales remain strong and there is continued demand for our life insurance products, we may see continued growth above our historic ranges. However, if there is a downturn in the market or changes in consumer preferences, it could impact our sales and premium growth.\n\nIt's difficult to make specific predictions about our premium growth for 2022 without having access to the relevant financial data and conducting a thorough analysis. However, based on the assumption that persistency remains strong and sales trends are favorable, it's possible that we could see continued growth above our historic ranges. However, the exact percentage growth may vary depending on various factors.",
+        "Response With KG(len)":225,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "growth rates"
+        ],
+        "Answer Found Words":[
+            "growth rates"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

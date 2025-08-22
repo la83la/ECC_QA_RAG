@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"I just wanted to -- good morning, guys. Just on the expense side of things, you guys have kept it in a pretty tight range last couple of quarters. You mentioned some pending branch consolidation near-term, longer-term plan. So Tom, I was wondering if you could give us a sense for how the back half of the year is shaping up?\nAnd then, longer term, as you start thinking about 2022 and those additional branch consolidations, what type of kind of core expense rate you're anticipating and an ability to achieve positive operating leverage?",
+        "KG":"['operating margin', 'adjusted ebitda', 'operating earnings', 'operating income', 'cash flow', 'operating profit', 'gross margin', 'efficiency ratio', 'effective tax rate', 'income statement', 'organic growth', 'profit margin', 'overhead ratio', 'tax rate', 'ebitda margin', 'operating ratio', 'operating ebitda']",
+        "Answer":"I mean, I think the run-rate for the back half of the year is going to stay pretty consistent. And excluding the provisions for credit losses on off balance sheet commitments about $60 million to $61 million a quarter and actually going forward.\nI don't know that we'd see a dramatic decrease, because I think we're going to take those expense savings and invest them internally in processes that give us greater ability to pull through more revenue. So I think that money will get spent regardless. But hopefully we get positive operating leverage through revenue generation by investing that wisely.",
+        "Answer(len)":101,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI just wanted to -- good morning, guys. Just on the expense side of things, you guys have kept it in a pretty tight range last couple of quarters. You mentioned some pending branch consolidation near-term, longer-term plan. So Tom, I was wondering if you could give us a sense for how the back half of the year is shaping up?\nAnd then, longer term, as you start thinking about 2022 and those additional branch consolidations, what type of kind of core expense rate you're anticipating and an ability to achieve positive operating leverage?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, good morning. On the expense side, we've taken a disciplined approach to managing our costs, and we've been able to keep them in a tight range over the last few quarters. We're committed to maintaining this discipline as we move through the back half of the year. We do have some pending branch consolidations planned in the near term, which will have a modest impact on our expenses. However, we anticipate that these consolidations will be offset by other cost-saving initiatives that we have in place.\n\nAs we look longer term to 2022, we expect to see a more significant impact on our expenses from the additional branch consolidations that we have planned. We're still finalizing the details of these consolidations, but we anticipate that they will result in a reduction in our core expense rate. This, combined with our continued focus on cost control, should allow us to achieve positive operating leverage in 2022.\n\nWe believe that these branch consolidations are a necessary step to improve our efficiency and profitability. They will allow us to better serve our customers and provide them with the best possible banking experience. We're confident that these changes will position us for long-term success.",
+        "Response Without KG(len)":201,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI just wanted to -- good morning, guys. Just on the expense side of things, you guys have kept it in a pretty tight range last couple of quarters. You mentioned some pending branch consolidation near-term, longer-term plan. So Tom, I was wondering if you could give us a sense for how the back half of the year is shaping up?\nAnd then, longer term, as you start thinking about 2022 and those additional branch consolidations, what type of kind of core expense rate you're anticipating and an ability to achieve positive operating leverage?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'adjusted ebitda', 'operating earnings', 'operating income', 'cash flow', 'operating profit', 'gross margin', 'efficiency ratio', 'effective tax rate', 'income statement', 'organic growth', 'profit margin', 'overhead ratio', 'tax rate', 'ebitda margin', 'operating ratio', 'operating ebitda']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"On the expense side, we've managed to keep it under control for the last few quarters. In the near term, we plan to consolidate some branches, which may lead to some cost savings.\n\nFor 2022, we anticipate further branch consolidations, which should allow us to achieve a more efficient cost structure. This will lead to improved operating leverage and profitability.\n\nWe are committed to improving our efficiency and maintaining a competitive cost structure. We believe these efforts will enable us to deliver sustainable growth and enhance shareholder value.",
+        "Response With KG(len)":88,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating leverage"
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "operating leverage"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

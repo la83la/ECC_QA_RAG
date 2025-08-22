@@ -1,0 +1,38 @@
+[
+    {
+        "Question":"Good morning. Thanks for taking my question and congrats on the results. Wanted to ask about the dividend, how you arrive to the $0.20, which is what you were distributing pre-pandemic. Is it related to kind of a free cash flow generation, free cash flow estimate? I know before, I think it was around a 30% payback ratio.\nJust a little bit more color in terms of how you were able to announce that positive result. Thanks.",
+        "KG":"['interest expense', 'net cash']",
+        "Answer":"We are firm believers of simplicity of the communication. So historically, the company has delivered $0.20 per share per quarter. And that was kind of a number that was baked into the expectations of the capital market. If you look at the stock price today, that represents something north of 2% of yield on an annualized basis, 2.5% today.\nHopefully, the yield is going to go down as the stock price potentially may increase down the road. But having said that, I think this is kind of more or less in line with similar cohort companies in our peer group. When you look at the S&P 500 dividend payout statistics as well as across the different sub industries in our pleasure and entertainment, a large cohort. In any case, Chad, we will provide more insights into our capital allocation plan next week at the investor day.",
+        "Answer(len)":146,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Thanks for taking my question and congrats on the results. Wanted to ask about the dividend, how you arrive to the $0.20, which is what you were distributing pre-pandemic. Is it related to kind of a free cash flow generation, free cash flow estimate? I know before, I think it was around a 30% payback ratio.\nJust a little bit more color in terms of how you were able to announce that positive result. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning, and thank you for your question. I am delighted to provide some context behind our decision to reinstate the dividend to $0.20 per share, which was our pre-pandemic rate.\n\nWe are committed to returning value to our shareholders, and this dividend increase reflects the solid financial performance we have seen in recent quarters. Our decision is based on several factors, including our strong cash flow generation, improving profitability, and a healthy financial position.\n\nOur cash flow from operations has shown steady growth, and we expect this trend to continue in the coming years. This strong cash generation provides us with the flexibility to invest in our business while also returning capital to shareholders.\n\nOur profitability has also improved significantly. Our cost optimization initiatives and focus on innovation have helped us to expand our margins and generate higher profits. This increased profitability has allowed us to allocate more resources to shareholder dividends.\n\nFinally, our financial position remains strong. We have a solid balance sheet with low debt levels and ample liquidity. This financial strength gives us the confidence to reinstate the dividend and maintain it over the long term.\n\nWe believe that our decision to increase the dividend is a prudent and sustainable one. It reflects our commitment to returning value to shareholders while also maintaining a strong financial position and investing in our business for future growth.",
+        "Response Without KG(len)":229,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Thanks for taking my question and congrats on the results. Wanted to ask about the dividend, how you arrive to the $0.20, which is what you were distributing pre-pandemic. Is it related to kind of a free cash flow generation, free cash flow estimate? I know before, I think it was around a 30% payback ratio.\nJust a little bit more color in terms of how you were able to announce that positive result. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. We are pleased to announce the reinstatement of our dividend at $0.20 per share, which is the same level we distributed prior to the pandemic. This decision was made after careful consideration of several factors, including our strong cash flow generation and our commitment to returning value to our shareholders.\n\nIn recent quarters, we have experienced a significant increase in our free cash flow, which has allowed us to reduce our debt and invest in our business. As a result, we believe that we are now in a position to resume dividend payments without compromising our financial stability.\n\nThe dividend payout ratio, which is the percentage of our net income that we distribute as dividends, will be approximately 30%. This is a sustainable level that will allow us to continue to invest in our business and grow our earnings per share over time.\n\nWe believe that reinstating our dividend is a positive step for our company and our shareholders. It demonstrates our confidence in the future and our commitment to creating long-term value.",
+        "Response With KG(len)":178,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital market",
+            "yield on",
+            "capital allocation",
+            "peer group",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "capital market",
+            "yield on",
+            "capital allocation",
+            "peer group",
+            "as well"
+        ],
+        "Answer Found Words(len)":5
+    }
+]

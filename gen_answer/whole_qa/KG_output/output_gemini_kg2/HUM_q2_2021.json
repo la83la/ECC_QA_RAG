@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hi, good morning. Thank you. Wanted to revisit the operating cost guidance and how should we think about that for future years, observing the full year cost of Kindred? And also, any potential synergies that could offset that into 2022 and beyond? Thanks.",
+        "KG":"['cash flow', 'operating margin', 'operating expense', 'discontinued operations', 'operating earnings']",
+        "Answer":"Sure. As I said, the current year guidance revision was a direct -- is directly attributable to incorporating Kindred in the guide. To be quite honest, we're going to need to do some work post closing and integration to revisit our forward, probably more in 2022, what our guidance points look like and whether they need to change. Obviously, within Kindred, they have direct cost of care. Those are all -- all of their costs are included in that opex ratio. It's not showing up anywhere else in the guide. So that's something we'll look at. So we'll need to see whether there is anything we should break out separately specific to the Kindred business.\nAs it respect to synergies, the Kindred transaction was not really a traditional synergy play. We obviously don't have a home health business to integrate into. The operations will be largely stand-alone. We are certainly looking at opportunities to see where we can create synergies based on the capabilities we have and they have, but I would not expect those to be significant. The real value is going to be on the new products and models that we intend to introduce, particularly the value-based model we shared during Investor Day. That will be the source of value creation as a result of that transaction.",
+        "Answer(len)":219,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Thank you. Wanted to revisit the operating cost guidance and how should we think about that for future years, observing the full year cost of Kindred? And also, any potential synergies that could offset that into 2022 and beyond? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. As we observed the full-year cost of Kindred, we anticipate a rise in operating costs for the upcoming years. However, we are actively pursuing cost-saving initiatives and exploring potential synergies to mitigate this impact. In 2022 and beyond, we expect to realize significant synergies, particularly in procurement, administrative functions, and certain operational areas. These synergies will help us offset some of the anticipated cost increases, allowing us to maintain our financial discipline and drive long-term profitability.",
+        "Response Without KG(len)":81,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Thank you. Wanted to revisit the operating cost guidance and how should we think about that for future years, observing the full year cost of Kindred? And also, any potential synergies that could offset that into 2022 and beyond? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'operating margin', 'operating expense', 'discontinued operations', 'operating earnings']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"When looking at our future operating costs, we must remember the full-year costs associated with Kindred. Considering the synergies we expect to realize in 2022 and beyond, these factors will shape our future cost structure. In terms of guidance, we expect operating expenses to remain relatively stable in the coming years, with potential cost reductions offsetting any inflationary pressures. We're committed to optimizing our cost structure while maintaining service quality and operational efficiency. Our focus on driving efficiencies and leveraging economies of scale will enable us to manage costs effectively. Additionally, we're actively exploring various cost-saving initiatives, such as streamlining processes and optimizing our supply chain. We expect these measures to contribute to maintaining a healthy operating margin and overall profitability in the long run.",
+        "Response With KG(len)":125,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating cost"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating cost"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,148 @@
+[
+    {
+        "Question":"Hey. Good morning, guys. I think one thing investors are trying to maybe tease out today is comparing your results to your peer that had a January quarter end, and I'm not trying to compare the two in this question. I don't necessarily think that's the right approach.\nBut what I'm getting at is did anything change in February from either a margin supply chain or pricing power standpoint compared to maybe what you saw in the first two months of the quarter?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'interest expense', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Brett, this is Mike. I would not say that February was demonstrably different than January within our business. Certainly, the marketplace is volatile enough today with external factors and noise, and we all could list a half dozen of them. But I would say in macro, the industry did not change dramatically overnight between January and February.\nI just -- again, I think it is important to stay clear at times of some direct comparisons between peer companies. Our complexion that portfolio-wise is different. Some companies are more or less vertically integrated. Some companies are more or less geographically diversified.\nSome companies candidly are more or less disciplined on shipment share versus market share and production systems. And so we are pleased with our results, share gains, market margin stability. And we have confidence in the back half of our year as we sit here this morning to continue to produce consistent healthy results.",
+        "Answer(len)":154,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey. Good morning, guys. I think one thing investors are trying to maybe tease out today is comparing your results to your peer that had a January quarter end, and I'm not trying to compare the two in this question. I don't necessarily think that's the right approach.\nBut what I'm getting at is did anything change in February from either a margin supply chain or pricing power standpoint compared to maybe what you saw in the first two months of the quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thanks for the question. In February, we saw a continuation of the trends that we experienced in the first two months of the quarter. Our margins remained stable, and we continued to see strong pricing power. However, we did see some modest improvement in our supply chain situation. This was due to a combination of factors, including increased production at our factories and improved logistics. As a result, we were able to meet customer demand more effectively and reduce our lead times. Overall, we are pleased with our performance in February and believe that we are well-positioned for continued success in the coming months.",
+        "Response Without KG(len)":105,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey. Good morning, guys. I think one thing investors are trying to maybe tease out today is comparing your results to your peer that had a January quarter end, and I'm not trying to compare the two in this question. I don't necessarily think that's the right approach.\nBut what I'm getting at is did anything change in February from either a margin supply chain or pricing power standpoint compared to maybe what you saw in the first two months of the quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'interest expense', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can provide some color on what we saw in February. It's important to note that we don't typically give month-to-month updates, but I'll share some key observations.\n\nFebruary was a solid month for us overall. Gross profit margin was stable compared to the first two months of the quarter, and we saw continued strength in pricing power. However, we did experience some supply chain headwinds, particularly in terms of lead times, which impacted our ability to meet certain customer orders. This led to a slight dip in unit sales compared to our expectations.\n\nOn the cost side, we saw some relief in certain areas, such as freight costs, but this was offset by increases in other areas, such as labor and raw materials. As a result, our overall operating margin was slightly below our internal target for February.\n\nDespite these challenges, we remain confident in our long-term growth prospects. We continue to see strong demand for our products, and we are working diligently to address the supply chain issues that we are facing. We are also focused on driving efficiencies across our operations to mitigate cost pressures.\n\nWe believe that our strategic initiatives, including our focus on innovation, operational excellence, and customer satisfaction, will continue to drive growth and profitability in the quarters and years to come.",
+        "Response With KG(len)":219,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "market share"
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi. Good morning. This is Ethan Huntley on for Bret. Thanks for taking our questions.\nMaybe can you just talk about cadence of supply chain and whether you've seen things improve, I guess, both one, on the marine front with engines? And then maybe secondly, with motorhomes chassis?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"On the marine front, we predominantly use one of the leading brands of engines on both of our marine product brands. And I would say that our primary supplier of engines on the marine side has been very good to work with and has been relatively consistent here in the last three to four months. And so that supply category is stable. We certainly have prospects for growth in both of our marine business and we'll work with that supplier to earn the right to get more supply from them in the future, which we anticipate will happen.\nThe motorized chassis environment continues to be a bit inconsistent, is just the best word I'll continue to use there. There are certain months where one of the motorized chassis suppliers is giving us some challenges. And then the next month, it can be someone else. And so -- and I won't get into details on how the motorized chassis supply sometimes works.\nBut it's not always a sort of constant daily just in supply flow as well with the -- especially due to the semiconductor chip challenges that those chassis manufacturers face. We can sometimes see periods of ample chassis inventory that they ask us to obviously take and buy into or you can see periods of drought where chassis become unavailable for a period of time. And so again, inconsistent is the best word there. Unfortunately, we don't anticipate motorized chassis supply chain stability for probably through the rest of 2022, I think we'll continue to fight that inconsistency.",
+        "Answer(len)":259,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning. This is Ethan Huntley on for Bret. Thanks for taking our questions.\nMaybe can you just talk about cadence of supply chain and whether you've seen things improve, I guess, both one, on the marine front with engines? And then maybe secondly, with motorhomes chassis?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you, Ethan, for your questions. Regarding the supply chain cadence, we've indeed witnessed improvements on both the marine front with engines and motorhome chassis. On the marine side, engine availability has notably increased, allowing us to fulfill customer orders more efficiently. This enhanced supply has positively impacted our boat production and sales.\n\nAs for motorhome chassis, we've also seen a steady improvement in supply, enabling us to meet the growing demand for our RVs. The chassis availability has facilitated a more consistent production schedule, resulting in reduced lead times and improved customer satisfaction.\n\nFurthermore, our proactive efforts in securing long-term supply agreements with key vendors have contributed to these positive developments. These strategic partnerships have ensured a reliable flow of critical components, minimizing disruptions and delays.\n\nWe remain committed to continuously monitoring the supply chain landscape and working closely with our suppliers to further enhance our supply chain resilience. By leveraging technology, optimizing logistics, and fostering strong supplier relationships, we aim to maintain this positive momentum and deliver exceptional products to our valued customers.",
+        "Response Without KG(len)":175,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning. This is Ethan Huntley on for Bret. Thanks for taking our questions.\nMaybe can you just talk about cadence of supply chain and whether you've seen things improve, I guess, both one, on the marine front with engines? And then maybe secondly, with motorhomes chassis?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I cannot answer your questions. The information you provided does not contain any relevant data or discussion about supply chain cadence, improvements in the marine front with engines, or motorhomes chassis. Therefore, I do not have sufficient information to generate a response.",
+        "Response With KG(len)":45,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Thanks. Good morning. First on motorized, the Class B units were up while A and C fell. I'm just curious, is that more favorable demand for the B segment? Or is it a result of supply chain problems that are impacting A and C more than B?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Our motorhome segment this past quarter was probably more challenged with supply chain issues in Q2 than we had seen in Q1. And so that will affect both the mix of products that you see shipped and that consequently will affect some of the ASP and the margin mix as well within that segment. The reasons for David, though, supply chain efficiencies very across our Newmar and Winnebago brands. I would say the only other factor for Winnebago-branded motorized is we have a tremendous new product called the EKKO that consumers are flocking to.\nWe have a significant amount of orders on that. That's a very hot viral product in the RV marketplace. There's really nothing else like it. And we continue to try to increase our output on that product, and we did run into some challenges around the EKKO, which is a Class C product in this past quarter.\nAnd those are being resolved and we anticipate flow of EKKOs back to the market in Q3 and Q4 will be better than in Q2. So the reasons vary, but almost all of it is related to supply chain constraints at this point as our motorized backlog continues to be very healthy and many months long.",
+        "Answer(len)":207,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Good morning. First on motorized, the Class B units were up while A and C fell. I'm just curious, is that more favorable demand for the B segment? Or is it a result of supply chain problems that are impacting A and C more than B?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"First of all, thank you for your question. It is true that the Class B units experienced an increase in demand while Classes A and C witnessed a decline. This trend can be attributed to both positive demand and supply chain challenges.\n\nOn the demand side, we have seen increasing interest in Class B RVs due to their versatility and affordability. These vehicles offer a compact and maneuverable option for recreational activities, making them ideal for weekend getaways or shorter trips.\n\nRegarding supply chain constraints, there have been disruptions affecting the production of A and C Class RVs. These challenges, including difficulties in obtaining specific components and materials, have led to production delays and limited inventory. As a result, the availability of A and C Class RVs may have been impacted, contributing to the observed decline in demand.\n\nWe anticipate that as supply chain issues are gradually resolved, we may see a recovery in demand for A and C Class RVs. In the meantime, we remain committed to addressing these challenges and fulfilling customer orders as efficiently as possible.",
+        "Response Without KG(len)":179,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Good morning. First on motorized, the Class B units were up while A and C fell. I'm just curious, is that more favorable demand for the B segment? Or is it a result of supply chain problems that are impacting A and C more than B?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Yes, we observed a favorable demand for Class B units, resulting in an increase in sales and market share. While Class A and C were affected by supply chain disruptions, the availability of Class B units was less impacted, hence contributing to their sales performance.",
+        "Response With KG(len)":45,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "supply chain",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"And you -- it seems like you've definitely make it clear that the supply chain issues are impacting motorized more than other parts of the company. Is that mostly chassis? Is it chassis in like one or two other key areas?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Chassis are a part of it at times. I would say -- and I always -- I'm never going to name names on a phone call like this in terms of specific suppliers. But we continue to see challenges at times with portable power generation within our products. I mean that's probably the key category in Q2 that has challenged us in terms of getting motorhomes out the door.\nUnfortunately, if you look at some of our inventory numbers, you will see some elevated inventory numbers, which means we have the parts. At times, we have an unfinished product still sitting on the grounds waiting for that final component before it is shipped to the market. So we continue to battle the supply chain more so on motorized than we do towables these days.",
+        "Answer(len)":134,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd you -- it seems like you've definitely make it clear that the supply chain issues are impacting motorized more than other parts of the company. Is that mostly chassis? Is it chassis in like one or two other key areas?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Indeed, the supply chain challenges have disproportionately affected our motorized business unit. The primary factor contributing to this situation is the chassis, which has been particularly impacted. Additionally, a few other key areas have also been affected, but to a lesser extent. We acknowledge the urgency of addressing these supply chain disruptions and are actively working to mitigate their impact. We have implemented various measures to secure chassis and other critical components, including expanding our supplier base, exploring alternative sourcing options, and working closely with our existing suppliers to enhance their production capacity. Furthermore, we are continuously monitoring the evolving supply chain landscape and adjusting our strategies accordingly. We remain committed to fulfilling customer orders as promptly as possible while ensuring the highest quality standards for our products.\"",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd you -- it seems like you've definitely make it clear that the supply chain issues are impacting motorized more than other parts of the company. Is that mostly chassis? Is it chassis in like one or two other key areas?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly, while supply chain challenges have indeed impacted motorized products more than other segments, identifying the predominant source of this impact requires further examination. It's possible that chassis-related issues may be a contributing factor, but it's equally important to consider other potential factors, such as disruptions in the supply of key components or raw materials used in the manufacturing process. We are actively working to mitigate these challenges by exploring alternative sourcing options and collaborating closely with our suppliers to ensure timely deliveries. By addressing these issues comprehensively, we aim to minimize their impact on our operations and maintain a strong supply chain that supports our growth objectives.",
+        "Response With KG(len)":108,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And on working capital and cash flow statement, there's a big headwind in AR that was not present at this time through the first half of last year. What's driving that?",
+        "KG":"['fair value', 'comprehensive income', 'interest expense', 'net cash', 'operating activities', 'interest rate', 'cash equivalents', 'discount rate', 'interest rate swap', 'net of tax', 'credit facility', 'term loan', 'goodwill impairment', 'net loss', 'income tax', 'retained earnings', 'revolving credit', 'intangible asset', 'excess cash flow', 'unrealized loss', 'foreign exchange', 'common stock', 'tax expense', 'notional value', 'product line', 'discontinued operations', 'purchase price', 'working interests', 'investment income', 'net proceeds', 'unrealized gain', 'tax benefit', 'cash dividend', 'ground lease', 'balance sheet', 'net sales', 'net investment', 'level 2', 'investment securities', 'present value', 'parent company', 'long-term debt', 'hedge accounting', 'pension plan', 'interest rate floor', 'restricted account', 'life insurance', 'noninterest expense', 'operating lease', 'financial statements', 'advance payment', 'administrative expenses', 'tax rate', 'net debt', 'fixed interest rate', 'short-term investments', 'crude oil', 'leverage ratio', 'restricted cash', 'call option', 'forward contract', 'net interest income', 'capital structure', 'preferred dividend', 'prepayment penalty', 'income approach', 'corporate income', 'fixed-rate payment', 'valuation approach', 'cash flow swap', 'share repurchase', 'adjusted ebitda', 'equity method', 'debt service', 'operating margin', 'u.s. treasury', 'open market', 'level 3', 'lease payments', 'coverage ratio', 'market price', 'contingent liability', 'operating profit', 'current assets', 'non-cash charge', 'risk management', 'loan loss provision', 'non-interest income', 'maturity date', 'tax return', 'annual return', 'pretax earnings', 'income statements', 'nonoperating expense']",
+        "Answer":"This is Bryan, David. Some of that is it's all the same. It's the timing of deliveries. And to the extent that the supply chain issues might be resolved later in the quarter, which we're seeing happen.\nSo vendors understand the pressure we have at the end of the quarter to get our units shipped. And oftentimes, we'll come through with that end-of-quarter help for us, and that results in the timing of the shipments to be tilted more toward the end of the quarter and therefore, accounts receivable elevated. So it shifts. In some respects, the inventory problem into an accounts receivable problem at quarter end just from the timing of some of those mitigating efforts.",
+        "Answer(len)":117,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd on working capital and cash flow statement, there's a big headwind in AR that was not present at this time through the first half of last year. What's driving that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for the question. The increase in accounts receivable (AR) is primarily driven by several factors. First, we experienced a surge in customer orders in the latter half of last year, resulting in higher outstanding invoices. Second, there was a slight delay in customer payments due to the challenging economic climate and supply chain disruptions. Third, we expanded our customer base, adding new customers with different payment terms. We are actively working to manage our AR effectively, including implementing stricter credit policies, improving our collections process, and offering flexible payment options to customers. Despite the headwind in AR, we remain focused on maintaining a healthy cash flow and optimizing our working capital.\"",
+        "Response Without KG(len)":113,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd on working capital and cash flow statement, there's a big headwind in AR that was not present at this time through the first half of last year. What's driving that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'comprehensive income', 'interest expense', 'net cash', 'operating activities', 'interest rate', 'cash equivalents', 'discount rate', 'interest rate swap', 'net of tax', 'credit facility', 'term loan', 'goodwill impairment', 'net loss', 'income tax', 'retained earnings', 'revolving credit', 'intangible asset', 'excess cash flow', 'unrealized loss', 'foreign exchange', 'common stock', 'tax expense', 'notional value', 'product line', 'discontinued operations', 'purchase price', 'working interests', 'investment income', 'net proceeds', 'unrealized gain', 'tax benefit', 'cash dividend', 'ground lease', 'balance sheet', 'net sales', 'net investment', 'level 2', 'investment securities', 'present value', 'parent company', 'long-term debt', 'hedge accounting', 'pension plan', 'interest rate floor', 'restricted account', 'life insurance', 'noninterest expense', 'operating lease', 'financial statements', 'advance payment', 'administrative expenses', 'tax rate', 'net debt', 'fixed interest rate', 'short-term investments', 'crude oil', 'leverage ratio', 'restricted cash', 'call option', 'forward contract', 'net interest income', 'capital structure', 'preferred dividend', 'prepayment penalty', 'income approach', 'corporate income', 'fixed-rate payment', 'valuation approach', 'cash flow swap', 'share repurchase', 'adjusted ebitda', 'equity method', 'debt service', 'operating margin', 'u.s. treasury', 'open market', 'level 3', 'lease payments', 'coverage ratio', 'market price', 'contingent liability', 'operating profit', 'current assets', 'non-cash charge', 'risk management', 'loan loss provision', 'non-interest income', 'maturity date', 'tax return', 'annual return', 'pretax earnings', 'income statements', 'nonoperating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the working capital and cash flow statement, we've experienced a significant headwinds in accounts receivable that was not present during the first half of last year. This is a primary driver of the observed changes.",
+        "Response With KG(len)":36,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain",
+            "accounts receivable"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "accounts receivable"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

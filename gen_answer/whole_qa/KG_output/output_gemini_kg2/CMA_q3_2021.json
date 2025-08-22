@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Good morning. I wanted to follow-up on your interest rate sensitivity commentary to the extent that the Fed proceeds with tapering asset purchases come to an end by the middle of next year and we start to get some hikes, but the short end of the curve rises faster than the long end, such that we get some flattening. Is that scenario consistent with the non-parallel shift in rates that you highlight on slide 18? I just wanted to confirm that.",
+        "KG":"['interest expense', 'fixed income', 'net interest income', 'investment income', 'unrestricted cash', 'net investment', 'long-term debt', 'tender offer', 'term loan', 'cash flow', 'fair value', 'non-cash charge', 'investment management', 'variable annuity', 'pension plan', 'investment grade', 'interest rate swap', 'cost of debt', 'wholesale banking', 'short-term debt', 'non-interest income', 'insurance premium', 'parent company', 'fixed rate']",
+        "Answer":"Yeah. If we look at our modeling, it is an unparalleled shift and we do have long rates going up. They're not going up nearly at the same rate as short term rates, but they are up. So, and our scenario and baked into our interest sensitivity metrics that we quote in the deck. We do have a modest increase in long term rates, but most of the shift in terms of bps and dollar impact, of course, is tied to the short end.",
+        "Answer(len)":84,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. I wanted to follow-up on your interest rate sensitivity commentary to the extent that the Fed proceeds with tapering asset purchases come to an end by the middle of next year and we start to get some hikes, but the short end of the curve rises faster than the long end, such that we get some flattening. Is that scenario consistent with the non-parallel shift in rates that you highlight on slide 18? I just wanted to confirm that.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Good morning. Thank you for your question. Yes, the scenario you described is consistent with the non-parallel shift in rates that we highlighted on slide 18. In this scenario, the short end of the curve would rise faster than the long end, leading to a flattening of the yield curve. This would have a number of implications for our business. First, it would increase our funding costs, as we would have to pay higher interest rates on our borrowings. This could put pressure on our margins and profitability. Second, it could lead to a decrease in demand for our products and services, as higher interest rates would make it more expensive for customers to borrow money. Third, it could lead to an increase in volatility in our stock price, as investors would become more uncertain about the future earnings potential of our company.\n\nWe are closely monitoring the situation and taking steps to mitigate the potential impact of higher interest rates on our business. We are working to reduce our reliance on short-term borrowing and are exploring opportunities to extend the maturity of our debt. We are also working to improve our operating efficiency and reduce our costs. We believe that these actions will help us to weather the storm and emerge from this period of higher interest rates in a strong position.\"",
+        "Response Without KG(len)":223,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. I wanted to follow-up on your interest rate sensitivity commentary to the extent that the Fed proceeds with tapering asset purchases come to an end by the middle of next year and we start to get some hikes, but the short end of the curve rises faster than the long end, such that we get some flattening. Is that scenario consistent with the non-parallel shift in rates that you highlight on slide 18? I just wanted to confirm that.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'fixed income', 'net interest income', 'investment income', 'unrestricted cash', 'net investment', 'long-term debt', 'tender offer', 'term loan', 'cash flow', 'fair value', 'non-cash charge', 'investment management', 'variable annuity', 'pension plan', 'investment grade', 'interest rate swap', 'cost of debt', 'wholesale banking', 'short-term debt', 'non-interest income', 'insurance premium', 'parent company', 'fixed rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"No, that scenario is not consistent with the non-parallel shift in rates that we highlighted on slide 18. In a non-parallel shift, the short end of the curve rises faster than the long end, but the overall level of rates remains relatively unchanged. This is different from a scenario where the Fed raises rates, which would cause both the short and long ends of the curve to rise, leading to a flattening of the yield curve.",
+        "Response With KG(len)":76,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "short term",
+            "long term"
+        ],
+        "Answer Found Words":[
+            "short term",
+            "long term"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

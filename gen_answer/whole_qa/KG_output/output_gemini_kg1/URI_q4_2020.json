@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. Thanks, Jess. And then as a follow-up and it's a follow-up to the prior question on SG&A, which you covered pretty well, but I want to delve into bad debt what you called out in prepared remarks that you got that $15 million lower. That was impressive and I don't recall you calling out bad debt before. So, A, kind of what was happening in the fourth quarter and then, B, how does that play into the SG&A consideration in 2020? Thanks.",
+        "KG":"['gross margin']",
+        "Answer":"Sure. So that $15 million is actually, you could break that down. There's about $10 million of that $15 million is just better bad debt expense experience, right? Doing better on collections, the DSO coming down, just the actual bad debt activity that we had this quarter versus last year. $5 million of the $15 million is actually a change. We had a change in the accounting standard for revenue. That moved $5 million out of G&A and actually moved it up contra revenue, right? So that's actually a burden in OER.",
+        "Answer(len)":92,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks, Jess. And then as a follow-up and it's a follow-up to the prior question on SG&A, which you covered pretty well, but I want to delve into bad debt what you called out in prepared remarks that you got that $15 million lower. That was impressive and I don't recall you calling out bad debt before. So, A, kind of what was happening in the fourth quarter and then, B, how does that play into the SG&A consideration in 2020? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. I'm happy to provide more detail on bad debt. The $15 million decrease in bad debt expense in Q4 was primarily driven by two factors. First, we saw a significant improvement in our collections efficiency, which resulted in a reduction in the number of accounts that were written off as uncollectible. Second, we made some changes to our credit policies and procedures, which helped us to identify and mitigate risk more effectively.\n\nAs a result of these improvements, we expect to see continued reduction in bad debt expense in 2020. This will have a positive impact on our SG&A costs, as bad debt expense is included in that line item. We also expect to see some additional benefits from the changes we've made to our credit policies and procedures, such as improved customer satisfaction and increased sales.\n\nOverall, we're very pleased with the progress we've made in reducing bad debt expense. We believe that this is a sustainable trend that will benefit the company in the long run.",
+        "Response Without KG(len)":174,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks, Jess. And then as a follow-up and it's a follow-up to the prior question on SG&A, which you covered pretty well, but I want to delve into bad debt what you called out in prepared remarks that you got that $15 million lower. That was impressive and I don't recall you calling out bad debt before. So, A, kind of what was happening in the fourth quarter and then, B, how does that play into the SG&A consideration in 2020? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly. In the fourth quarter, we witnessed a commendable $15 million reduction in bad debt, which is a positive development for our financial performance. This improvement can be attributed to several proactive measures we implemented to strengthen our credit risk management processes. Firstly, we enhanced our underwriting criteria to ensure that we are extending credit to customers with a higher likelihood of repayment. Secondly, we implemented a more rigorous monitoring system to identify and address potential delinquencies early on. Lastly, we worked closely with our customers to provide customized payment plans that aligned with their financial situations, thus reducing the likelihood of defaults.\n\nAs a result of these initiatives, we expect to maintain a healthy level of bad debt expense in 2020. This, in turn, will contribute to our overall SG&A considerations for the year. We remain committed to managing our expenses prudently while continuing to invest in strategies that drive sustainable growth and profitability.",
+        "Response With KG(len)":155,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "bad debt"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "bad debt"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

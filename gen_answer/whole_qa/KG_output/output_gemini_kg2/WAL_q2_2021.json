@@ -1,0 +1,119 @@
+[
+    {
+        "Question":"Great. Thanks for the question. Maybe talking about the mortgage business little bit differently Dale. The proportion that you're holding on your balance sheet the proportion that you're holding on your balance sheet, around 17% and I think we all agree that's a great trade relative to buying up a bond at these levels. I'm interested in kind of where you see that taking away your comfort range is from that proportional piece of a loan book?",
+        "KG":"['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']",
+        "Answer":"Well, so I mean, I think I first want to address this from our interest rate risk profile. So we have a very naturally asset sensitive balance sheet compared to most. C&I loans are a big piece of what we've got. Even some of the securities we've been purchasing have a variable rate element to them. And then our funding structure 48% DDA is very low in terms of CDs. And the administered rate category is like money markets are our client relationships. And I think they're going to have lower than kind of mean beat what you'd see.\nSo we start from a position that we can tolerate higher levels of residential. We've been below the peer group for a longtime which I'm going to hang it about 30% now at 17%, it has moved up significantly obviously. And I think we're going to go to that 30% number and kind of see where we are. And I think we see a lot of opportunity in front of us in terms of improving yield. These are in low risk credit rates and with the deposit growth we can kind of do this. And this can -- but I do think it's not going to be as sharply climbing as it certainly did this last quarter. We are seeing increased breadth in terms of credit demand we believe. And so I think we're going to see a little more balanced growth prospectively, but yeah, we're going to be moving up to 30%.",
+        "Answer(len)":252,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks for the question. Maybe talking about the mortgage business little bit differently Dale. The proportion that you're holding on your balance sheet the proportion that you're holding on your balance sheet, around 17% and I think we all agree that's a great trade relative to buying up a bond at these levels. I'm interested in kind of where you see that taking away your comfort range is from that proportional piece of a loan book?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"As we navigate the evolving landscape of the mortgage industry, maintaining a prudent balance between holding loans on our balance sheet and selling them in the secondary market is a key consideration. Our current strategy involves retaining approximately 17% of the originated loans. This approach provides us with a favorable trade-off compared to purchasing bonds at the prevailing interest rates.\n\nWhile this strategy has served us well, we continuously assess our comfort range and monitor various factors that may impact our decision-making process. Should market conditions shift significantly, we may adjust the proportion of loans we retain on our balance sheet. Our primary objective is to optimize our risk management and ensure the long-term sustainability of our mortgage business.\n\nOur approach allows us to mitigate interest rate risk, as we are not subject to the same level of fluctuations as investors who purchase bonds. Additionally, we can more effectively manage credit risk by maintaining control over the underwriting process and servicing of the loans.\n\nBy retaining a portion of the loans, we also have the opportunity to generate additional revenue through servicing fees and potential future loan modifications. This strategy aligns with our goal of providing comprehensive mortgage solutions to our customers while maintaining a healthy balance sheet.\n\nWe recognize the dynamic nature of the mortgage market and remain committed to adapting our strategy as necessary to address changing conditions. Our focus is on delivering consistent performance, preserving asset quality, and ensuring the long-term success of our mortgage business.",
+        "Response Without KG(len)":249,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks for the question. Maybe talking about the mortgage business little bit differently Dale. The proportion that you're holding on your balance sheet the proportion that you're holding on your balance sheet, around 17% and I think we all agree that's a great trade relative to buying up a bond at these levels. I'm interested in kind of where you see that taking away your comfort range is from that proportional piece of a loan book?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the proportion of mortgage loans we retain on our balance sheet, we aim to maintain a balance that optimizes risk and return. Currently, we hold around 17% of our loans, which allows us to capture attractive yields while managing credit risk.\n\nAs for the comfort range for this proportion, it's influenced by several factors, including overall market conditions, the performance of our loan portfolio, and our capital and liquidity requirements. We continuously monitor these factors and adjust our retention strategy accordingly.\n\nOur goal is to strike a balance that enables us to deliver sustainable growth and profitability while maintaining a strong financial position and prudent risk management practices.",
+        "Response With KG(len)":109,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+            "interest rate",
+            "peer group"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "interest rate",
+            "peer group"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Great. And then if I could just sneak in a housekeeping. I think when you announced AmeriHome you talked about the tax rate maybe going up 100 basis points, so looking for a little guidance on there. And then the card income was strong this quarter. I'm wondering if that's a, if that's a run rate? Thanks.",
+        "KG":"['effective tax rate', 'income tax', 'tax expense', 'tax benefit', 'operating income', 'operating margin', 'cash flow', 'interest expense', 'operating profit', 'foreign exchange', 'operating earnings', 'deferred income tax', 'book value', 'economic value', 'operating expense', 'tax liability', 'tax credit', 'net investment', 'deferred tax liability', 'restructuring charge', 'fixed income', 'gross margin', 'corporate tax', 'investment income', 'business insurance', 'deferred tax asset', 'present value', 'non-gaap earnings', 'run rate', 'tax return', 'operating loss', 'tax charge', 'deferred tax', 'non - gaap income', 'adjusted ebitda', 'pro forma', 'noninterest expense', 'ebitda margin']",
+        "Answer":"So on the tax rate, I think -- I am expecting that number to ebb up a little bit from where we are at 2019. I think it's -- I can see 19%, I think it's -- I could see it climbing closer to 20%. The card income there has been kind of a difference in activity versus really a P card. I don't know that I would expect that to extrapolate from there but I think business levels are getting better.",
+        "Answer(len)":82,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then if I could just sneak in a housekeeping. I think when you announced AmeriHome you talked about the tax rate maybe going up 100 basis points, so looking for a little guidance on there. And then the card income was strong this quarter. I'm wondering if that's a, if that's a run rate? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address those questions. Regarding the tax rate, when we announced AmeriHome, we anticipated a potential increase of 100 basis points. However, the actual impact may vary depending on various factors. We'll continue to monitor the situation and provide updates as necessary.\n\nAs for the card income, we've indeed experienced solid performance in this area during the recent quarter. While it's encouraging, it's important to note that seasonality and other factors can influence card income over time. Therefore, it may not be appropriate to project the current level of card income as a fixed run rate. We'll continue to evaluate and adjust our strategies to optimize card income while maintaining prudent risk management.\n\nIf you have any further questions, please don't hesitate to ask.",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then if I could just sneak in a housekeeping. I think when you announced AmeriHome you talked about the tax rate maybe going up 100 basis points, so looking for a little guidance on there. And then the card income was strong this quarter. I'm wondering if that's a, if that's a run rate? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['effective tax rate', 'income tax', 'tax expense', 'tax benefit', 'operating income', 'operating margin', 'cash flow', 'interest expense', 'operating profit', 'foreign exchange', 'operating earnings', 'deferred income tax', 'book value', 'economic value', 'operating expense', 'tax liability', 'tax credit', 'net investment', 'deferred tax liability', 'restructuring charge', 'fixed income', 'gross margin', 'corporate tax', 'investment income', 'business insurance', 'deferred tax asset', 'present value', 'non-gaap earnings', 'run rate', 'tax return', 'operating loss', 'tax charge', 'deferred tax', 'non - gaap income', 'adjusted ebitda', 'pro forma', 'noninterest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding the tax rate, when we initially announced AmeriHome, we anticipated a potential increase of 100 basis points. However, it's important to note that this estimation was based on specific assumptions and may be subject to change. As the situation evolves, we will provide updated guidance on this matter.\n\nNow, let's address the card income. The strong performance we witnessed this quarter is driven by several factors. We have seen increased customer spending, strategic marketing initiatives, and the expansion of our cardholder base. While it's too early to project this as a definite run rate, we are encouraged by the positive trends and believe that the card business remains a significant growth driver for us.",
+        "Response With KG(len)":116,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "tax rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "tax rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay, that's helpful. And then just one last one on AmeriHome origination and you said the run rate now is 12% to 13%, up from 7%. I think historically or previously you had mentioned that that number could go as high as 20%. And it doesn't really sound like the non-Q1 component is really ramping up the add. So as that ramps up, is that going to go through the production and increase of the gain on sale volume, is more of that going to be portfolioed in the near term and then kind of corollary to that if you can just talk about where the revenue yield that were put on the books today are and where those can go once you start bringing down some of the non-Q1 paper?",
+        "KG":"['operating margin', 'operating income', 'market value', 'gross margin', 'bridge loan', 'adjusted ebitda', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Yeah. So I mean the primary goal of increasing or broadening what they're buying is to give the bank another channel of growth in residential with again low LTV, better yielding -- better yielding assets. So AmeriHome for the most part now has generated product that we like the business. But we'd like it going to the GSEs because the yields aren't necessarily high enough for what we think the best kind of risk adjusted returns would be. And so -- but they add that in, we'll be able to pick up even more from AmeriHome to kind of put on our balance sheet. I think that number is going to be around 3% what we can do kind of going forward.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, that's helpful. And then just one last one on AmeriHome origination and you said the run rate now is 12% to 13%, up from 7%. I think historically or previously you had mentioned that that number could go as high as 20%. And it doesn't really sound like the non-Q1 component is really ramping up the add. So as that ramps up, is that going to go through the production and increase of the gain on sale volume, is more of that going to be portfolioed in the near term and then kind of corollary to that if you can just talk about where the revenue yield that were put on the books today are and where those can go once you start bringing down some of the non-Q1 paper?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding AmeriHome origination, we've witnessed a significant increase in the run rate from 7% to 12%-13%. While we've previously mentioned the potential to reach 20%, the non-Q1 component isn't contributing significantly to this rise. As this component expands, we anticipate an increase in gain on sale volume. However, in the near term, a portion of this volume may be held in portfolio. The revenue yields on the books today are competitive. As we reduce the non-Q1 paper over time, we expect these yields to improve further.",
+        "Response Without KG(len)":86,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, that's helpful. And then just one last one on AmeriHome origination and you said the run rate now is 12% to 13%, up from 7%. I think historically or previously you had mentioned that that number could go as high as 20%. And it doesn't really sound like the non-Q1 component is really ramping up the add. So as that ramps up, is that going to go through the production and increase of the gain on sale volume, is more of that going to be portfolioed in the near term and then kind of corollary to that if you can just talk about where the revenue yield that were put on the books today are and where those can go once you start bringing down some of the non-Q1 paper?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'market value', 'gross margin', 'bridge loan', 'adjusted ebitda', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"AmeriHome origination has seen a significant increase in its run rate, from 7% to 12-13%. While the non-Q1 component is not ramping up at the moment, we anticipate that as it does, the gain-on-sale volume will increase through production. In the near term, however, a larger portion may be held in portfolio. Currently, revenue yields on the books are at a certain level, but they have the potential to improve as we introduce more non-Q1 paper.",
+        "Response With KG(len)":76,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "net interest"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "net interest"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Thanks. Good morning. I will wait for mortgage for a second, just what kind of -- ask about the credit linked notes for a moment, obviously as part of that transaction you freed up a good amount of risk based capital and sector capacity for lending. I just wonder if you would draw a direct line to that capacity as it the cross sell opportunities into AHMS whereas clients are increasing the warehouse business or would you think of it more holistically is just creating additional capacity for wherever those higher risk, risk weighted assets come from?",
+        "KG":"['book value']",
+        "Answer":"Yeah I think it's more holistic in terms of what that is. I mean again we're focused on generating strong risk adjusted returns. The warehouse space is one that not just us, but I think the industry's experience from a credit perspective has been very strong. The credit linked note does strengthen the credit quality of the bank and provides more insulation to it. We have somebody who's now on a first loss position not us if there's any losses within that portfolio. So we do get a relief on the unlike you mentioned the risk weighted assets.\nI think it's warranted because somebody else away from us an investor has first loss or anything that happens there. So in that sense we're a stronger credit profile. But if -- what we look at is gosh now RWA is lower we can continue to grow. It's from a shareholder perspective it's much cheaper to do the credit link note than it is to issue shares on the ATM that's obviously a substitute alternative to get there. And it reinforces the value of that business line because we can have a direct method to support the capital needs from there that is significantly less expensive than the returns that we get from our clients.",
+        "Answer(len)":213,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Good morning. I will wait for mortgage for a second, just what kind of -- ask about the credit linked notes for a moment, obviously as part of that transaction you freed up a good amount of risk based capital and sector capacity for lending. I just wonder if you would draw a direct line to that capacity as it the cross sell opportunities into AHMS whereas clients are increasing the warehouse business or would you think of it more holistically is just creating additional capacity for wherever those higher risk, risk weighted assets come from?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. The credit-linked notes transaction provided us with a substantial boost in risk-based capital and sector capacity for lending. This, in turn, creates more opportunities for cross-sell into AHMS, as clients expand their warehouse business. However, it is important to note that we do not view this transaction solely in terms of its impact on AHMS. Rather, we see it as a strategic move that will allow us to increase lending across the board, regardless of the source of the higher-risk, risk-weighted assets. In other words, we are taking a holistic approach to capital allocation and are committed to deploying it where it can generate the strongest returns for our shareholders.",
+        "Response Without KG(len)":115,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Good morning. I will wait for mortgage for a second, just what kind of -- ask about the credit linked notes for a moment, obviously as part of that transaction you freed up a good amount of risk based capital and sector capacity for lending. I just wonder if you would draw a direct line to that capacity as it the cross sell opportunities into AHMS whereas clients are increasing the warehouse business or would you think of it more holistically is just creating additional capacity for wherever those higher risk, risk weighted assets come from?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['book value']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the credit-linked notes transaction freed up risk-based capital and sector capacity for lending, it's essential to note that we view this as a holistic opportunity rather than directly linking it to cross-sell opportunities into AHMS or any specific business line. The additional capacity created is not exclusive to higher risk, risk-weighted assets but provides flexibility to allocate capital and resources where they are most needed and beneficial for the company's overall growth and diversification.",
+        "Response With KG(len)":75,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "run rate"
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

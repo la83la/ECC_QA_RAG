@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. Okay and one last thing on the supply chain issues, what would you say are the top two or three things that are the most pricing at this point?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"This is David. Its a mixed bag. Its different from market-to-market. So I cant really tell you that its one category or the other, but were seeing what Id call spotty supply chain in each one of our markets. And so overall, I dont think its just one thing.",
+        "Answer(len)":49,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Okay and one last thing on the supply chain issues, what would you say are the top two or three things that are the most pricing at this point?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Regarding our supply chain challenges, we've been diligently working to navigate the complexities and minimize their impact. The top three factors that continue to exert the most pressure on our pricing are:\n\n1. Persistent Raw Material Costs: The escalating costs of essential raw materials used in our products have had a profound impact. Despite our efforts to secure favorable terms and explore alternative suppliers, the global supply-demand dynamics have resulted in persistent cost increases.\n\n2. Freight and Logistics Disruptions: The ongoing disruptions in global freight and logistics networks have led to increased transportation costs and unpredictable delivery schedules. The scarcity of containers, port congestion, and escalating fuel prices have compounded the challenges and added to our overall supply chain expenses.\n\n3. Labor Market Dynamics: The competitive labor market has resulted in higher labor costs, particularly in regions where we have manufacturing and distribution facilities. We have taken steps to optimize our workforce and improve operational efficiency, but these factors have nevertheless contributed to our pricing adjustments.",
+        "Response Without KG(len)":167,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Okay and one last thing on the supply chain issues, what would you say are the top two or three things that are the most pricing at this point?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the supply chain issues, the top concerns impacting pricing are the increase in purchase prices, particularly for raw materials and components, coupled with elevated holding costs as a result of longer lead times and potential inventory obsolescence. These factors are putting pressure on our gross profit margin.",
+        "Response With KG(len)":48,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Okay and in China, coal prices have really elevated there. In general, are higher coal tar prices good for Cabot in China because of whatever raw material differentials you have and low coal tar prices tend on the margin to be tougher for your pricing or your margins. Is that generally true or no?",
+        "KG":"['operating profit', 'operating margin', 'gross margin', 'organic growth', 'gross profit']",
+        "Answer":"Yep, I think you've got it right, Jeff. I think there's two factors here, there's sort of absolute price and then there is direction of price. So let me try to talk through both of those. I think with respect to absolute price, you're right, coal tar prices because of the whole coal chemicals train has moved up in pricing. So the absolute prices are higher and in general we would prefer that because what that means is that the Chinese carbon black producers do not have much of an arb relative to global fuel oil prices to then export out of China because it's just the economics simply don't work and I would say right now while that arb in some years past has been open and therefore flows of carbon black out of China has been more pronounced, that arb is decidedly closed right now because of that. So there is sort of absolute price point number one.\nAbsolute price point number two would be in general, we make more profitability -- higher levels of profitability when feedstock prices are higher because our yield investments in energy recovery are generally linked to that fuel price and so I think that flows through. Now the thing to manage in China is really the direction of travel on pricing because it is a spot market and so what you'll see is when prices are rising, then we will price and see benefits a little bit ahead of the flow through on our P&L as we've experienced this year and the same is true then when it moves down is that you would see market prices adjust a little faster than the flow-through of inventory and you'd see it a little bit on the negative side. So it's really the direction of travel would impact us in a short-term way with those factors, but in general, stability at a marginally higher level is best for our business.",
+        "Answer(len)":326,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay and in China, coal prices have really elevated there. In general, are higher coal tar prices good for Cabot in China because of whatever raw material differentials you have and low coal tar prices tend on the margin to be tougher for your pricing or your margins. Is that generally true or no?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. In China, elevated coal prices can have a favorable impact on Cabot's performance. Our business model involves using coal tar as a raw material for carbon black production. When coal prices increase, so do the prices of coal tar. This dynamic often leads to an increase in the price of carbon black, allowing us to maintain healthy margins.\n\nHowever, it's important to note that the relationship between coal prices and our margins is not linear. If coal prices rise excessively, it can disrupt the market dynamics and potentially lead to a decline in demand for carbon black. This can put pressure on our pricing and margins. Therefore, while higher coal prices can generally benefit Cabot in China, we closely monitor the market conditions to ensure a balanced approach.",
+        "Response Without KG(len)":129,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay and in China, coal prices have really elevated there. In general, are higher coal tar prices good for Cabot in China because of whatever raw material differentials you have and low coal tar prices tend on the margin to be tougher for your pricing or your margins. Is that generally true or no?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'gross margin', 'organic growth', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Generally, higher coal tar prices have a positive impact on Cabot's performance in China. This is because the company benefits from favorable raw material differentials. In such instances, the cost of raw materials increases at a slower rate compared to the increase in selling prices. As a result, Cabot's gross profit and operating margin tend to improve. On the other hand, when coal tar prices are low, it can put pressure on Cabot's pricing and margins, potentially leading to lower profitability.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "spot market"
+        ],
+        "Answer Found Words":[
+            "spot market"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, just one quick question, you mentioned free cash flow conversion is obviously being hurt by higher oil costs. I was just thinking if you think about over the long-term, what's the goal or how should we think about what free cash flow conversion should be?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Yeah, I mean I think really if you look at the oil movements, those are the single biggest things that or factor that will drive cash flow generation and over a very long period of time that oil price volatility has largely balanced out over a very long period of time. The net change in in dollar investment in working capital has been remarkably close to zero over a very long period of time. And we've got the balance sheet to deal with that inflation, deflation of the flat oil price. So you ought to think about operating cash flow as strong EBITDA minus some increase in working capital that is growth related simply volume and growth related, but that should drive strong operating cash flows if the earnings should flow through and generate strong operating cash flow.\nAnd then with respect to free cash flow, it's a question of where our capex is and we've got a philosophy here of of trying to -- capital allocation philosophy of of roughly reinvesting about half of our discretionary free cash flow and growth and about half returned to shareholders and over time that's been a reasonable way to look at it and so I think that's -- those are the factors but I think the working capital one, Dan, is the thing that can distort in a short period of time but over a very long -- over a longer period of time it's been remarkably not an issue and we've got the balance sheet to deal with that.",
+        "Answer(len)":258,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, just one quick question, you mentioned free cash flow conversion is obviously being hurt by higher oil costs. I was just thinking if you think about over the long-term, what's the goal or how should we think about what free cash flow conversion should be?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address that. Over the long term, our goal is to achieve a free cash flow conversion rate of 100% or more. This means that we expect to generate at least $1 of free cash flow for every $1 of net income we earn. We believe that this is a sustainable target that is achievable through a combination of disciplined cost management and strategic investments in growth initiatives.\n\nWhile oil costs can impact our free cash flow conversion in the short term, we are confident that our long-term strategy will allow us to overcome these challenges and deliver strong results for our shareholders. We are committed to maintaining a strong financial position and returning value to our shareholders through dividends and share repurchases.",
+        "Response Without KG(len)":127,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, just one quick question, you mentioned free cash flow conversion is obviously being hurt by higher oil costs. I was just thinking if you think about over the long-term, what's the goal or how should we think about what free cash flow conversion should be?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's address the question regarding free cash flow conversion and our long-term goals. \n\nFirstly, it's important to acknowledge that higher oil costs have indeed impacted our free cash flow conversion. However, we remain committed to maintaining a solid financial position and driving long-term value for our shareholders. \n\nIn terms of our long-term goals for free cash flow conversion, we aim to achieve a sustainable and efficient level that supports our strategic investments and growth initiatives. Our objective is to generate sufficient cash flow to cover capital expenditures, reduce debt, and return value to shareholders through dividends and share repurchases. Ultimately, we strive for a free cash flow conversion rate that aligns with our overall financial strategy and allows us to navigate various market conditions while maintaining a strong balance sheet.\n\nThank you for your question.",
+        "Response With KG(len)":136,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "cash flow"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

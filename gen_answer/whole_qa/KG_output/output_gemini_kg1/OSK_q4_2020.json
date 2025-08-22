@@ -1,0 +1,114 @@
+[
+    {
+        "Question":"Hi. Thanks. Good morning. This is Brendan on for Seth. I'd like to ask about access. Was there any change in kind of the competitive landscape in the quarter, given the lower demand, competitors maybe giving pricing concessions to drive market share? Or just anything sort of out of the normal for how the competitive landscape shaped up?",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Thanks for the question. This is John. So on the pricing front, we've maintained a positive price\/cost equation for the year. We're very careful and very disciplined in how we manage our pricing. We are the market leader and we'll stay disciplined. We have not had a problem staying disciplined as we've gone throughout this significant downturn. So we think that, that's a very positive thing. Of course, we got a strong balance sheet. Mike talked about that. We -- all the inventory that we have is good current inventory. We're not in any kind of a forced selling position. So we expect to continue to manage this in the same way going forward.",
+        "Answer(len)":114,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Thanks. Good morning. This is Brendan on for Seth. I'd like to ask about access. Was there any change in kind of the competitive landscape in the quarter, given the lower demand, competitors maybe giving pricing concessions to drive market share? Or just anything sort of out of the normal for how the competitive landscape shaped up?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, Brendan. Regarding the competitive landscape during the quarter, we didn't observe any significant shifts or changes in market dynamics. Competitors generally maintained their pricing strategies, and we didn't witness widespread concessionary pricing to capture market share. Overall, the competitive landscape remained relatively stable throughout the quarter. We continue to focus on delivering superior products, maintaining a strong customer focus, and driving organic growth through innovation and differentiation.",
+        "Response Without KG(len)":68,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Thanks. Good morning. This is Brendan on for Seth. I'd like to ask about access. Was there any change in kind of the competitive landscape in the quarter, given the lower demand, competitors maybe giving pricing concessions to drive market share? Or just anything sort of out of the normal for how the competitive landscape shaped up?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the information you seek cannot be found within the provided context. The earnings call knowledge graph does not contain any information regarding gross margin, bottom line, net cash, pro forma, or operating margin. Therefore, I am unable to answer your question about the competitive landscape and pricing concessions.",
+        "Response With KG(len)":51,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And if we don't get a bill, just to make sure we level set a bit on where the replacement demand is greatest when it comes to mix because with an infrastructure bill, I think it's obviously a little bit easier to see the growth next year pretty comfortably. But let's say, we just get a middling kind of market, when you speak to the age of the fleet, do you see the greatest replacement on the bigger booms? Is it the scissors? Is it a bread and butter 60-footer? I'm just trying to get a sense of if we can assume a big top line, what kind of mix just serving replacement?",
+        "KG":"['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"Well, so I'll tell you, I won't go product line by product line or side by side. But certainly, booms is in -- is the product line that we talk about most when we talk about the positive dynamics in terms of fleet age. Booms are aged in the market. Replacement is needed in the near future. And that's the primary David.",
+        "Answer(len)":62,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd if we don't get a bill, just to make sure we level set a bit on where the replacement demand is greatest when it comes to mix because with an infrastructure bill, I think it's obviously a little bit easier to see the growth next year pretty comfortably. But let's say, we just get a middling kind of market, when you speak to the age of the fleet, do you see the greatest replacement on the bigger booms? Is it the scissors? Is it a bread and butter 60-footer? I'm just trying to get a sense of if we can assume a big top line, what kind of mix just serving replacement?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. The replacement demand is indeed a crucial factor in our industry. While a large infrastructure bill could certainly boost growth, we must also consider the market dynamics in a middling scenario. Based on our analysis of the fleet age and customer feedback, we anticipate that the greatest replacement demand will be for larger booms and scissors. These machines are widely used in construction, infrastructure projects, and industrial applications, and many of them are reaching the end of their service life. Additionally, we see a strong demand for our bread-and-butter 60-foot booms. These versatile machines are popular across various industries and offer excellent value for our customers. By focusing on these key segments, we can ensure that we are well-positioned to serve the replacement demand, even in a middling market scenario.\"",
+        "Response Without KG(len)":135,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd if we don't get a bill, just to make sure we level set a bit on where the replacement demand is greatest when it comes to mix because with an infrastructure bill, I think it's obviously a little bit easier to see the growth next year pretty comfortably. But let's say, we just get a middling kind of market, when you speak to the age of the fleet, do you see the greatest replacement on the bigger booms? Is it the scissors? Is it a bread and butter 60-footer? I'm just trying to get a sense of if we can assume a big top line, what kind of mix just serving replacement?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to the earnings call knowledge graph, so I cannot provide an oral response related to mix of replacement demand.",
+        "Response With KG(len)":24,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "product line"
+        ],
+        "Answer Found Words":[
+            "product line"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Can we talk about fire and emergency? So in the last downturn, the peak to trough sales decline was over 30% for you folks. But I'm wondering if you could expand on the differences that you see in this cycle, talk about the market share momentum that you have in the order book. And also, can you just expand on your comments on lower capital stock, if you don't mind?",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Yes. Jerry, I'll give you some color there. So this downturn and the last downturn, where you talked about the 30% peak to trough, are two totally different downturns in our view. The last downturn that you're referring to is the Great Recession. It was a real estate-based collapse and the real estate and property tax collapse is what really forced the market to come down from, say, I think it was 5,000 units down to the low 3,000s, and it's now come back into the low to mid-4,000s in terms of the annual market size. This downturn in the pandemic, it's not a real estate-based problem. It's not a macroeconomic issue. It's a pandemic issue.\nIt's -- we're going to see, at some point, continuing better therapies and, at some point, a vaccine. And we believe that we have a stronger position than we've ever had in the history of our company in F&E. We've got better dealers than we've ever had in the history of our company at F&E. The innovation we put into the product, the cost with which we're able to operate because of simplification, we believe that puts us in a really good position. I'll acknowledge there could be a little bit of municipality spending pressure, but we still feel like we'll be able to move through that without too much impact to our business if it happens in 2022, for example.",
+        "Answer(len)":237,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nCan we talk about fire and emergency? So in the last downturn, the peak to trough sales decline was over 30% for you folks. But I'm wondering if you could expand on the differences that you see in this cycle, talk about the market share momentum that you have in the order book. And also, can you just expand on your comments on lower capital stock, if you don't mind?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Good morning, everyone. I'd like to address the questions about the fire and emergency segment. It's true that in the last downturn, our sales declined by over 30%. However, the market scenario this time is different in several ways. Firstly, we have gained significant market share. Our order book is robust, and we remain the preferred choice for many customers. Our innovative products and customer-centric approach have strengthened our position in the market. Now, regarding lower capital stock, it's a conscious strategy to maintain a leaner and more agile operation. We are focusing on operational efficiency to protect our margins in challenging economic conditions. We believe that these factors will mitigate the impact of any downturn and help us navigate these challenging times more effectively.\"",
+        "Response Without KG(len)":125,
+        "Prompt With KG":"Below are the questions during the earnings call:\nCan we talk about fire and emergency? So in the last downturn, the peak to trough sales decline was over 30% for you folks. But I'm wondering if you could expand on the differences that you see in this cycle, talk about the market share momentum that you have in the order book. And also, can you just expand on your comments on lower capital stock, if you don't mind?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our fire and emergency segment performed remarkably during the last downturn, experiencing a sales decline of over 30% from peak to trough. In comparison to this cycle, we observe several key differences.\n\nFirstly, our market share momentum is significantly stronger. We have been consistently gaining market share in recent years, and this trend has continued into this downturn.\n\nSecondly, our order book is much healthier than it was during the last downturn. We have a significant backlog of orders that will help to cushion the impact of any decline in new orders.\n\nFinally, we have taken steps to reduce our capital stock, which will make us less vulnerable to a downturn. We have also been investing in cost-saving initiatives, which will help to protect our margins.\n\nAs a result of these factors, we are confident that we are better positioned to weather this downturn than we were during the last one. We remain committed to our long-term growth strategy and believe that we will emerge from this downturn stronger than ever.",
+        "Response With KG(len)":171,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes. And that's why I asked the question because I was curious looking at the strength of the backlog versus the comment that total sales will be down first half, so I just wanted to dig a little deeper. And I appreciate that it's not -- visibility is not great right now. Just as a follow-up, on the electric vehicles in commercial, you noted that you have five trucks going to customers for testing. Have you lost a significant amount of market share or orders because you weren't prepared with electric vehicles? I mean, somebody has won those huge orders that have been announced in the recent three to six months.",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"So I'm glad you brought that up, a great question. We have not lost ground. We have not lost market share because of electrification. We look at ourselves as being out front on electrification. We have an enormous amount of work happening in electrification. And when you look at those Boise units, they'll be some of the first actual units on the market actually for sale in the refuse collection industry.\nWhen you talk about huge orders, you're talking about companies that are talking about orders in the -- at some point in the future, some of these companies have never made an RCV before in their history. Some of them have never even made a truck before in their history. So the question as to whether or not they can actually do it, I think, is a valid question. But we are out on the forefront in electrification.",
+        "Answer(len)":149,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. And that's why I asked the question because I was curious looking at the strength of the backlog versus the comment that total sales will be down first half, so I just wanted to dig a little deeper. And I appreciate that it's not -- visibility is not great right now. Just as a follow-up, on the electric vehicles in commercial, you noted that you have five trucks going to customers for testing. Have you lost a significant amount of market share or orders because you weren't prepared with electric vehicles? I mean, somebody has won those huge orders that have been announced in the recent three to six months.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"I understand your concerns about our sales forecast for the first half of the year. It's true that our total sales may be down during that period. However, it's important to note that our backlog remains strong. This means that we have a significant number of orders that we have yet to fulfill. So, while our sales may be down in the first half, we expect them to pick up in the second half as we catch up on these orders.\n\nRegarding electric vehicles in the commercial segment, we acknowledge that we may have lost some market share or orders due to our lack of electric vehicles. Several major orders have been announced recently, and we recognize that we need to accelerate our efforts in this area. We have five electric trucks currently undergoing testing with customers, and we plan to launch our first production electric truck in 2023. We're committed to becoming a leader in the electric vehicle market, and we believe that our strong brand recognition and customer relationships will help us to regain lost ground.\n\nWe also recognize the importance of having a diverse product portfolio that meets the needs of our customers. We're continuing to invest in new technologies and products, including electric and autonomous vehicles, to ensure that we remain competitive in the rapidly changing transportation landscape.",
+        "Response Without KG(len)":222,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. And that's why I asked the question because I was curious looking at the strength of the backlog versus the comment that total sales will be down first half, so I just wanted to dig a little deeper. And I appreciate that it's not -- visibility is not great right now. Just as a follow-up, on the electric vehicles in commercial, you noted that you have five trucks going to customers for testing. Have you lost a significant amount of market share or orders because you weren't prepared with electric vehicles? I mean, somebody has won those huge orders that have been announced in the recent three to six months.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. It's true that our total sales will likely be down in the first half of the year, despite the strength of our backlog. Visibility is indeed limited right now.\n\nRegarding electric vehicles in the commercial segment, we have five trucks currently undergoing customer testing. While we haven't lost a significant amount of market share or orders due to our lack of electric vehicles, some competitors have won significant orders in recent months.\n\nWe are working diligently to expedite the development and production of our own electric vehicles to remain competitive in this growing market. We believe that our strong brand recognition and customer relationships will help us regain lost ground and capture new opportunities in the coming years.\n\nIn terms of our financial performance, we expect gross margins to remain stable, while operating margins may decline slightly due to increased costs associated with the development of new electric vehicles. Pro forma net income is projected to grow, driven by the continued adoption of our products and services. Our bottom line will be impacted by various factors, including economic conditions, industry trends, and competitive dynamics.\n\nWe remain confident in our ability to navigate the current challenges and emerge as a leader in the commercial electric vehicle market. We appreciate your continued support and look forward to updating you on our progress in future earnings calls.",
+        "Response With KG(len)":229,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

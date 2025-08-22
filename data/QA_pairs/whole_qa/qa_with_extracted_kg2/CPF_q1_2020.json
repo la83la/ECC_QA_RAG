@@ -1,0 +1,70 @@
+{
+  "CPF_q1_2020.txt": {
+    "0": {
+      "question": "Yeah, hi, good morning. just wanted to start first of all on the income statement. I just wondered BOLI, a loss of $19,000 for the quarter versus, it's been running about $600,000 [Phonetic] or so per quarter. How should we be thinking about that?",
+      "answer": [
+        "Yeah, Laurie, that was the impact of the equity market volatility. So we have a BOLI policy that's used as an indirect funding source/hedge for our employee deferred comp program. So the assets inside of the BOLI policy are equity mutual funds. So that policy declined in value by roughly $600,000 and we had our normal BOLI policies with income of roughly $600,000, so they kind of offset each other and that's what resulted in roughly zero income in the first quarter."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "net interest income",
+        "non-interest income",
+        "run rate",
+        "interest expense",
+        "non - interest expense"
+      ],
+      "question_terms": [
+        "income statement"
+      ],
+      "answer_terms": [
+        "equity market"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "equity market"
+      ]
+    },
+    "1": {
+      "question": "Okay. Okay. There is no margin. Okay, good. And then just shifting over to credit, your deck was phenomenal. Thank you for the detail. On Slide 9, so your primary industries that you outline is potentially being more at risk from COVID-19. It looks like, obviously, the majority of that is C&I. Can you tell us, of the $378 million, is there any real estate secured piece to that and if you know percentage or dollar of that $378 million?",
+      "answer": [
+        "Yeah, Laurie, this is Anna. I will say that between the primary and secondary industries, $325 million, $1 billion of it is real estate secured."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "commercial real estate",
+        "operating income",
+        "net investment",
+        "wholesale banking",
+        "investment banking",
+        "investment income",
+        "net loss",
+        "operating revenue",
+        "structured finance",
+        "investment management",
+        "restructuring charge",
+        "net interest income",
+        "balance sheet",
+        "capital markets",
+        "warehouse lending",
+        "net proceeds",
+        "income statement",
+        "run rate",
+        "operating loss",
+        "commercial lending"
+      ],
+      "question_terms": [
+        "real estate"
+      ],
+      "answer_terms": [
+        "real estate"
+      ],
+      "in_A_in_Q": [
+        "real estate"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

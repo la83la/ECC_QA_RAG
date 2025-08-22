@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Okay. And then the non-GAAP tax rate that you're using in 2019, did you say that was 25.5%?",
+        "KG":"['operating profit', 'bottom line', 'operating income', 'pro forma', 'operating leverage', 'organic growth', 'price target', 'gross margin', 'share repurchase']",
+        "Answer":"The tax rate is 25.5%, yes. Same in '19 and '20.",
+        "Answer(len)":11,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then the non-GAAP tax rate that you're using in 2019, did you say that was 25.5%?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Yes, that's correct. Our non-GAAP tax rate for 2019 is 25.5%. This reflects the effective tax rate we expect to pay on our earnings, taking into account various tax credits and deductions. It is slightly lower than our statutory tax rate due to the impact of stock-based compensation and other non-deductible expenses.",
+        "Response Without KG(len)":52,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then the non-GAAP tax rate that you're using in 2019, did you say that was 25.5%?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'bottom line', 'operating income', 'pro forma', 'operating leverage', 'organic growth', 'price target', 'gross margin', 'share repurchase']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but there is no information regarding the non-GAAP tax rate in 2019 or any of the terms provided in the context. Therefore, I am unable to answer your question.",
+        "Response With KG(len)":31,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "tax rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "tax rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks for the follow up. I know it is early, but could you give just a little bit more on the advisory services exchange? First, could you maybe talk us through a little bit more about the rationale in the minority investment in Dynasty? And second, are there more opportunities for Envestnet to pursue partnerships and relationships like this with RIA firms and wealth management firms?",
+        "KG":"['efficiency ratio', 'investment management']",
+        "Answer":"Yeah. Thanks, Will. It's a great question. It's something that we're super excited about. And look, I think, we've have chosen great partner. It's a team that we've respected for a long period of time. Shirl Penney, Ed Swenson, who run Dynasty, I think understand this space and their ability to recruit top advisors at a very established infrastructure and bring them to an independent environment has really been extraordinary, and an important work that they have done. And so we'd recognize that. And we believe that not only it is a transition of an advisor, say, from a captive environment, but the RIA marketplace itself is seeking to network, to acquire, to merge and to grow, both organically and inorganically.\nWe believe that traditionally the Envestnet platform has been a great tremendous organic growth engine for RIA. We've helped them reduce cost to maintaining, help them to be more compliant and giving the technology and the tools and service support to help them engage their clients at a new level, and you can see their asset values and the number of clients grow the longer that they're on the Envestnet platform. So, we help them provide advice. But the advisor service exchange, which helps them to grow their business, and we're doing that again in helping RIA firms who are very interested in utilizing capital to merge with other firms or to make investments to really help their businesses grow.\nWe're providing a suite of business analytics tool. We're also providing -- as part of the service exchange, we'll ultimately provide outsourced access to CFO services and also to -- some marketing services. As I look at it, it isn't really exclusive to the RIA market, but that's an obvious place for our advisor services exchange. More and more, our broker-dealer partners as well are very interested in this space, and they're interested in setting up environment for their top advisors who have the ability to network and grow outside of their firms by making acquisitions and folding those firms into their teams.\nAnd so the advisor service exchange really is an enabler of that. And I believe, kind of again, it helps our clients, both broker-dealers banks as well as RIA, grow. We do it from a technology and advice standpoint, and now we're doing it from a business standpoint.",
+        "Answer(len)":392,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks for the follow up. I know it is early, but could you give just a little bit more on the advisory services exchange? First, could you maybe talk us through a little bit more about the rationale in the minority investment in Dynasty? And second, are there more opportunities for Envestnet to pursue partnerships and relationships like this with RIA firms and wealth management firms?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to discuss our advisory services exchange and our recent minority investment in Dynasty.\n\nFirst, let me talk about the rationale behind our investment in Dynasty. Dynasty is a leading provider of wealth management technology and services to independent advisors. They have a strong track record of success and a reputation for innovation. We believe that our investment in Dynasty will help us to accelerate our growth in the advisory services market and provide our clients with access to best-in-class technology and services.\n\nSecond, you asked about the potential for more partnerships and relationships with RIA firms and wealth management firms. We are always looking for opportunities to partner with firms that can help us to better serve our clients. We believe that there are many potential opportunities for us to pursue similar partnerships and relationships in the future.\n\nWe are excited about the potential of our advisory services exchange and our investment in Dynasty. We believe that these initiatives will help us to continue to grow our business and provide our clients with the best possible service.",
+        "Response Without KG(len)":181,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks for the follow up. I know it is early, but could you give just a little bit more on the advisory services exchange? First, could you maybe talk us through a little bit more about the rationale in the minority investment in Dynasty? And second, are there more opportunities for Envestnet to pursue partnerships and relationships like this with RIA firms and wealth management firms?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['efficiency ratio', 'investment management']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, here is my response as a company executive:\n\nEnvestnet's strategic minority investment in Dynasty Financial Partners is part of our ongoing effort to provide advisors with innovative solutions and resources to help them grow their businesses and enhance their client service capabilities.\n\nDynasty is a leading wealth management and technology platform that empowers independent advisors to deliver personalized financial advice and comprehensive wealth management solutions to their clients. Through this investment, Envestnet can access Dynasty's expertise in the independent advisor market and leverage its technology platform to develop new products and services that meet the evolving needs of advisors and their clients.\n\nThis partnership allows us to explore opportunities for collaboration and integration between our platforms, enabling us to deliver a more comprehensive suite of solutions to the advisor community. We believe that this strategic investment will drive long-term growth and enhance value for both companies and their respective stakeholders.\n\nAdditionally, the investment demonstrates our commitment to providing advisors with the resources and support they need to succeed in today's competitive marketplace. We believe that there are significant opportunities for Envestnet to pursue partnerships and relationships with like-minded firms in the RIA and wealth management space.\n\nBy leveraging our shared strengths and expertise, we can collectively address the evolving needs of advisors and their clients, ultimately driving innovation and growth in the industry.",
+        "Response With KG(len)":224,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "organic growth"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

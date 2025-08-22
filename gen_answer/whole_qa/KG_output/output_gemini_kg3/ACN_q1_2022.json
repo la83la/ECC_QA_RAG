@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Hi, good morning, thanks for taking my question. Couple of macro questions from me. Can you talk about how inflation is affecting your business? Specifically, is it a tailwind to revenues because you're seeing -- you're able to pass through labor cost inflation on to clients. And if so, are there other factors as well that you might call out on inflation? Thank you.",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yeah, maybe I'll start and then Julie can add in terms of what we're seeing with our clients. But Lisa, maybe we'll start with inflation and I'll take it from maybe from a wage increase perspective. So to state the obvious wage inflation is on all our mines, it's occurring in all industries and it's across the globe and our clients are all experiencing a tight labor market. So for us as it relates to inflation and wages, we see for our business that we will continue to have wage increases in the market for certain skills and that varies by geographies and we expected really to continue. So then what are we doing. And it's not so different from what other clients are doing is that we're focused on pricing to absorb our higher labor costs. And one of the things that we point out Lisa is that we were very pleased with the improved pricing that we had at this quarter on our record bookings. But we have more work to do.\nAnd so -- as one of the things that I want to just point out that it's just going to take some time for the improved pricing to flow through our P&L and that's going to lag the higher compensation that we see. It may even result for us in some operating margin contraction in Q2, although we expect to continue to expand margin by 10 basis points to 30 basis points for the full year. So I mean, that just maybe a bit of a glimpse on what it means for us as we run our own P&L. And I'll hand it over to Julie to give some thoughts on what she is thinking in talking with our clients.",
+        "Answer(len)":294,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning, thanks for taking my question. Couple of macro questions from me. Can you talk about how inflation is affecting your business? Specifically, is it a tailwind to revenues because you're seeing -- you're able to pass through labor cost inflation on to clients. And if so, are there other factors as well that you might call out on inflation? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Yes, inflation is having a mixed impact on our business. On the one hand, we are seeing some tailwinds to revenues as we are able to pass through some of the labor cost inflation to our clients. This is especially true in our consulting business, where we have been able to increase our fees without losing clients. On the other hand, we are also seeing some headwinds from inflation, as the cost of goods and services that we use in our operations has been rising. This has put pressure on our margins, and we have had to implement some cost-cutting measures in order to offset these rising costs. Overall, the impact of inflation on our business has been mixed, but we believe that we are well-positioned to navigate the current inflationary environment.",
+        "Response Without KG(len)":137,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning, thanks for taking my question. Couple of macro questions from me. Can you talk about how inflation is affecting your business? Specifically, is it a tailwind to revenues because you're seeing -- you're able to pass through labor cost inflation on to clients. And if so, are there other factors as well that you might call out on inflation? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While inflation does impact our business, it's not a simple black-and-white situation. While we do have the ability to pass through some labor cost inflation to clients, there are additional factors at play. On the one hand, inflation can lead to higher input costs, which can eat into our margins. However, we also see opportunities to optimize our distribution channel and improve efficiencies, helping us offset some of the cost increases. Overall, we are closely monitoring the situation and taking steps to mitigate the effects of inflation on our business.",
+        "Response With KG(len)":90,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks for that. Just as a quick follow-up. Could you comment on where you are with industry acts in terms of -- in terms of the innings of the growth of this business? I mean, clearly we've got huge supply chain problems currently. I mean, how long do you think supply -- these supply chain problems will last as you look around the globe?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Well, that's always -- we talk about that with our clients all the time, right, because the supply chain problem there is kind of be immediate issues, but there is the longer in term issues like the ports are not up to [Indecipherable] in most of the markets around the world, right? There is fundamental shifts going on in terms of how do you get, how do you build resilience which is and moving from sort of cost to resilience and so the work of supply chain is multi-year, but I think it's important just -- I always go back to kind of where we were. The new technologies have really only come online. Some of the newer platforms like [Indecipherable] or SSPs. As for supply chain work, in the last couple of years, right. And so they're just starting to really get the momentum and the -- the implementation and so I would say the digital supply chain work is very, very early innings. And the same with manufacturing. That's why we call it the next frontier. It's a big focus. I mean, I think Gartner had a survey that said 93% or 91% of Directors believe it's the biggest transformation opportunity, but we are in very, very early innings still.",
+        "Answer(len)":212,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks for that. Just as a quick follow-up. Could you comment on where you are with industry acts in terms of -- in terms of the innings of the growth of this business? I mean, clearly we've got huge supply chain problems currently. I mean, how long do you think supply -- these supply chain problems will last as you look around the globe?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. The supply chain challenges we are facing are complex and have been impacting businesses worldwide. We anticipate that these disruptions will continue in the near term, but we are taking proactive steps to mitigate their impact and ensure the stable operations of our business.\n\nOur company has been actively engaging with industry associations, government agencies, and our suppliers to address the root causes of the supply chain issues. We are working collaboratively to streamline processes, increase transparency, and improve communication throughout the supply chain.\n\nWe are also exploring alternative sourcing options and implementing contingency plans to minimize the impact of potential disruptions. Additionally, we are investing in digital transformation initiatives to enhance the efficiency and resilience of our supply chain.\n\nWhile the exact timeline for the resolution of these challenges is uncertain, we are confident that our ongoing efforts and collaborations will help us navigate the current difficulties and emerge stronger. We remain committed to delivering high-quality products and services to our customers and stakeholders while ensuring the long-term sustainability of our business.",
+        "Response Without KG(len)":178,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks for that. Just as a quick follow-up. Could you comment on where you are with industry acts in terms of -- in terms of the innings of the growth of this business? I mean, clearly we've got huge supply chain problems currently. I mean, how long do you think supply -- these supply chain problems will last as you look around the globe?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the context does not contain the answer to your questions about where the company is with industry acts in terms of the innings of the growth of this business or the supply chain problems. Therefore, I am unable to answer your questions from the provided context.",
+        "Response With KG(len)":47,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

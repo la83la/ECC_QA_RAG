@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Got it. That's good color. And my second question is on the dividend policy. I think over the past -- or at this time around and then the past couple of years, I think the growth in the dividend has been a little bit more modest versus history and as we get back into this more robust EPS growth cycle and I think you had a 60% to 70% payout ratio target as of the last disclosure. How should we think about some of the future dividend growth trends that you could see over the next few years?",
+        "KG":"['cash dividend', 'dividend payout ratio', 'voting shares', 'taxable income', 'common stock']",
+        "Answer":"Hi, good morning. For the 60% to 70% payout ratio that is still our guidance at this point. We will revisit our dividend on our -- in January as we normally do with the Board, but when you look at our long-term plan in the 7% to 9% EPS CAGR that we've indicated, you certainly would expect to see growth in that range, saying growth along annually because of the earnings growth in that range of 60% to 70%. But again, we'll provide an update in January.",
+        "Answer(len)":87,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. That's good color. And my second question is on the dividend policy. I think over the past -- or at this time around and then the past couple of years, I think the growth in the dividend has been a little bit more modest versus history and as we get back into this more robust EPS growth cycle and I think you had a 60% to 70% payout ratio target as of the last disclosure. How should we think about some of the future dividend growth trends that you could see over the next few years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our commitment to dividends remains strong, and we recognize the importance of providing a steady and growing income stream for our shareholders. While our dividend growth may have been modest in recent years, we believe this was necessary to maintain a healthy financial position during a challenging economic environment.\n\nAs we enter a period of robust EPS growth, we expect to resume our dividend growth trajectory. We aim to maintain a payout ratio of 60% to 70%, which provides a balance between returning cash to shareholders and retaining sufficient capital for investment and growth. This policy allows us to continue investing in our business, while also providing shareholders with a compelling return on their investment.\n\nWe are confident in our ability to deliver sustainable dividend growth over the long term. Our strong cash flow generation, coupled with our commitment to financial discipline, positions us well to execute on our dividend policy. We remain committed to enhancing shareholder value through a combination of dividend growth and share price appreciation.",
+        "Response Without KG(len)":168,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. That's good color. And my second question is on the dividend policy. I think over the past -- or at this time around and then the past couple of years, I think the growth in the dividend has been a little bit more modest versus history and as we get back into this more robust EPS growth cycle and I think you had a 60% to 70% payout ratio target as of the last disclosure. How should we think about some of the future dividend growth trends that you could see over the next few years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash dividend', 'dividend payout ratio', 'voting shares', 'taxable income', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our dividend policy, we aim to maintain a payout ratio in the range of 60% to 70%. Our focus is on striking a balance between rewarding shareholders through sustainable dividend growth and retaining sufficient capital to invest in our business and pursue growth opportunities.\n\nIn recent years, our dividend growth has been modest due to several factors. These include the impact of the COVID-19 pandemic, global economic uncertainty, and investments we made to strengthen our business. However, as we navigate these challenges and return to a more robust EPS growth cycle, we remain committed to our dividend policy.\n\nWe believe that our strong financial position and positive long-term outlook support our ability to deliver consistent and growing dividends to our shareholders. Our aim is to provide a compelling combination of current income and potential capital appreciation for investors who choose to hold our common stock.\n\nWe will continue to evaluate our dividend policy regularly and make adjustments as necessary to ensure that it aligns with the best interests of our shareholders and the long-term health of our company.",
+        "Response With KG(len)":179,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "payout ratio"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "payout ratio"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I was just curious with the IRP if it's taking into account cost inflation for renewables in determining what the actual project cost would be and if these submitting parties are going to be held to the fixed cost or if there's any allowance for cost inflation? And I have a second question on the gas side.",
+        "KG":"['net sales', 'operating profit', 'gross margin', 'operating income', 'gross profit', 'adjusted ebitda', 'ebitda margin', 'operating margin', 'net loss', 'expense ratio']",
+        "Answer":"Thanks, James. I'll take that. So the estimate that we shared derives from the RFP process, which was for actionable projects toward the mid part of this decade, which align with the contemplated retirement of 16A\/B and Michigan City. We have asked for a period of time for us to evaluate those projects. When we go to the RFP marketplace, we ask for the opportunity to evaluate those for a period of time as you can imagine. We are still within that window. So we would be able to execute against those bids for those proposals still into 2022 and then continue through the refinement and due diligence process thereafter.",
+        "Answer(len)":110,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI was just curious with the IRP if it's taking into account cost inflation for renewables in determining what the actual project cost would be and if these submitting parties are going to be held to the fixed cost or if there's any allowance for cost inflation? And I have a second question on the gas side.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Sure. Regarding the IRP, it does take into account the cost inflation associated with renewables in determining project costs. Independent parties submit these projects, and they're held to fixed costs. However, there is some allowance for cost inflation.\n\nOn the gas side, we're seeing a rise in gas prices due to geopolitical tensions, supply-demand imbalances, and the ongoing recovery from the pandemic. We expect these factors to continue influencing gas prices in the near term. However, we believe our long-term contracts and diversified portfolio position us well to manage this volatility and continue providing affordable and reliable gas service to our customers.\"",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI was just curious with the IRP if it's taking into account cost inflation for renewables in determining what the actual project cost would be and if these submitting parties are going to be held to the fixed cost or if there's any allowance for cost inflation? And I have a second question on the gas side.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'operating profit', 'gross margin', 'operating income', 'gross profit', 'adjusted ebitda', 'ebitda margin', 'operating margin', 'net loss', 'expense ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the context you provided does not contain any information related to the financial terms you listed. Therefore, I cannot extract the requested data or provide an oral response based on the context.",
+        "Response With KG(len)":35,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "due diligence"
+        ],
+        "Answer Found Words":[
+            "due diligence"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

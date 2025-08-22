@@ -1,0 +1,26 @@
+{
+  "GEO_q1_2021.txt": {
+    "0": {
+      "question": "OK, great. And then, one other one, if I may. On the ICE relationship, how are you thinking about -- I understand that the executive order didn't apply to the ICE in the homeland security. But as you just think about the populations in your facilities and the occupancy levels, how do you expect ICE to address, I guess, what is currently excess capacity in the system might be made from the White House? Is there a -- will there be a rationalization expecting to keep the footprint intact until there's more visibility on the population longer term?",
+      "answer": [
+        "Well, again, we don't have in-depth knowledge of what the White House planning is, but we are aware that there is excess capacity, and that's in part due to the large number of locations that ICE has. I think it may be a couple of hundred locations. And many of those are small jails around the country that don't actually meet the latest ICE standards that were promulgated by the Obama administration. So that may be one of the issues that they confront when deciding which facilities to retain and which to close.\nWhether facilities meet the standards that were developed by the Obama administration."
+      ],
+      "KG_terms": [
+        "gross profit"
+      ],
+      "question_terms": [
+        "excess capacity"
+      ],
+      "answer_terms": [
+        "meet the",
+        "excess capacity"
+      ],
+      "in_A_in_Q": [
+        "excess capacity"
+      ],
+      "in_A_not_in_Q": [
+        "meet the"
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "NYT_q3_2021.txt": {
+    "0": {
+      "question": "Got it. And I guess, broadly in terms of sales and marketing spend, Meredith, you mentioned that organic growth is driving a bigger part of your total acquisitions. So, when you frame the spending around media, how do you think about it? Is it a percentage of revenues? Is it basically some of the framework which is more bottom line dependent? How do you frame the total amount you want to spend on sales and marketing in a given quarter?",
+      "answer": [
+        "I'll take that question, Kannan. So, first, I want to break out brand from direct acquisition spend. So, let's talk about direct acquisition spend for a moment. We guide that based on an internal rate of return. So, we'll spend into particular channels. The marketers will spend into particular channels until they drop below that rate of return and then they won't spend any more. So, that -- really the guide is completely on a return on the SAC.\nBrand is different. We will pick particular moments in time to spend brand money. We're actually ramping into that now. So, a bit of the elevated spend in Q4 is actually going to be brand and not direct acquisition spend. And we've been pretty much running it that way for quite a while.\nAnd just one other point. I think when Meredith talked about organic becoming a bigger part, she's talking about over the long-term. The percent of starts that have been coming from organic has been bouncing around in a pretty narrow band for quite a while now with the vast majority of it being organically driven."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "organic sales",
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "gross profit",
+        "ebitda margin",
+        "commercial real estate",
+        "real estate",
+        "wealth management",
+        "cash flow",
+        "net debt",
+        "non - gaap",
+        "internal growth rate",
+        "life insurance",
+        "deferred revenue",
+        "top line",
+        "balance sheet",
+        "payout ratio",
+        "net proceeds",
+        "net sales",
+        "management fee",
+        "operating ebitda",
+        "adjusted ebitda margin"
+      ],
+      "question_terms": [
+        "bottom line",
+        "organic growth"
+      ],
+      "answer_terms": [
+        "rate of return"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "rate of return"
+      ]
+    }
+  }
+}

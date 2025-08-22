@@ -1,0 +1,26 @@
+{
+  "BC_q2_2021.txt": {
+    "0": {
+      "question": "Thanks for taking my call. First, just two very brief clarifications. The slide, I think, its 22, the first half versus second half, I'm trying to take out my ruler here, but it looks like operating income is about flat second half of this year versus second half of last year. But then, Ryan, I thought you may have said that earnings are higher year-over-year there. So, maybe just a clarification there. And then is production up versus how you had previously guided it for 2021?",
+      "answer": [
+        "Yes, second half operating earnings are indeed up over 2020. EPS is up a little greater than operating earnings, but operating earnings themselves are indeed up in the second half. And then production, I would tell you is right on track to what we had guided to earlier in the year. And despite a lot of late nights and hard work with our supply chain and other folks, we're producing exactly as we anticipated."
+      ],
+      "KG_terms": [
+        "goodwill impairment",
+        "asset management",
+        "cash flow",
+        "operating profit"
+      ],
+      "question_terms": [
+        "operating income"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "supply chain"
+      ]
+    }
+  }
+}

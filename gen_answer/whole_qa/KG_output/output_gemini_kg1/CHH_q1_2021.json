@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Great. Yes. Just to follow-up on the share repurchase authorization. When do you anticipate -- is there anything in terms of balance sheet targets before you anticipate, actually doing share repurchase? Thanks.",
+        "KG":"['price target', 'net interest income', 'operating profit', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield', 'equity market', 'gross margin', 'cash flow', 'forward contract']",
+        "Answer":"Robin its, share purchase has always been a key part of our capital allocation strategy. I think when you just look at the recovery of the business, you look at our liquidity position. It allows us to do a share repurchase program. I would state it that way. Historically we haven't been programmatic in our share repurchase. We've been more opportunistic when we see the share price in a dislocated or discounted fashion relative to intrinsic value. So those are the things that we look for with regard to when we would go into the market and repurchase shares. So as of Friday, we have the ability to sort of go back and do that. And then we'll -- we were essentially returning to the capital allocation strategy that we had prior to the pandemic. So there aren't specific metrics that we look for other than a discount to intrinsic value.",
+        "Answer(len)":151,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Yes. Just to follow-up on the share repurchase authorization. When do you anticipate -- is there anything in terms of balance sheet targets before you anticipate, actually doing share repurchase? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question regarding the share repurchase authorization. Evaluating our balance sheet targets is a crucial step before proceeding with share repurchases. We remain committed to maintaining a healthy financial position and ensuring we have the necessary resources to support our ongoing operations and strategic initiatives. We will thoroughly assess our financial ratios, debt levels, and cash flow to make informed decisions regarding the timing and extent of any share repurchases. Our objective is to balance shareholder returns with prudent financial management, ensuring we have the flexibility to pursue growth opportunities and navigate any potential economic challenges. Rest assured, we will consider all relevant factors and strive to make decisions that align with the long-term interests of our stakeholders.",
+        "Response Without KG(len)":121,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Yes. Just to follow-up on the share repurchase authorization. When do you anticipate -- is there anything in terms of balance sheet targets before you anticipate, actually doing share repurchase? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'net interest income', 'operating profit', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield', 'equity market', 'gross margin', 'cash flow', 'forward contract']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the repurchase authorization, we're still assessing the appropriate time to initiate share repurchases. We'll consider various factors, including overall market conditions, our balance sheet targets, and our confidence in the company's long-term growth potential, before making a decision. Our balance sheet targets include maintaining a strong credit profile, adequate liquidity, and sufficient capital to support our ongoing operations and strategic initiatives. We believe this prudent approach will allow us to balance our commitment to returning capital to shareholders with the need to maintain financial flexibility and invest in the future of our business.",
+        "Response With KG(len)":94,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I just want to go back to the topic of capital allocation. I think last quarter you guys ranked M&A higher and you're prioritizing this. Dom, you also said it again today, higher than returning excess capital to shareholders. Does the reinstated dividend suggest you're not seeing or maybe you don't expect to see any M&A investment opportunities pop-up over the near term?",
+        "KG":"['price target', 'net debt']",
+        "Answer":"I think Michael Don's point is, we have the ability to do if at all. I mean that capital allocation strategy has those four pillars to it. I think what we see the recovery of the business, the strength of our balance sheet, we have the ability to invest in our business, which we did in Q4, we did it in Q1, new prototypes, new revenue management tools and we are continuing to invest for long-term. Secondarily, we do look for M&A opportunities. We know that's a challenged environment right now in the hotel sector as its difficult to underwrite assets and then our share repurchase and dividend with regard to returning capital to shareholders. So we have the ability to sort of return to what we were doing back in February of last year and so that's really I think the message that you should take away from that as far as -- it doesn't mean that we're prioritizing one over the other, all four give us an opportunity to improve the overall return to our investors and so that's the portfolio of things we look at and they move in tandem with each other and as we're stating, we think that we're in a place today we can return all four of those to where we were prior to the pandemic.",
+        "Answer(len)":223,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI just want to go back to the topic of capital allocation. I think last quarter you guys ranked M&A higher and you're prioritizing this. Dom, you also said it again today, higher than returning excess capital to shareholders. Does the reinstated dividend suggest you're not seeing or maybe you don't expect to see any M&A investment opportunities pop-up over the near term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. Our capital allocation priorities remain unchanged. We prioritize strategic acquisitions that align with our long-term growth strategy, followed by investments in organic growth initiatives and returning excess capital to shareholders through dividends and share repurchases. \n\nThe reinstatement of the dividend reflects our confidence in the strength of our business and our commitment to providing shareholders with a consistent return on their investment. However, it does not signal a shift in our M&A strategy. We will continue to actively pursue acquisition opportunities that meet our strict criteria and create long-term value for our shareholders.\n\nWe believe there are still attractive M&A opportunities available in our industry, and we are actively engaged in discussions with potential targets. However, we are also disciplined in our approach and will only pursue transactions that meet our rigorous criteria.\n\nWe are confident that our capital allocation strategy will deliver superior returns for our shareholders over the long term.",
+        "Response Without KG(len)":157,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI just want to go back to the topic of capital allocation. I think last quarter you guys ranked M&A higher and you're prioritizing this. Dom, you also said it again today, higher than returning excess capital to shareholders. Does the reinstated dividend suggest you're not seeing or maybe you don't expect to see any M&A investment opportunities pop-up over the near term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'net debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The decision to reinstate the dividend does not necessarily imply a lack of M&A opportunities in the near term. It is important to consider the company's overall financial position and strategic priorities when making capital allocation decisions. The reinstated dividend demonstrates the company's commitment to returning value to shareholders while maintaining a strong financial position. The company will continue to evaluate M&A opportunities and make decisions based on their strategic fit, financial viability, and alignment with the company's long-term goals.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

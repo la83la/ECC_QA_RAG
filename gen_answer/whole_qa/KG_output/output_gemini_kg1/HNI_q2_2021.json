@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thank you. Good morning, everybody. Apologies if I repeat anything. I got kicked off the call briefly earlier, but maybe just to follow-up on Greg's first question to start. Marshall, can you clarify what is the -- labor constraints are not causing the year-over-year margin pressure. Is it entirely price cost that is leading to the near term margin drag and that will normalize as your price increase comes through as we move into the fourth quarter?",
+        "KG":"['price target', 'net debt']",
+        "Answer":"Yes, Reuben, that's certainly a major factor. So in the second quarter, we had a price cost gap about $11 million. We expect that to be $10 million to $15 million in the third quarter of negative price cost gap. As we move into the fourth quarter, we expect our price increases to ramp up and catch up with the inflation and be roughly neutral. So that's about a 200 basis point headwind, that's going to abate as we progress into the fourth quarter. And that's the major driver, but we also have the impact of some of the costs that are coming back from temporary actions we took last year. We're investing in growth and we've got some impact from the normalization of the variable comp and insurance programs, all of which impact the second and third quarter more than the fourth.",
+        "Answer(len)":143,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning, everybody. Apologies if I repeat anything. I got kicked off the call briefly earlier, but maybe just to follow-up on Greg's first question to start. Marshall, can you clarify what is the -- labor constraints are not causing the year-over-year margin pressure. Is it entirely price cost that is leading to the near term margin drag and that will normalize as your price increase comes through as we move into the fourth quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning, everyone. To clarify, labor constraints are not the primary cause of our year-over-year margin pressure. The key driver is price cost pressure, which we expect to normalize as our price increases take effect in Q4. While labor inflation has been a challenge, our teams have done an excellent job managing costs. As we move into the fourth quarter, we are confident that our pricing strategies will help us recover margins and drive profitability.",
+        "Response Without KG(len)":75,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning, everybody. Apologies if I repeat anything. I got kicked off the call briefly earlier, but maybe just to follow-up on Greg's first question to start. Marshall, can you clarify what is the -- labor constraints are not causing the year-over-year margin pressure. Is it entirely price cost that is leading to the near term margin drag and that will normalize as your price increase comes through as we move into the fourth quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'net debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot generate an oral response based on the knowledge graph since the information you provided doesn't contain any details regarding price target or net debt.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "ramp up"
+        ],
+        "Answer Found Words":[
+            "ramp up"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

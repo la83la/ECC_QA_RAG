@@ -1,0 +1,33 @@
+[
+    {
+        "Question":"Okay, thanks. And then in the second quarter you had elevated costs from COVID, I think it was $1 million, is that -- is that the past us now or is that kind of going to travel through into the third quarter and kind of continue at that run rate until the pandemics over or does it throttle down?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"Yeah, I think what we highlighted, the total of $1.4 million, $1 million of which impacted the core expense base. Those really represents the non-recurring expenses related to COVID. We focus very closely on the SEC guidance around COVID disclosure and the team worked very hard to differentiate between really what one-time costs related to development of the protocols around operations of the properties at this time as well as the employee time off program, the property employee appreciation bonuses. So that's not really indicative of, excuse me, of run rate. Now the incremental costs that we incurred associated with cleaning, meaning supplies and so forth, those are included in our expenses and weren't separated or excluded as COVID related expenses. It's a little bit difficult at the moment to kind of project what those will be on a go-forward basis, primarily because a lot of it is driven by the experience at the property, the timing of the opening of the amenities and so forth.",
+        "Answer(len)":166,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, thanks. And then in the second quarter you had elevated costs from COVID, I think it was $1 million, is that -- is that the past us now or is that kind of going to travel through into the third quarter and kind of continue at that run rate until the pandemics over or does it throttle down?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The elevated costs associated with COVID-19 in the second quarter were primarily due to increased safety measures, such as enhanced cleaning and sanitizing protocols, and providing personal protective equipment to our employees. While we expect these costs to decline as the pandemic subsides, it is difficult to predict the exact timing and extent of the decrease. We are committed to taking the necessary steps to protect the health and safety of our employees and customers, and we will continue to monitor the situation and adjust our protocols as needed. In the meantime, we are working to offset these costs through various cost-saving initiatives, including renegotiating contracts with suppliers and reducing discretionary spending. We believe that these measures will help us to mitigate the impact of the pandemic on our financial results.",
+        "Response Without KG(len)":136,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, thanks. And then in the second quarter you had elevated costs from COVID, I think it was $1 million, is that -- is that the past us now or is that kind of going to travel through into the third quarter and kind of continue at that run rate until the pandemics over or does it throttle down?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In the second quarter, we did experience elevated costs due to COVID-19, amounting to approximately $1 million. However, we anticipate that these costs will not persist throughout the third quarter and beyond. We expect them to gradually decrease as the pandemic situation improves and we can revert to normal business operations.\n\nWe remain committed to managing our expenses prudently and taking necessary measures to minimize the impact of the pandemic on our financial performance. We will continue to monitor the situation closely and adjust our strategies accordingly.",
+        "Response With KG(len)":87,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+            "total of",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "total of",
+            "run rate",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

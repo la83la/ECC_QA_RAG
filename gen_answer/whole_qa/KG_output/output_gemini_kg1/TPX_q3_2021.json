@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Hi. Good morning, I guess the question that I have is you talked about the inability to bring on new customers, but you do believe you'll be able to bring them on next year. Just wondered, is that something you anticipate like the first quarter of next year? And from like a supply chain perspective, you said it's getting better. I'm just trying to understand the expectations around the flow of bringing on some additional customers to the business. Thanks.",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Right. we're talking generally in North America here that's been constrained. You should think about they come throughout the year. And they'll grow during the year because we're still going to be, I suspect, fighting some supply issues in the first quarter. So we'll be cautious, but I think you're probably talking about during the year and probably a little further back-loaded than front-loaded from a supply chain standpoint.",
+        "Answer(len)":69,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning, I guess the question that I have is you talked about the inability to bring on new customers, but you do believe you'll be able to bring them on next year. Just wondered, is that something you anticipate like the first quarter of next year? And from like a supply chain perspective, you said it's getting better. I'm just trying to understand the expectations around the flow of bringing on some additional customers to the business. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Our inability to bring on new customers in the current quarter is primarily due to ongoing supply chain constraints that have limited our production capacity. We anticipate that these constraints will gradually ease in the coming months, allowing us to increase production and bring on new customers in the first quarter of next year. \n\nThe supply chain situation is improving, and we are working closely with our suppliers to secure the necessary components and materials to meet the growing demand for our products. We are confident that, with these efforts, we will be able to overcome the current challenges and resume our growth trajectory in the near future.\n\nMeanwhile, we are actively engaging with potential customers and building a strong pipeline of opportunities. We believe that, as we ramp up our production capacity, we will be well-positioned to convert these opportunities into actual customer wins. We also continue to invest in our sales and marketing efforts to generate awareness and demand for our products. We are confident in our ability to execute on our plans and deliver sustained growth over the long term.",
+        "Response Without KG(len)":188,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning, I guess the question that I have is you talked about the inability to bring on new customers, but you do believe you'll be able to bring them on next year. Just wondered, is that something you anticipate like the first quarter of next year? And from like a supply chain perspective, you said it's getting better. I'm just trying to understand the expectations around the flow of bringing on some additional customers to the business. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The inability to bring on new customers has been a challenge, but we're optimistic about acquiring new customers next year. While I cannot pinpoint a specific timeline, we're actively working to improve our supply chain and address the constraints we've been facing. As a result, we expect to see a positive impact on our ability to onboard new customers in the coming months. We remain committed to providing high-quality products and services to our customers and look forward to growing our business in the future.",
+        "Response With KG(len)":85,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes. Just a follow-up on international. Can you give us an idea of what organic growth in International was without Dreams? And maybe any comment on margins there, too, would be helpful, without Dreams.",
+        "KG":"['top line', 'life insurance', 'price target']",
+        "Answer":"Absolutely. So internationally, without dreams, we did grow for the quarter. Also, from a gross margin standpoint, as I mentioned, Dreams is accretive to the whole. However, when you think about International specifically, it is dilutive on the GP perspective. So the underlying margins for both Europe and Asia Pac outside of Dreams were in line with our expectations.",
+        "Answer(len)":59,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. Just a follow-up on international. Can you give us an idea of what organic growth in International was without Dreams? And maybe any comment on margins there, too, would be helpful, without Dreams.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Excluding Dreams, our organic growth in International was a robust 15%. This reflects the continued strength of our brands and the effective execution of our marketing and sales strategies. We are particularly pleased with the performance of our new product launches, which have been well-received by consumers. In terms of margins, we saw a slight decline in International, primarily due to increased input costs. We are taking steps to mitigate these costs and expect margins to improve in the coming quarters. Overall, we remain confident in the long-term growth prospects of our International business.",
+        "Response Without KG(len)":95,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. Just a follow-up on international. Can you give us an idea of what organic growth in International was without Dreams? And maybe any comment on margins there, too, would be helpful, without Dreams.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'life insurance', 'price target']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the context provided does not contain information about top line, life insurance, or price target. I'm unable to provide an answer to your question.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin"
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

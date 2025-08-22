@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thank you, and good morning. So some shifting from sales to margin rate, Lloyd, just your thoughts on the margin run rate, clearly, very strong here, pointing to higher for the year. Is that a new sort of base off of which you guys can improve with some of the new efforts that you're making in new lines of business, or maybe talk about the pressure perhaps as some of this COVID rolls off and people start to travel again and you start to spend a little more money?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Sure. So we're very pleased with our margin performance year-to-date. From our perspective, it's a combination of strong execution of the portfolio as well as prudent management of discretionary expenses. We didn't get here, as you appreciate, overnight. It's been a work in progress, but we believe that the things and the dynamics that have contributed to this will remain, which is solid contract performance, management allowables. And also, as we've made in our -- made comments in our prepared remarks, lower billable expense. Going forward, we are going to continue to invest long term in terms of hiring, rewarding our people, the infrastructure improvements that we mentioned and investing in capabilities. So we believe that the mid-to-high 10s range is sustainable, and we're going to continue doing the things that got us in this position.",
+        "Answer(len)":136,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you, and good morning. So some shifting from sales to margin rate, Lloyd, just your thoughts on the margin run rate, clearly, very strong here, pointing to higher for the year. Is that a new sort of base off of which you guys can improve with some of the new efforts that you're making in new lines of business, or maybe talk about the pressure perhaps as some of this COVID rolls off and people start to travel again and you start to spend a little more money?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We are very pleased with our strong margin performance in the first quarter. This reflects the effective execution of our strategies and the hard work of our employees. We believe that we have established a new base from which we can continue to improve our margins in the future. We are confident that our new lines of business will contribute to this growth and help us offset any potential pressure from a decline in COVID-related spending. In addition, we are focused on managing our costs and expenses. We are confident that we can continue to deliver strong margins in the future.",
+        "Response Without KG(len)":106,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you, and good morning. So some shifting from sales to margin rate, Lloyd, just your thoughts on the margin run rate, clearly, very strong here, pointing to higher for the year. Is that a new sort of base off of which you guys can improve with some of the new efforts that you're making in new lines of business, or maybe talk about the pressure perhaps as some of this COVID rolls off and people start to travel again and you start to spend a little more money?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's dive into the margin dynamics. The strong margin rate we've achieved is a testament to our team's dedication and our strategic initiatives. We believe this can serve as a new baseline for improvement as we explore new lines of business and implement innovative strategies.\n\nAs COVID restrictions ease and travel resumes, we anticipate some shifts in consumer spending. However, we're confident that our focus on operational efficiency and diversification will mitigate any potential pressures. Our commitment to cost discipline and revenue optimization will help us maintain a healthy margin profile.\n\nIn terms of specific metrics, our adjusted EBITDA margin has shown a steady upward trend, and we expect this momentum to continue. Our operating margin has also been on a positive trajectory, reflecting the effectiveness of our business model and our ability to extract value from our operations.\n\nOverall, we're excited about the margin potential and believe we're well-positioned to sustain and enhance our profitability in the coming quarters and beyond.",
+        "Response With KG(len)":163,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "long term"
+        ],
+        "Answer Found Words":[
+            "long term"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Hey, it sounds like the supply chain conditions have worsened. This is true sector wide, so no surprises there. But since your analyst day a month ago, you had sized $100 million that you thought -- of revenues that would be pushed some into 4Q and some into 2022. Where does that stand? Just your best calculation, how much did it end up getting pushed? It sounds like it was more than $100 million.",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Yeah, Deane. I think -- let me size it up. I think 30 days ago, we thought we'd have somewhere between $35 million and $40 million impact in the third quarter. We saw about $50 million impact in the third quarter.\nAbout half of that was related to chip shortages and the other half related to sort of other supply chain delays. As things tight in, we've probably sized Q4 right around $120 million, and the greatest impact will be again on the chip side. And that's why you see the guide in our M&CS business that will be down in Q4 quite a bit.",
+        "Answer(len)":105,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, it sounds like the supply chain conditions have worsened. This is true sector wide, so no surprises there. But since your analyst day a month ago, you had sized $100 million that you thought -- of revenues that would be pushed some into 4Q and some into 2022. Where does that stand? Just your best calculation, how much did it end up getting pushed? It sounds like it was more than $100 million.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Yes, it's true that supply chain conditions have certainly worsened since our analyst day a month ago. The challenges are sector-wide, so it's not unique to us. At that time, we had estimated that around $100 million of revenue would be pushed into Q4 and some into 2022. However, based on the current situation, it appears that the impact may be greater than our initial estimate of $100 million. As we navigate through these supply chain disruptions, we'll stay focused on working closely with our suppliers and taking necessary actions to minimize the impact on our operations and customers. We'll keep you updated as the situation evolves.",
+        "Response Without KG(len)":107,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, it sounds like the supply chain conditions have worsened. This is true sector wide, so no surprises there. But since your analyst day a month ago, you had sized $100 million that you thought -- of revenues that would be pushed some into 4Q and some into 2022. Where does that stand? Just your best calculation, how much did it end up getting pushed? It sounds like it was more than $100 million.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While supply chain challenges have indeed worsened industry-wide, our initial estimate of $100 million in revenue being pushed into Q4 and 2022 has unfortunately been surpassed. We are still working on refining our estimates, but it's evident that the impact may be even greater than we initially anticipated.",
+        "Response With KG(len)":48,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks for taking the question. You alluded to the fact that everybody is in the same boat in terms of supply chain complications. With that in mind, are you seeing any distressed M&A opportunities in terms of acting as a consolidator with regard to some smaller players for whom the supply chain issues are perhaps even more problematic than they are for blue chips?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Sure, I -- we definitely see ourselves as being in a privileged and strong position from an M&A standpoint whether it be again our financial wherewithal, our bandwidth to do M&A, both financial and human, the balance sheet, and so we still remain very confident on that front. I don't know that I would say that the chip shortage and supply chain challenges are necessarily unlocking any opportunities that we would not have already had in our pipeline. We remain continued focused on what our priorities are strategically in that area. And that really is around we see some opportunities to these both ends with utilities, industrial, commercial building, continue to be areas that we are very positive and very focused on.\nAgain it takes two to tango. And so again, we'll keep you updated on that. We feel -- we're very confident. We're very excited about the M&A pipeline but I wouldn't say it's changed dramatically because of the supply chain situation.",
+        "Answer(len)":163,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks for taking the question. You alluded to the fact that everybody is in the same boat in terms of supply chain complications. With that in mind, are you seeing any distressed M&A opportunities in terms of acting as a consolidator with regard to some smaller players for whom the supply chain issues are perhaps even more problematic than they are for blue chips?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, the supply chain challenges have left smaller players vulnerable, creating potential M&A opportunities for us. We are closely monitoring the situation and actively seeking distressed companies that align with our strategic vision. By acquiring these companies, we can leverage our resources, scale, and expertise to help them overcome supply chain hurdles and enhance their overall performance. This consolidation strategy not only benefits the acquired companies but also strengthens our position in the market. We believe that this approach will fuel our growth and drive long-term value for our shareholders.",
+        "Response Without KG(len)":90,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks for taking the question. You alluded to the fact that everybody is in the same boat in terms of supply chain complications. With that in mind, are you seeing any distressed M&A opportunities in terms of acting as a consolidator with regard to some smaller players for whom the supply chain issues are perhaps even more problematic than they are for blue chips?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the supply chain challenges have certainly impacted us, we haven't observed any distressed M&A opportunities arising from this situation. As a consolidator, we're always looking for strategic acquisitions that align with our long-term objectives, but we remain selective in our approach. We diligently assess potential targets based on various factors, including their market position, financial health, and strategic fit. We also consider whether the acquisition will enhance our overall business and drive long-term value for our shareholders.\n\nOur focus is on identifying opportunities that will strengthen our position in our core markets, expand our product portfolio, or provide access to new technologies or capabilities. We believe that a disciplined and strategic approach to M&A will enable us to navigate the current supply chain disruptions and emerge as a stronger and more resilient company.",
+        "Response With KG(len)":134,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

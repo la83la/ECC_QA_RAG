@@ -1,0 +1,81 @@
+{
+  "MYE_q2_2020.txt": {
+    "0": {
+      "question": "Great. Hey, so just maybe the first, just to follow on on Carl's question. Mike, you talked about the company is really well set with respect to production and internal controls and so forth. And, that the opportunity for you is really more on the customer-facing side. And then you also closed by saying that you want to be on offense there, but is that really possible given COVID or how do you need to necessarily be on a bit of a pause there? Or no, do you think you can actually make progress on your primary objectives in this environment? Could you talk about that a little bit and then I've got some more specific questions for Kevin and so forth.",
+      "answer": [
+        "Yes, sure, Lance. Philosophically you want to be strong when others are fearful. And we've got a good business. We have good people and good operations, and we've got a great balance sheet. We're not worried about liquidity, so that allows us to focus on growth, and we're going to continue to build out those parts of the company focused on growing. I find that we've got these technologies within our business unit silos and there is not enough cross-selling that's being done.\nThere is not enough solutions providing or solutions mindset. This is all it's all opportunity. The businesses are dialed in the company's dialed in operationally, but we need to have more of a growth mindset. And just to be frank, I'm pleasantly surprised with the opportunities that we have here on the organic side as well as the M&A side. But no, for sure, I think this is exactly the time when we need to be we need to play offense."
+      ],
+      "KG_terms": [
+        "real estate",
+        "adjusted ebitda",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "internal controls"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet",
+        "as well"
+      ]
+    },
+    "1": {
+      "question": "Thanks. Okay. And then Kevin, if you could talk, I know you went through it, and I'm struggling to keep up, but could you repeat what you'd said had driven the gross margin strength? I got that there was some operational improvements, but I missed the first half.",
+      "answer": [
+        "Yeah, so we gross margin strength we had favorable price-cost margins in the quarter compared to last year. And then also, we did a nice job with cost control really both in cost sales and in SG&A. And so that those were the two big factors that drove the gross margin improvement."
+      ],
+      "KG_terms": [
+        "gross profit",
+        "operating income",
+        "operating margin",
+        "profit margin",
+        "net sales",
+        "operating profit",
+        "adjusted ebitda",
+        "gross profit margin",
+        "operating earnings",
+        "ebitda margin",
+        "unearned income",
+        "pro forma",
+        "accelerated depreciation",
+        "income tax",
+        "cost of revenue",
+        "adjusted ebitda margin",
+        "income margin",
+        "our net",
+        "operating profit margin",
+        "our lifo",
+        "real estate",
+        "operating activities",
+        "financial statements",
+        "discontinued operations",
+        "tax expense",
+        "net cash",
+        "annual report",
+        "foreign exchange",
+        "goodwill impairment"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "gross margin",
+        "sales and",
+        "cost control",
+        "compared to"
+      ],
+      "in_A_in_Q": [
+        "gross margin"
+      ],
+      "in_A_not_in_Q": [
+        "sales and",
+        "cost control",
+        "compared to"
+      ]
+    }
+  }
+}

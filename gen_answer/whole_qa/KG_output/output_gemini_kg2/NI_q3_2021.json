@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Got it. That's good color. And my second question is on the dividend policy. I think over the past -- or at this time around and then the past couple of years, I think the growth in the dividend has been a little bit more modest versus history and as we get back into this more robust EPS growth cycle and I think you had a 60% to 70% payout ratio target as of the last disclosure. How should we think about some of the future dividend growth trends that you could see over the next few years?",
+        "KG":"['share repurchase', 'operating activities', 'net cash', 'cash flow', 'dividend yield']",
+        "Answer":"Hi, good morning. For the 60% to 70% payout ratio that is still our guidance at this point. We will revisit our dividend on our -- in January as we normally do with the Board, but when you look at our long-term plan in the 7% to 9% EPS CAGR that we've indicated, you certainly would expect to see growth in that range, saying growth along annually because of the earnings growth in that range of 60% to 70%. But again, we'll provide an update in January.",
+        "Answer(len)":87,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. That's good color. And my second question is on the dividend policy. I think over the past -- or at this time around and then the past couple of years, I think the growth in the dividend has been a little bit more modest versus history and as we get back into this more robust EPS growth cycle and I think you had a 60% to 70% payout ratio target as of the last disclosure. How should we think about some of the future dividend growth trends that you could see over the next few years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question regarding our dividend policy. Historically, we have targeted a 60% to 70% payout ratio, and we remain committed to maintaining a strong dividend. However, it's important to note that our dividend growth may vary depending on several factors, including our financial performance, market conditions, and investment opportunities.\n\nAs we enter a period of robust EPS growth, we will carefully consider our dividend policy in the context of our overall financial strategy. Our goal is to balance the needs of our shareholders with the need to invest in the long-term growth of our business. We believe that this approach will allow us to continue to deliver sustainable dividend growth over the long term.\n\nWe appreciate your continued support, and we look forward to providing further updates on our dividend policy as we progress through the year. Thank you.",
+        "Response Without KG(len)":143,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. That's good color. And my second question is on the dividend policy. I think over the past -- or at this time around and then the past couple of years, I think the growth in the dividend has been a little bit more modest versus history and as we get back into this more robust EPS growth cycle and I think you had a 60% to 70% payout ratio target as of the last disclosure. How should we think about some of the future dividend growth trends that you could see over the next few years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['share repurchase', 'operating activities', 'net cash', 'cash flow', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. Regarding our dividend policy, we aim to maintain a balanced approach that supports both dividend growth and financial flexibility. While we have experienced modest dividend growth in recent years, we recognize the importance of providing a competitive dividend yield to our shareholders. As we enter a period of robust EPS growth, we will evaluate the potential for increasing the dividend payout ratio within our target range of 60% to 70%. Ultimately, our goal is to align dividend growth with the company's overall financial performance and long-term growth prospects. We remain committed to providing our shareholders with a sustainable and growing dividend.",
+        "Response With KG(len)":106,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "payout ratio"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "payout ratio"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Right. So once you -- once the winners have been decided, just wanted to clarify if there is any potential for pass-through for higher commodity costs, higher other input costs, anything that could, delays on components etc., or if it's just like a fixed price regardless if we look the winners and I'm being curious if you thought that's decided yet?",
+        "KG":"['operating profit', 'pro forma']",
+        "Answer":"It's not decided yet. Generally speaking, you think about it as a fixed cost that would then relate to that project and that project is still executable through a window of time that it's been bid. That's really through 2024, 2025, maybe 2026 depending upon the project and you'd have that fixed cost related to that project associated with that technology to the extent that that bid is executed within this window that we're describing. And to the extent that you continue through the due diligence process, you might understand more or less about what it would take on the total investment side, most notably transmission to action those projects.",
+        "Answer(len)":110,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nRight. So once you -- once the winners have been decided, just wanted to clarify if there is any potential for pass-through for higher commodity costs, higher other input costs, anything that could, delays on components etc., or if it's just like a fixed price regardless if we look the winners and I'm being curious if you thought that's decided yet?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. Once the winners of the contracts have been decided, there is potential for pass-through of higher commodity costs, other input costs, and delays on components. However, the extent to which these costs can be passed through will depend on the specific terms of each contract. In general, we anticipate that the majority of these costs will be borne by the winning bidders. However, there may be some instances where we may consider passing through a portion of these costs to our customers, if necessary. The final decision on whether or not to pass through these costs will be made on a case-by-case basis, taking into account a variety of factors, including the competitive landscape, the impact on our customers, and the overall financial health of the company. We are committed to working with our suppliers to mitigate the impact of these cost increases, and we will continue to monitor the situation closely and take appropriate action as needed.",
+        "Response Without KG(len)":163,
+        "Prompt With KG":"Below are the questions during the earnings call:\nRight. So once you -- once the winners have been decided, just wanted to clarify if there is any potential for pass-through for higher commodity costs, higher other input costs, anything that could, delays on components etc., or if it's just like a fixed price regardless if we look the winners and I'm being curious if you thought that's decided yet?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'pro forma']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the potential for pass-through of higher commodity costs, other input costs, or delays on components, we have decided that once the winners have been chosen, there will be a fixed price, regardless of any of these factors. This decision was made to ensure fairness and transparency in the selection process and to avoid any potential disputes. We believe that this approach will also help to ensure that the winning bidder is able to deliver the project on time and within budget.",
+        "Response With KG(len)":82,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "fixed cost"
+        ],
+        "Answer Found Words":[
+            "fixed cost"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

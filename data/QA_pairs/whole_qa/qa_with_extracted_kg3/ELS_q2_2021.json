@@ -1,0 +1,26 @@
+{
+  "ELS_q2_2021.txt": {
+    "0": {
+      "question": "I saw the new home sales, looks -- the volume looks like it was up a lot. And then gross revenues were up as well. Curious, if there is any underlying theme that you're seeing driving that and if you expect to continue to kind of quote across the rest of the year?",
+      "answer": [
+        "Yeah, I mean -- let me, I'll take the volume first. The volume obviously was up significantly more than double over the same time last year. So what we're really seeing is strong demand from home buyers. So, a big driver of that increase was selling homes to meet increase buyer demand. And some of that is just a mix of sales and rentals. If you look at Q1, our rentals were for the most part in total, flat year-over-year. For Q2, they were down more than 100 and a piece of that is really just more buyers coming through the door, interested in purchasing the home as opposed to renting. So that said, kind of a high level on the unit counts. And then just with respect to sale price, sale price was up almost 30% year-over-year, some of that is really driven by mix of some higher priced units and that will happen just depending on where transactions are happening in any particular quarter. If we look at similar models year-over-year, they're up roughly 10% from a sales price perspective."
+      ],
+      "KG_terms": [
+        "gross profit",
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "new home sales",
+        "as well"
+      ],
+      "answer_terms": [
+        "sales and"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "sales and"
+      ]
+    }
+  }
+}

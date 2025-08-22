@@ -1,0 +1,72 @@
+{
+  "IVC_q4_2020.txt": {
+    "0": {
+      "question": "Yes, so number one thing is focus on profitable growth and EBITDA enhancement which gives us increasing flexibility in normal commercial banking relations over time. I think in the meantime we'll look opportunistically at how to manage our cash, how to use all the facilities we have to manage that and hopefully investors appreciate that. We're looking at this based on the actions we took in 2019. I don't know Kathy, if you'd add anything to that?",
+      "answer": [
+        "No, I think that's -- the key is returning to profitable growth and generating positive cash flow will give us much more options on how to deal with it."
+      ],
+      "KG_terms": [
+        "non-interest income"
+      ],
+      "question_terms": [
+        "commercial banking"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow"
+      ]
+    },
+    "1": {
+      "question": "And then just looking at the working capital, what was the -- and then maybe I am just looking it wrong -- at what was the driver of the $18 million increase in accounts payable?",
+      "answer": [
+        "You're looking at the balance sheet, the reported balance sheet?"
+      ],
+      "KG_terms": [
+        "credit facility",
+        "interest expense"
+      ],
+      "question_terms": [
+        "increase in"
+      ],
+      "answer_terms": [
+        "balance sheet"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet"
+      ]
+    },
+    "2": {
+      "question": "Yes, just as a quick follow up to that, can you realize the value of that proposition? I think under the bundling you were previously able to bill both under $13.90 for the stationary tank, but also on the POC code. And really what I'm wanting to get out here with the investment that you're making in the respiratory side, how does this change the operating margin profile of that business as we think about calendar '20, the current year and then going forward longer term? Thanks so much.",
+      "answer": [
+        "Sure, we reimbursement up to our providers who are the experts on reimbursement in their markets, and they know very well how to deal with getting things reimbursed. So, I'd have to defer to market specific experts on that. But I think the margin in our business, despite being substantially smaller in the last year is incredibly better due to cost savings and really focusing on reliable solutions that stand up in the marketplace. That's been the big durable driver of improvements in the respiratory business.\nWe came into 2019 without a lot of optimism in the respiratory business, which means we didn't hold on to any fringe costs that might have been supported by an early comeback in revenue. We really took it all out and we put a lot of technical innovation into the units, sound principles that ends up making a big change in what I think now is market leading reliability in those products that customers are seeing already.\nSo that is on margins. And that should propel us into next year as providers don't always look at the lowest price, they want the lowest total cost of ownership and you can demonstrate there is a justifiable difference there."
+      ],
+      "KG_terms": [
+        "operating income",
+        "net sales",
+        "operating profit",
+        "operating activities",
+        "operating earnings",
+        "% change",
+        "net cash",
+        "gross profit",
+        "supply chain",
+        "annual report",
+        "goodwill impairment"
+      ],
+      "question_terms": [
+        "operating margin"
+      ],
+      "answer_terms": [
+        "cost of"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cost of"
+      ]
+    }
+  }
+}

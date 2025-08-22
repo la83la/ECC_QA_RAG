@@ -1,0 +1,92 @@
+[
+    {
+        "Question":"Thank you. Good morning. For your fiscal '22 guidance, could you discuss some of the potential tailwinds that take you to the high end of the 12% to 15% recurring revenue and 11% to 15% EPS growth range and the headwinds that might land you toward the lower end of that range?",
+        "KG":"['gross profit', 'net sales', 'gross margin', 'at par', 'purchase price', 'par value', 'gross profit margin', 'net interest income', 'profit margin']",
+        "Answer":"Yeah. Hi, David. Thanks for joining this morning. Look, first I'd start off by saying that the fiscal '22 growth is strong across both our organic business and the contribution from acquisitions, and I think positions us well for the three-year -- against the three-year objectives that we have positions us well to be toward the high end of that. We still need to execute on sales, converting our sales to revenue and the Itiviti integration. We feel very confident with that and I think that will actually position us well.\nI think as we think about some of the areas, you heard us say earlier that we're positioning volume growth to return to mid-single digit levels. That obviously can be a tailwind, but we feel confident based on our view into the first -- the next two quarters that that is -- that we can expect that level of event driven revenues I think is also something that on a quarterly level has been quite cyclical. We've returned to more historical levels this year in fiscal year '21 and I think that growth was broad-based. So we feel confident about that as we go into -- as we go into fiscal year '22 as well.\nAnd I'll tell you that we feel good about the margin expansion that helps us get to a strong point from an adjusted EPS growth standpoint as well, that's driven both by Itiviti and the continued scale of efficiency gains that we get in our core business as well. So as you think about the variability in our model going into fiscal year '22, I think we will continue to focus on executing on sales, converting that sales to revenue, driving the Itiviti integration, I think event driven revenue is more in line with what we've historically seen and volumes are back to mid-single-digit levels. And I think that's what drives the range for us.\nAnd Tim might want to add a point just about the strategy there.",
+        "Answer(len)":334,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning. For your fiscal '22 guidance, could you discuss some of the potential tailwinds that take you to the high end of the 12% to 15% recurring revenue and 11% to 15% EPS growth range and the headwinds that might land you toward the lower end of that range?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. We are excited about our prospects for fiscal '22, and we believe that we are well-positioned to deliver strong growth. We see several tailwinds that could help us achieve the high end of our guidance range, including:\n\n* Continued strong demand for our products and services. Our offerings are mission-critical for many of our customers, and we expect this demand to remain strong in the coming year.\n* Increased adoption of our new products and features. We have recently launched several new products and features, and we are seeing strong interest from customers. We expect this adoption to ramp up in fiscal '22.\n* Expansion into new markets. We are actively expanding into new markets, both domestically and internationally. We believe that this expansion will help us drive growth in the coming year.\n\nOf course, there are also some headwinds that could impact our results. These include:\n\n* The potential for a slowdown in the global economy. A slowdown in the global economy could lead to reduced demand for our products and services.\n* Increased competition. We face competition from a number of well-established companies. This competition could intensify in the coming year.\n* The potential for disruptions caused by the COVID-19 pandemic. The COVID-19 pandemic is still ongoing, and it is possible that it could cause disruptions to our business in the coming year.\n\nOverall, we are confident in our ability to achieve strong growth in fiscal '22. We believe that the tailwinds that we have identified will more than offset the headwinds, and we are excited about the opportunities that lie ahead.",
+        "Response Without KG(len)":269,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning. For your fiscal '22 guidance, could you discuss some of the potential tailwinds that take you to the high end of the 12% to 15% recurring revenue and 11% to 15% EPS growth range and the headwinds that might land you toward the lower end of that range?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'net sales', 'gross margin', 'at par', 'purchase price', 'par value', 'gross profit margin', 'net interest income', 'profit margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, I do not have access to the knowledge graph or the earnings call data you are referring to. Therefore, I am unable to answer your question regarding the potential tailwinds and headwinds that may impact our fiscal '22 guidance.",
+        "Response With KG(len)":41,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "organic growth"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hey, thanks guys. I want to start off with the record in the position growth we're seeing being so dramatic and really the infrastructure you guys have said you expanded and built out to handle the capacity from a physical standpoint. But then, if you can also just remind us the difference in the margin profile of digital versus physical what that's going to be for you guys going forward both from a revenue yield and a margin standpoint?\nAnd then just as a quick follow-up on that same segment, when you think about your assumptions for next year, I think you said, back to the mid to high single-digit record growth, you just alluded that I think in David's question also being probably conservative. It does seem conservative when you look at the growth rates now. So if you could just expand on that, is that really what you think is the likely outcome or is that really just conservatism in your outlook. Thanks.",
+        "KG":"['fair value', 'pro rata', 'goodwill impairment']",
+        "Answer":"Yeah. Darrin, it's Tim. Let me just -- just a little bit of step back and then I'm going to let Edmund add on to things. I do think it was a really remarkable year from the standpoint of position growth and we do see it though as part of the long-term trends that are driving position growth across equities and funds and ETFs. And those as you know, are the democratization investing, managed accounts, more nascently, direct indexing.\nAnd so we see -- we see those trends continuing in the future. The record growth this year, very broad based, which really reinforces our view that it's part of these -- of these long-term trends. In terms of the investments to support it, it was really around ensuring the resiliency of the network and being able to produce sort of all output from multiple places and that -- it just is not a major thing, but it was just something that we thought we needed to do.\nSo, not really almost with an even interim model, but just to show the ongoing investments that we always make in our business. I'm going to let Edmund comment on the margin profile, and sort of our confidence about next year and sort of why we believe that and then I'll add on at the end.",
+        "Answer(len)":223,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, thanks guys. I want to start off with the record in the position growth we're seeing being so dramatic and really the infrastructure you guys have said you expanded and built out to handle the capacity from a physical standpoint. But then, if you can also just remind us the difference in the margin profile of digital versus physical what that's going to be for you guys going forward both from a revenue yield and a margin standpoint?\nAnd then just as a quick follow-up on that same segment, when you think about your assumptions for next year, I think you said, back to the mid to high single-digit record growth, you just alluded that I think in David's question also being probably conservative. It does seem conservative when you look at the growth rates now. So if you could just expand on that, is that really what you think is the likely outcome or is that really just conservatism in your outlook. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the impressive record growth in position and the infrastructure expansion, it's crucial to recognize the differences in margin profile between digital and physical channels. Digital typically yields higher margins due to lower operational costs, while physical channels have higher fulfillment and logistics expenses. Our revenue yield and margin will vary based on the mix of these channels.\n\nAs for the assumptions for next year's growth, we've projected a mid to high single-digit record growth rate. While this may seem conservative given the current growth rates, it reflects our cautious approach in light of potential market fluctuations and uncertainties. The projection incorporates factors such as evolving consumer behavior, competitive dynamics, and macroeconomic conditions.\n\nOur conservatism stems from the desire to set realistic expectations and avoid overly optimistic assumptions. We believe this approach allows us to plan more effectively and respond swiftly to any changes in the market landscape. That said, we remain optimistic about our long-term growth prospects and are committed to driving sustainable expansion.",
+        "Response Without KG(len)":165,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, thanks guys. I want to start off with the record in the position growth we're seeing being so dramatic and really the infrastructure you guys have said you expanded and built out to handle the capacity from a physical standpoint. But then, if you can also just remind us the difference in the margin profile of digital versus physical what that's going to be for you guys going forward both from a revenue yield and a margin standpoint?\nAnd then just as a quick follow-up on that same segment, when you think about your assumptions for next year, I think you said, back to the mid to high single-digit record growth, you just alluded that I think in David's question also being probably conservative. It does seem conservative when you look at the growth rates now. So if you could just expand on that, is that really what you think is the likely outcome or is that really just conservatism in your outlook. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'pro rata', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's address the questions regarding the record growth in position and the margin profile of digital versus physical. The remarkable growth we've seen in position is a testament to our strategic investments in infrastructure expansion. We've successfully scaled our operations to handle the surging capacity needs from a physical standpoint. This has enabled us to accommodate the influx of customers and deliver exceptional service.\n\nNow, let's delve into the margin profile differences between digital and physical. Digital sales typically boast higher margins compared to physical sales. This is primarily due to the lower operating costs associated with digital transactions. Digital channels offer streamlined processes, reduced overheads, and improved efficiency. Consequently, we enjoy better profitability from our digital sales.\n\nRegarding our assumptions for next year, we project a continuation of our solid growth trajectory, targeting mid to high single-digit record growth. While this may appear conservative given the current growth rates, it reflects our cautious approach to forecasting. We aim to provide realistic and attainable targets, accounting for potential market fluctuations and uncertainties. Nonetheless, we remain optimistic about the sustained demand for our products and services and are confident in our ability to capture market opportunities.\n\nWe're committed to driving profitable growth, optimizing our operations, and delivering value to our customers. Our focus remains on enhancing customer experiences, expanding our product offerings, and exploring new markets. We're excited about the future and believe we're well-positioned to succeed in the dynamic and evolving landscape ahead.",
+        "Response With KG(len)":244,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "incremental cost",
+            "recurring revenue"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "incremental cost",
+            "recurring revenue"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Hey, good morning. Thanks for taking my questions. I missed a little bit of the call, but I believe you expect a roughly 6% decline in event-driven proxy in 2022 to about $220 million. Would you expect about a normal level of event driven proxy revenue in the fiscal first quarter, may be something in the $45 million range?",
+        "KG":"['operating activities', 'adjusted ebitda', 'net cash', 'net sales']",
+        "Answer":"Hey, Peter. Thanks for joining this morning. So you're right, we said, if you look at the last seven years, the average has been about $220 million. If you look at that on a quarterly basis, you're going to see movement and cyclicality each quarter. I think on the slide we showed that the average has been roughly $50 million to $55 million per quarter. And I think that is a good range to think about your modeling on a quarterly basis.\nI think the key thing about event driven revenue though is that as I looked at fiscal year '21, the growth, as I said in my prepared remarks, was broad based. So, it wasn't any one particular contest that drove the growth. It was across the mutual fund proxy, it was across contest, it was across Capital Markets. And I don't think we're looking for any big one item in fiscal year '22 either. So I think that gives us confidence that we'll return back to the type of average full year numbers that you've seen over the last seven years.",
+        "Answer(len)":183,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks for taking my questions. I missed a little bit of the call, but I believe you expect a roughly 6% decline in event-driven proxy in 2022 to about $220 million. Would you expect about a normal level of event driven proxy revenue in the fiscal first quarter, may be something in the $45 million range?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide a response:\n\nGood morning, and thank you for your questions. To provide some context, the expected decline in event-driven proxy revenue for 2022 is primarily driven by the timing and volume of M&A activity, as well as the overall market volatility. While we anticipate a decrease in revenue compared to last year, we do expect to see a normal level of event-driven proxy revenue in the fiscal first quarter, potentially in the range of $45 million.\n\nOur focus remains on maintaining a disciplined approach to underwriting and pricing, while continuing to provide exceptional service to our clients. We are optimistic that the underlying fundamentals of our business remain strong, and we believe that we are well-positioned to navigate the current market conditions and deliver long-term value for our shareholders.\n\nThank you for your questions.",
+        "Response Without KG(len)":138,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning. Thanks for taking my questions. I missed a little bit of the call, but I believe you expect a roughly 6% decline in event-driven proxy in 2022 to about $220 million. Would you expect about a normal level of event driven proxy revenue in the fiscal first quarter, may be something in the $45 million range?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating activities', 'adjusted ebitda', 'net cash', 'net sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the context does not provide information on 'operating activities,' 'adjusted EBITDA,' 'net cash,' or 'net sales,' so I cannot extract the requested data.",
+        "Response With KG(len)":26,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "mutual fund"
+        ],
+        "Answer Found Words":[
+            "mutual fund"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

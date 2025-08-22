@@ -1,0 +1,55 @@
+{
+  "FAF_q4_2020.txt": {
+    "0": {
+      "question": "Hey guys, this is Tommy McJoynt on for Bose. I want to ask how much cash remained at the holding company post the Docutech acquisition. And how much of that do you guys consider excess?",
+      "answer": [
+        "Well, we're going to have -- at the end of the year, we had $342 million of cash at the holding company. But we're in the process of taking dividends from our primary insurance subsidiary and other subsidiaries to fund the Docutech acquisition. So typically, we like to have about $100 million of cash at the holding company and that's roughly what we'll have post-close. And then in addition to that, of course, we're going to have the $540 million liquidity on our line that we'll continue to have."
+      ],
+      "KG_terms": [
+        "coverage ratio",
+        "long-term debt"
+      ],
+      "question_terms": [
+        "holding company"
+      ],
+      "answer_terms": [
+        "holding company"
+      ],
+      "in_A_in_Q": [
+        "holding company"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Okay. And then with Docutech, looks like they do business with about 175 lenders. I'm curious, what you think their market share is there, if you can share with us? And then secondly, on revenue, is it a subscription model generally or is it volume-driven? Just thinking about the cyclicality of the business.",
+      "answer": [
+        "Yeah. Let me take the second first. It's a transaction business, not a subscription business. On market share, it's tough to answer the question directly, because it's hard to know market share for that segment. We think they're a market leader though."
+      ],
+      "KG_terms": [
+        "organic sales",
+        "supply chain",
+        "organic growth",
+        "negative growth",
+        "investment banking",
+        "active management",
+        "fixed income",
+        "net sales",
+        "cash management",
+        "common stock"
+      ],
+      "question_terms": [
+        "market share"
+      ],
+      "answer_terms": [
+        "market share",
+        "market leader"
+      ],
+      "in_A_in_Q": [
+        "market share"
+      ],
+      "in_A_not_in_Q": [
+        "market leader"
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "URI_q3_2021.txt": {
+    "0": {
+      "question": "And Matt, one quick question about the end of year. It looks like the net debt to EBITDA should end maybe below 2.2%. We haven't been there in a long time. Just I mean I think since 2007 to be exact when I mean you're digesting Gen Finance but obviously given the frequency you've done deals before in batches, how should we think about the M&A landscape versus alternative uses for that balance sheet strength?",
+      "answer": [
+        "Yes. So as you guys know and Jess talks about it all the time, first and foremost, we'll use that robust free cash flow and that strong balance sheet to support the growth of the business. You could see we've leaned in organically this year and M&A. And I think we can do both in the future but we don't necessarily target an M&A number because it has to go through our process. The pipeline is still there. We think consolidation is still an opportunity in the industry. And so stay tuned. It's really more about what makes it through the end of the pipeline and making sure that it meets our criteria strategically, culturally and most importantly, financially. So we certainly have the dry powder. We want to use it for growth first but we're going to only do smart deals. And if that doesn't come through then Jess has the pleasure of dealing with capital allocations in a different way, once we get leverage down to the bottom of our rate."
+      ],
+      "KG_terms": [
+        "price target",
+        "net interest income",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "net debt",
+        "deferred revenue",
+        "dividend yield",
+        "balance sheet",
+        "credit rating"
+      ],
+      "question_terms": [
+        "balance sheet",
+        "net debt"
+      ],
+      "answer_terms": [
+        "cash flow",
+        "balance sheet"
+      ],
+      "in_A_in_Q": [
+        "balance sheet"
+      ],
+      "in_A_not_in_Q": [
+        "cash flow"
+      ]
+    },
+    "1": {
+      "question": "Okay, terrific. And then on the mobile storage business I think you folks had highlighted plans to double OEC in that business over five years or so. Given the supply chain constraints, how much can you grow OEC in that business in the near-term?",
+      "answer": [
+        "Yeah. I would say we feel even better about how we set our goals when we acquired the business now that we have the team on board. And I think we'd even be ahead of where we are today if there wasn't some supply chain issues. So certainly container storage containers specifically are real tight. We all see that every day. But the good news is that the customer desire and the ability for us to cross-sell is showing really strong early and looking forward to -- we're staying on track to that double in the business for five years. We feel very good about that."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "price target",
+        "market share",
+        "operating margin",
+        "public sector"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

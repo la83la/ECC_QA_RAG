@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Thanks, Mark. And as a follow-up to Steve's question. If you think about the long-range forecast on neonics and organophosphates market share losses, I mean, would you assume that on average, that 1% share gain for diamides is directionally correct on average through the end of this decade? And I appreciate it's not a linear progression but whatever it is.",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Yes. You're right. It's not going to be linear. I mean you have products that lose a registration. So in any one year, you could have an acceleration as the products replaced them. Certainly, when I think about where we are today in that 12% to 13% range, over the next decade, we should be adding another 300 to 400 basis points of market share as the market grows. So you're not only taking the current market, you're taking growth in the extended market. And that's one of the reasons why we see this robust growth, and it's not just FMC that sees that robust growth, our partners see it, too. That's why they're investing early to get into this molecule ahead of patent expiration as we go through the decade so they can build their positions and take share in these other chemistries as well.",
+        "Answer(len)":146,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks, Mark. And as a follow-up to Steve's question. If you think about the long-range forecast on neonics and organophosphates market share losses, I mean, would you assume that on average, that 1% share gain for diamides is directionally correct on average through the end of this decade? And I appreciate it's not a linear progression but whatever it is.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While it's difficult to make precise predictions about future market share shifts, our long-range forecast suggests that diamides are poised to gain approximately 1% market share on average annually through the end of this decade. This projection is based on several factors, including the increasing regulatory pressure on neonics and organophosphates, the growing demand for more sustainable agricultural practices, and the inherent advantages of diamides, such as their efficacy, selectivity, and favorable environmental profile. We believe that diamides are well-positioned to capture a larger share of the market as growers seek effective and environmentally friendly pest control solutions. However, it's important to note that market dynamics can be influenced by various factors, and the actual market share gains may vary depending on the competitive landscape, regulatory changes, and overall market conditions.",
+        "Response Without KG(len)":131,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks, Mark. And as a follow-up to Steve's question. If you think about the long-range forecast on neonics and organophosphates market share losses, I mean, would you assume that on average, that 1% share gain for diamides is directionally correct on average through the end of this decade? And I appreciate it's not a linear progression but whatever it is.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the provided context does not contain information regarding the terms 'gross margin', 'bottom line', 'net cash', 'pro forma', or 'operating margin'. Therefore, I am unable to extract the necessary data to craft an oral response to the inquiry on neonics and organophosphates market share losses.",
+        "Response With KG(len)":48,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, good morning. Just to go back to the the 7% to 9% growth algorithm five-year plan. Mark -- and I appreciate all the color you've given already on the call, but I mean in light of your comments, do you have a lot less confidence in the EBITDA growth algorithm target versus -- it seems like you've got strong confidence in top line. And what process are you going internally now to sort of reassess the mid- and long-term EBITDA growth targets?",
+        "KG":"['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"Yes. Listen, I have absolutely no wavering on our targets, whether it's the top line or EBITDA. I mean think about our latest guidance for this year, we're growing EBITDA at 6% this year. And that's pretty close to our 7% to 9% despite $150 million of headwinds that we were not expecting when we started the budget process last year. So no, Joel, I think when I look at the portfolio of the company and the growth opportunities. And I'm very encouraged by the $130 million of revenue from products put in the marketplace this year alone. We have about $400 million of sales this year that have come from products that we've launched over the last three years. So that growth algorithm is very much in place, plus the fact that those products have higher margin than our general portfolio and the products that are dropping off the other end are at a much lower margin. So I have no reason to believe that the EBITDA projections of 7% to 9% are not unrealistic at all, and we are certainly as confident as we were when we put the plan together. So yes, very much in that range.",
+        "Answer(len)":200,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Just to go back to the the 7% to 9% growth algorithm five-year plan. Mark -- and I appreciate all the color you've given already on the call, but I mean in light of your comments, do you have a lot less confidence in the EBITDA growth algorithm target versus -- it seems like you've got strong confidence in top line. And what process are you going internally now to sort of reassess the mid- and long-term EBITDA growth targets?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. While we remain confident in our top-line growth potential, we acknowledge that recent challenges have impacted our EBITDA growth trajectory. To address this, we are conducting a comprehensive review of our cost structure to identify areas for optimization. Additionally, we are exploring new revenue streams and strategic partnerships to bolster our profitability. Our goal is to align our EBITDA growth targets with the evolving market dynamics and ensure long-term sustainability. We will provide further updates on our progress during our next earnings call.",
+        "Response Without KG(len)":88,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Just to go back to the the 7% to 9% growth algorithm five-year plan. Mark -- and I appreciate all the color you've given already on the call, but I mean in light of your comments, do you have a lot less confidence in the EBITDA growth algorithm target versus -- it seems like you've got strong confidence in top line. And what process are you going internally now to sort of reassess the mid- and long-term EBITDA growth targets?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm unable to answer your questions based on the provided knowledge graph, as it does not contain information about organic sales, price target, net sales, tax benefit, or operating expense.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "top line"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

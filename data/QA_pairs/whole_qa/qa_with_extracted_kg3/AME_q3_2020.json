@@ -1,0 +1,97 @@
+{
+  "AME_q3_2020.txt": {
+    "0": {
+      "question": "So just wondering if, in the current environment where some smaller companies might be concerned about global dynamics, supply chain, trade, etc, if you are picking up on any new motivations by sellers, including some you have tracked and quoted for some years?",
+      "answer": [
+        "Yeah. I think there is some activity out there where people are anticipating possibly a tax rate change. So there's some people that are -- have their businesses out there as part of the uptick and pipeline opportunities. And in terms of the overall uncertainty in the global environment, if you are a smaller owner of a company that has all of these dynamics in terms of COVID and geopolitical issues, and issues with China, you are certainly a little unsettled. And we have known these people for year -- years and we are certainly having discussions with them in terms of when the right time for them to sell their business is."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "gross profit",
+        "net cash",
+        "net sales",
+        "operating margin",
+        "gross profit margin",
+        "profit margin",
+        "operating income",
+        "purchase price",
+        "operating activities",
+        "adjusted ebitda",
+        "operating profit",
+        "cash flow",
+        "advance payment",
+        "capital expenditure",
+        "holding costs",
+        "non-cash charge",
+        "interest expense",
+        "tax benefit",
+        "days sales outstanding",
+        "capital benefit",
+        "intangible asset",
+        "long-term debt",
+        "capitalized interest",
+        "net of tax",
+        "unit sales"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "tax rate"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "tax rate"
+      ]
+    },
+    "1": {
+      "question": "I want to go back to the capital allocation discussion. So as you move into the heavy R&D industries with the bolt-on acquisitions from versus maybe more material and direct COGS industries. Is there any discussion on the way you approach and report gross margin, which I believe differs from your peers at?",
+      "answer": [
+        "Yeah. Our cost of sales includes engineering and that's historically how we have done that and we have not had a discussion recently of changing that."
+      ],
+      "KG_terms": [
+        "gross profit",
+        "operating income",
+        "operating margin",
+        "profit margin",
+        "net sales",
+        "operating profit",
+        "adjusted ebitda",
+        "gross profit margin",
+        "common stock",
+        "operating earnings",
+        "ebitda margin",
+        "unearned income",
+        "pro forma",
+        "accelerated depreciation",
+        "income tax",
+        "cost of revenue",
+        "adjusted ebitda margin",
+        "income margin",
+        "our net",
+        "operating profit margin",
+        "our lifo",
+        "real estate",
+        "operating activities",
+        "financial statements",
+        "discontinued operations",
+        "tax expense",
+        "net cash",
+        "annual report",
+        "foreign exchange",
+        "goodwill impairment"
+      ],
+      "question_terms": [
+        "capital allocation",
+        "gross margin"
+      ],
+      "answer_terms": [
+        "cost of"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cost of"
+      ]
+    }
+  }
+}

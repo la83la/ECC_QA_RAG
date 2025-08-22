@@ -1,0 +1,62 @@
+[
+    {
+        "Question":"Thank you, and good morning. So some shifting from sales to margin rate, Lloyd, just your thoughts on the margin run rate, clearly, very strong here, pointing to higher for the year. Is that a new sort of base off of which you guys can improve with some of the new efforts that you're making in new lines of business, or maybe talk about the pressure perhaps as some of this COVID rolls off and people start to travel again and you start to spend a little more money?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"Sure. So we're very pleased with our margin performance year-to-date. From our perspective, it's a combination of strong execution of the portfolio as well as prudent management of discretionary expenses. We didn't get here, as you appreciate, overnight. It's been a work in progress, but we believe that the things and the dynamics that have contributed to this will remain, which is solid contract performance, management allowables. And also, as we've made in our -- made comments in our prepared remarks, lower billable expense. Going forward, we are going to continue to invest long term in terms of hiring, rewarding our people, the infrastructure improvements that we mentioned and investing in capabilities. So we believe that the mid-to-high 10s range is sustainable, and we're going to continue doing the things that got us in this position.",
+        "Answer(len)":136,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you, and good morning. So some shifting from sales to margin rate, Lloyd, just your thoughts on the margin run rate, clearly, very strong here, pointing to higher for the year. Is that a new sort of base off of which you guys can improve with some of the new efforts that you're making in new lines of business, or maybe talk about the pressure perhaps as some of this COVID rolls off and people start to travel again and you start to spend a little more money?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"There are a few key factors driving our strong margin performance. First, our focus on operational efficiency has resulted in cost savings across the business. Second, we have seen continued growth in our higher-margin product lines. And third, our pricing strategy has been effective in offsetting inflationary pressures.\n\nLooking forward, we expect to build on this momentum and deliver further margin expansion. Our new lines of business are already contributing to revenue and profitability and we believe that there is significant potential for growth in these areas. Additionally, we are continuing to invest in our core business and are confident that these investments will drive long-term margin improvement.\n\nWhile there may be some pressure on margins as COVID-19 restrictions ease and travel and entertainment spending increases, we believe that our strong underlying business model and our focus on execution will enable us to maintain our margin leadership.\n\nIn short, we are confident in our ability to deliver sustainable margin improvement in the years to come. We have a clear strategy, a strong team, and a track record of execution. We are excited about the future and believe that our best days are yet to come.",
+        "Response Without KG(len)":195,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you, and good morning. So some shifting from sales to margin rate, Lloyd, just your thoughts on the margin run rate, clearly, very strong here, pointing to higher for the year. Is that a new sort of base off of which you guys can improve with some of the new efforts that you're making in new lines of business, or maybe talk about the pressure perhaps as some of this COVID rolls off and people start to travel again and you start to spend a little more money?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The margin run rate is indeed very robust, and we do see it as a new foundation to build from. Our efforts in new business lines, along with the existing solid base, position us for further growth. While COVID's impact may diminish, and spending patterns may shift, we believe our strong margin rate can withstand these changes. Our focus on efficiency and cost optimization will help preserve margins as we navigate the evolving market dynamics.",
+        "Response With KG(len)":75,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "long term",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "long term",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Horacio, you have demonstrated a leadership in data analytics in addition to AI. And in 2018, you announced that you won a very strategic $885 million eMAPS contract for machine learning and data analytics. We have heard that there will be a eMAPS sequel contract that is significantly larger than the existing eMAPS contract, something in the $1.5 billion range. And I was wondering because I thought that your existing eMAPS contract had a five-year duration, are they recompeting your existing contract? And is the DoD happy and satisfied with your existing performance with machine learning, data analytics and AI in general? Thanks.",
+        "KG":"['economic cycle', 'management fee']",
+        "Answer":"Let me answer the sort of the last question first and work my way back to the front of your question. The answer is yes. Across all of our work, we continue our leadership on AI, on data analytics and machine learning and on being able to deliver those kinds of capabilities to a mission, eMAPS being one of those examples. Our work at the JAIC demonstrates that and so many other places.\nI don't want to speak specifically about any one contract on this call. But I will say this. It is not unusual for contracts to run at a ceiling ahead of their five-year timeline. And I think that is, in some ways, a demonstration that there's so much value being created that was originally expected ceiling that was originally expected to last five years, sometimes gets worked through in three or four again, not because the clients see so much value that the mission set expands and then the recompete will come along and the recompete will be larger to accommodate, call it, the higher burn rate -- annual burn rate in the contract. And so we have a good number of contracts in our portfolio, some very large ones that actually will get recompeted early. And almost every time, it's because, again, there's been mission expansion because of the quality of the services being provided in the contract, not because the client is dissatisfied with the services.",
+        "Answer(len)":241,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHoracio, you have demonstrated a leadership in data analytics in addition to AI. And in 2018, you announced that you won a very strategic $885 million eMAPS contract for machine learning and data analytics. We have heard that there will be a eMAPS sequel contract that is significantly larger than the existing eMAPS contract, something in the $1.5 billion range. And I was wondering because I thought that your existing eMAPS contract had a five-year duration, are they recompeting your existing contract? And is the DoD happy and satisfied with your existing performance with machine learning, data analytics and AI in general? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our existing eMAPS contract, valued at $885 million, has indeed been a significant milestone for our company, solidifying our leadership in data analytics and AI. The fact that we are being considered for a sequel contract in the range of $1.5 billion is a testament to the DoD's satisfaction with our performance and their recognition of our expertise.\n\nThe possibility of a recompeting contract is a standard procedure in government procurement. It allows for open competition and ensures that the government obtains the best value for its investment. While we are confident in our capabilities and track record, we respect the process and are prepared to compete vigorously for the sequel contract.\n\nThe DoD's satisfaction with our AI and data analytics services is a critical factor in our pursuit of the sequel contract. Our team has consistently delivered innovative solutions that have enhanced the DoD's decision-making capabilities and mission effectiveness.\n\nWe have established a strong track record of success in developing and implementing AI-powered systems that solve complex problems and provide actionable insights. Our expertise in natural language processing, computer vision, and predictive analytics has enabled us to create solutions that automate tasks, improve situational awareness, and support autonomous operations.\n\nThe sequel contract, if awarded, would represent a substantial expansion of our partnership with the DoD and would allow us to continue delivering cutting-edge AI and data analytics solutions that contribute to the nation's defense and security. We are committed to maintaining the highest standards of performance and innovation, and we are confident that we can continue to meet and exceed the DoD's expectations.",
+        "Response Without KG(len)":264,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHoracio, you have demonstrated a leadership in data analytics in addition to AI. And in 2018, you announced that you won a very strategic $885 million eMAPS contract for machine learning and data analytics. We have heard that there will be a eMAPS sequel contract that is significantly larger than the existing eMAPS contract, something in the $1.5 billion range. And I was wondering because I thought that your existing eMAPS contract had a five-year duration, are they recompeting your existing contract? And is the DoD happy and satisfied with your existing performance with machine learning, data analytics and AI in general? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['economic cycle', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to the earnings call knowledge graph and hence cannot extract the relevant data needed to respond to the question.",
+        "Response With KG(len)":23,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "data analytics"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "data analytics"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

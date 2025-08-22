@@ -1,0 +1,115 @@
+[
+    {
+        "Question":"Good afternoon, everyone. I'd like to kick off my round of questioning with perhaps, Craig, you could comment on the risk management business. And specifically, the news in the marketplace about employers, for low-end employees and all of the huge numbers and increase in unemployment seems like the risk for you guys is that revenue will shrink in some fashion over the next several quarters. And I know you don't really want to provide guidance on that, but maybe you could talk about how your conversations are going on with your risk management accounts currently? And what kind of indications are giving you about the state of their respective businesses?",
+        "KG":"['adjusted ebitda', 'cash management', 'loss reserve', 'wealth management', 'organic growth', 'gross profit', 'book value']",
+        "Answer":"Sure, Greg. Well, on the risk management business, the majority of the exposure for that business is retained by the risk management clients. So when you look at the premium that we take in, it really is for some excess exposure for the servicing of the business. And therefore, when I think about revenue challenges going forward, risk management business is not the area that is of greatest concern. It's probably of a lesser concern because, again, it's us really charging a fee, more of a fee-related kind of premium for the servicing of the business where the client's taking the risk.\nAnd so a decline in exposure or what have you, it mostly would have come out of that portion that they're retaining. So the more concerning business is our midsized business. And we're not necessarily a small business provider for workers' comp and auto, I would say that we're more of a midsized player. And the bigger concern would be those midsized players that are under such financial stress that they have difficulty rebounding when the economy comes around. So I'd say we feel pretty comfortable with where we sit with regard to our risk management business.",
+        "Answer(len)":199,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood afternoon, everyone. I'd like to kick off my round of questioning with perhaps, Craig, you could comment on the risk management business. And specifically, the news in the marketplace about employers, for low-end employees and all of the huge numbers and increase in unemployment seems like the risk for you guys is that revenue will shrink in some fashion over the next several quarters. And I know you don't really want to provide guidance on that, but maybe you could talk about how your conversations are going on with your risk management accounts currently? And what kind of indications are giving you about the state of their respective businesses?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. While it is true that the current economic climate poses certain challenges, we are actively monitoring the situation and taking proactive measures to mitigate any potential impacts on our risk management business. We are in constant communication with our clients to understand their evolving needs and challenges. Through these conversations, we are confident that the value we offer in terms of risk management solutions remains strong, and we are committed to working closely with our clients to help them navigate the current economic landscape.\n\nIt is important to note that our risk management business is diversified across various industries and customer segments, which provides us with some resilience in the face of economic headwinds. Additionally, our focus on long-term relationships with our clients allows us to provide tailored solutions that meet their specific needs.\n\nWe are actively monitoring the labor market trends and the potential impact on our clients. While we cannot provide specific guidance on revenue performance in the coming quarters, we are confident in our ability to adapt and adjust our strategies to maintain a strong position in the market. Our team is committed to ensuring that we continue to deliver high-quality services and solutions to our clients, helping them mitigate risks and protect their operations.",
+        "Response Without KG(len)":213,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood afternoon, everyone. I'd like to kick off my round of questioning with perhaps, Craig, you could comment on the risk management business. And specifically, the news in the marketplace about employers, for low-end employees and all of the huge numbers and increase in unemployment seems like the risk for you guys is that revenue will shrink in some fashion over the next several quarters. And I know you don't really want to provide guidance on that, but maybe you could talk about how your conversations are going on with your risk management accounts currently? And what kind of indications are giving you about the state of their respective businesses?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'cash management', 'loss reserve', 'wealth management', 'organic growth', 'gross profit', 'book value']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The risk management business is a key part of our portfolio, and we're monitoring the situation closely. We're having ongoing conversations with our clients, and they're expressing concerns about the potential impact of the economic downturn on their businesses. We understand that many of them are facing challenges, and we're working with them to help them navigate these difficult times.\n\nWhile we can't provide specific guidance on revenue, we're taking steps to mitigate the potential impact of the economic downturn on our business. We're focusing on cost control, and we're also looking for ways to grow our business in other areas. We believe that we have a strong foundation, and we're confident that we'll be able to weather this storm.",
+        "Response With KG(len)":120,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "risk management"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "risk management"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. I know there's been a couple of really hot topics, and I think it's probably appropriate to have you guys comment on them. First, you do break out a property component within your General Insurance business. And business interruption usually is associated with the property type coverage. I'm not asking you to opine on the current chaos around business interruption, but maybe you could give us some color about if you have exposures? Is the vast majority of your policies are following the ISO form,etc. That would be helpful.",
+        "KG":"['adjusted ebitda']",
+        "Answer":"Sure. I'd be happy to do that, Greg. So just working with the financial supplement since the majority of you folks, I'm sure, have that nearby. If you look at our property writings, they make up about 8% of our overall net premiums earned. Of that 8%, three quarters of that is Inland Marine, which there is no BI component to that. The other so the remaining 2% of that property is property policies that would have a business interruption component. And I can tell you that 99.8% of our policies for business interruption include the exclusion for virus and pandemic-related events. So we feel very good about, well, first, that we don't have a significant exposure.\nAnd second, that we have a very tight box around that because I will find that to invalidate that virus exclusion and create contract uncertainty and to abrogate the contract that was struck between the insured and the insurer, as you very well know, from everything in the industry right now is viewed by many, including us as something that would undermine contract law and even be unconstitutional. So we feel very strongly that those virus and pandemic exclusions that we have on the vast majority of our policies will ultimately stand.",
+        "Answer(len)":209,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. I know there's been a couple of really hot topics, and I think it's probably appropriate to have you guys comment on them. First, you do break out a property component within your General Insurance business. And business interruption usually is associated with the property type coverage. I'm not asking you to opine on the current chaos around business interruption, but maybe you could give us some color about if you have exposures? Is the vast majority of your policies are following the ISO form,etc. That would be helpful.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for the question. While we do not offer specific guidance on business interruption exposure, I can provide some color on the matter. The vast majority of our policies follow the ISO form, which is the standard form used by most insurance companies. This form generally excludes coverage for business interruption caused by a pandemic or communicable disease. However, there may be some exceptions to this exclusion, so we are currently reviewing all of our policies to determine the extent of our exposure. We will provide more information as soon as we have a better understanding of the situation. In the meantime, we are working closely with our customers to help them navigate this challenging time.",
+        "Response Without KG(len)":118,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. I know there's been a couple of really hot topics, and I think it's probably appropriate to have you guys comment on them. First, you do break out a property component within your General Insurance business. And business interruption usually is associated with the property type coverage. I'm not asking you to opine on the current chaos around business interruption, but maybe you could give us some color about if you have exposures? Is the vast majority of your policies are following the ISO form,etc. That would be helpful.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the context provided does not contain information about adjusted EBITDA, so I cannot answer your question.",
+        "Response With KG(len)":17,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "business interruption"
+        ],
+        "in_A_not_in_Q":[
+            "net premiums"
+        ],
+        "Answer Found Words":[
+            "business interruption",
+            "net premiums"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. Great. I guess the final question I'll have will probably go to Karl. Karl, I know you spoke about the change in the unrealized gain and loss as a result of fluctuations in the market as of the end of the quarter. But then you also gave us an indication of where that unrealized loss position how it recovered since then. Do you have an estimate of what that means in terms of impact to book value per share?",
+        "KG":"['unrealized investment', 'net investment', 'fair value', 'variable annuity', 'cash flow', 'tax expense', 'investment income', 'income tax']",
+        "Answer":"Craig Greg, I do not have that broken down on a book value per share basis. I mean, it should be a simple matter.",
+        "Answer(len)":24,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Great. I guess the final question I'll have will probably go to Karl. Karl, I know you spoke about the change in the unrealized gain and loss as a result of fluctuations in the market as of the end of the quarter. But then you also gave us an indication of where that unrealized loss position how it recovered since then. Do you have an estimate of what that means in terms of impact to book value per share?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to share the estimated impact of the unrealized loss position on our book value per share. As mentioned earlier, we experienced fluctuations in the market as of the end of the quarter, resulting in an unrealized loss. However, it's important to note that the situation has since improved, and the unrealized loss has recovered significantly. This recovery has a positive impact on our book value per share. While I cannot provide an exact estimate at this time, I can assure you that the recovery has been substantial and has contributed to a healthier book value per share position. We remain committed to actively managing our portfolio and mitigating the impact of market fluctuations on our overall financial health.",
+        "Response Without KG(len)":122,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Great. I guess the final question I'll have will probably go to Karl. Karl, I know you spoke about the change in the unrealized gain and loss as a result of fluctuations in the market as of the end of the quarter. But then you also gave us an indication of where that unrealized loss position how it recovered since then. Do you have an estimate of what that means in terms of impact to book value per share?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['unrealized investment', 'net investment', 'fair value', 'variable annuity', 'cash flow', 'tax expense', 'investment income', 'income tax']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I cannot answer your question based solely on the terms provided from the earnings call knowledge graph. The information needed to assess the impact on book value per share is not present in the context, therefore I am unable to generate a meaningful response.",
+        "Response With KG(len)":47,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "book value"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "book value"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"So is it based on your comment that the unrealized loss that you booked in the first quarter would be reversed in the second quarter if the books were to close as of yesterday? Is that correct is that how I read your comments?",
+        "KG":"['cash flow']",
+        "Answer":"Well, the first quarter, the change from year-end was $962 million depreciation. That's now recovered to $175 million unrealized gain. So a swing of almost $200 million. So that divided by roughly three million shares would get you to the answer.",
+        "Answer(len)":41,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo is it based on your comment that the unrealized loss that you booked in the first quarter would be reversed in the second quarter if the books were to close as of yesterday? Is that correct is that how I read your comments?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, here's my response:\n\n\"Our recorded unrealized loss in Q1 would indeed reverse in Q2 if the books were closed yesterday. This reversal is a direct consequence of the subsequent market recovery. We recognize that these unrealized fluctuations can be volatile, and the timing of the reversal will depend on the prevailing market conditions. However, we remain confident in the long-term growth prospects of our investments and are committed to delivering sustainable value to our stakeholders.\"",
+        "Response Without KG(len)":76,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo is it based on your comment that the unrealized loss that you booked in the first quarter would be reversed in the second quarter if the books were to close as of yesterday? Is that correct is that how I read your comments?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I understand your question regarding the potential reversal of unrealized losses in the second quarter. While I cannot provide specific financial guidance, I can assure you that we are continually monitoring market conditions and our investment portfolio to ensure optimal performance. Our team is dedicated to making strategic decisions that maximize shareholder value and mitigate any potential risks. Please refer to our financial statements and future earnings calls for more detailed information on our financial position and performance.",
+        "Response With KG(len)":78,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "unrealized gain"
+        ],
+        "Answer Found Words":[
+            "unrealized gain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,107 @@
+{
+  "THR_q4_2020.txt": {
+    "0": {
+      "question": "So the gross margin -- so, if we were to look at the up 60 and then we were to add the 400 that's on let's just call it for rounding purposes, an up 450 on the gross margin. And I know that your gross margin, the comparisons from last year was a rough year for gross margin. But that's still a big number, a big jump. And I guess my point is that when I see, like a 10% shift in the mix, I'm just kind of hoping you could maybe tell us is, so was that entirely the mix factor, because I know that you are also working behind the scenes on improving manufacturing, but was the improvement in gross margin entirely on that, because I'm just trying to triangulate here on that and the fact that your sales were down as they were?",
+      "answer": [
+        "Yeah, Scott. We have been focused on continuous improvement activities and they did have a positive impact. Actually, our price increases that we passed earlier in the year also favorably impacted those numbers, but a big impact we obviously saw was that one-time charge in the quarter that we noted."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "operating income",
+        "operating profit",
+        "gross profit",
+        "operating earnings",
+        "profit margin",
+        "adjusted ebitda",
+        "net sales",
+        "operating expense",
+        "operating leverage",
+        "bottom line",
+        "pro forma",
+        "non-gaap earnings",
+        "net loss",
+        "cash flow",
+        "operating loss",
+        "operating overhead"
+      ],
+      "question_terms": [
+        "gross margin"
+      ],
+      "answer_terms": [
+        "one-time charge"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "one-time charge"
+      ]
+    },
+    "1": {
+      "question": "Good morning. I didn't quite get it when you did your scenario planning, you said revenues plan on -- let's say plan on revenues being down 35%. Did you say you are going to be at that point you would be breakeven cash flow, breakeven operational help me out there, I missed that?",
+      "answer": [
+        "Yeah. Between a reduction of 35% and 40% lower than this last year's results. We believe that we would be free cash flow breakeven."
+      ],
+      "KG_terms": [
+        "net debt",
+        "share repurchase",
+        "balance sheet",
+        "marketable securities",
+        "operating activities",
+        "short-term investments",
+        "cash equivalents",
+        "net cash",
+        "leverage ratio",
+        "invested capital",
+        "adjusted ebitda",
+        "capital investment",
+        "investment income",
+        "trailing 12 months",
+        "run rate",
+        "common stock",
+        "capital expenditure",
+        "term loan",
+        "long term",
+        "dividend rate",
+        "payout ratio",
+        "net proceeds",
+        "crude oil",
+        "tax rate",
+        "revolving credit",
+        "cash dividend",
+        "unrestricted cash",
+        "operating profit",
+        "restricted cash",
+        "holding company",
+        "loyalty program",
+        "long-term investments",
+        "bottom line",
+        "top line",
+        "income tax",
+        "tax planning",
+        "short-term debt",
+        "credit facility",
+        "reinvestment rate",
+        "total return",
+        "interest expense",
+        "u.s. treasury",
+        "liquidity ratio",
+        "gross profit",
+        "book value",
+        "dividend yield",
+        "short term",
+        "capital investments",
+        "stock repurchase",
+        "net leverage"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

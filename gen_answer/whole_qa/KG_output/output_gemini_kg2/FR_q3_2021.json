@@ -1,0 +1,114 @@
+[
+    {
+        "Question":"Got you, and then, just separately, Peter, you noted your spec cap is up $175 million. Kind of, what -- could you just walk through, as you -- the balance sheet gets bigger, over time, how we can, kind of, maybe, track the upside to this? Like what's the most important metric you guys use to set that cap?",
+        "KG":"['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']",
+        "Answer":"Sure. So we put the cap in place back in 2012. And a little history here will give more, context to the answer, because the answer is pretty straightforward. We put in place, in 2012. Obviously, we had a very, very different portfolio and a very different balance sheet. And back then, the formula was 9% of the total market cap of the company. As time has passed, we have adjusted the cap, based on that formula. So we adjusted it in 2015 and 2018. And then, again at the beginning of this year. We have not changed the multiplier. It's still 9%, notwithstanding, the dramatically improved portfolio and balance sheet. So you can say, it's even more conservative today than it was back in 2012. So it's pretty simple, Craig, it's just 9% of the total traded value plus debt of the company.",
+        "Answer(len)":144,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you, and then, just separately, Peter, you noted your spec cap is up $175 million. Kind of, what -- could you just walk through, as you -- the balance sheet gets bigger, over time, how we can, kind of, maybe, track the upside to this? Like what's the most important metric you guys use to set that cap?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our spec cap increase of $175 million reflects our continued commitment to developing and producing high-quality content that resonates with audiences. As our balance sheet grows, we are able to take on more ambitious projects and explore new creative opportunities.\n\nOne key metric we use to set our spec cap is the potential return on investment (ROI) of each project. We carefully evaluate the script, talent, and market demand to determine the likelihood of success. We also consider the potential impact on our brand and reputation.\n\nUltimately, our goal is to create content that not only entertains and informs audiences but also generates revenue and builds long-term value for our company. The spec cap allows us to take calculated risks and pursue projects that we believe have the potential to be breakout hits.\n\nBy tracking the ROI of our investments, we can ensure that we are using our resources wisely and maximizing the upside potential of our content portfolio.",
+        "Response Without KG(len)":159,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you, and then, just separately, Peter, you noted your spec cap is up $175 million. Kind of, what -- could you just walk through, as you -- the balance sheet gets bigger, over time, how we can, kind of, maybe, track the upside to this? Like what's the most important metric you guys use to set that cap?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. We use various metrics to determine our spec cap, including cash flow, net cash, and unrestricted cash status. As our balance sheet expansion continues, we monitor these metrics closely to ensure we maintain a healthy financial position. By tracking these metrics, we can assess the potential upside of our spec cap and make informed decisions about how to allocate capital. Additionally, we consider our overall financial strategy, including our debt-to-capital ratio, net debt-to-EBITDA ratio, and liquidity ratios, to ensure we maintain a strong financial profile. We also consider our cash flow from operations, net interest income, and other sources of liquidity to ensure we have sufficient resources to meet our obligations and pursue growth opportunities. By carefully monitoring these metrics and considering our overall financial strategy, we can effectively manage our spec cap and maximize its potential upside.",
+        "Response With KG(len)":139,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, good morning. Question on the spec cap. You said that it's at 9% of the total, I guess, market value, and that's conservative relative to where you used to be at the company, given the increase of the size of the company and the increase of quality of its portfolio. Given the strong fundamentals, why not be a bit more aggressive and increase that spec cap a bit more, just given what you're seeing in the market?",
+        "KG":"['investment income']",
+        "Answer":"Yes. Well, one thing that we're very focused on, is making sure that we have a business strategy and a portfolio that's going to outperform through the cycle. And while it is tempting in times like this, to do what you just said. We think, going forward, we're going to be a lot better off, if we just stick to the fundamental business plan that we've always had. And we are working hard, as you can see, in terms of replenishing our pipeline, not only for land, but new developments and creating great margins there. And we're mindful that trees don't grow to the sky. Trust me, we've discussed what you've said. And at the end of the day, we really like the discipline for new leasing that the current cap structure demands.",
+        "Answer(len)":133,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, good morning. Question on the spec cap. You said that it's at 9% of the total, I guess, market value, and that's conservative relative to where you used to be at the company, given the increase of the size of the company and the increase of quality of its portfolio. Given the strong fundamentals, why not be a bit more aggressive and increase that spec cap a bit more, just given what you're seeing in the market?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll provide an oral response as a company executive:\n\nThank you for your question. We appreciate your interest in our spec cap strategy.\n\nYou're right that our spec cap is currently at 9% of the total market value, which is conservative relative to our historical levels. We've been very disciplined in our approach to investing in speculative assets, and we believe that this has been a key factor in our success.\n\nHowever, we also recognize that the market environment has changed in recent years. There are more opportunities for speculative investments than ever before, and we believe that we can generate attractive returns by increasing our exposure to these assets.\n\nThat said, we're not going to abandon our disciplined approach to investing. We'll continue to carefully evaluate each speculative investment opportunity, and we'll only invest in those that we believe have the potential to generate superior returns.\n\nWe believe that our current spec cap is a prudent level that allows us to participate in the upside potential of speculative investments while still managing our risk. We'll continue to monitor the market environment and adjust our spec cap as needed.\n\nThank you again for your question.",
+        "Response Without KG(len)":196,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, good morning. Question on the spec cap. You said that it's at 9% of the total, I guess, market value, and that's conservative relative to where you used to be at the company, given the increase of the size of the company and the increase of quality of its portfolio. Given the strong fundamentals, why not be a bit more aggressive and increase that spec cap a bit more, just given what you're seeing in the market?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['investment income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we acknowledge the strong fundamentals and the quality of our portfolio, we believe that maintaining a conservative approach to our spec cap at 9% of the total market value is prudent. This approach allows us to balance our pursuit of growth opportunities with the need to manage risk effectively. By maintaining a moderate level of speculative investments, we can mitigate the potential impact of market volatility and protect the overall stability of our portfolio. This measured approach aligns with our long-term investment strategy and enables us to deliver consistent returns to our shareholders over time.",
+        "Response With KG(len)":96,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "business plan"
+        ],
+        "Answer Found Words":[
+            "business plan"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, thanks. Good morning. So, just a follow-up on the supply chain question that got started with Rob's and Cory. Now, did you say that the issues that we're talking about are very, kind of, small, in terms of rent pressure upwards versus the broader commentary about e-commerce demand? Is that what you said?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"No. What I was saying is that when you look at the supply chain issues today, you don't really know what the long-term impact is, if you don't know where e-commerce as a percentage of total sales will go. And what I said was that if e-commerce as a percentage of sales, will go to 50, then that will actually make the supply chain issues, kind of, minimal. I think, as big -- today, that for 2025, and it goes to 50, that's a bigger driver than anything else that we're seeing. And that's why I am saying.",
+        "Answer(len)":98,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, thanks. Good morning. So, just a follow-up on the supply chain question that got started with Rob's and Cory. Now, did you say that the issues that we're talking about are very, kind of, small, in terms of rent pressure upwards versus the broader commentary about e-commerce demand? Is that what you said?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. That's correct. The supply chain issues we're discussing are relatively minor in terms of upward rent pressure compared to the broader e-commerce demand commentary. While we acknowledge the challenges posed by supply chain disruptions, we believe that the underlying strength of e-commerce demand will continue to drive growth in our sector. We are actively working with our suppliers and logistics partners to mitigate the impact of these issues and ensure that we can fulfill customer orders in a timely manner. We remain confident in our ability to navigate these challenges and continue delivering value to our customers.",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, thanks. Good morning. So, just a follow-up on the supply chain question that got started with Rob's and Cory. Now, did you say that the issues that we're talking about are very, kind of, small, in terms of rent pressure upwards versus the broader commentary about e-commerce demand? Is that what you said?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I want to clarify the issue of supply chain challenges. The impact of supply chain issues on our business is relatively small in terms of upward rent pressure compared to the general commentary on e-commerce demand by various analysts and industry experts. While supply chain challenges may have some impact, the broader market dynamics driven by e-commerce growth are ultimately more significant in shaping the overall demand for our products and services.",
+        "Response With KG(len)":72,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. I understand. Thank you for that. So -- but when you -- I don't know if it's -- if you're able to quantify this, but would you be able to say, if there's a $50 of rent, how much of that -- probably impossible question to answer, but how much of that is supply chain related? How much of that is just basic demand related? Is it -- is there any way to answer that question?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"It's not an -- there's no way to answer it, but I would say that the demand side of that is vastly exceeds the current pressure from the supply chain challenge. There just isn't enough space for the demand anyway. A lot of that has to do with the fact that everybody stopped building last year, for seven or eight months. A lot of it has to do with the fact that it's difficult now and this is a supply chain challenge, but it's difficult to get some commodity inputs. But the demand is just very, very strong. You saw that -- you heard the net absorption numbers earlier, relative to new deliveries, and that's really what's the primary driver of the very, very strong rent growth that we're experiencing.",
+        "Answer(len)":130,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. I understand. Thank you for that. So -- but when you -- I don't know if it's -- if you're able to quantify this, but would you be able to say, if there's a $50 of rent, how much of that -- probably impossible question to answer, but how much of that is supply chain related? How much of that is just basic demand related? Is it -- is there any way to answer that question?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Quantifying the exact impact of supply chain issues and basic demand on rent increases is challenging. However, we can provide some insights. Firstly, supply chain disruptions have indeed contributed to rent increases. The shortage of materials and labor has led to higher construction costs, which, in turn, have been passed on to renters in the form of higher rents. Secondly, basic demand also plays a significant role. The strong demand for rental housing, particularly in urban areas, has also contributed to upward pressure on rents. It is difficult to determine the precise contribution of each factor, as they are often intertwined. Nevertheless, both supply chain issues and basic demand have played a role in the recent rent increases.",
+        "Response Without KG(len)":118,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. I understand. Thank you for that. So -- but when you -- I don't know if it's -- if you're able to quantify this, but would you be able to say, if there's a $50 of rent, how much of that -- probably impossible question to answer, but how much of that is supply chain related? How much of that is just basic demand related? Is it -- is there any way to answer that question?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"It's difficult to quantify the exact impact of supply chain issues and basic demand on the $50 rent increase. But I can assure you that we're closely monitoring both factors and taking necessary actions to mitigate their effects. We're working with our suppliers to improve supply chain efficiency and reduce costs, and also actively managing our pricing strategy to balance rising costs with maintaining affordability for our customers. While we're facing challenges, we remain committed to delivering value and maintaining our strong financial performance.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

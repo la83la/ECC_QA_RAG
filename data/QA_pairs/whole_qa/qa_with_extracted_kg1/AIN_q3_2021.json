@@ -1,0 +1,30 @@
+{
+  "AIN_q3_2021.txt": {
+    "0": {
+      "question": "Okay. Yeah, I mean, I think some of the energy issues in China. So I hear you there. And then I just wanted to switch gears. Lockheed is talking about pretty meaningful supply chain issues on the military side. So not necessarily inflation and logistics per se, it seems like maybe more so shortages, I guess, we'll learn more later. But are you guys seeing any of that on your side, real genuine, we can't get you the parts, supply chain issues on the military side. And do you have any visibility into any inventory building up on the military side for you guys because of that?",
+      "answer": [
+        "Yeah, we don't really see it or I should say, we don't really experience it. We start with raw materials of fiber and resin and we make a lot of our components. We're not buying a lot of manufactured components that we assemble them into subsystems. So the products that we make were earlier in the supply chain and we seem to be doing OK. I will say, the behavior we see out there and includes Albany as well, where we've added a little extra inventory for cushion is probably driving capacity constraints in -- at suppliers in general. So I imagine that's what Lockheed is referring to it in addition to the logistics and shipping challenges from all over the world. So we're not having that same experience though."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "price target",
+        "market share",
+        "operating margin",
+        "public sector"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "raw materials",
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": [
+        "raw materials"
+      ]
+    }
+  }
+}

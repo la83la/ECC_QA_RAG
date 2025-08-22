@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Yes, that does. Thanks a lot, Jim. And then maybe just on the provision here and just kind of how to think about trends going forward. Just kind of curious, I know you guys indicated in the release that that growth drove the provisions this quarter. But just kind of curious as to how to think -- how you guys are thinking about the reserve ratio as we go through -- go forward the next six months and so forth?",
+        "KG":"['nominal value']",
+        "Answer":"Well, we believe that with our credit quality and what we've seen in the migration in key categories, like classified and criticized, which has been good the last quarter, the pressure will be off a bit there. And that notwithstanding migration, which we're seeing migration go the other way in a positive way, I think that there'll be less pressure certainly.\nAnd you want to cover charge-offs, and this quarter, the charge-offs were $3.9 million. That was mostly one credit. Otherwise, we would have a very low charge-off quarter, but it's really in line with our expectations in the past four or five quarters. And so you want to cover charge-offs and we're probably -- we feel we're a little bit at the higher range of the loan loss reserve to total loans, and we have good coverage. So that would really point to less pressure and maybe a credit being a tailwind in the second half of the year.",
+        "Answer(len)":160,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, that does. Thanks a lot, Jim. And then maybe just on the provision here and just kind of how to think about trends going forward. Just kind of curious, I know you guys indicated in the release that that growth drove the provisions this quarter. But just kind of curious as to how to think -- how you guys are thinking about the reserve ratio as we go through -- go forward the next six months and so forth?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the provision, the growth we experienced this quarter was a major contributing factor. Looking ahead, we anticipate that the reserve ratio will remain relatively stable over the next six months. We have a prudent approach to provisioning and continually evaluate economic conditions, portfolio performance, and regulatory requirements to ensure we maintain appropriate reserves. The reserve ratio is an important metric for us, and we closely monitor it to ensure we have adequate reserves to cover potential credit losses while balancing the impact on our financial results. Our goal is to maintain a reserve ratio that is appropriate given our risk profile and the economic outlook.",
+        "Response Without KG(len)":106,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, that does. Thanks a lot, Jim. And then maybe just on the provision here and just kind of how to think about trends going forward. Just kind of curious, I know you guys indicated in the release that that growth drove the provisions this quarter. But just kind of curious as to how to think -- how you guys are thinking about the reserve ratio as we go through -- go forward the next six months and so forth?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['nominal value']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I'm unable to provide an oral response as requested because the context does not contain any information about the company executive's oral response or statements during the earnings call. In addition, I do not have access to external websites or specific files over the internet or any specific file systems.",
+        "Response With KG(len)":51,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "loss reserve"
+        ],
+        "Answer Found Words":[
+            "loss reserve"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. Thanks for that. And then just on the loan growth in the quarter, I guess, resi and auto were pretty strong. How are you guys feeling about those two segments for the second half of the year? And then also your C&I ex PPP, that kind of looks like that's bottomed out as well. Are you seeing that kind of starting to turn as well?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes. I'll -- it is. It was -- some of the loss there was in this -- that is turning. The commercial real estate was a little ahead of it. Commercial solutions, which is just the smaller portion of C&I, we're already seeing a little -- some nice little growth there. So that is beginning to turn.\nAnd then I think the first question was just about the indirect business and our expansion into Ohio has really driven that. The team has done a nice job of getting in front of dealers. And we're also getting floor plans from that and other commercial business from that as well. And we really are having a good credit experience. And we have had -- Steve, I would just remind you, through the Great Recession, our indirect business performed very well. We've scaled it a bit, but our credit underwriting is pretty discerning. And if anything, at the onset of the pandemic, we've tightened our standards a bit there. So we feel good about these portfolios and how they endure.",
+        "Answer(len)":177,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Thanks for that. And then just on the loan growth in the quarter, I guess, resi and auto were pretty strong. How are you guys feeling about those two segments for the second half of the year? And then also your C&I ex PPP, that kind of looks like that's bottomed out as well. Are you seeing that kind of starting to turn as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Regarding the loan growth, we are particularly pleased with the robust performance of the residential and auto segments. This positive momentum is a testament to our continued focus on providing tailored solutions to meet the evolving needs of our customers. As we move into the second half of the year, we remain confident in the outlook for these segments, driven by favorable market conditions and our unwavering commitment to delivering exceptional service.\n\nAdditionally, we are encouraged by the signs of recovery in the C&I ex PPP portfolio. While the segment faced challenges during the pandemic, we are witnessing a gradual uptick in demand, signaling an improving economic environment. We believe that this trend will continue in the coming months, supported by our proactive efforts to engage with businesses and help them navigate the path to recovery.\n\nOverall, we are optimistic about the growth prospects across our loan portfolio. Our diversified approach, combined with our customer-centric philosophy, positions us well to capitalize on the opportunities presented by the improving economic landscape.",
+        "Response Without KG(len)":171,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Thanks for that. And then just on the loan growth in the quarter, I guess, resi and auto were pretty strong. How are you guys feeling about those two segments for the second half of the year? And then also your C&I ex PPP, that kind of looks like that's bottomed out as well. Are you seeing that kind of starting to turn as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer questions about net sales or distribution channels since the context does not mention these.",
+        "Response With KG(len)":18,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "decline in"
+        ],
+        "Answer Found Words":[
+            "decline in"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

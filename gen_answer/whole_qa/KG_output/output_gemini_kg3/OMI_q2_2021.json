@@ -1,0 +1,63 @@
+[
+    {
+        "Question":"Okay. That makes sense. I appreciate that. And so you're taking a bigger picture approach when you think about moving pieces of your business against the backdrop of an uncertain delta variant rollout. Clearly, there could be some potential pressures on electives if we do go back to some level of increased hospitalizations, but I would assume I would think that would be offset by another potential spike in PPE demand as people worry about infection. Are there any local pockets where you're seeing any of those trends where there is an increased Delta variant approach? And how do you think about the variability in your guidance against the backdrop of that?",
+        "KG":"['net cash', 'net proceeds']",
+        "Answer":"Michael, this is Ed. I'll take that one and then Andy can add some color afterwards if necessary. So we have seen pockets of it. So in Florida, we've seen some pockets of that, where we have seen a drastic increase in demand for PPE from us even from levels that were already elevated. In addition, to that we have seen some tightening on the electric procedures there. But here's the other thing we saw. So during the pandemic, we worked with our customers for some unique solutions. And we have subscription-based models, where customers have access to product as they need it. So we can -- since we're producing it ourselves, we're producing stuff like N95s in Texas as well as in Lexington, North Carolina. They've called in on their subscription model and said \"We need a triple of what our use is\" for example and we've been able to fulfill that. So you're absolutely right. Delta variant does increase and actual hospitalizations increase, which is what we're seeing. We are seeing that increase in demand for that PPE. But again, what makes us unique Michael, versus others is we're making the fabric in the United States. We're finishing PPE all relatively speaking close where it can be delivered by a truck all of the fabric-based stuff. So we have been able to flex very quickly as this delta variant has hit and at certain locations in the United States have needed the product.",
+        "Answer(len)":245,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. That makes sense. I appreciate that. And so you're taking a bigger picture approach when you think about moving pieces of your business against the backdrop of an uncertain delta variant rollout. Clearly, there could be some potential pressures on electives if we do go back to some level of increased hospitalizations, but I would assume I would think that would be offset by another potential spike in PPE demand as people worry about infection. Are there any local pockets where you're seeing any of those trends where there is an increased Delta variant approach? And how do you think about the variability in your guidance against the backdrop of that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"1. Are there any specific local markets where you're observing an increased demand for elective procedures?\n2. How do you anticipate these local market shifts will impact the overall demand for your products and services?\n3. What adjustments are you making to your production and distribution strategies to address potential fluctuations in demand?\n4. How are you monitoring and evaluating the impact of these local market changes on your business operations?\n5. In light of the potential for increased hospital utilization and PPE demand, how are you assessing and mitigating the financial and logistical challenges associated with these scenarios?",
+        "Response Without KG(len)":99,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. That makes sense. I appreciate that. And so you're taking a bigger picture approach when you think about moving pieces of your business against the backdrop of an uncertain delta variant rollout. Clearly, there could be some potential pressures on electives if we do go back to some level of increased hospitalizations, but I would assume I would think that would be offset by another potential spike in PPE demand as people worry about infection. Are there any local pockets where you're seeing any of those trends where there is an increased Delta variant approach? And how do you think about the variability in your guidance against the backdrop of that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'net proceeds']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"At this juncture, we do not presently foresee any noteworthy alterations in our business operations instigated by the Delta variant's emergence. However, we acknowledge the potential for localized fluctuations in demand for both elective procedures and PPE. Our guidance factors in these uncertainties, allowing us to adapt effectively to any evolving scenarios.",
+        "Response With KG(len)":52,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in",
+            "which is",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "increase in",
+            "which is",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Hi, guys. Thanks for taking my question. I was hoping you could put a finer point on the quarterly cadence of the glove pass-through and the relative benefit in the first half of this year versus the second half. I think you mentioned, $200 million of top line benefit this quarter and you're still seeing some positive timing benefit to the EBIT line. Can you help quantify, the EBIT benefit this quarter and your quarterly expectations for the remainder of the year? And if you still expect a net neutral impact from that pass-through for the full-year?",
+        "KG":"['loss ratio']",
+        "Answer":"Sure, Daniel. This is Andy. Happy to take that question. So just to ground you -- you can just make sure we're at a level set on what we know at this point. So we did change our full-year top line revenue guidance. It used to be $700 million to $800 million. We've now fine-tuned that to about $675 million to $725 million. And we've done that as a result of seeing some cost pressures starting to ease in the marketplace. And in the quarter, we recognized about $200 million of higher cost pass-through on the top line. And as a reminder in Q1, that equivalent number was about $160 million. So year-to-date we've seen about $360 million on the top line. So roughly halfway through the year, we're roughly at the midpoint of our full-year guidance. And in terms of the impact on the bottom line, so you're right, in Q1 we did see a favorable impact. As I talked about, how the price impact of raising prices is realized sooner than the cost impact as costs have to work their way through inventory. And again as we discussed on the Q1 call, we set the expectation that in Q2 those costs would catch up would begin to catch up and we did see that in Q2. And albeit we still had some favorability in the quarter but it was at a much lower rates right with much -- much a lower level. And you could see the 300 basis point decline sequentially in our gross margins. And then, going forward into our forecast, I would say, Q3 would be the most significant impact of cost. So I would expect gross margins and adjusted operating income margins to decline further in Q3. You'll see that in the Global Products segment. And then, as we get to Q4, I would expect a slight improvement. And really, by the end of the year, we expect to be pretty well -- worked through the issue of the cost\/price dynamics. That would be our expectation.",
+        "Answer(len)":342,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, guys. Thanks for taking my question. I was hoping you could put a finer point on the quarterly cadence of the glove pass-through and the relative benefit in the first half of this year versus the second half. I think you mentioned, $200 million of top line benefit this quarter and you're still seeing some positive timing benefit to the EBIT line. Can you help quantify, the EBIT benefit this quarter and your quarterly expectations for the remainder of the year? And if you still expect a net neutral impact from that pass-through for the full-year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide some color on the quarterly cadence of the glove pass-through and the relative benefit in the first half of this year versus the second half.\n\nIn Q1, we experienced a $200 million top-line benefit from the glove pass-through, and we expect to also see a positive impact on our EBIT line. However, the EBIT benefit will not be as significant as the top-line benefit due to the timing of certain costs and expenses. Specifically, we are still incurring some incremental costs related to the glove transition, such as higher freight and logistics expenses.\n\nIn the second half of the year, we expect the EBIT benefit from the glove pass-through to increase as we work through these incremental costs. As a result, we anticipate that the quarterly EBIT benefit will be more evenly distributed in the second half of the year compared to the first half.\n\nOverall, we still expect the full-year impact of the glove pass-through to be net neutral, with the top-line benefit offset by the incremental costs. However, we will continue to monitor the situation closely and adjust our expectations accordingly.",
+        "Response Without KG(len)":187,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, guys. Thanks for taking my question. I was hoping you could put a finer point on the quarterly cadence of the glove pass-through and the relative benefit in the first half of this year versus the second half. I think you mentioned, $200 million of top line benefit this quarter and you're still seeing some positive timing benefit to the EBIT line. Can you help quantify, the EBIT benefit this quarter and your quarterly expectations for the remainder of the year? And if you still expect a net neutral impact from that pass-through for the full-year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I am unable to answer this question as the context does not contain any information related to the loss ratio.",
+        "Response With KG(len)":21,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "top line"
+        ],
+        "in_A_not_in_Q":[
+            "operating income"
+        ],
+        "Answer Found Words":[
+            "operating income",
+            "top line"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,25 @@
+{
+  "THR_q2_2021.txt": {
+    "0": {
+      "question": "Yeah. Thanks. Last question. This is maybe for Jay. Jay, could you kind of give us the specific this quarter cost reductions. I think the numbers you gave for annualized, correct me if I'm wrong, right? For -- within SG&A and within cost of goods sold, what the specific benefits were this quarter. Do you have that?",
+      "answer": [
+        "Yeah. For SG&A, we exited last year for SG&A approximately $100 million, slightly over $100 million. And in Q2 we discussed that the reduction would go down to $88 million. And we are now viewing somewhere between $76 million and $77 million for the year. So, Q1 was $12 million and then add another $1 million-ish, maybe $2 million, for this current quarter. In Q2, we've gone from $25 million to a pro forma basis of $19.9 million, ex the Canadian Wage Subsidy and the restructuring charge."
+      ],
+      "KG_terms": [
+        "operating cost"
+      ],
+      "question_terms": [
+        "cost of"
+      ],
+      "answer_terms": [
+        "pro forma",
+        "restructuring charge"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "pro forma",
+        "restructuring charge"
+      ]
+    }
+  }
+}

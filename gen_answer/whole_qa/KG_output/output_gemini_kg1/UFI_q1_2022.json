@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"I guess just maybe to start just with the guidance, can you just walk through I guess the -- obviously, you're seeing inflationary pressures around raw materials and labor, but I guess, when you look at even from the quarter you just posted, can you just talk about the step down in the profitability and then also, I guess, timing of when you think you can get that pricing through? And then a second question just related to that is just with the increase in REPREVE pricing, are you seeing any push back in terms of adoption? Thanks.",
+        "KG":"['gross margin']",
+        "Answer":"Sure. Yeah, Chris, I think -- that this is Craig, for the full year, we were very pleased to move that full year guidance up. Part of that is build on what we're seeing or what we saw or what we're able to achieve in the first quarter and also a refined look at the balance of last three quarters of the fiscal year, so we're pleased to be able to do that. For the upcoming second quarter, we do continue to expect a return to normal profitability or closer to normal profitability for our Brazil segment, that has been included in our forecast. As we said in the intro to the forecast in the press release, we do have some headwinds that are out there. We're fortunate that the supply chain issues and challenges that many companies have faced really did not impact us during the first quarter, but we know that's out there. We do have some continued cost challenges and cost changes that we are moving on and cost adjustments, pricing adjustments with our customer that's out there as well. And we know that seasonally that December quarter usually is a little bit lighter quarter. It does include a normal shutdown period that will happen right at the very last week of our fiscal quarter by the way the calendar breaks this year. So I think, we were able to give some specific guidance on sales and adjusted EBITDA for the quarter and we feel like we've taken into consideration the headwinds and tailwinds that we're seeing in the market today. On the REPREVE part, I am going to let Eddie answer that part of your question.",
+        "Answer(len)":280,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI guess just maybe to start just with the guidance, can you just walk through I guess the -- obviously, you're seeing inflationary pressures around raw materials and labor, but I guess, when you look at even from the quarter you just posted, can you just talk about the step down in the profitability and then also, I guess, timing of when you think you can get that pricing through? And then a second question just related to that is just with the increase in REPREVE pricing, are you seeing any push back in terms of adoption? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Let's unpack the guidance and address the REPREVE pricing concerns. We've been experiencing inflationary pressures on raw materials and labor, which have impacted our profitability. The profitability step down from the previous quarter is primarily due to these factors. We're actively working to mitigate these challenges by implementing pricing actions. We expect these price increases to be reflected in the coming quarters, helping us regain our profitability.\n\nRegarding the REPREVE pricing, we haven't observed any significant pushback in terms of adoption. Our customers understand the value and sustainability benefits of using REPREVE, and they recognize the importance of these factors in today's market. We're committed to providing innovative solutions that meet the evolving needs of our customers and partners.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI guess just maybe to start just with the guidance, can you just walk through I guess the -- obviously, you're seeing inflationary pressures around raw materials and labor, but I guess, when you look at even from the quarter you just posted, can you just talk about the step down in the profitability and then also, I guess, timing of when you think you can get that pricing through? And then a second question just related to that is just with the increase in REPREVE pricing, are you seeing any push back in terms of adoption? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the guidance and profitability, inflationary pressures from raw materials and labor have impacted our margins. We experienced a step down in profitability compared to the previous quarter. However, we anticipate that the pricing actions we are implementing will gradually mitigate these headwinds. The timing of when these price increases will fully offset the cost increases is uncertain, but we are focused on executing our pricing strategy effectively.\n\nAs for REPREVE pricing increases, we have not observed significant resistance to adoption. Customers recognize the value proposition of sustainable materials and the positive impact on their brand image. We continue to engage with customers to ensure they understand the importance of these investments in sustainability and the long-term benefits they offer.",
+        "Response With KG(len)":120,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw materials"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "raw materials"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, guys, I was wondering if maybe, I missed -- may have missed this on the call and I apologize if you addressed it, but just kind of given all the supply chain issues that everybody was experiencing, can you sort of talk about what sort of sense you might have as it relates to your orders if there is -- if you're seeing any extra ordering from customers in the attempt for them to kind of get ahead of the curve given the holiday season?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes, it's a good question. Definitely, we are seeing people ordering and I'm -- again in the U.S. more yarn than they perhaps need, just to try and make sure they get everything they need. We are being very careful about making sure if somebody traditionally is taking a certain amount of yarn, we're only making for them, what we know they can actually consume. But I don't think overall -- I mean Christmas season is already done and dusted from a product manufacturing point of view. Anything we're seeing now, we're making now whether it's in Asia or Brazil or in the U.S. is more going to be sold for Q1 of next year, because the supply chain is that long. But we don't see in any area really that being an issue.",
+        "Answer(len)":134,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, guys, I was wondering if maybe, I missed -- may have missed this on the call and I apologize if you addressed it, but just kind of given all the supply chain issues that everybody was experiencing, can you sort of talk about what sort of sense you might have as it relates to your orders if there is -- if you're seeing any extra ordering from customers in the attempt for them to kind of get ahead of the curve given the holiday season?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. The global supply chain disruptions have indeed impacted our industry, and we are closely monitoring the situation. While we have not observed any significant surge in customer orders specifically aimed at preempting holiday season challenges, we have noticed a general trend of customers placing larger orders to ensure they have sufficient inventory on hand. This behavior is understandable given the uncertainties surrounding product availability and delivery times. We are working diligently with our suppliers and logistics partners to mitigate any potential disruptions and ensure that we can fulfill customer orders in a timely manner. We appreciate your question, and we remain committed to providing exceptional service to our customers during this challenging period.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, guys, I was wondering if maybe, I missed -- may have missed this on the call and I apologize if you addressed it, but just kind of given all the supply chain issues that everybody was experiencing, can you sort of talk about what sort of sense you might have as it relates to your orders if there is -- if you're seeing any extra ordering from customers in the attempt for them to kind of get ahead of the curve given the holiday season?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I did not find information about those terms in the context, so I cannot answer your questions based on the provided knowledge graph.",
+        "Response With KG(len)":23,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

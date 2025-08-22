@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. Okay, great. Thank you, Jim. And then switching gears a little bit, I appreciate the color on the expense outlook, I was just trying to tie together a lot of the conversation we've had and it seems to me like the answer would be yes, but are you able to commit in generating positive operating leverage for 2021?",
+        "KG":"['gross margin', 'operating margin', 'operating income', 'expense ratio', 'adjusted ebitda', 'administrative expenses', 'common stock', 'gross profit', 'ebitda margin', 'gross profit margin', 'profit margin', 'ebit margin', 'contribution margin', 'operating profit']",
+        "Answer":"We're going to -- like all of -- like a lot of banks, I think, we're going to have to scramble to get there, that's the goal and we've scrambled last year with some cost takeout and some other things. As you know, if the revenue line moves, it can get really -- it could get a lot tougher, but that is the goal, is to have positive operating leverage.",
+        "Answer(len)":70,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Okay, great. Thank you, Jim. And then switching gears a little bit, I appreciate the color on the expense outlook, I was just trying to tie together a lot of the conversation we've had and it seems to me like the answer would be yes, but are you able to commit in generating positive operating leverage for 2021?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. I appreciate the opportunity to address the matter of our expense outlook and our commitment to positive operating income for 2021.\n\nAs we've discussed, we've taken proactive steps to optimize our cost structure and improve our operational efficiency. These efforts, combined with our strategic initiatives to drive revenue growth, position us well to achieve positive operating income for the year.\n\nWhile we cannot make absolute guarantees, based on our current financial projections and the ongoing implementation of our strategic plans, we are confident in our ability to deliver positive operating income for 2021.\n\nOur commitment to financial discipline and operational excellence remains unwavering. We are dedicated to managing our expenses prudently while investing in growth opportunities that will create long-term value for our stakeholders.\n\nWe appreciate your continued support and confidence in our ability to execute our plans and achieve our financial goals.",
+        "Response Without KG(len)":148,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Okay, great. Thank you, Jim. And then switching gears a little bit, I appreciate the color on the expense outlook, I was just trying to tie together a lot of the conversation we've had and it seems to me like the answer would be yes, but are you able to commit in generating positive operating leverage for 2021?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'operating margin', 'operating income', 'expense ratio', 'adjusted ebitda', 'administrative expenses', 'common stock', 'gross profit', 'ebitda margin', 'gross profit margin', 'profit margin', 'ebit margin', 'contribution margin', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we can't commit to generating positive operating leverage for 2021, we are dedicated to managing our expenses and increasing our efficiency. Our expense outlook is promising, with reduced administrative costs and a stable number of employees. By focusing on cost containment and optimizing our operations, we aim to improve our overall profitability.",
+        "Response With KG(len)":53,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating leverage"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating leverage"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

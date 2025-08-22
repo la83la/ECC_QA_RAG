@@ -1,0 +1,36 @@
+{
+  "UPS_q4_2021.txt": {
+    "0": {
+      "question": "Yeah. Thanks for taking my questions. With the update of the operating target to the pull forward of 2023, I'm not sure how meaningful the three-year cash flow absolute numbers were. And I understand you don't want to guide '23 early.\nBut can you talk a little bit about if you think you have visibility into on either capex or cash taxes, pension funding that would impact whatever profit trend that we assume for 2023 as far as the cash flow drop-down? Thank you.",
+      "answer": [
+        "Yeah. I think the free cash flow, Bascome, is going to dip by about $1.6 billion, $1.7 billion from '21 to '22. So as you think about what's driving that, we had prefunded some of our service costs in 2020. So if you take that $1.7 billion out, it's relatively flattish.\nAnd I think for the moment, that's a good placeholder. We're throwing off a lot of cash. We're investing in the business to drive operating margin, to improve operating cash flow. I don't see a big spike in capex anytime soon.\nIf we increase capex, it's likely to be for automation to reduce cost, etc. But I don't want to get out ahead of my skis in terms of the '23 guide at this point."
+      ],
+      "KG_terms": [
+        "price target",
+        "unit cost",
+        "inflection point",
+        "equity market",
+        "gross margin",
+        "net debt",
+        "market value",
+        "payout ratio",
+        "pro forma",
+        "deficit spending",
+        "dry powder"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "cash flow",
+        "operating margin"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": [
+        "operating margin"
+      ]
+    }
+  }
+}

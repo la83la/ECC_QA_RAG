@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Oh, yeah, good afternoon. I guess, just to follow up on that question around the net debt, the $20 billion next step, so to speak. What is the ultimate goal with the balance sheet? Is it $10 billion to $15 billion? I mean, how do you think about that today?",
+        "KG":"['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'adjusted ebitda', 'cash equivalents', 'short-term investments', 'net cash', 'interest expense', 'leverage ratio', 'operating activities', 'capital markets', 'credit facility', 'share repurchase', 'net debt-to-ebitda ratio', 'long-term debt', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'balance sheet', 'net interest margin', 'unrestricted cash', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue', 'operating profit', 'capital employed', 'debt ratio', 'adjusted ebitda ratio']",
+        "Answer":"Yeah, Phil, I think, we've already seen in notes published from the various rating agencies that their expectations would be investment grade is somewhere in the mid- to high teens. And so, I think, getting to that point -- getting to a level at some point, that is, in that $15 billion or less net debt is an ultimate goal for the company. That would put us in a place -- it also depends sort of on their long-term price horizon. If you take their $60, getting down to a net of $20 billion puts us close to a two multiple at that point, depending on EBITDA going on a year in year-out basis.\nSo we know we've got to do a little further than that in order to get consideration for investment grade.",
+        "Answer(len)":134,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOh, yeah, good afternoon. I guess, just to follow up on that question around the net debt, the $20 billion next step, so to speak. What is the ultimate goal with the balance sheet? Is it $10 billion to $15 billion? I mean, how do you think about that today?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Firstly, our target of reducing net debt to $20 billion was a significant milestone, reflecting our commitment to financial discipline. We are pleased to have achieved this goal ahead of schedule.\n\nAs we move forward, our ultimate goal is to maintain a strong and flexible balance sheet that supports our long-term growth strategy. While a specific target range of $10 billion to $15 billion has not been set, we believe this range provides us with ample financial flexibility to pursue strategic opportunities and navigate economic uncertainties.\n\nOur approach to balance sheet management will continue to be guided by several key principles:\n\n1. Maintaining a conservative capital structure with a focus on debt reduction.\n2. Preserving financial flexibility to seize growth opportunities and navigate market challenges.\n3. Ensuring we have the financial strength and stability to weather economic downturns.\n\nIn addition to these principles, we will also consider the overall economic environment, interest rate trends, and our investment needs when making decisions about our balance sheet. By adhering to these principles, we are confident that we can maintain a strong financial position that supports our long-term success.",
+        "Response Without KG(len)":186,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOh, yeah, good afternoon. I guess, just to follow up on that question around the net debt, the $20 billion next step, so to speak. What is the ultimate goal with the balance sheet? Is it $10 billion to $15 billion? I mean, how do you think about that today?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'adjusted ebitda', 'cash equivalents', 'short-term investments', 'net cash', 'interest expense', 'leverage ratio', 'operating activities', 'capital markets', 'credit facility', 'share repurchase', 'net debt-to-ebitda ratio', 'long-term debt', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'balance sheet', 'net interest margin', 'unrestricted cash', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue', 'operating profit', 'capital employed', 'debt ratio', 'adjusted ebitda ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of our net debt, we aim to eventually reduce it to a range between $10 billion and $15 billion. This move is part of our overall balance sheet strategy, which is focused on maintaining a strong financial position and enhancing our flexibility. By achieving this goal, we can improve our financial ratios, optimize our cost of capital, and enhance our ability to pursue growth opportunities. The ultimate goal is to position the company for long-term success and maximize shareholder value.",
+        "Response With KG(len)":82,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "net debt"
+        ],
+        "in_A_not_in_Q":[
+            "investment grade"
+        ],
+        "Answer Found Words":[
+            "investment grade",
+            "net debt"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Thanks. Good morning, everyone. Rob or Vicki, I wonder if I could follow-up first on the buyback just so I understand it correctly. So $3 billion, is that an annual number that, depending on when you start the buyback, would you still expect to execute the full $3 billion in 2022? Irrespective of when you hit, you get that line of sight, which I'm guessing is a matter of months.\nAnd I guess, related, you're kind of front-running yourself a little bit. And one could argue, taking the stock is heavily discounted because of your capital structure, why not consider something like an ASR?",
+        "KG":"['balance sheet', 'interest rate', 'cash flow']",
+        "Answer":"So Doug, I think, the first way I'd answer part of your question is the -- once we begin to initiate the share repurchases, it will be done both in an open-market repurchase basis when the market is open; and when it's closed, through a 10b5 type programmatic program. The stock, as you know, is extremely liquid. I mean, we can easily purchase $1 billion of shares in less than 14 trading days without -- I mean, close to 15% of the average daily trading volume. So that's a pretty safe way that, over a fairly short period of time, if we wanted to, we could accomplish $3 billion goal.\nBut that goal, certainly be dictated by our free cash flow generation. That's largely related to the commodity prices. And we're in an environment right now where we've -- the hedges have rolled off, we're giving our shareholders full exposure to commodity prices, which we think over the cycle of the commodities, will deliver the most value to the company and ultimately the most value to shareholders. But along with that, we realized that the macro can change for a lot of different risk factors that can cause prices to go unconstructive for us in a rapid fashion also.\nAnd so, we can't find ourselves in a position where maybe we'd tackled the stock ahead of time, and the price environment changed for whatever reason, and we haven't addressed the debt first. And that's part of the reason why we understand that, over the long -- over the course of the year, we may end up paying more for the stock to retire it. But in aligning risks and opportunities for shareholders, we think the approach are taking the most prudent way to do it.",
+        "Answer(len)":295,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Good morning, everyone. Rob or Vicki, I wonder if I could follow-up first on the buyback just so I understand it correctly. So $3 billion, is that an annual number that, depending on when you start the buyback, would you still expect to execute the full $3 billion in 2022? Irrespective of when you hit, you get that line of sight, which I'm guessing is a matter of months.\nAnd I guess, related, you're kind of front-running yourself a little bit. And one could argue, taking the stock is heavily discounted because of your capital structure, why not consider something like an ASR?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the buyback, the $3 billion is an annual number. We expect to execute the full amount in 2022, irrespective of when we start. We have the line of sight to do so, which we anticipate will take a matter of months.\n\nAs for why we're not considering an ASR, there are a few reasons. First, we believe that the stock is undervalued at current levels and that a buyback is the most efficient way to return capital to shareholders. Second, an ASR would be more dilutive to existing shareholders than a buyback. Third, we have the financial flexibility to execute a buyback without impacting our ability to invest in the business.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Good morning, everyone. Rob or Vicki, I wonder if I could follow-up first on the buyback just so I understand it correctly. So $3 billion, is that an annual number that, depending on when you start the buyback, would you still expect to execute the full $3 billion in 2022? Irrespective of when you hit, you get that line of sight, which I'm guessing is a matter of months.\nAnd I guess, related, you're kind of front-running yourself a little bit. And one could argue, taking the stock is heavily discounted because of your capital structure, why not consider something like an ASR?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['balance sheet', 'interest rate', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your questions. Regarding the buyback, the $3 billion figure represents our annual target. We expect to execute the full amount in 2022, irrespective of when we start the buyback. We believe this is a prudent use of our capital and will enhance shareholder value.\n\nAs for an ASR, we continuously evaluate various capital allocation strategies. While an ASR could be an option in the future, we believe the current buyback program is the best course of action given the current market conditions and our capital structure.",
+        "Response With KG(len)":89,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

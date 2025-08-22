@@ -1,0 +1,69 @@
+{
+  "DAN_q2_2021.txt": {
+    "0": {
+      "question": "Thank you. And on the point of -- everyone is facing logistics and various supply chain challenges, and it's understandable that there's a lag in the raw material recovery mechanism. Are you guys feeling like or signaling that we should be expecting maybe better incrementals than you would ordinarily see next year as some of those mechanisms start to either get implemented or some of these things presumably by then start to abate?",
+      "answer": [
+        "Yeah. I think that's a very fair point. I mean, we see the environment we're in as being pretty unique. The prices are just so high on so many measures that we would anticipate at some point that they're going to abate. As they do, you're right, that's really going to help push the incrementals of the business. And we think at a more reasonable commodity level, even higher than it may have been in the past, but not quite at the levels we are today. We still have strong conviction that the margin potential of the business is going to exceed 12%. Cash flows are going to continue to grow. So a lot of confidence that in the longer run, all these demand indications that we're getting are just a very strong encouragement that the cycle is going to move in the right direction and should stay there for a while, which is really going to help the overall margin and cash flow profile of the business."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "gross profit",
+        "net cash",
+        "net sales",
+        "operating margin",
+        "gross profit margin",
+        "profit margin",
+        "operating income",
+        "purchase price",
+        "operating activities",
+        "adjusted ebitda",
+        "operating profit",
+        "cash flow",
+        "advance payment",
+        "capital expenditure",
+        "holding costs",
+        "non-cash charge",
+        "interest expense",
+        "tax benefit",
+        "days sales outstanding",
+        "capital benefit",
+        "intangible asset",
+        "long-term debt",
+        "capitalized interest",
+        "net of tax",
+        "unit sales"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "which is",
+        "cash flow"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is",
+        "cash flow"
+      ]
+    },
+    "1": {
+      "question": "Great thank you and then just a follow-up on EV. And I'm sure you'll give more at your EV day in a couple of months. But you've obviously done a number of acquisitions to boost your capabilities in engineering and software. So I just want to understand, are these capabilities specific to EV efforts in certain end markets? Or can maybe apply it across your end market exposure? And specifically to light vehicle?",
+      "answer": [
+        "It's a great question. Thanks. This is Jim. They absolutely are interchangeable with all those markets. At the end of the day, as I often say, I don't sell parts for living, I sell capacity for a living. I sell human capacity. I sell equipment capacity, I sell that type of thing. Because if you come back to that, our -- let's take a more recent use, the organic piece of it, but we've done plenty of it, but you will use inorganic, but we've been putting organic as well. Take the Pi Innova acquisition, vehicle control units, etc, etc. The same vehicle control unit software capabilities, product development, etc, etc. We'll go across commercial vehicle, off-highway markets, light vehicle, all dependent on where our customers think we could help create value for them. So yes, I mean that the PCB Board doesn't see a difference between a commercial vehicle and an off-highway vehicle or whatever the case. So and the same goes for motors, inverters, software, complete vehicle integration and all the other things we do. And of course, the obvious is on the power tech, the battery cooling and electronics cooling. They're all interchangeable. So thanks for the question."
+      ],
+      "KG_terms": [
+        "gross exposure"
+      ],
+      "question_terms": [
+        "market exposure"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    }
+  }
+}

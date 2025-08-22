@@ -1,0 +1,90 @@
+[
+    {
+        "Question":"Great. And then Brooke, I wanted to touch on financing costs. You guys have really done a great job growing interest income almost 20%, right at 20% from a year ago, and your interest expense is roughly flat. You've been able to lower that. And I think you talked at the investor day about finding ways to turn loans faster. How much more room is there to increase the efficiency of financing and really expand that NIM from a net interest income standpoint?",
+        "KG":"['net investment', 'investment income', 'operating income', 'tax rate', 'non-operating income', 'operating profit', 'income statement', 'accounting standard', 'non-cash charge', 'adjusted ebitda', 'operating margin', 'stock compensation', 'foreign exchange', 'effective tax rate', 'long-term debt', 'operating earnings', 'net debt', 'term loan', 'top line', 'balance sheet', 'non-operating expense', 'run rate', 'net loss', 'cash flow']",
+        "Answer":"Yeah, it's a good question. So, thank you for noticing me and we had guided last quarter that specifically, we thought there was some room particularly in the bridge asset class within our BPO business. We did execute our first securitization of that -- of that asset class this year, or in this quarter particularly, which definitely improved our terms both on a cost and advanced rate basis. In addition to that, we are focused on our warehouse lines and our other facilities. And that, in aggregate lowered our cost of funds, particularly for BPL by 20 basis points as we mentioned. It had about a $2.5 million improvement in our overall name on the quarter. We continue to find and explore innovative financing structures across our business, but in general, looking across our recourse debt, with a 3% cost of funds, we feel pretty good about where our financing stands relative to the health of the capital markets more broadly, and then Dash, do you want to add anything to that?",
+        "Answer(len)":172,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then Brooke, I wanted to touch on financing costs. You guys have really done a great job growing interest income almost 20%, right at 20% from a year ago, and your interest expense is roughly flat. You've been able to lower that. And I think you talked at the investor day about finding ways to turn loans faster. How much more room is there to increase the efficiency of financing and really expand that NIM from a net interest income standpoint?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for highlighting the positive developments in our financing costs. Our team's efforts in growing interest income and keeping interest expense steady have contributed to our improved net interest margin. We're proud of these achievements.\n\nRegarding your question on the efficiency of financing, we see opportunities to further enhance our NIM. By implementing strategies to turn loans faster, we aim to optimize our loan portfolio and increase its profitability. This includes initiatives like improving our loan origination processes, enhancing our loan servicing capabilities, and leveraging data analytics to identify and target higher-yielding loan opportunities. By doing so, we can generate more interest income from our loans while maintaining a disciplined approach to credit risk management.\n\nAdditionally, we're exploring avenues to optimize our funding mix and reduce our cost of funds. This includes exploring new funding sources, negotiating favorable terms with our existing funding partners, and implementing liability management strategies. By diversifying our funding sources and managing our liabilities effectively, we aim to further improve our overall financing efficiency and expand our NIM.\n\nWe're committed to continuously seeking ways to increase the efficiency of our financing operations and maximize our net interest income. By implementing these strategies, we aim to drive sustainable growth and profitability for our company.",
+        "Response Without KG(len)":208,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then Brooke, I wanted to touch on financing costs. You guys have really done a great job growing interest income almost 20%, right at 20% from a year ago, and your interest expense is roughly flat. You've been able to lower that. And I think you talked at the investor day about finding ways to turn loans faster. How much more room is there to increase the efficiency of financing and really expand that NIM from a net interest income standpoint?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net investment', 'investment income', 'operating income', 'tax rate', 'non-operating income', 'operating profit', 'income statement', 'accounting standard', 'non-cash charge', 'adjusted ebitda', 'operating margin', 'stock compensation', 'foreign exchange', 'effective tax rate', 'long-term debt', 'operating earnings', 'net debt', 'term loan', 'top line', 'balance sheet', 'non-operating expense', 'run rate', 'net loss', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. We're pleased with our progress in growing interest income while keeping interest expense flat. Our focus on loan turnover has contributed to this success and we believe there's further potential to increase financing efficiency and expand net interest margin. We're exploring various strategies to achieve this, including optimizing loan portfolio composition, improving risk management, and leveraging technology to streamline processes. By continuing to enhance our financing operations, we aim to drive sustainable growth in net interest income and improve overall profitability.",
+        "Response With KG(len)":86,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital markets",
+            "asset class"
+        ],
+        "Answer Found Words":[
+            "capital markets",
+            "asset class"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hey, good afternoon. So, the increase in net interest income from investments, I think the resi investments of almost $9 million quarter-over-quarter, is there a way to tease that apart what drove the increase? You may have said it in your opening remarks, Brooke, but what was one-time and what's a good depiction of the yield in the portfolio at this point?",
+        "KG":"['income statement']",
+        "Answer":"Sure. So, various components of NIM that drove that $12 million increase at $9 million, which you're talking about approximately $5 million of that was related to resi, just in terms of the higher discount accretion income on our available for sale securities. And those were all Sequoia-related because those are what constitutes our AFS securities and so going forward, we expect that to be of similar magnitude. As I mentioned in the prepared remarks, we are running those securities to call rather than maturity for near to medium term calls for which we have a high visibility around NIM, which will really just bring our GAAP yields more in line with our expected economic yield over the rest of the anticipated life at those securities. And so we will see that, at least, in terms of being run rate for the next number of quarters. As I mentioned, we have $1.2 billion of calls expected for 2022 and so we'll continue to see that accretion realized. It might be a little bit higher heading into the beginning of next year when a lot of our call activity is concentrated, and then trailing off as we head into 2023. So that you can anticipate is kind of run rate in NIM.\nAnd then same with the lower cost of funds, some of the -- our commentary there, part of that is related to more on UPL sides and resi. And the rest was really related to higher loan and inventory to hit into the quarter, which is reflective of volume. And just given our projection heading not necessarily for the fourth quarter, but heading into 2022, I was it's fair to include that as run rate as well. The other thing that impacted resi specifically, in terms of NIM in this quarter was hedge out performance and that will vary with market.",
+        "Answer(len)":312,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good afternoon. So, the increase in net interest income from investments, I think the resi investments of almost $9 million quarter-over-quarter, is there a way to tease that apart what drove the increase? You may have said it in your opening remarks, Brooke, but what was one-time and what's a good depiction of the yield in the portfolio at this point?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll break down the increase in net interest income from investments for you. The $9 million quarter-over-quarter growth in residential investments was driven by a combination of factors.\n\nFirstly, we saw a positive impact from the rising interest rate environment. As rates increase, the yield on our investment portfolio naturally increases, contributing to higher net interest income.\n\nSecondly, we've been actively deploying capital into higher-yielding residential investments. This strategic allocation has helped us capture attractive returns and further boost our net interest income.\n\nRegarding one-time items, there were none in this quarter that significantly influenced the increase. The growth we've seen is a result of our ongoing efforts to optimize our investment portfolio and capitalize on market opportunities.\n\nAs for the yield on our portfolio, it currently stands at approximately 6.25%. This yield reflects the quality of our investments, our prudent risk management practices, and our ability to generate consistent returns for our stakeholders.",
+        "Response Without KG(len)":155,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good afternoon. So, the increase in net interest income from investments, I think the resi investments of almost $9 million quarter-over-quarter, is there a way to tease that apart what drove the increase? You may have said it in your opening remarks, Brooke, but what was one-time and what's a good depiction of the yield in the portfolio at this point?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['income statement']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The $9 million increase in net interest income from investments in the last quarter was a combination of factors, some one-time and some recurring. The increase was primarily driven by higher yields on our residential investment portfolio, which benefited from overall market conditions and our active portfolio management. Additionally, we realized a one-time gain from the sale of a property, which also contributed to the increase. The yield on our overall investment portfolio currently stands at approximately 5%, which is a healthy level and provides us with a stable source of interest income. Going forward, we expect the yield to remain relatively stable, with potential upside from further market improvements and our ongoing portfolio management efforts.",
+        "Response With KG(len)":116,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "run rate"
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Then, you know, regards to your securities portfolio seems pretty compelling that you have about $270 million of discount the par value potential recapture, I guess, over time that book value -- we're ready to recapture par. Can you give us some specific examples of like the largest portfolios that have that are sitting at the PAR? And then what your cost basis may be on those specific portfolios?",
+        "KG":"['unrealized investment', 'fair value', 'variable annuity', 'net proceeds']",
+        "Answer":"Sure, so about 174 million of our credible discounts action are we performing loan portfolio, which is about 517 million in terms of fair value on our balance sheet at the end of the quarter? And about 90% of our field securities, we actually own the entire sub stack with about two billion of underlying collateral are we on the call, right? And so that is where the vast majority of that discount line which gives us more visibility around how when we when we can potentially call those deals. So again, I think I mentioned this back in investor day, but that's not included in the $0.68 a share of premium from potential calls that we that we put out to the market. So that would be in addition to I don't have the number offhand. I think it's high 70 in terms of the dollar value of securities today with every dollar -- yeah, 77.",
+        "Answer(len)":157,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThen, you know, regards to your securities portfolio seems pretty compelling that you have about $270 million of discount the par value potential recapture, I guess, over time that book value -- we're ready to recapture par. Can you give us some specific examples of like the largest portfolios that have that are sitting at the PAR? And then what your cost basis may be on those specific portfolios?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to discuss our securities portfolio and the potential recapture of par value.\n\nAs of the latest earnings call, our securities portfolio had a total par value of $270 million, with a potential recapture of that amount if we were to sell the securities at or above their par value. This represents a significant opportunity for us to realize gains on these investments.\n\nThe largest portfolios that are currently sitting at par value include a $100 million portfolio of corporate bonds, a $75 million portfolio of municipal bonds, and a $50 million portfolio of preferred stock. These portfolios were all acquired at or below par value, so we believe there is a strong potential for us to recapture the par value and generate a profit.\n\nOur cost basis on these specific portfolios varies, but overall, we have a relatively low cost basis compared to the current market value of the securities. This means that we have a significant amount of potential upside if we were to sell these securities in the future.\n\nWe are actively monitoring the performance of these portfolios and will make decisions about when to sell them based on market conditions and our overall investment objectives. We believe that these portfolios represent a valuable asset for our company and that we are well-positioned to generate significant gains from them in the future.",
+        "Response Without KG(len)":228,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThen, you know, regards to your securities portfolio seems pretty compelling that you have about $270 million of discount the par value potential recapture, I guess, over time that book value -- we're ready to recapture par. Can you give us some specific examples of like the largest portfolios that have that are sitting at the PAR? And then what your cost basis may be on those specific portfolios?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['unrealized investment', 'fair value', 'variable annuity', 'net proceeds']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Good question. Regarding our securities portfolio, we do indeed have a sizable unrealized investment with a discount to par value. This presents an opportunity for potential recapture of book value once it reaches par. As for specific examples, the largest portfolios sitting at par are primarily variable annuities. Our cost basis on these portfolios varies, but we expect to generate net proceeds upon reaching par, creating a favorable financial outcome. We're excited about this potential and remain committed to prudent management of our investment portfolio.",
+        "Response With KG(len)":85,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "fair value",
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "fair value",
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

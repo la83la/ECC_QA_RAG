@@ -1,0 +1,23 @@
+{
+  "EQR_q1_2020.txt": {
+    "0": {
+      "question": "But if a tenant is on a payment plan or deferred rent, it would not impact FFO and it also not impact same-store revenue. Is that correct?",
+      "answer": [
+        "So if a resident is on a deferred or a tenant on the nonresidential side is on a deferral program, you're still going to recognize the revenue unless you believe the revenue is not collectible, at which point you're going to reserve against the revenue or take a bad debt expense against that revenue line item. So it all sheer nature of having deferral doesn't necessarily mean that you're not going to recognize the revenue. It's all about collectability."
+      ],
+      "KG_terms": [
+        "cash flow"
+      ],
+      "question_terms": [
+        "payment plan"
+      ],
+      "answer_terms": [
+        "bad debt expense"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "bad debt expense"
+      ]
+    }
+  }
+}

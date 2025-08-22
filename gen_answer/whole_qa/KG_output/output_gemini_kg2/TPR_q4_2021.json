@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Thanks. Good morning. You talked about the expectation that store sales will remain below pre-pandemic levels. Have you been able to rightsize the store-based cost structure? And how should we think about profitability of the fleet if this trend persists?",
+        "KG":"['long term']",
+        "Answer":"Yeah. I'll start and maybe steal all of Scott's thunder here. But that has been -- we think stores matter. And as we focus on the consumer, it's about providing a seamless experience for our consumer regardless of where they choose to shop. And we've been incredibly successful at building a digital business and meeting our consumer on digital platforms, but the store platform and that physical touch point is still important.\nAnd if you go back a year, what we said is -- or more than a year now, we said while stores are still important, we have higher profitability expectations for our fleet and productivity thresholds. And we've taken bold actions to structure our fleet in that way, but we're also investing to make sure that that represents the right experience and the right physical touch point. We're adding omnichannel capabilities for our consumers, and that's paying off. It's paying off on the top-line, but it's also -- because we've seen incremental growth in our brick and mortar fleet as the world sort of recovers from the pandemic. But what we've also seen importantly and this -- here's where I'm stealing a little bit of Scott's thunder is, we've seen operating margins of our store fleet actually above pre-pandemic levels even right now on depressed volume and a depressed traffic.\nSo Scott, I don't know if there's anything you want to add, but I'll throw it to you.",
+        "Answer(len)":240,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Good morning. You talked about the expectation that store sales will remain below pre-pandemic levels. Have you been able to rightsize the store-based cost structure? And how should we think about profitability of the fleet if this trend persists?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. It is true that we have observed a persistent trend of store sales remaining below pre-pandemic levels. In response to this evolving landscape, we have proactively taken steps to address the profitability of our store fleet. We have implemented a comprehensive plan to rightsize our store-based cost structure. Our initiatives include optimizing labor scheduling to align with customer traffic patterns, implementing targeted marketing campaigns to drive foot traffic, and reassessing our inventory allocation strategies to improve product availability while minimizing excess stock. Additionally, we are exploring opportunities to enhance the efficiency of our supply chain to further reduce operational expenses. We believe that these measures will enable us to maintain profitability even in a challenging retail environment.",
+        "Response Without KG(len)":122,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Good morning. You talked about the expectation that store sales will remain below pre-pandemic levels. Have you been able to rightsize the store-based cost structure? And how should we think about profitability of the fleet if this trend persists?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['long term']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we expect store sales to remain below pre-pandemic levels in the short term, we are taking proactive measures to optimize our store-based cost structure to ensure long-term profitability. We are carefully evaluating staffing levels, optimizing inventory management, and implementing cost-saving initiatives to streamline operations. We believe that these efforts will help us maintain a lean and efficient store base that can adapt to changing market dynamics and contribute positively to our overall profitability.",
+        "Response With KG(len)":74,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "brick and mortar"
+        ],
+        "Answer Found Words":[
+            "brick and mortar"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi. Good morning. This is Kevin Heenan on for Matt Boss. Congrats on the strong quarter. I wanted to ask about your inventory positioning, not flat relative to the prior year. I think that's a significant improvement versus the third quarter. I guess, how do you feel about your ability to chase demand into what is expected to be a pretty robust back-to-school and holiday season for retail given some of the disruption that we're seeing in the supply chain today? Thanks.",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Yeah. Kevin, maybe I'll take that one or at least start. So first of all, yeah, we had a great performance from an inventory standpoint for all the reasons that have already been said and done versus last couple of years. This is part of a very focused effort and simplify and reducing SKUs and seeing real progress there, and it's one of the factors for cash flow.\nBut as we look to next year, we are going to see elevated inventory positions starting in the first quarter. And the reason for that is two-fold. Number one, just supporting the growth of the business. Number two, we're expediting, as I said, what we can to bring in inventory, whether it be even by air or by sea, we're getting inventory in as fast as we can reasonably do in order to keep the momentum of the business. And those factors together are going to be a slightly elevated increase in inventory, but I have no concerns about this at all. This is inventory that is supporting the trend of the business. And frankly, if we could get more, we probably would. So you're going to see that dynamic play out. It's not significant, but understand what's really driving it.\nAnd you asked about our ability to chase, listen, we're doing what we can. I just told you, expedited air freight. We're looking to -- I think we were quick to get in front of our suppliers and we've secured what we can. So to the best of our ability, we will chase it. It's going to be a difficult environment to chase, frankly given the dynamic in the short-term. But we feel good about all the levers that are in our control to set us up as well as we can.",
+        "Answer(len)":301,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning. This is Kevin Heenan on for Matt Boss. Congrats on the strong quarter. I wanted to ask about your inventory positioning, not flat relative to the prior year. I think that's a significant improvement versus the third quarter. I guess, how do you feel about your ability to chase demand into what is expected to be a pretty robust back-to-school and holiday season for retail given some of the disruption that we're seeing in the supply chain today? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you, Kevin. Indeed, we are pleased with the improvement in our inventory position from the third quarter. This is primarily a result of our proactive efforts to address supply chain disruptions and ensure that we have the inventory necessary to meet the expected demand during the upcoming back-to-school and holiday seasons. We have been working closely with our suppliers to secure the necessary raw materials and components, and we have also taken steps to optimize our transportation and logistics operations to ensure timely delivery of our products to our retail partners. By taking these proactive measures, we believe we are well-positioned to capitalize on the expected robust holiday season demand. Moreover, we are closely monitoring the supply chain situation and will adjust our strategies as necessary to mitigate any potential risks. Thank you for your question.",
+        "Response Without KG(len)":137,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning. This is Kevin Heenan on for Matt Boss. Congrats on the strong quarter. I wanted to ask about your inventory positioning, not flat relative to the prior year. I think that's a significant improvement versus the third quarter. I guess, how do you feel about your ability to chase demand into what is expected to be a pretty robust back-to-school and holiday season for retail given some of the disruption that we're seeing in the supply chain today? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our inventory management has seen notable improvement as it remained flat compared to the previous year. This is a significant advancement compared to the third quarter. We are confident in our ability to meet the anticipated high demand during the back-to-school and holiday seasons, despite the disruptions in the supply chain. We are taking proactive measures to mitigate these challenges and ensure we have adequate inventory levels to cater to customer needs. Our focus on maintaining a lean inventory model will help us respond swiftly to demand fluctuations and optimize our inventory position. We believe this strategy will provide us with the agility to capitalize on the upcoming retail opportunities.",
+        "Response With KG(len)":110,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "brick and mortar"
+        ],
+        "Answer Found Words":[
+            "brick and mortar"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

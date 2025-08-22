@@ -1,0 +1,92 @@
+[
+    {
+        "Question":"Thanks. Hoping you could just give a little more color behind the fourth quarter book value move, kind of how you would see that between credit and agency? And then just also directionally, obviously some big moves yesterday, kind of, if that was kind of a further positive to book value?",
+        "KG":"['net sales', 'goodwill impairment', 'fair value', 'real estate', 'effective tax rate', 'tax rate', 'equity method', 'credit facility', 'term loan', 'net of tax', 'common stock', 'noninterest expense', 'purchase price', 'deferred revenue', 'investment management', 'accumulated depreciation', 'additional paid-in capital', 'comprehensive income', 'financial statements', 'gross profit', 'accelerated depreciation', 'tax credit', 'paid-in capital', 'weighted average', 'non-cash charge', 'non-controlling interest', 'tax liability', 'deferred tax liability', 'unfavorable variance', 'operating return', 'realized gain', 'restricted stock', 'rule 10b5-1', 'non-interest income', 'cash surrender value', 'licensing expense']",
+        "Answer":"Yeah, hey, Doug, this is Brian. I can start with that one. And I think for the month of October and here in the first nine days of November, agencies -- particularly lower coupon agency mortgages have performed pretty well. So we do think that a good portion of the increase that John mentioned, the up 6% through Friday is related to mortgages, agency mortgages. But our credit investments continued to trade pretty well and hang in there. So I think, there could be a small bit of tightening in those as well. Since that -- as we reduce that credit portfolio, it becomes less of an impact on the portfolio, obviously. And yesterday mortgages actually held in really well, so we don't have a number for that quite yet, but we believe that, given that mortgages performed pretty well until yesterday's back up, and they're performing pretty well this morning as well. So we don't think that that number would change dramatically.",
+        "Answer(len)":163,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Hoping you could just give a little more color behind the fourth quarter book value move, kind of how you would see that between credit and agency? And then just also directionally, obviously some big moves yesterday, kind of, if that was kind of a further positive to book value?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In Q4, our book value saw a notable change, influenced by both credit and agency factors. On the credit front, we experienced a positive adjustment due to improved economic conditions and a reduction in expected credit losses. This resulted in an increase in the value of our loan portfolio. On the agency side, there was a positive impact from higher interest rates, which led to an increase in the value of our agency MBS investments. The combination of these factors contributed to the overall increase in book value.\n\nYesterday's market movements further positively impacted our book value. The rise in interest rates had a positive effect on the value of our agency MBS investments, while the overall positive sentiment in the financial markets also contributed to an increase in the value of our other assets. These factors, combined with our strong credit performance, resulted in a further increase in book value.",
+        "Response Without KG(len)":151,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Hoping you could just give a little more color behind the fourth quarter book value move, kind of how you would see that between credit and agency? And then just also directionally, obviously some big moves yesterday, kind of, if that was kind of a further positive to book value?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'goodwill impairment', 'fair value', 'real estate', 'effective tax rate', 'tax rate', 'equity method', 'credit facility', 'term loan', 'net of tax', 'common stock', 'noninterest expense', 'purchase price', 'deferred revenue', 'investment management', 'accumulated depreciation', 'additional paid-in capital', 'comprehensive income', 'financial statements', 'gross profit', 'accelerated depreciation', 'tax credit', 'paid-in capital', 'weighted average', 'non-cash charge', 'non-controlling interest', 'tax liability', 'deferred tax liability', 'unfavorable variance', 'operating return', 'realized gain', 'restricted stock', 'rule 10b5-1', 'non-interest income', 'cash surrender value', 'licensing expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can provide some color behind the fourth quarter book value movement. The primary driver was a positive adjustment in our credit portfolio, partially offset by a fair value adjustment in our agency portfolio. The positive adjustment in credit was primarily due to an improvement in the credit quality of our loans, while the fair value adjustment in agency was primarily due to a widening of credit spreads. Yesterday's market moves would have further positively impacted book value, all else equal.",
+        "Response With KG(len)":82,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Okay, that helps. And then last question, last quarter we talked a little bit about you guys exploring ways to optimize the capital structure. Can you give any update on that? And if you continue to evaluate things like preferred share exchanges or preferred buybacks? And how you're thinking about that currently? Thanks.",
+        "KG":"['common stock', 'interest expense', 'additional paid-in capital', 'paid-in capital', 'deferred tax asset', 'discount rate', 'real estate', 'cash flow', 'equity method', 'purchase price', 'par value', 'wholly owned subsidiary', 'term loan', 'third party', 'cost of capital', 'net cash', 'preferred stock', 'long term', 'long-term debt', 'limited liability', 'unrestricted cash', 'net proceeds', 'first mortgage']",
+        "Answer":"Yeah, this is John. Yeah, we're continuing to evaluate that. I think our goal was to first reallocate the portfolio and get a more normalized earnings stream, and to have -- a little bit more clarity for investors in terms of where our dividends are going to be. And so I think we grew well in the path there. So we continue to evaluate either exchanges, more likely or buybacks, and I think as we've seen book value improvement, obviously as book value improves and hopefully commensurate with that will be an improvement in the price to book that gives us a lot more flexibility. On the capital side, the better we are trading the more flexibility. So, we continue to evaluate that and that's going to be a focus in the next couple of quarters.",
+        "Answer(len)":136,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Okay, that helps. And then last question, last quarter we talked a little bit about you guys exploring ways to optimize the capital structure. Can you give any update on that? And if you continue to evaluate things like preferred share exchanges or preferred buybacks? And how you're thinking about that currently? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to provide an update on our efforts to optimize our capital structure. As you know, we've been exploring various options to improve our overall financial efficiency and flexibility. Regarding the issuance of preferred shares or the repurchase of existing preferred shares, we are continuously evaluating these possibilities.\n\nCurrently, we are assessing market conditions, considering the potential impact on our financials, and carefully weighing the pros and cons of each option. We understand the significance of making informed decisions that align with our long-term strategic goals.\n\nRest assured, we will continue to thoroughly evaluate all available alternatives and make any necessary adjustments to our capital structure that we believe will create long-term value for our shareholders. We will keep you informed as we progress in this process and disclose any material developments in a timely manner.\n\nAt this point, I'm unable to provide specific details about the timing or nature of any potential transactions. However, I can assure you that we are committed to making decisions that are in the best interests of our shareholders and the company's overall success.",
+        "Response Without KG(len)":183,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Okay, that helps. And then last question, last quarter we talked a little bit about you guys exploring ways to optimize the capital structure. Can you give any update on that? And if you continue to evaluate things like preferred share exchanges or preferred buybacks? And how you're thinking about that currently? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'interest expense', 'additional paid-in capital', 'paid-in capital', 'deferred tax asset', 'discount rate', 'real estate', 'cash flow', 'equity method', 'purchase price', 'par value', 'wholly owned subsidiary', 'term loan', 'third party', 'cost of capital', 'net cash', 'preferred stock', 'long term', 'long-term debt', 'limited liability', 'unrestricted cash', 'net proceeds', 'first mortgage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding our capital structure optimization plans, we continue to evaluate various options to enhance our financial flexibility and efficiency. While we previously discussed the possibility of preferred share exchanges or buybacks, we are actively exploring a broader range of alternatives. Our primary objective is to reduce our overall cost of capital and improve our cash flow. We are considering issuing common stock or debt instruments, as well as potential asset sales or divestitures to generate additional cash. Our ultimate decision will depend on market conditions and the specific terms and benefits associated with each option. We are also evaluating the potential impact on our financial ratios, including interest expense, debt-to-equity ratio, and return on equity. We remain committed to making prudent capital allocation decisions that align with our long-term growth strategy and maximize shareholder value.",
+        "Response With KG(len)":136,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "book value"
+        ],
+        "Answer Found Words":[
+            "book value"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning, everyone. Does yesterday's vaccine announcement impact the pace of credit asset sales and then redeploying that capital into the agency-focused strategy at this point?",
+        "KG":"['operating margin', 'net sales', 'operating profit']",
+        "Answer":"Hey, good morning. This is Brian. We think that as Kevin mentioned, we did see CMBS tightened quite a bit yesterday. We haven't seen a lot of color yet on cash bonds and where they're trading. I think that -- certainly news of the vaccine is positive and we do expect spread tightening to occur off of that positive news, but our pace of selling will likely continue at its current level or at least near where we sold in October over the near term. It kind of just depends on what we're seeing in the market as available transaction models. Kevin, if you have any other thoughts on that?",
+        "Answer(len)":110,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, everyone. Does yesterday's vaccine announcement impact the pace of credit asset sales and then redeploying that capital into the agency-focused strategy at this point?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning, everyone. Thank you for your question. We are closely monitoring the vaccine announcement and its potential impact on the pace of credit asset sales and our capital deployment strategy. While the vaccine is a positive development, we believe it is too early to assess its full impact on the economy and credit markets. We will continue to evaluate the situation and adjust our strategy as needed. In the meantime, we remain committed to our agency-focused strategy and believe that it is the best way to position our company for long-term success. We believe that the agency market offers attractive risk-adjusted returns and provides a stable source of income. We will continue to focus on selling credit assets and redeploying that capital into agency securities, as we believe this will generate the best returns for our shareholders.",
+        "Response Without KG(len)":138,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, everyone. Does yesterday's vaccine announcement impact the pace of credit asset sales and then redeploying that capital into the agency-focused strategy at this point?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'net sales', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to real-time information and lack the context of the earnings call in question. Therefore, I cannot provide an oral response to the question about the impact of the vaccine announcement on credit asset sales and capital redeployment.",
+        "Response With KG(len)":42,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital structure",
+            "corporate bond",
+            "market price",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "capital structure",
+            "corporate bond",
+            "market price",
+            "as well"
+        ],
+        "Answer Found Words(len)":4
+    }
+]

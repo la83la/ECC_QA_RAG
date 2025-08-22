@@ -1,0 +1,59 @@
+{
+  "RPM_q3_2022.txt": {
+    "0": {
+      "question": "This is Steven Haynes on for Vincent. Thanks for taking the question. I just want to ask a question on cash flow. Operating cash has been about $500 million year on year through the first nine months and it's mostly on working capital.\nSo could you just talk a little bit on how you're thinking about operating cash generation for the full year and if you're expecting kind of a big release of working capital in the fourth quarter?",
+      "answer": [
+        "Sure. You're absolutely right. Our operating cash flows were negatively impacted by working capital, largely driven by supply chain issues we've been discussing and inflation, quite honestly. We expect that this inflation is going to continue, and we're going to continue to purchase opportunistically where we can to help lock in availability and price.\nSo you may see some unusual relationships in working capital as it relates to cash flows for the next few quarters."
+      ],
+      "KG_terms": [
+        "price target",
+        "unit cost",
+        "inflection point",
+        "equity market",
+        "gross margin",
+        "net debt",
+        "market value",
+        "payout ratio",
+        "pro forma",
+        "deficit spending",
+        "dry powder"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "supply chain"
+      ]
+    },
+    "1": {
+      "question": "OK. And my last question is on the consumer business. So PPG expanded its relationship with Home Depot in primers and sealers and crafting paint and stains. And when you look at your market share at Home Depot or generally your big-box retail business, do you think your share is like flat or up or down? Can you tell?",
+      "answer": [
+        "I don't think we have lost any market share and there's no area where we can point to. The biggest challenge for us and for most people in the consumer markets as well as some of the basic architectural paint business is supply. And so we prided ourselves on fill rates of 98%, 99%. It's where we operated for a long time.\nAnd as a result of both the COVID disruption and supply chain challenges, fill rates have been significantly lower. And that's been a challenge for us, for others in our industry, and, quite candidly, when you go to one of the big retailers, for people in a lot of places. So the challenge is supply relative to raw material availability and costs and COVID-related disruptions much more so than market share challenges at this point. And we are expanding capacity in our consumer businesses to make sure as we put these disruptions behind us, that we can get back to those high fill rates and maintain market share and grow."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "bottom line",
+        "net cash",
+        "pro forma",
+        "operating margin"
+      ],
+      "question_terms": [
+        "market share"
+      ],
+      "answer_terms": [
+        "supply chain",
+        "market share"
+      ],
+      "in_A_in_Q": [
+        "market share"
+      ],
+      "in_A_not_in_Q": [
+        "supply chain"
+      ]
+    }
+  }
+}

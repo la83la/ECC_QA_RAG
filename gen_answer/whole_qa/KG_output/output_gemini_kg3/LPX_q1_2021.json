@@ -1,0 +1,146 @@
+[
+    {
+        "Question":"Got it. And then just final question around capital allocation. Balance sheet is in a very strong position. Q2 cash will be kind of really robust as well, and you -- Alan just mentioned that with the $1 billion authorization announced your plan to launch this week. What is the right way of sort of thinking about the cadence around share repurchases? I'm not asking about sort of specific quarterly guidance. But given the strong balance sheet, sort of what is the right way to think about kind of leverage for LP and the way you think about deploying cash for repurchases?",
+        "KG":"['fair value', 'net interest income', 'retained earnings', 'operating lease', 'common stock', 'current assets', 'long-term debt', 'net of tax', 'tax liability', 'real estate', 'net proceeds', 'purchase price', 'interest expense', 'term loan', 'book value', 'deferred tax liability', 'investment securities', 'currency exchange', 'net cash', 'interest rate', 'foreign exchange', 'tax expense', 'income tax', 'cash equivalents', 'commercial paper', 'third party', 'deferred revenue', 'total liabilities', 'deferred tax asset', 'interest rate swap', 'non-controlling interest', 'net interest margin', 'present value', 'notional value', 'federal funds', 'revolving credit', 'cash advance', 'additional paid-in capital', 'comprehensive income', 'operating activities', 'current ratio', 'net sales', 'paid-in capital', 'efficiency ratio', 'marketable securities', 'short-term debt', 'accumulated depreciation', 'currency swap', 'transaction fees', 'noninterest expense', 'level 1', 'underwriting fees', 'advance payment', 'administrative expenses', 'pro forma', 'net debt', 'long term', 'investment income', \"stockholders' equity\", 'net investment', 'credit facility', 'accrued interest', 'restricted cash', 'money market', 'net loss', 'income tax payable', 'fixed asset', 'non-interest income', 'goodwill impairment', 'bad debt', 'tax asset', 'alternative investment', 'term credit', 'minority partner', 'distribution channel', 'social security', 'capital leases', 'effective tax rate', 'financial statements', 'income statement', 'residual value', 'equity method', 'credit rating', 'net tangible assets', 'deferred income tax', 'tax rate', 'consumer credit', 'preferred stock', 'lease payments', 'unrealized loss', 'past due', 'market price', 'contingent liability', 'licensing agreement', 'tax benefit', 'investment grade', 'long-term investments', 'real property', 'liquidation preference', 'interest rate floor', 'earnest money', 'investment servicing']",
+        "Answer":"So Ketan, the -- our balance sheet, as you mentioned, is very strong our balance sheet will be strong after we execute this share repurchase authorization. So there's -- in our view, in my view, specifically, we're not risking the company at all about this $1 billion certainly doable from a cash generation standpoint. We'll remind you this is an authorization not a plan to spend it. So we've got some flexibility if things were to slow down later in the year or next year. But obviously, our plan is to deploy that authorization promptly to begin the deployment promptly.\nThe rationale behind the share repurchase as a capital allocation tool, is it even at $70 share price? Which I don't know if we're there at that moment. I don't have it in front of me, but we were at the beginning of the call. I still think, and Alan, I think, shares this and certainly our Board, we still believe we're significantly undervalued. And so we feel that there's a good justification.\nJust on that note to buy back shares, not only just because we have the money. And so, our rationale behind and as that remains a good investment for our shareholders to be in an aggressive share repurchase mindset at LP, and then I will reassure our shareholders that we will be prudent about that and deploy it in a way that makes sense given the economic reality at the time. But then again, I'm very I feel I'm very bullish about the next four quarters for the housing, repair and remodel and LP. So we anticipate spending that money over the next -- I don't want to set a time frame, but we plan to begin using that authorization immediately, and we'll probably buy back shares from a dollar standpoint about on the pace that we've been doing it over the past year or so.",
+        "Answer(len)":319,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then just final question around capital allocation. Balance sheet is in a very strong position. Q2 cash will be kind of really robust as well, and you -- Alan just mentioned that with the $1 billion authorization announced your plan to launch this week. What is the right way of sort of thinking about the cadence around share repurchases? I'm not asking about sort of specific quarterly guidance. But given the strong balance sheet, sort of what is the right way to think about kind of leverage for LP and the way you think about deploying cash for repurchases?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. When it comes to capital allocation, our priority is to invest in our business and drive long-term growth. We believe that our strong balance sheet and robust cash flow position us well to execute on our strategic initiatives, including continued investments in innovation, new product development, and expanding our market presence. We also remain committed to returning capital to shareholders through share repurchases. The pace and magnitude of our buyback activity will be influenced by various factors, including market conditions, the attractiveness of other investment opportunities, and our overall financial position. We will continue to evaluate these factors and make decisions that we believe are in the best interests of our shareholders and the Company.",
+        "Response Without KG(len)":116,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then just final question around capital allocation. Balance sheet is in a very strong position. Q2 cash will be kind of really robust as well, and you -- Alan just mentioned that with the $1 billion authorization announced your plan to launch this week. What is the right way of sort of thinking about the cadence around share repurchases? I'm not asking about sort of specific quarterly guidance. But given the strong balance sheet, sort of what is the right way to think about kind of leverage for LP and the way you think about deploying cash for repurchases?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'net interest income', 'retained earnings', 'operating lease', 'common stock', 'current assets', 'long-term debt', 'net of tax', 'tax liability', 'real estate', 'net proceeds', 'purchase price', 'interest expense', 'term loan', 'book value', 'deferred tax liability', 'investment securities', 'currency exchange', 'net cash', 'interest rate', 'foreign exchange', 'tax expense', 'income tax', 'cash equivalents', 'commercial paper', 'third party', 'deferred revenue', 'total liabilities', 'deferred tax asset', 'interest rate swap', 'non-controlling interest', 'net interest margin', 'present value', 'notional value', 'federal funds', 'revolving credit', 'cash advance', 'additional paid-in capital', 'comprehensive income', 'operating activities', 'current ratio', 'net sales', 'paid-in capital', 'efficiency ratio', 'marketable securities', 'short-term debt', 'accumulated depreciation', 'currency swap', 'transaction fees', 'noninterest expense', 'level 1', 'underwriting fees', 'advance payment', 'administrative expenses', 'pro forma', 'net debt', 'long term', 'investment income', \"stockholders' equity\", 'net investment', 'credit facility', 'accrued interest', 'restricted cash', 'money market', 'net loss', 'income tax payable', 'fixed asset', 'non-interest income', 'goodwill impairment', 'bad debt', 'tax asset', 'alternative investment', 'term credit', 'minority partner', 'distribution channel', 'social security', 'capital leases', 'effective tax rate', 'financial statements', 'income statement', 'residual value', 'equity method', 'credit rating', 'net tangible assets', 'deferred income tax', 'tax rate', 'consumer credit', 'preferred stock', 'lease payments', 'unrealized loss', 'past due', 'market price', 'contingent liability', 'licensing agreement', 'tax benefit', 'investment grade', 'long-term investments', 'real property', 'liquidation preference', 'interest rate floor', 'earnest money', 'investment servicing']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding share repurchases, we approach capital allocation thoughtfully, considering our overall financial position and strategic priorities. Our robust balance sheet provides us with the flexibility to allocate capital effectively. While we don't provide specific quarterly guidance, we evaluate share repurchases alongside other investment opportunities, debt reduction strategies, and ongoing business requirements to optimize shareholder value. Our strong financial standing allows us to make prudent decisions that align with our long-term growth objectives. We remain committed to utilizing our resources judiciously to drive sustainable growth and enhance shareholder returns.",
+        "Response With KG(len)":88,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "capital allocation",
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "capital allocation",
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Thank you. Good morning. A couple of questions. Alan, wondering if you can speak to SG&A. It was kept in check to a surprising extent, relative to our expectation, given the top line strength. Can you give context on SG&A trend this quarter and sustainability of these levels going forward?",
+        "KG":"['loss ratio']",
+        "Answer":"Yes, sure. One thing to bear in mind is that this time last year, we significantly cut SG&A as we enter the COVID environment. And that had the benefit, if you like, of giving us a new muscle. So as -- certainly, as we sort of step back up unnecessary spending on things like selling and marketing. We don't necessarily replicate the cost in exactly the same manner. So we've got some what you might call, unexpected and implicit efficiencies.\nWe are looking to increase our selling and marketing expenditure with -- particularly within -- for Siding as we go forward through the remainder of the year. And -- but to put it in context, that's already sort of baked into the Q2 guidance that we gave you. So there will be an increase in SG&A as we continue to invest in the future of the Siding business. But that's really the only fundamental change that you'll see. So...",
+        "Answer(len)":159,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning. A couple of questions. Alan, wondering if you can speak to SG&A. It was kept in check to a surprising extent, relative to our expectation, given the top line strength. Can you give context on SG&A trend this quarter and sustainability of these levels going forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. We're pleased with our SG&A performance this quarter. We were able to keep it in check despite the strong top-line growth, thanks to our continued focus on cost discipline and efficiency.\n\nWe implemented several initiatives this quarter that helped us to control SG&A expenses. For example, we renegotiated some of our contracts with vendors, and we also reduced our travel and entertainment expenses. We also continue to invest in technology and automation to streamline our operations and make us more efficient.\n\nGoing forward, we expect SG&A to remain relatively flat as a percentage of revenue. We're confident that we can continue to find ways to operate more efficiently and keep our costs in line.\n\nHowever, it's important to note that there may be some quarters in the future where SG&A increases more than revenue. This could be due to factors such as investments in new products or services, or changes in the regulatory environment.\n\nOverall, we're confident that we have a solid plan in place to manage SG&A expenses and keep them in line with our revenue growth.",
+        "Response Without KG(len)":184,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning. A couple of questions. Alan, wondering if you can speak to SG&A. It was kept in check to a surprising extent, relative to our expectation, given the top line strength. Can you give context on SG&A trend this quarter and sustainability of these levels going forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I don't have information about loss ratio from the context you provided, I can speak to SG&A. We were able to keep SG&A in check this quarter due to a number of factors, including tight cost controls and leveraging technology to streamline our operations. We believe that these trends are sustainable going forward and will help us continue to improve our profitability.",
+        "Response With KG(len)":63,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi. Just wow, what a quarter, but looks even more robust in Q2. Just maybe start on the SmartSide business. Just wondering what your -- that order file, is it that strong that you would have a potential for a second price increase in '21? Or is that something you don't want to do and you really want to gain market share?",
+        "KG":"['net sales', 'common stock', 'gross profit', 'credit facility', 'interest expense', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']",
+        "Answer":"Well, there's pricing strength in the product offering right now. And so I mean, the price increase is something that's always on our mind. We'll be clear about that. There's various ways of getting that, and one of them has kind of hinted to earlier on the question about the price realization is working on the back end rebate part of it.\nAnd so we're -- I'm going to say we're taking advantage of the strength -- the demand strength right now to manage prices, I think, appropriately. But we have to be competitive. And while there can be short-term opportunities for pricing at the end of the day, in most all cases, we're eventually going to bid against a competitive substrate. And so we're maintaining a competitive position, even in the time of tight demand is something that we're mindful of, especially with the builder, these agreements are at least multiquarter, if not multiyear. And so we're we are focused on maintaining a competitive price situation because we are focused on gaining market share.\nI know I'm being a little bit two-faced on that answer because we also take advantage of whenever we can get price, we can get it, but we don't do that foolishly, and we want to make sure that we maintain a competitive position and that our distributors and dealer partners could be competitive as well. So it's a balancing act, I guess, is the right way to answer it, and it's something that we're really managing daily.",
+        "Answer(len)":253,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Just wow, what a quarter, but looks even more robust in Q2. Just maybe start on the SmartSide business. Just wondering what your -- that order file, is it that strong that you would have a potential for a second price increase in '21? Or is that something you don't want to do and you really want to gain market share?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. We're thrilled with the performance of our SmartSide business. The demand for our products remains incredibly strong, and our order file is robust. We appreciate the opportunity to pass along some of these increased costs to our customers, but we're also mindful of the need to remain competitive in the marketplace. We're carefully evaluating the market conditions and our own costs to determine if a second price increase is necessary. We're confident that we'll make the right decision for our business and our customers. In the meantime, we're focused on ramping up production to meet the growing demand for our SmartSide products.",
+        "Response Without KG(len)":107,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Just wow, what a quarter, but looks even more robust in Q2. Just maybe start on the SmartSide business. Just wondering what your -- that order file, is it that strong that you would have a potential for a second price increase in '21? Or is that something you don't want to do and you really want to gain market share?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'common stock', 'gross profit', 'credit facility', 'interest expense', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I don't have access to real-time information or specific details about our company's plans for a potential second price increase in 2021, I can share some general insights into our pricing strategy.\n\nOur primary focus is on gaining market share and establishing SmartSide as the preferred choice for customers. We believe that providing value and competitive pricing is crucial to achieving this goal. While price increases may be necessary to offset rising costs or market conditions, we carefully consider the impact on our customers and strive to maintain a balance between profitability and market competitiveness.\n\nThe decision to implement a second price increase in 2021 would depend on various factors, including market demand, competitive dynamics, and cost pressures. We continuously monitor market conditions and customer feedback to make informed decisions that align with our long-term growth strategy.\n\nOur commitment is to deliver innovative products, exceptional service, and competitive pricing to our valued customers. We appreciate your interest in SmartSide, and we remain dedicated to providing high-quality siding solutions that meet the needs of homeowners and contractors.",
+        "Response With KG(len)":177,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "market share",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. That's fair. And then just on the margin uplift in SmartSide was pretty impressive. Is that solely to do with a higher percentage of Prefinish? Or is that cost reductions in the segment as well?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes. It's both. We've had a -- we run -- the facilities full out now, and the operating leverage for the -- from OSB in Siding both is very strong. So Paul, on the margin, last one million feet product, the production that we sell-out of Siding at a very high margin. So it is really amazing what the mill profitability can be when you're sold out and running at full production. And so it's -- the price increase certainly helped, but that overall operating efficiency is a key to that.",
+        "Answer(len)":91,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. That's fair. And then just on the margin uplift in SmartSide was pretty impressive. Is that solely to do with a higher percentage of Prefinish? Or is that cost reductions in the segment as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The margin uplift in SmartSide is a result of a combination of factors, including an increase in the percentage of Prefinish products, which carry higher margins, and cost reductions achieved through operational efficiencies. The increased demand for Prefinish products, which offer greater customization and design flexibility, has allowed us to optimize our production process and capture additional value. Additionally, we have implemented cost-saving initiatives, such as lean manufacturing practices and improved material sourcing, which have further contributed to the improved margins. Overall, the success of SmartSide reflects our commitment to innovation, customer-centricity, and operational excellence.",
+        "Response Without KG(len)":95,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. That's fair. And then just on the margin uplift in SmartSide was pretty impressive. Is that solely to do with a higher percentage of Prefinish? Or is that cost reductions in the segment as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the context does not contain information about net sales or distribution channels, so I cannot answer your question.",
+        "Response With KG(len)":21,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating leverage"
+        ],
+        "Answer Found Words":[
+            "operating leverage"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Brad, I'm just curious, if you just think about the OSB market overall right now, if we were to see housing starts continue to move up, and let's say, we moved up to two million starts. Is it the capacity then there to serve two million starts?",
+        "KG":"['leading indicator', 'blue chip', 'housing market']",
+        "Answer":"No. The capacity after the start-up of Peace and Chambord be 1.6 million, 1.7 million, probably. So we're looking at the -- so yes. Well, you think about it this way, Mark, in 2007, 2006, the industry was serving the two million start housing market. And we shut down and didn't start back up two or three facilities to -- and converted three or so to Siding. And then if you look at all the permanently shuttered plans since then, there hasn't been an offset in greenfields to get us back to that level. So the industry is more of a 1.5 million, 1.6 million, 1.7 million, with creep taking advantage creep in there. So it could be tight for a while.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nBrad, I'm just curious, if you just think about the OSB market overall right now, if we were to see housing starts continue to move up, and let's say, we moved up to two million starts. Is it the capacity then there to serve two million starts?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. If housing starts were to increase to two million, the OSB industry would face challenges in meeting this demand. Current capacity is already strained, and a significant increase in production would require substantial investments in new facilities and equipment. The lead time for these projects can be lengthy, potentially causing supply constraints and upward pressure on prices. However, the industry has a history of adapting to changing market conditions. If sustained high demand were to materialize, we would explore opportunities to expand capacity and optimize our operations to meet this growing need. We believe the industry's long-term outlook remains positive, driven by the underlying strength of the housing market and the increasing adoption of OSB in various construction applications.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nBrad, I'm just curious, if you just think about the OSB market overall right now, if we were to see housing starts continue to move up, and let's say, we moved up to two million starts. Is it the capacity then there to serve two million starts?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['leading indicator', 'blue chip', 'housing market']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of the OSB market capacity to serve two million housing starts, we need to consider various factors. We closely monitor leading indicators such as building permits and economic forecasts to anticipate demand trends. While the housing market is expected to recover, it's crucial to recognize that supply chains and production capabilities might take some time to adjust fully. However, we remain committed to working with our suppliers and partners to meet the growing needs of the housing industry.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "housing market"
+        ],
+        "Answer Found Words":[
+            "housing market"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

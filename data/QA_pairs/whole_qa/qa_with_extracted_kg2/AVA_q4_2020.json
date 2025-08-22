@@ -1,0 +1,26 @@
+{
+  "AVA_q4_2020.txt": {
+    "0": {
+      "question": "Do you -- I haven't seen it in the 10-K yet, but what's the delta on METALfx from '19 to '20 for operating earnings?",
+      "answer": [
+        "METALfx is not in '20. There was a gain in '19. If I want to say $0.04 is an estimate, I might be off slightly there. So they were -- but that was a gain that wasn't their operating earnings, and they're not diluted in our guidance for '20. The earnings prior to the sale, what was that level in '19. It was about a $0.01 year if I recall, I don't -- I mean I'd have to go back. That's --- I'm -- I know I'm close. I may not be exact, but it wasn't significant earnings. It's about $1 million a year."
+      ],
+      "KG_terms": [
+        "book value",
+        "operating margin",
+        "net interest income",
+        "cash flow"
+      ],
+      "question_terms": [
+        "operating earnings"
+      ],
+      "answer_terms": [
+        "operating earnings"
+      ],
+      "in_A_in_Q": [
+        "operating earnings"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

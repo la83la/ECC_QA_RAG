@@ -1,0 +1,73 @@
+{
+  "PSX_q3_2021.txt": {
+    "0": {
+      "question": "Hi. Good afternoon. Just looking at the quarter itself, obviously, the earnings results are strong. The cash flow before working capital maybe is a little less than I would have expected relative to the strength of the earnings, and there's some deferred tax and other things in there. So Kevin, is there anything kind of unique in the quarter around that, that drove that?",
+      "answer": [
+        "Yes, Phil, there is. There's actually an offset that between working capital, accounts receivable and that deferred tax. So there's a reclassification on tax receivables out of short term and into deferred. And so in effect, we inflated the working capital benefit and at the expense of reducing the pre-working capital cash flow, and that's in the order of $0.5 billion. And so on a -- you can kind of do the math on what that really looks like. Because in my mind, I think about the working -- the real working capital benefit being inventory of about $300 million and then the rest is offset within the cash flow statement."
+      ],
+      "KG_terms": [
+        "price target",
+        "unit cost",
+        "inflection point",
+        "equity market",
+        "gross margin",
+        "net debt",
+        "market value",
+        "payout ratio",
+        "pro forma",
+        "deficit spending",
+        "dry powder"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Hi, thanks. Maybe a balance sheet cash flow question. I mean, in very rough terms, your ex working capital cash flow this quarter roughly went an equal amount in the capex dividend and debt reduction. I know you talked about another $500 million in debt reduction before or likely during the fourth quarter. I mean, as we think about your balance sheet, that would have you down to about $14.5 billion versus the, I guess, your $12 billion pre-pandemic target. As we think about uses of cash in 2022, do you need to get the balance sheet down to that $12 billion level before you start thinking about buybacks? Or at what point does there's a potential for buybacks kind of become a part of the excess cash flow?",
+      "answer": [
+        "Yes, Ryan, it's Kevin. So what we're trying to balance here is first priority is to protect the credit rating. So with the A3, BBB+ credit ratings, strong investment-grade, we want to maintain those ratings. And part of getting there is getting the balance sheet back to where it was. But it's also a function of cash generation at mid-cycle or thereabouts levels.\nAnd so I think that once we are -- we're already making good progress on debt reduction. And when we're in that position of we're clearly back in a mid-cycle type environment, we're generating mid-cycle cash flow, there's a very clear line of sight to the ability to continue to reduce debt down to the levels we want to get to. We should have more flexibility to start thinking about the other alternatives that we have in terms of use of cash.\nSo maybe that's a long-winded way of saying we don't believe we have to get all the way to before we think about alternatives as long as the cash generation is there that we can clearly see our ability to delever, continue to delever and consider some of the alternatives around capital allocation."
+      ],
+      "KG_terms": [
+        "price target",
+        "unit cost",
+        "net debt",
+        "inflection point",
+        "net interest income",
+        "equity market",
+        "gross margin",
+        "market value",
+        "payout ratio",
+        "pro forma",
+        "deficit spending",
+        "dry powder",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "deferred revenue",
+        "dividend yield"
+      ],
+      "question_terms": [
+        "cash flow",
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "cash flow",
+        "balance sheet"
+      ],
+      "in_A_in_Q": [
+        "cash flow",
+        "balance sheet"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

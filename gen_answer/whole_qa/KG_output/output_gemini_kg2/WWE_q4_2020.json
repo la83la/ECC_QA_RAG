@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Thanks, guys. On the buyback, it looks like you guys were in the market more active in the fourth quarter. I'd have to assume if you thought the stock was attractive, then you'd have to think it's significantly undervalued here. Will you be more aggressive in the market at these levels under your current authorization? And I guess, following on on that, will you consider using or leveraging the balance sheet to take advantage of the near term dislocation?",
+        "KG":"['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue', 'operating margin', 'market value', 'gross margin', 'bridge loan']",
+        "Answer":"Well, answering the first -- the last part of your question, I think the capital structure strategy isn't going to change a lot. I don't -- I think we believe having a flexible capital structure that allows us to have the resources to pursue growth opportunities is probably more important even in the short term and we do have a lot of liquidity right now. So, I don't think that we would leverage up in a significant way to buy stock.\nOn the existing program, the existing program has about $415 million or so remaining authorization and we're going to continue to run that program the way we have, trying to buy at a significant discount to what we feel is intrinsic value constrained only by regulatory and other regulations that we have to -- disclosure and regulations we have to follow in the buyback. So clearly, right now, with the stock trading where it is, it's more attractive than it was.",
+        "Answer(len)":162,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks, guys. On the buyback, it looks like you guys were in the market more active in the fourth quarter. I'd have to assume if you thought the stock was attractive, then you'd have to think it's significantly undervalued here. Will you be more aggressive in the market at these levels under your current authorization? And I guess, following on on that, will you consider using or leveraging the balance sheet to take advantage of the near term dislocation?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the recent increase in buyback activity during the fourth quarter, it reflects our confidence in the long-term prospects of our company. The current stock price presents an attractive opportunity for us to repurchase shares, as we believe it significantly undervalues the company's intrinsic value. We will continue to assess market conditions and consider being more aggressive in the market with our current authorization.\n\nIn terms of leveraging our balance sheet, we will consider all options to maximize shareholder value. If we identify opportunities where taking on additional debt or other financing would provide an attractive return, we will evaluate and potentially utilize those options. However, we will maintain a disciplined approach, ensuring that any such actions align with our long-term strategic objectives and financial strength.\n\nOur focus remains on driving organic growth through ongoing innovation, expanding our market presence, and delivering superior products and services to our customers. We believe these strategies will create sustainable value for shareholders over the long term.",
+        "Response Without KG(len)":163,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks, guys. On the buyback, it looks like you guys were in the market more active in the fourth quarter. I'd have to assume if you thought the stock was attractive, then you'd have to think it's significantly undervalued here. Will you be more aggressive in the market at these levels under your current authorization? And I guess, following on on that, will you consider using or leveraging the balance sheet to take advantage of the near term dislocation?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue', 'operating margin', 'market value', 'gross margin', 'bridge loan']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we were active in the market in Q4 for buybacks, the extent of our future activity will depend on market conditions and our assessment of the company's valuation. As for leveraging the balance sheet, we'll consider all options to take advantage of market dislocations, but we're committed to maintaining a strong financial position.",
+        "Response With KG(len)":54,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital structure",
+            "short term"
+        ],
+        "Answer Found Words":[
+            "capital structure",
+            "short term"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. I guess my last question would be, based on your comments for 2020 investments moderating, should we then assume the investments in Q4 not a run rate for the entirety of 2020?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"I think we were talking about the level of increment in 2020. Obviously, as we said, we have investments in 2019 that are going to continue into 2020, because they were made during 2019. I'd say that the run rate -- the existing run rate isn't going to go down in the first quarter if that's what you're asking.",
+        "Answer(len)":59,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. I guess my last question would be, based on your comments for 2020 investments moderating, should we then assume the investments in Q4 not a run rate for the entirety of 2020?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that.\n\nWhile our investments have played a crucial role in driving growth and innovation, we recognize the need to moderate these investments in 2020. The elevated level of investments seen in Q4 should not be considered as a run rate for the entire year. We are committed to making strategic investments that align with our long-term objectives, while also maintaining financial discipline.\n\nOur focus in 2020 is on optimizing the utilization of our existing resources and enhancing operational efficiency. This prudent approach will allow us to continue delivering value to our customers and stakeholders while ensuring sustainable growth in the coming years.\n\nThank you for your question.",
+        "Response Without KG(len)":111,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. I guess my last question would be, based on your comments for 2020 investments moderating, should we then assume the investments in Q4 not a run rate for the entirety of 2020?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot provide an oral response based on the given context because there is no information related to the company executive's response to the earnings call question in the provided knowledge graph.",
+        "Response With KG(len)":32,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

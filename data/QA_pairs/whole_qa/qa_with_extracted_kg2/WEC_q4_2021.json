@@ -1,0 +1,89 @@
+{
+  "WEC_q4_2021.txt": {
+    "0": {
+      "question": "Got it. Got it. And just one real quick modeling question. Is the ATC Holdco goodwill impairment that's in the driver slide, just remind me what that is?",
+      "answer": [
+        "Yeah, happy to. It's an outside the service area investment that years ago, the joint venture of Duke and ATC made in California, and we'll let Xia give you the detail."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "private equity",
+        "profit margin",
+        "tax rate"
+      ],
+      "question_terms": [
+        "goodwill impairment"
+      ],
+      "answer_terms": [
+        "joint venture"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "joint venture"
+      ]
+    },
+    "1": {
+      "question": "Awesome. Thank you for that color. And then, just maybe your peers on the call today talked about just wanted to sort of be interested in your progress on your -- actually, your execution and your capital plan for '21. Your peers mentioned some supply chain concerns and that to push some of the renewable projects out.\nJust wondering, are you seeing any of those pressures? And how did you actually do in 2021 versus your targeted capex plan?",
+      "answer": [
+        "Well, and we'll ask Scott to give you his view as well. The one impact we had was really more from COVID than it was from supply chain, and that was a large solar farm, a large solar field called Badger Hollow 1, and that got delayed. It's now in service. That got delayed several months.\nAnd it was a decision that we helped to make at the point where we were deep in the pandemic in 2021 to continue the construction of PACE. We would have had to bring in about 150 crew people from outside the state to continue the construction at that point in time. In the middle of the pandemic, we thought that was really not a very good idea. So we agreed to a schedule delay, but it's got no significant cost delay at all, and that's now behind us.",
+        "No, that's exactly correct. And everything else for 2021, our supply chain worked with our vendors to get everything in line. And we've had a practice here for several years that we are ordering some of the long lead time materials a year, a year and a half ahead of time for some of these major projects to make sure we have it. And then, the only other item was just what we mentioned in our prepared remarks, whereas Badger Hollow 2, we see about a three-month delay right now, but no significant cost at this time."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "cash flow",
+        "organic sales",
+        "operating profit",
+        "operating margin",
+        "operating income",
+        "gross profit",
+        "operating expense",
+        "deferred revenue",
+        "pro forma",
+        "organic growth",
+        "profit margin",
+        "production costs",
+        "operating activities",
+        "foreign exchange",
+        "bottom line",
+        "long term",
+        "unit sales",
+        "net sales",
+        "net cash",
+        "run rate",
+        "capital improvement",
+        "aggregate demand"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "2": {
+      "question": "Got it. And then, just a follow-on question. Like if I look at 2020 and 2021 earnings, both years actually would have been a higher number if I backed out the kind of roughly the $0.08 of debt extinguishment costs that showed up in each year. So the earnings number, like a lot of companies consider that nonrecurring.\nAnd I respect the fact that back things in and out, kind of you stick with GAAP, but if I think about it, that is something that probably isn't going to happen in 2022 or 2023, I may be wrong there. So it would imply the base would have actually been higher, meaning the '21 starting point or the '20 starting point, but the growth rate into '22 and '23 would actually be a little bit lower just because the starting point is higher. Am I just kind of thinking about that right? Or are there -- are you looking at the debt tranches at the holdco and saying, \"Hey, look, I'm going to have other refinancings and I'll probably incur other similar like costs?\" Or are there other moving parts I'm not considering?",
+      "answer": [
+        "Michael, I'll ask Xia to answer the question about the holdco debt. Let me, if I can, respond though a little bit more broadly. Of course, there are a number of moving pieces in any given year. But as you know, some companies in our industry, basically, adjust their way to a high growth rate.\nWe don't do that. And I'm glad you're asking the question because I think the quality of our earnings and the fact that we don't adjust our way to a higher growth rate, I think, that's a differentiator for us. I mean, I really do. And it shows up in things like cash flows.\nIt shows up in things like dividend growth. And so, what we're reporting, I mean, we don't nickel and dime you to death with little adjustments here and there just to hit a growth rate. What we're reporting is high quality and real and GAAP. And with that, I will get off my soap box and let Xia respond.",
+        "Michael, I wouldn't just pick out that one item and readjust whatever you're trying to adjust because to Gale's point, we're very much focused on the quality of earnings. If we see favorable weather, we see stronger economic recovery than what we originally forecasted. If we also have some favorable tax resolution happen in 2020 -- in the year, I will remain opportunistic about debt refinancing and just to take advantage of the development. So I think, that's just the normal course of what we do to manage throughout the year.\nSo I wouldn't take one item out and adjust it out at all."
+      ],
+      "KG_terms": [
+        "operating earnings",
+        "gross profit"
+      ],
+      "question_terms": [
+        "growth rate"
+      ],
+      "answer_terms": [
+        "quality of earnings"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "quality of earnings"
+      ]
+    }
+  }
+}

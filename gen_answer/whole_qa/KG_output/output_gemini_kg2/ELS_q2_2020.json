@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay, thanks. And then in the second quarter you had elevated costs from COVID, I think it was $1 million, is that -- is that the past us now or is that kind of going to travel through into the third quarter and kind of continue at that run rate until the pandemics over or does it throttle down?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Yeah, I think what we highlighted, the total of $1.4 million, $1 million of which impacted the core expense base. Those really represents the non-recurring expenses related to COVID. We focus very closely on the SEC guidance around COVID disclosure and the team worked very hard to differentiate between really what one-time costs related to development of the protocols around operations of the properties at this time as well as the employee time off program, the property employee appreciation bonuses. So that's not really indicative of, excuse me, of run rate. Now the incremental costs that we incurred associated with cleaning, meaning supplies and so forth, those are included in our expenses and weren't separated or excluded as COVID related expenses. It's a little bit difficult at the moment to kind of project what those will be on a go-forward basis, primarily because a lot of it is driven by the experience at the property, the timing of the opening of the amenities and so forth.",
+        "Answer(len)":166,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, thanks. And then in the second quarter you had elevated costs from COVID, I think it was $1 million, is that -- is that the past us now or is that kind of going to travel through into the third quarter and kind of continue at that run rate until the pandemics over or does it throttle down?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, regarding our elevated costs from COVID-19 in the second quarter, it was indeed a $1 million impact. While we've made significant progress in managing these costs, we anticipate that some level of elevated expenses may continue into the third quarter. The timeline for the pandemic's impact is still uncertain, so it's difficult to predict when we'll be able to fully return to pre-COVID cost levels. However, we're actively working to mitigate these costs and improve our cost structure wherever possible. In the meantime, we remain committed to providing the highest quality products and services to our customers while also ensuring the safety and well-being of our employees and partners.",
+        "Response Without KG(len)":110,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, thanks. And then in the second quarter you had elevated costs from COVID, I think it was $1 million, is that -- is that the past us now or is that kind of going to travel through into the third quarter and kind of continue at that run rate until the pandemics over or does it throttle down?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We did indeed have elevated costs in the second quarter due to the ongoing COVID-19 pandemic, amounting to approximately $1 million. However, we anticipate that these costs will gradually decrease and will likely not persist at the same level in the third quarter. As the pandemic continues to evolve, we will closely monitor the situation and take appropriate measures to manage any related expenses.",
+        "Response With KG(len)":64,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

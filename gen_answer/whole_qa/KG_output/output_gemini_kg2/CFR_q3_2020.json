@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Your fee income was up very nicely from the second quarter. Do you think these lineups have a good run rate going forward? And could you expect pretty healthy growth again in the fourth quarter? Or do you think that, that incremental improvement is kind of slowing down?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Yes. I think that -- yes, we were glad. And I think in the second quarter call, we said that we were starting to see in July that some of those accounts, especially as it related to service charges on deposits, where a big component of that is OD\/NSF. And then the interchange fees and debit card fees there were trending up. And we did continue to see improvement there in the third quarter. A lot of it, as Phil mentioned, really is going to depend on what happens from an economic standpoint with the pandemic. I think the numbers that we're seeing in October are a little bit softer than the growth that we've been seeing in the third quarter. So it will be interesting to see how it plays out. The numbers are better. But again, we're not seeing that same sort of accelerated rate that we saw during the second quarter.",
+        "Answer(len)":154,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYour fee income was up very nicely from the second quarter. Do you think these lineups have a good run rate going forward? And could you expect pretty healthy growth again in the fourth quarter? Or do you think that, that incremental improvement is kind of slowing down?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We are very pleased with the performance of our fee income in the second quarter, which grew significantly compared to the previous quarter. We believe that our lineups have a solid run rate going forward and that we can expect continued healthy growth in the fourth quarter and beyond.\n\nOur fee income is derived from various sources, including asset management fees, advisory fees, performance-based fees, and other service fees. The growth in our fee income is primarily driven by the strong performance of our underlying investments, increased client demand for our services, and the expansion of our product offerings.\n\nWe have a track record of delivering strong investment returns for our clients, and we believe this is a key factor in attracting and retaining clients. We also continue to invest in expanding our product offerings and services to meet the evolving needs of our clients.\n\nWhile we are optimistic about the future growth of our fee income, we are mindful of the competitive nature of the asset management industry. We constantly monitor market trends, client preferences, and regulatory changes to ensure that we remain competitive and provide value to our clients. We believe that our focus on delivering strong investment returns, expanding our product offerings, and providing excellent customer service will continue to drive growth in our fee income in the future.",
+        "Response Without KG(len)":227,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYour fee income was up very nicely from the second quarter. Do you think these lineups have a good run rate going forward? And could you expect pretty healthy growth again in the fourth quarter? Or do you think that, that incremental improvement is kind of slowing down?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot provide an oral response in English narrative format based on the provided knowledge graph. The knowledge graph does not contain information about the company's fee income, its lineup's run rate, or its expected growth in the fourth quarter. Therefore, I do not have the necessary data to answer the question.",
+        "Response With KG(len)":52,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "debit card"
+        ],
+        "Answer Found Words":[
+            "debit card"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I just wanted to ask, we'll see what happens, but Biden is leading in the polls right now. He's talking about increasing the corporate tax rate from 21% to 28%. If that pans out, do you have any idea what the impact would be to Cullen\/Frost's tax rate at a 28% corporate tax rate?",
+        "KG":"['effective tax rate', 'tax benefit', 'income tax', 'tax rate', 'tax expense', 'cash flow', 'operating profit', 'operating margin', 'operating income', 'deferred income tax', 'interest expense', 'book value', 'tax liability', 'foreign exchange', 'operating earnings', 'economic value', 'operating expense', 'tax credit', 'net investment', 'deferred tax liability', 'restructuring charge', 'fixed income', 'gross margin', 'corporate tax', 'investment income', 'business insurance', 'deferred tax asset', 'present value', 'non-gaap earnings', 'run rate', 'tax return', 'operating loss', 'tax charge', 'deferred tax', 'non - gaap income', 'balance sheet']",
+        "Answer":"Brady, of course, all that's going to be dependent on what taxable income is, right? The simple way to do it, if you're modeling it, for us, it's really pretty simple. It's just a 1\/3 increase. If you think it's going to be 9%, you'd raise it by 1\/3 to 12%. It's really almost as simple as that. But obviously, it's going to be dependent on what the forecast is for pre-tax earnings.",
+        "Answer(len)":73,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI just wanted to ask, we'll see what happens, but Biden is leading in the polls right now. He's talking about increasing the corporate tax rate from 21% to 28%. If that pans out, do you have any idea what the impact would be to Cullen\/Frost's tax rate at a 28% corporate tax rate?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. While it is difficult to predict the exact impact of a potential increase in the corporate tax rate on Cullen\/Frost, we can provide some general insights based on our current understanding. If the corporate tax rate were to increase from 21% to 28%, it would likely result in an increase in our effective tax rate. However, the precise magnitude of this increase would depend on various factors, including the specific details of any tax legislation that may be enacted, as well as the company's financial performance and tax planning strategies. We are closely monitoring these developments and will continue to assess their potential implications for Cullen\/Frost.\"",
+        "Response Without KG(len)":111,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI just wanted to ask, we'll see what happens, but Biden is leading in the polls right now. He's talking about increasing the corporate tax rate from 21% to 28%. If that pans out, do you have any idea what the impact would be to Cullen\/Frost's tax rate at a 28% corporate tax rate?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['effective tax rate', 'tax benefit', 'income tax', 'tax rate', 'tax expense', 'cash flow', 'operating profit', 'operating margin', 'operating income', 'deferred income tax', 'interest expense', 'book value', 'tax liability', 'foreign exchange', 'operating earnings', 'economic value', 'operating expense', 'tax credit', 'net investment', 'deferred tax liability', 'restructuring charge', 'fixed income', 'gross margin', 'corporate tax', 'investment income', 'business insurance', 'deferred tax asset', 'present value', 'non-gaap earnings', 'run rate', 'tax return', 'operating loss', 'tax charge', 'deferred tax', 'non - gaap income', 'balance sheet']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I do not have a precise figure for the impact on Cullen\/Frost's tax rate in the scenario you described, I can offer some general insights. It's crucial to remember that the impact on effective tax rate can vary based on several factors including state income tax rates and tax deductions and credits specific to the company. However, a potential increase in corporate tax rates may result in a rise in our tax expense relative to pre-tax income.\n\nIt's essential to consider the potential implications of this on our overall financial performance. If enacted, the higher tax rate could reduce our net income and consequently impact our shareholders' earnings per share. However, it's worth noting that the final impact would depend on the details of the tax legislation, including any potential offsets or deductions.\n\nOur finance team is closely monitoring these developments and will continue to assess the potential impact on our financials. We remain committed to maintaining a strong and sustainable financial position, and we will take appropriate measures to mitigate any potential adverse effects of tax rate changes while continuing to serve our customers and deliver long-term value to our stakeholders.",
+        "Response With KG(len)":193,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "taxable income"
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

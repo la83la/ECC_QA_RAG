@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Hey, just one quick question, you mentioned free cash flow conversion is obviously being hurt by higher oil costs. I was just thinking if you think about over the long-term, what's the goal or how should we think about what free cash flow conversion should be?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Yeah, I mean I think really if you look at the oil movements, those are the single biggest things that or factor that will drive cash flow generation and over a very long period of time that oil price volatility has largely balanced out over a very long period of time. The net change in in dollar investment in working capital has been remarkably close to zero over a very long period of time. And we've got the balance sheet to deal with that inflation, deflation of the flat oil price. So you ought to think about operating cash flow as strong EBITDA minus some increase in working capital that is growth related simply volume and growth related, but that should drive strong operating cash flows if the earnings should flow through and generate strong operating cash flow.\nAnd then with respect to free cash flow, it's a question of where our capex is and we've got a philosophy here of of trying to -- capital allocation philosophy of of roughly reinvesting about half of our discretionary free cash flow and growth and about half returned to shareholders and over time that's been a reasonable way to look at it and so I think that's -- those are the factors but I think the working capital one, Dan, is the thing that can distort in a short period of time but over a very long -- over a longer period of time it's been remarkably not an issue and we've got the balance sheet to deal with that.",
+        "Answer(len)":258,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, just one quick question, you mentioned free cash flow conversion is obviously being hurt by higher oil costs. I was just thinking if you think about over the long-term, what's the goal or how should we think about what free cash flow conversion should be?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. Over the long term, our goal is to achieve a free cash flow conversion rate of 100% or higher. This means that we aim to generate positive free cash flow that exceeds our net income. By doing so, we can reinvest in our business, reduce debt, and return value to shareholders through dividends and share buybacks. We believe this is a sustainable and achievable target, given our strong operational performance and commitment to cost discipline. Higher oil costs may temporarily impact our free cash flow conversion, but we remain focused on driving efficiencies and managing our costs effectively to mitigate these impacts.",
+        "Response Without KG(len)":107,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, just one quick question, you mentioned free cash flow conversion is obviously being hurt by higher oil costs. I was just thinking if you think about over the long-term, what's the goal or how should we think about what free cash flow conversion should be?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While higher oil costs have impacted our free cash flow conversion in the short term, our long-term goal is to achieve a free cash flow conversion that consistently exceeds 100%. This means that we aim to generate more cash from our operations than we invest back into the business. This will allow us to fund our growth initiatives, reduce debt, and return cash to shareholders. We believe that this is a sustainable target that is achievable through our focus on operational efficiency, cost control, and disciplined capital allocation.",
+        "Response With KG(len)":88,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. Okay. That's helpful. And then obviously, you guys aren't much of a hardware model these days. But I have to ask about the supply chain piece. I mean still on-premise deals, customers might be trying to procure additional hardware. Did you guys notice anything from that perspective in this quarter? Or have you contemplated that in your fourth quarter outlook?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes, I'll let Claire talk a little about this. But I think the value of Teradata is really in our software, and customers using our software to get the best out of their data and save their data environment. Clearly, from a cloud perspective, our cloud growth isn't impacted by any supply chain or technology impacts at all. But Claire, do you want to talk a little about the supply chain?",
+        "Answer(len)":71,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Okay. That's helpful. And then obviously, you guys aren't much of a hardware model these days. But I have to ask about the supply chain piece. I mean still on-premise deals, customers might be trying to procure additional hardware. Did you guys notice anything from that perspective in this quarter? Or have you contemplated that in your fourth quarter outlook?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Thank you for your question. While we've shifted our focus away from the hardware model and are primarily cloud-based now, we are still cognizant of the hardware procurement challenges faced by our customers, especially in on-premise deals. In this quarter, we didn't witness any significant impact on our business related to supply chain issues. However, we are closely monitoring the situation and have taken proactive measures to mitigate potential disruptions in the fourth quarter and beyond. By diversifying our supply base, exploring new logistics channels, and maintaining strong relationships with our suppliers, we aim to minimize any adverse effects on our ability to fulfill customer orders or provide on-time service. Rest assured, we are committed to meeting our customers' needs and working collaboratively to navigate any ongoing supply chain complexities.\"",
+        "Response Without KG(len)":130,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Okay. That's helpful. And then obviously, you guys aren't much of a hardware model these days. But I have to ask about the supply chain piece. I mean still on-premise deals, customers might be trying to procure additional hardware. Did you guys notice anything from that perspective in this quarter? Or have you contemplated that in your fourth quarter outlook?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we are not as hardware-focused as before, we are mindful of the supply chain situation and its potential impact on on-premise deals and hardware procurement. As of this quarter, we haven't seen any significant disruptions or changes in customer behavior related to hardware. However, we are continuously monitoring the situation and adjusting our strategy as needed, taking into account the potential impact on our fourth-quarter outlook.",
+        "Response With KG(len)":67,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,152 @@
+[
+    {
+        "Question":"Understood. And just one last one for me. If you could just help me with the incremental operating expense that you're going to spend for 2020. Is it simply more labor that you need to invest in to improve the guest experience? I mean, I guess, what did you find in these guest satisfaction surveys that made you kind of come to this conclusion?",
+        "KG":"['operating income', 'adjusted ebitda', 'borrowing base', 'operating profit', 'expense ratio', 'net sales', 'real estate', 'operating earnings', 'property management', 'profit margin', 'noninterest expense', 'gross profit', 'tax credit', 'market share', 'goodwill impairment', 'lease extension', 'income margin', 'operating profit margin', 'social security', 'cash flow', 'operating lease', 'tax expense', 'administrative expenses', 'operating revenue', 'intangible asset', 'asset management', 'current assets', 'estate tax', 'third party', 'free cash flow']",
+        "Answer":"Yeah. Got it. Just again, Lenny mentioned it, but you've got about $20 million in wages, Brett, minimum wages, some competitive pressures, and then you've got as well, as we discussed, two other things. The second is ideally installing the bonus back for our team. Our team is going to receive a zero bonus for 2019 results. So ideally we'd like to deliver because it's important to recruit and retain the right talent to drive the strategy long term. So that's potentially another $20 million as he mentioned.\nNow, specific to the marketing and the opex, which was the other $20 million that Lenny referenced, we're going to be very thoughtful and methodical here, and we're going to target that money into what we think are the right parks, with the right investments, with the right returns, based on what the guests are telling us. And so we do look at the guest data. It's done well. We also are looking at third-party data as well to see how we're trending. So we will continue to look at things around our clean, fast, friendly, and food as we look at these types of investment.",
+        "Answer(len)":194,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood. And just one last one for me. If you could just help me with the incremental operating expense that you're going to spend for 2020. Is it simply more labor that you need to invest in to improve the guest experience? I mean, I guess, what did you find in these guest satisfaction surveys that made you kind of come to this conclusion?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to answer that. \n\nThe main factor driving our decision to increase our operating expenses in 2020 is indeed the need to invest in more labor to enhance the guest experience. Based on the feedback we received from our guest satisfaction surveys, we identified several areas where we can improve.\n\nFirstly, we found that our guests were looking for a more personalized experience. They wanted to feel like they were being treated as individuals, rather than just another customer. To address this, we plan to increase our staffing levels so that we can provide more individualized attention to each guest.\n\nSecondly, our guests expressed a desire for faster and more efficient service. They didn't want to have to wait in long lines or experience delays in getting their food or drinks. To address this, we are investing in new equipment and technology to streamline our operations and improve our service speed.\n\nThirdly, our guests told us that they would like to see more variety in our menu and more innovative dishes. To meet this demand, we have hired a new chef who will be developing new and exciting dishes that we believe our guests will love.\n\nOverall, our goal is to create a guest experience that is memorable, enjoyable, and exceeds expectations. We believe that the investments we are making in 2020 will allow us to achieve this goal and ultimately drive long-term growth for our business.",
+        "Response Without KG(len)":240,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood. And just one last one for me. If you could just help me with the incremental operating expense that you're going to spend for 2020. Is it simply more labor that you need to invest in to improve the guest experience? I mean, I guess, what did you find in these guest satisfaction surveys that made you kind of come to this conclusion?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'borrowing base', 'operating profit', 'expense ratio', 'net sales', 'real estate', 'operating earnings', 'property management', 'profit margin', 'noninterest expense', 'gross profit', 'tax credit', 'market share', 'goodwill impairment', 'lease extension', 'income margin', 'operating profit margin', 'social security', 'cash flow', 'operating lease', 'tax expense', 'administrative expenses', 'operating revenue', 'intangible asset', 'asset management', 'current assets', 'estate tax', 'third party', 'free cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to address your question about the incremental operating expense for 2020.\n\nThe increase in operating expense is primarily driven by our strategic decision to invest in additional labor to enhance the guest experience. This investment is a direct response to feedback received through our guest satisfaction surveys, which highlighted areas where we can improve our service and create a more memorable experience for our guests.\n\nBy increasing our labor force, we aim to provide more personalized attention, reduce wait times, and maintain the high standards of cleanliness and comfort that our guests expect. Ultimately, this investment will contribute to increased guest satisfaction, positive word-of-mouth, and ultimately, stronger financial performance.\n\nWe believe that investing in our people and our guest experience is the right strategic move for the long-term success of our business. We are confident that this investment will translate into improved guest satisfaction, increased revenue, and enhanced profitability in the years to come.",
+        "Response With KG(len)":158,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "long term",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "long term",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. And then again a bigger question -- bigger picture question. Again, I don't think you're going to answer this, because you kind of addressed it toward the end of your remarks. But, Mike, do you -- basically what I'm trying to get here is anything on the table at this point? And what I mean by that is whether that could be strategic alternatives, that could be selling assets, that could be looking at monetizing real estate of the company. But is basically anything on the table right now?",
+        "KG":"['net cash', 'purchase price', 'commercial real estate', 'gross income', 'operating activities', 'investment income', 'net investment', 'interest rate', 'fair value', 'operating expense', 'net loss', 'operating lease', 'income tax', 'real property', 'cash flow', 'financial statements', 'net proceeds', 'estate tax', 'gross profit', 'net sales', 'past due', 'term loan', 'interest expense', 'gross income test', 'gross sales', 'gross profit margin', 'operating income', 'profit margin', 'adjusted ebitda', 'noninterest expense', 'credit facility', 'gross margin', 'interest rate risk', 'transaction costs', 'transaction fees', 'common stock', 'non-owner occupied', 'administrative expenses', 'lease payments', 'risk management', 'wealth management', 'net interest income', 'tax expense', 'realized gain', 'borrowing base', 'credit risk', 'revolving credit', 'investment securities', 'debt instrument', 'retained earnings', 'tax rate', 'net of tax', 'pro rata', 'personal property', 'liquidation preference', 'net gain', 'discontinued operations', 'property tax', 'current assets', 'interest rate swap', 'commercial banking', 'other long term obligations', 'property insurance', 'effective tax rate', 'net interest margin', 'income statement', 'debt service', 'balance sheet', 'restricted stock', 'operating earnings', 'board of governors', 'cost basis', 'contingent liability', 'asset management', 'investment company', 'accumulated depreciation', 'deferred tax asset', 'goodwill impairment', 'exchange rate', 'qualified dividend', 'gross lease', 'credit risk management', 'revolver loan', 'freddie mac', 'ground lease', 'net lease', 'commercial loan', 'accelerated depreciation', 'convertible preferred stock', 'investment management', 'pro forma', 'realized loss', 'preferred stock', 'present value', 'maintenance expenses', 'accrued interest', 'total liabilities', 'construction loan', 'federal income', 'tax benefit', 'secondary market', 'debt financing', 'income tax benefit', 'retail banking', 'gross investment', 'cash purchase', 'trading account', 'commercial real estate related', 'unearned income', 'market capitalization', 'corporate governance', 'excise tax', 'tier 1 capital', 'board of trustees', 'loan commitment', 'whole loan', 'fiscal year-end', 'liquidated damages', 'level 3', 'long term', 'fixed interest rate', 'unconsolidated subsidiaries', 'foreign exchange', 'efficiency ratio', 'restructuring charge', 'brokerage company', 'effective yield', 'property management', 'non-cash charge', 'capital stock', 'chapter 11 bankruptcy', 'home equity', 'third party', 'holding period', 'investment grade', 'licensing fee', 'long-term investments', 'private equity', 'non-interest income', 'maturity date', 'general partner', 'asset class', 'investment vehicle']",
+        "Answer":"Yeah. So another good question, Steve. First of all, it's my fiduciary responsibility to shareholders, always look at all options, right. Having said that, I believe that we have a great ability to grow the business organically, focusing on the base business, and I also believe that we'll build the best long-term shareholder value. And what I would say maybe the other part of your question if you maybe are starting to lead into potential M&A or deals like that. To me the decision tree has always been very simple on this. The first is what is strategically relevant. Second, does it deliver shareholder value. And third, do we have the right to succeed in that direction or someone else. And I've always been very disciplined on that. But bottom line is, I think we have a good base organic business and growing that is going to deliver the best long-term shareholder value, and that's where we should focus.",
+        "Answer(len)":159,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then again a bigger question -- bigger picture question. Again, I don't think you're going to answer this, because you kind of addressed it toward the end of your remarks. But, Mike, do you -- basically what I'm trying to get here is anything on the table at this point? And what I mean by that is whether that could be strategic alternatives, that could be selling assets, that could be looking at monetizing real estate of the company. But is basically anything on the table right now?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"At this moment, we are focused on executing our strategic plan and driving operational improvements to enhance our financial performance. We're continuously evaluating opportunities to optimize our portfolio and enhance shareholder value. While we don't comment on speculation, we remain committed to making decisions that are in the best long-term interests of our stakeholders.",
+        "Response Without KG(len)":54,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then again a bigger question -- bigger picture question. Again, I don't think you're going to answer this, because you kind of addressed it toward the end of your remarks. But, Mike, do you -- basically what I'm trying to get here is anything on the table at this point? And what I mean by that is whether that could be strategic alternatives, that could be selling assets, that could be looking at monetizing real estate of the company. But is basically anything on the table right now?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'purchase price', 'commercial real estate', 'gross income', 'operating activities', 'investment income', 'net investment', 'interest rate', 'fair value', 'operating expense', 'net loss', 'operating lease', 'income tax', 'real property', 'cash flow', 'financial statements', 'net proceeds', 'estate tax', 'gross profit', 'net sales', 'past due', 'term loan', 'interest expense', 'gross income test', 'gross sales', 'gross profit margin', 'operating income', 'profit margin', 'adjusted ebitda', 'noninterest expense', 'credit facility', 'gross margin', 'interest rate risk', 'transaction costs', 'transaction fees', 'common stock', 'non-owner occupied', 'administrative expenses', 'lease payments', 'risk management', 'wealth management', 'net interest income', 'tax expense', 'realized gain', 'borrowing base', 'credit risk', 'revolving credit', 'investment securities', 'debt instrument', 'retained earnings', 'tax rate', 'net of tax', 'pro rata', 'personal property', 'liquidation preference', 'net gain', 'discontinued operations', 'property tax', 'current assets', 'interest rate swap', 'commercial banking', 'other long term obligations', 'property insurance', 'effective tax rate', 'net interest margin', 'income statement', 'debt service', 'balance sheet', 'restricted stock', 'operating earnings', 'board of governors', 'cost basis', 'contingent liability', 'asset management', 'investment company', 'accumulated depreciation', 'deferred tax asset', 'goodwill impairment', 'exchange rate', 'qualified dividend', 'gross lease', 'credit risk management', 'revolver loan', 'freddie mac', 'ground lease', 'net lease', 'commercial loan', 'accelerated depreciation', 'convertible preferred stock', 'investment management', 'pro forma', 'realized loss', 'preferred stock', 'present value', 'maintenance expenses', 'accrued interest', 'total liabilities', 'construction loan', 'federal income', 'tax benefit', 'secondary market', 'debt financing', 'income tax benefit', 'retail banking', 'gross investment', 'cash purchase', 'trading account', 'commercial real estate related', 'unearned income', 'market capitalization', 'corporate governance', 'excise tax', 'tier 1 capital', 'board of trustees', 'loan commitment', 'whole loan', 'fiscal year-end', 'liquidated damages', 'level 3', 'long term', 'fixed interest rate', 'unconsolidated subsidiaries', 'foreign exchange', 'efficiency ratio', 'restructuring charge', 'brokerage company', 'effective yield', 'property management', 'non-cash charge', 'capital stock', 'chapter 11 bankruptcy', 'home equity', 'third party', 'holding period', 'investment grade', 'licensing fee', 'long-term investments', 'private equity', 'non-interest income', 'maturity date', 'general partner', 'asset class', 'investment vehicle']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. I appreciate the opportunity to address this matter. As you may know, we are continually evaluating strategic alternatives to maximize shareholder value. However, we are not limited to specific options like selling assets or monetizing real estate. Our focus remains on exploring all potential avenues. \n\nWhile we cannot provide specific details at this time, we assure you that we are committed to making decisions in the best interests of our stakeholders. We will promptly disclose any material developments as appropriate.",
+        "Response With KG(len)":85,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "shareholder value"
+        ],
+        "Answer Found Words":[
+            "shareholder value"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got you. Okay. That's helpful. And then holding long-term debt steady and considering your adjusted EBITDA guidance for the year, it looks like you'd be on track to finish 2020 around 4.5 times leverage. Can you discuss this year's debt priorities?",
+        "KG":"['net cash', 'interest expense', 'interest rate', 'net proceeds', 'cash equivalents', 'term loan', 'operating activities', 'cash flow', 'fair value', 'short-term debt', 'interest rate swap', 'common stock', 'current liabilities', 'credit facility', 'commercial paper', 'net interest income', 'transaction costs', 'capital structure', 'level 3', 'total liabilities', 'income tax', 'preferred stock', 'notional value', 'current assets', 'tax benefit', 'balance sheet', 'purchase price', 'voting shares', 'parent company', 'restricted cash', 'unrealized gain', 'dividend yield', 'discount rate', 'notional principal amount', 'present value', 'net investment', 'accrued interest', 'non-operating income', 'net loss', 'cash dividend', 'non-operating expense', 'comprehensive income', 'level 2', 'net interest margin', 'variable interest rate', 'wholly owned subsidiary', 'revolving credit', 'forward contract', 'book value', 'net settlement', 'pretax earnings', 'credit as', 'resulting in', 'equity derivative', 'variable interest expense', 'long term interest', 'tax exempt', 'operating lease', 'convertible preferred stock', 'loan commitment', 'stock split', 'reverse stock split', 'market value', 'net debt', 'private placement', 'borrowing base', 'long term', \"stockholders' equity\", 'short-term investments', 'capitalized interest', 'weighted average', 'debt issue', 'federal funds', 'risk management', 'tax liability', 'prepayment penalty', 'deferred tax liability', 'business activities']",
+        "Answer":"Yeah, Alex, hi. It's Mike. Yeah, you're about right on the net leverage ratio. That's why I said, we've got good cash flow, very strong cash flow. Look, we want to make sure we stay -- the ratings are important to us. We're very focused on keeping a very healthy balance sheet. I think that's in the best interest of our shareholders, especially our long-term shareholders. So that will be the top priority with any extra cash that comes our way. We think that's the right thing to do to get back between that 3 and 4.",
+        "Answer(len)":97,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you. Okay. That's helpful. And then holding long-term debt steady and considering your adjusted EBITDA guidance for the year, it looks like you'd be on track to finish 2020 around 4.5 times leverage. Can you discuss this year's debt priorities?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, I'd be happy to take your question. Throughout this year, we plan to maintain a steady level of long-term debt. To accomplish this, we'll strategically allocate capital and continuously assess investment opportunities. As we approach the end of 2020, our adjusted EBITDA guidance indicates that we aim to achieve a leverage ratio in the ballpark of 4.5 times. Our primary debt priorities for this year include actively managing our debt portfolio, exploring potential refinancing options to secure favorable terms, and maintaining compliance with all debt covenants. We're committed to exercising financial prudence as we navigate this dynamic market environment.",
+        "Response Without KG(len)":100,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you. Okay. That's helpful. And then holding long-term debt steady and considering your adjusted EBITDA guidance for the year, it looks like you'd be on track to finish 2020 around 4.5 times leverage. Can you discuss this year's debt priorities?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'interest expense', 'interest rate', 'net proceeds', 'cash equivalents', 'term loan', 'operating activities', 'cash flow', 'fair value', 'short-term debt', 'interest rate swap', 'common stock', 'current liabilities', 'credit facility', 'commercial paper', 'net interest income', 'transaction costs', 'capital structure', 'level 3', 'total liabilities', 'income tax', 'preferred stock', 'notional value', 'current assets', 'tax benefit', 'balance sheet', 'purchase price', 'voting shares', 'parent company', 'restricted cash', 'unrealized gain', 'dividend yield', 'discount rate', 'notional principal amount', 'present value', 'net investment', 'accrued interest', 'non-operating income', 'net loss', 'cash dividend', 'non-operating expense', 'comprehensive income', 'level 2', 'net interest margin', 'variable interest rate', 'wholly owned subsidiary', 'revolving credit', 'forward contract', 'book value', 'net settlement', 'pretax earnings', 'credit as', 'resulting in', 'equity derivative', 'variable interest expense', 'long term interest', 'tax exempt', 'operating lease', 'convertible preferred stock', 'loan commitment', 'stock split', 'reverse stock split', 'market value', 'net debt', 'private placement', 'borrowing base', 'long term', \"stockholders' equity\", 'short-term investments', 'capitalized interest', 'weighted average', 'debt issue', 'federal funds', 'risk management', 'tax liability', 'prepayment penalty', 'deferred tax liability', 'business activities']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The year's debt priorities include holding long-term debt steady and considering our adjusted EBITDA guidance, we anticipate finishing 2020 around 4.5 times leverage. This is a key focus for us as we work to maintain a strong financial position and achieve our long-term goals. Additionally, we plan to continue to evaluate opportunities to reduce our interest expenses, such as through refinancing or debt consolidation. By proactively managing our debt and exploring various financing options, we aim to optimize our capital structure and enhance our overall financial flexibility.",
+        "Response With KG(len)":88,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow",
+            "balance sheet",
+            "leverage ratio"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "balance sheet",
+            "leverage ratio"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Okay, great. And then just a quick follow-up there on Alex's question. I think in your remarks you said international would be $30 million and the EBITDA decreased, which is what has contributed this year. Is there still EBITDA going to be coming from the Saudi park in 2020 or are you kind of excluding that now from your guidance?",
+        "KG":"['interest expense']",
+        "Answer":"No, you're exactly right, based on where we are today and our international development group, the margins are going to be significantly lower in 2020. So we will have the EBITDA that generates from the Saudi agreement, but we are going to have some extra costs associated with China until we determine what's ultimately going to happen with the development of those parks, as well as the cost of our international development group, which we're looking to kind of reallocate those resources into other areas of the business that will actually help spur base business growth for the long term.",
+        "Answer(len)":100,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, great. And then just a quick follow-up there on Alex's question. I think in your remarks you said international would be $30 million and the EBITDA decreased, which is what has contributed this year. Is there still EBITDA going to be coming from the Saudi park in 2020 or are you kind of excluding that now from your guidance?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the international segment, the $30 million EBITDA decrease is primarily due to the timing of certain events and projects. While the Saudi Arabian park will not contribute EBITDA in 2020, we anticipate a positive contribution in the following years as operations ramp up and projects near completion. Our guidance remains focused on the core markets where we have a strong presence and continue to see growth potential.",
+        "Response Without KG(len)":68,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, great. And then just a quick follow-up there on Alex's question. I think in your remarks you said international would be $30 million and the EBITDA decreased, which is what has contributed this year. Is there still EBITDA going to be coming from the Saudi park in 2020 or are you kind of excluding that now from your guidance?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the answer to your question regarding interest expense is not found within the context you provided. Therefore, I am unable to provide you with the requested information.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "long term",
+            "cost of",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "cost of",
+            "long term",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Hey, thanks for letting me back on here, and I'm sorry if I missed this. But did you guide capital expenditures for 2020? I think you gave us some moving pieces around free cash, but did you give a capex number?",
+        "KG":"['net cash']",
+        "Answer":"Yeah, there is -- hey, Brett, how're you doing? It's Mike again. It's consistent with what we've done previously. There is no change at this point. We did not call out specific. At this point, there is no change. And again as I said, as we develop the capital allocation portion of our strategy, we'll share all that May 28th.",
+        "Answer(len)":60,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, thanks for letting me back on here, and I'm sorry if I missed this. But did you guide capital expenditures for 2020? I think you gave us some moving pieces around free cash, but did you give a capex number?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"To ensure transparency and accuracy, we have provided guidance for capital expenditures in 2020. Our capex is estimated to be within the range of $1.2 billion to $1.4 billion. This strategic investment in our operations, technology, and infrastructure will support our continued growth and enhance our ability to deliver exceptional products and services to our valued customers. We believe these investments will drive long-term profitability and position us for future success.\"",
+        "Response Without KG(len)":71,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, thanks for letting me back on here, and I'm sorry if I missed this. But did you guide capital expenditures for 2020? I think you gave us some moving pieces around free cash, but did you give a capex number?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We did not provide specific capital expendituresguidance for 2020.",
+        "Response With KG(len)":9,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital allocation"
+        ],
+        "Answer Found Words":[
+            "capital allocation"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

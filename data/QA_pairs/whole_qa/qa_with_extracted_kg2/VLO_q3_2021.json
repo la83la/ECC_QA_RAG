@@ -1,0 +1,92 @@
+{
+  "VLO_q3_2021.txt": {
+    "0": {
+      "question": "What's the DGD 2 current run rate?",
+      "answer": [
+        "We're just in the process of starting it up, Paul, but we're moving along well. Everything looks good, but we don't have a run rate yet."
+      ],
+      "KG_terms": [
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "run rate"
+      ],
+      "in_A_in_Q": [
+        "run rate"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Thanks. I guess the first one, just an easy modeling one. Is this lower tax rate, is that a good rate to use moving forward? I think you mentioned the lower rate was driven by the DGD non-op impact. So just wondering if that's a good rate and if anything else drove the lower effective tax rate for the quarter.\nAnd secondly, I just wanted to go back to the LCFS price volatility in California. It seems like there's a lot of renewable fuel capacity coming online next year. And I'm wondering, in the market we're in right now, at what price does the LCFS price have to go to in order to maybe consider selling some of your renewable diesel into Europe rather than in California? I'm asking because you guys have a good position in terms of your U.S. Gulf Coast optionality.\nSo, I'm wondering if you could give any insight to that. Thanks.",
+      "answer": [
+        "All right. Yeah. This is Mark Schmeltekopf. I'll take the question on the tax rate and then hand it over to Martin for your second question.\nYes, the tax rate for the quarter does look low, it was 11%. It's a little challenging to tell you kind of what to expect in the future. But in the near future, I would say it would be somewhat under 21%. Just as a reminder and as we said in the earnings release, you have to remember the impact that the DGD earnings have on the effective tax rate.\nSo, our consolidated pre-tax income includes 100% of DGD's income. And while tax expense only reflects taxes on a portion of that income. There's no tax expense on our share of the blenders tax credits included in DGD's income, nor is there any tax on our partners half of DGD's income. So that impact is pretty -- has an out-weighted impact on our overall effective rate.\nAnd I just also want to remind you that our partner's share of DGD's income is excluded from our net income by backing it out in noncontrolling interest. So, if you look at it just from a purely EPS or cash standpoint, the only benefit Valero getting is not being taxed on our share of the blenders tax credit, which is quite a bit lower than I think some of the analysts are thinking it is. So, what it tells you is that our results are not driven as much by the perceived tax benefit as they were by underlying recovery in margins. And so, I'll hand it over to Martin."
+      ],
+      "KG_terms": [
+        "effective tax rate",
+        "income tax",
+        "tax rate",
+        "tax expense",
+        "tax benefit",
+        "cash flow",
+        "operating margin",
+        "operating income",
+        "operating earnings",
+        "foreign exchange",
+        "interest expense",
+        "operating profit",
+        "deferred income tax",
+        "run rate",
+        "tax return",
+        "book value",
+        "operating loss",
+        "non - gaap income",
+        "economic value",
+        "operating expense",
+        "tax liability",
+        "tax credit",
+        "net investment",
+        "deferred tax liability",
+        "restructuring charge",
+        "fixed income",
+        "gross margin",
+        "corporate tax",
+        "investment income",
+        "business insurance",
+        "deferred tax asset",
+        "present value",
+        "non-gaap earnings",
+        "tax charge",
+        "deferred tax"
+      ],
+      "question_terms": [
+        "tax rate",
+        "effective tax rate"
+      ],
+      "answer_terms": [
+        "tax credit",
+        "tax expense",
+        "tax rate",
+        "tax benefit",
+        "effective tax rate"
+      ],
+      "in_A_in_Q": [
+        "tax rate",
+        "effective tax rate"
+      ],
+      "in_A_not_in_Q": [
+        "tax expense",
+        "tax credit",
+        "tax benefit"
+      ]
+    }
+  }
+}

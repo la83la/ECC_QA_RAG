@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"OK. Thanks for that, Rob. And then just on the balance sheet, you have $1.3 billion of cash on hand. What are the priorities for this excess cash? And what does the board need to see before reimplementing the dividend? Is it temporarily hindered or tied to potential M&A opportunities, like in terms of just keeping plenty of dry powder? Or how should we really think about that?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yeah. Thanks. I think our capital allocation priorities continue to be quite consistent, which is continuing to reinvest in the business. And in our comments, Rob outlined some of the ways in which we're investing in the resort and technology in the coming year, which we'll continue to prioritize.\nI think, certainly, second is strategic investment opportunities. And so we do feel like we will continue to be aggressive on acquisitions, as Rob said. And I think we also feel like, with the current state of the balance sheet and the liquidity that we have and the access to the capital markets, we certainly have a lot of flexibility to pursue those acquisitions. So feel like we're in a very comfortable spot with that.\nAnd I think as I mentioned earlier, we're going to be focused on the dividend as we look at the outlook. And obviously, we feel very good about the business' performance and the outlook, as we've described it, but we'll continue to monitor that with the board as we go into the next quarters and evaluate that relative to the dividend.",
+        "Answer(len)":185,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. Thanks for that, Rob. And then just on the balance sheet, you have $1.3 billion of cash on hand. What are the priorities for this excess cash? And what does the board need to see before reimplementing the dividend? Is it temporarily hindered or tied to potential M&A opportunities, like in terms of just keeping plenty of dry powder? Or how should we really think about that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thanks for the question. Our strong cash position is a testament to our financial strength and prudent management. The board will consider several factors before reimplementing the dividend, including our capital expenditures, debt reduction plans, and potential M&A opportunities. We believe it's important to maintain financial agility and keep our options open, so we can seize opportunities that align with our long-term strategy. We're committed to delivering value to shareholders and will continue to assess the best course of action for our business and stakeholders.",
+        "Response Without KG(len)":85,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. Thanks for that, Rob. And then just on the balance sheet, you have $1.3 billion of cash on hand. What are the priorities for this excess cash? And what does the board need to see before reimplementing the dividend? Is it temporarily hindered or tied to potential M&A opportunities, like in terms of just keeping plenty of dry powder? Or how should we really think about that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the use of our excess cash, the board will carefully consider the reimplementation of a cash dividend. We prioritize investing in organic growth opportunities and strategic acquisitions that align with our long-term goals. Maintaining a strong financial position is crucial, and we continually assess our capital allocation strategy. While we actively seek M&A opportunities, we remain disciplined in our approach. The board will evaluate various factors before approving a dividend payment, ensuring it is in the best interest of our shareholders and supports our overall business strategy. The availability of excess cash provides us with the flexibility to pursue attractive growth opportunities and strengthen our financial resilience.",
+        "Response With KG(len)":108,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

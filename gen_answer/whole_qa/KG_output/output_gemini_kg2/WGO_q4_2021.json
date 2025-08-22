@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Hey, good morning, guys. Just a quick question, maybe, Mike, on market share gains. Just broadly speaking, obviously, based on what you've called out today, we've seen an acceleration maybe versus the prior several quarters. Maybe just talk to what do you think is driving that acceleration in market share? Is it just you're maybe operating better than others in the industry is there something else that we should be thinking about?",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Yeah. Good morning, Mike. Thanks for the question. Your hypothesis would probably be similar to ours, that we -- our teams generally believe that they're executing in a competitively advantaged way currently, meaning that their product lines are sharp, that the brands, the models that they have in the market have value within consumers, that they're nurturing and strengthening their dealer relationships to mutually market and sell those products, turn leads into closes.\nWe're working together hand in hand on what we call retail sold units where consumer puts deposits down with future retail delivery. Those aren't showing up at all yet in the SSI data, but we feel very confident about future retail based on the retail sold numbers that each business has seen. And yes, it does have to do, to some degree, with the ability to get the right product at the right time to the dealers when they need it. And there's probably been no time in the history of the RV industry and probably the marine industry as well, where the correlation between shipment share and market share from a timing standpoint is so tight.\nAnd so, we recognize if we can deliver products at a higher rate to the dealers with the highest retail demand that we can take advantage of retail opportunities. But we've worked, as you know, for many years to strengthen our RV position, both organically with the Winnebago brand, but with the Grand Design and the Newmar brands as well. And we feel very fortunate that all three of those brands are pretty healthy right now, notwithstanding some of the areas I mentioned in the earlier answer on Winnebago class A and class C, where we have some more work. So, again, I think the short answer is it is operational effectiveness right now.",
+        "Answer(len)":304,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning, guys. Just a quick question, maybe, Mike, on market share gains. Just broadly speaking, obviously, based on what you've called out today, we've seen an acceleration maybe versus the prior several quarters. Maybe just talk to what do you think is driving that acceleration in market share? Is it just you're maybe operating better than others in the industry is there something else that we should be thinking about?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, I'd be happy to discuss our market share gains. As you mentioned, we've seen a notable acceleration in our market share growth in recent quarters. This positive trend can be attributed to several strategic factors. Firstly, we have intensified our focus on customer-centricity, relentlessly striving to enhance the customer experience and satisfaction. Our unwavering commitment to delivering superior products and services has resonated with customers, leading to increased brand loyalty and positive word-of-mouth. Secondly, our investments in innovation have paid off. We have consistently introduced cutting-edge products and solutions that address evolving customer needs and preferences. This innovation-driven approach has differentiated us from competitors and strengthened our value proposition. Thirdly, we have expanded our distribution network and enhanced our go-to-market strategies. This has resulted in improved product accessibility and visibility, enabling us to reach a broader customer base. Lastly, the dedication and hard work of our employees have been instrumental in driving our market share growth. Their unwavering commitment to excellence and their ability to execute our strategies effectively have been key contributors to our ongoing success. We are confident that by continuing to prioritize customer-centricity, innovation, distribution, and employee engagement, we will sustain our market share momentum and further solidify our position as an industry leader.",
+        "Response Without KG(len)":208,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning, guys. Just a quick question, maybe, Mike, on market share gains. Just broadly speaking, obviously, based on what you've called out today, we've seen an acceleration maybe versus the prior several quarters. Maybe just talk to what do you think is driving that acceleration in market share? Is it just you're maybe operating better than others in the industry is there something else that we should be thinking about?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Good morning, everyone. I would be happy to address your question about our market share gains. We've seen a notable acceleration in our market share growth over the past few quarters, and there are several factors that have contributed to this positive trend. First and foremost, I believe our focus on delivering innovative and high-quality solutions to our clients has been instrumental in driving organic growth. Our ongoing investments in research and development have enabled us to stay ahead of the curve and offer differentiated products and services that resonate with our target audience. Additionally, we have been executing our go-to-market strategy effectively and have seen strong traction in our key markets. Our dedicated sales and marketing teams have been instrumental in capturing new opportunities and expanding our customer base. It's worth noting that our competitors have also been impacted by supply chain disruptions and inflationary pressures, and our ability to navigate these challenges relatively well has also contributed to our market share gains. We remain committed to maintaining our operational agility and investing in our people, processes, and technology to sustain this positive momentum going forward.",
+        "Response With KG(len)":187,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And just to clarify that, that point about the 4% to 6% shipment increase. There's no reason to believe that that's all going to come late in the year. I mean, we should expect some amount of growth in the near term, or is that not the best way to think about it?",
+        "KG":"['operating margin', 'market value', 'gross margin', 'bridge loan']",
+        "Answer":"I can only tell you based on our production levels today that our plants are running at very strong levels as we speak. And so, I'm anticipating that our competitors are achieving some of the same in that you will see healthy shipment unit numbers in the RV industry, especially. And I would imagine on the marine side as well in the next month and the months to come. Can it get better in the later half of 2022? We certainly all hope so.\nAnd because of the field inventory status, maybe there's upside to that 600,000-plus number if the supply chain can get even more consistent. But we will see. I think the 600,000-unit number or 605 for our fiscal period is, I think, that's a good number to sort of place an over\/under bet on for now. And as an industry, we're all rooting for the over.",
+        "Answer(len)":149,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd just to clarify that, that point about the 4% to 6% shipment increase. There's no reason to believe that that's all going to come late in the year. I mean, we should expect some amount of growth in the near term, or is that not the best way to think about it?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While it's true that we anticipate a shipment increase of 4% to 6%, it's important to clarify that this growth won't be concentrated solely in the latter part of the year. We expect to see a gradual increase in shipments throughout the year. Although there may be some fluctuations, we believe this steady growth pattern is the most realistic scenario. This measured approach will allow us to ensure operational efficiency and customer satisfaction, while also optimizing our resources. By spreading the growth more evenly, we can avoid potential disruptions and ensure a smoother transition to higher shipment volumes.",
+        "Response Without KG(len)":98,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd just to clarify that, that point about the 4% to 6% shipment increase. There's no reason to believe that that's all going to come late in the year. I mean, we should expect some amount of growth in the near term, or is that not the best way to think about it?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'market value', 'gross margin', 'bridge loan']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot generate an oral response as a company executive based on the context provided since the information needed is not available in the context. The context does not contain any information about operating margin, market value, gross margin, bridge loan, or other relevant terms related to the company's financial performance. Therefore, I am unable to provide an oral response to the question.",
+        "Response With KG(len)":63,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. Thank you. Thank you. That's helpful.\nAnd then, just lastly, sort of on the marine front here. Can you give any update on maybe some of the supply chain? Are you sort of seeing similar challenges as what's seen in the RV business? Or maybe just any sort of general commentary on that segment would be helpful. Thank you.",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Yes, you're welcome. And we always have to -- we also always have to clarify that before we made the Barletta purchase, while we're very proud of our Chris-Craft business, it's probably not an accurate reflection of the whole of the market and other companies are probably in a better position to comment on the health of the marine supply chain. But now with Barletta in the fold for the last 1.5 months, and with operating our Chris-Craft business, we have a little bit bigger visibility into the marine supply chain. And generally, it continues to be challenging as well there.\nBut as you can imagine, some of the categories of components that we struggle with are different. We see more challenges at times with electrical products, switches, certain types of maybe wire harness or loom systems, you have different types of glasses and windshields as an example, that have, at times, been a challenge on some of our marine products. Saying that, though, there are similarities at times, both businesses use furniture, both use certain types of resins for key plastic components. So, you see some similarities.\nAnd furniture is probably the one that comes to mind that has been tight for both RV and marine for some time here. But again, as with my answer to an earlier question, it really depends on the week as to what the challenge of the week is from a supply chain standpoint, and that's similar in marine.",
+        "Answer(len)":246,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. Thank you. Thank you. That's helpful.\nAnd then, just lastly, sort of on the marine front here. Can you give any update on maybe some of the supply chain? Are you sort of seeing similar challenges as what's seen in the RV business? Or maybe just any sort of general commentary on that segment would be helpful. Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let me address the marine segment. In terms of supply chain challenges, we are indeed experiencing some similarities to what is being seen in the RV industry. There are constraints in obtaining certain raw materials and components, leading to production delays. However, our marine business has been less affected compared to our RV segment. We have been proactively managing our supply chain, diversifying our supplier base, and working closely with our vendors to mitigate these disruptions as much as possible. Additionally, the demand for marine products remains strong, and we believe that the long-term prospects for this segment are favorable. We are committed to meeting the needs of our customers and will continue to take necessary actions to address any supply chain challenges that may arise.",
+        "Response Without KG(len)":127,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. Thank you. Thank you. That's helpful.\nAnd then, just lastly, sort of on the marine front here. Can you give any update on maybe some of the supply chain? Are you sort of seeing similar challenges as what's seen in the RV business? Or maybe just any sort of general commentary on that segment would be helpful. Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the marine segment, we've noted some supply chain constraints, akin to those seen in the RV industry. These challenges have affected our production schedules and have led to longer lead times for our marine products. Despite these obstacles, the marine segment has shown resilience and continues to experience healthy demand. \n\nWe're closely monitoring the supply chain situation and are implementing strategies to mitigate its potential impact on our operations. This includes working closely with our suppliers to ensure a steady flow of components and materials, as well as exploring alternative sourcing options when necessary. \n\nWhile the supply chain challenges persist, we're confident in our ability to navigate them effectively and continue serving our marine customers. We remain committed to delivering high-quality products and maintaining a strong position in this segment.",
+        "Response With KG(len)":131,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

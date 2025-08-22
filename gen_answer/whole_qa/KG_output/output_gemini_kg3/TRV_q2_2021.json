@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Got it. And I guess my follow-up is more on the home side. So the home attritional loss ratio is above 60%. That's clearly somewhat elevated, but we've seen the prices of something like lumber, timbers come down quite a bit since mid-2Q. How much of an alleviating factor should we think about that moving forward in terms of the type of pressure that's putting on the loss ratio on home or was putting on the loss ratio on home?",
+        "KG":"['combined ratio', 'net loss', 'net of tax', 'expense ratio', 'health insurance', 'net loss ratio']",
+        "Answer":"Sure. It's a great question, Ryan. I would say a couple of things. First, in my remarks, I did talk about frequency and severity and particularly frequency and severity of fire and non-weather water losses driving some of that underlying deterioration. So clearly the lumber prices are a severity item, not a frequency item. And we are seeing -- we did see uptick in the quarter in both.\nI would take a -- just a quick step back as we're talking about auto and property, though, and just make a couple of observations and then come back and finish the answer to your question. If you take a step back and you look at the segment combined ratio on both an overall and an underlying basis, it's very consistent with the long run average for this business. And when you look at the auto combined ratio, not surprisingly, in the quarter, it still ran below the long-term average. And in property, in the quarter, the combined ratio is, call it, 4 to 6 points above those long-term averages on a total and an underlying basis. So that just sort of gives you a little bit of an order of the magnitude of what we're talking about here. I'd also remind you that property -- in property, the combined ratio or the highest combined ratio we see in the year is in the second quarter. So you've got to sort of put the second quarter into context.\nBut that said, the severity pressure we saw in the quarter was a combination of labor and materials. So, certainly the 50%-plus increases in lumber are in there. Double-digit increase in roofing materials is in there. High single-digit to low double-digit increases in labor is in there. And when we look at our property loss cost mix, it's really labor, followed by content, followed by materials.\nSo even if -- the short answer to your question I think is, even if lumber prices come back down, that's still a relatively small component of the loss costs. But we do see period-to-period volatility in frequency and severity in attritional loss in property. So again that's part of why I gave you that long run view of where the quarter was relative to history. And at the end of the day, we take a step back and we look at the renewal premium change we're driving in property and our focus really is to continue to drive rate in property to address some of those pressures.",
+        "Answer(len)":420,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And I guess my follow-up is more on the home side. So the home attritional loss ratio is above 60%. That's clearly somewhat elevated, but we've seen the prices of something like lumber, timbers come down quite a bit since mid-2Q. How much of an alleviating factor should we think about that moving forward in terms of the type of pressure that's putting on the loss ratio on home or was putting on the loss ratio on home?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The elevated home attritional loss ratio above 60% is certainly a concern, but it's important to recognize that the situation is dynamic and influenced by various factors. While the recent decline in prices for materials like lumber and timbers since mid-Q2 is a positive development, its impact on the loss ratio may not be immediate. We must consider the claims incurred during the period when these materials were priced higher. Furthermore, the overall supply chain disruptions and labor shortages continue to pose challenges and may not alleviate instantaneously. Our focus remains on proactive claims management, implementing effective mitigation strategies, and working closely with our partners to optimize processes. We believe these efforts will gradually contribute to a more favorable loss ratio over time.",
+        "Response Without KG(len)":123,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And I guess my follow-up is more on the home side. So the home attritional loss ratio is above 60%. That's clearly somewhat elevated, but we've seen the prices of something like lumber, timbers come down quite a bit since mid-2Q. How much of an alleviating factor should we think about that moving forward in terms of the type of pressure that's putting on the loss ratio on home or was putting on the loss ratio on home?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['combined ratio', 'net loss', 'net of tax', 'expense ratio', 'health insurance', 'net loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer your question as the context does not provide information about the combined ratio, net loss, net of tax, expense ratio, health insurance, or net loss ratio.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay, thanks. And then my second question, can you guys quantify the impact that exposure had on your premium growth in the quarter? And then within Select accounts, within Business Insurance, I noticed that the premiums declined in the quarter, but I thought exposure would have benefited on that business line as well.",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"So, Elyse, it's Dan. I'm going to, I guess, resist the temptation of sort of trying to do a reconciliation of written premium to the degree that there is positive exposure, the same way that, to the degree that there is positive rate. That just means that the accounts that renewed would have renewed at that much more. Having said that, it's applicable to the accounts that renewed. That's the measure that it would apply to. I don't know, Greg, you want to...",
+        "Answer(len)":83,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, thanks. And then my second question, can you guys quantify the impact that exposure had on your premium growth in the quarter? And then within Select accounts, within Business Insurance, I noticed that the premiums declined in the quarter, but I thought exposure would have benefited on that business line as well.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. The exposure growth did have a positive impact on our premium growth in the quarter. We saw an increase in exposure across all of our business lines, with the largest impact coming from our Commercial Auto and Property lines. However, the decline in premiums in our Select accounts within Business Insurance was due to a number of factors, including a decrease in the number of policies in force and a decrease in the average premium per policy. The decrease in the number of policies in force was driven by a number of factors, including increased competition and a shift towards larger policies. The decrease in the average premium per policy was driven by a number of factors, including a decrease in claims frequency and severity.",
+        "Response Without KG(len)":130,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, thanks. And then my second question, can you guys quantify the impact that exposure had on your premium growth in the quarter? And then within Select accounts, within Business Insurance, I noticed that the premiums declined in the quarter, but I thought exposure would have benefited on that business line as well.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer your question about the exposure impact on premium growth and the decline in Business Insurance premiums within Select accounts, as the provided context does not contain information about net sales or distribution channels.",
+        "Response With KG(len)":36,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "written premium"
+        ],
+        "Answer Found Words":[
+            "written premium"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

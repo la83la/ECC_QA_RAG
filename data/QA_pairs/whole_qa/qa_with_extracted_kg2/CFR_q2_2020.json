@@ -1,0 +1,85 @@
+{
+  "CFR_q2_2020.txt": {
+    "0": {
+      "question": "Okay. And then, I heard your comments on some of the issues with the tax rate coming in lower, so it's actually negative for the quarter. But can you just go over that again, and is there anything else that's driving this tax rate to be lower than it normally is?",
+      "answer": [
+        "Well, unfortunately, earnings are lower and, you know, we've got pretty big municipal portfolio and obviously, that higher tax exempt income drives down that -- the tax rate and we would have had a low effective tax rate for the quarter, had we not had that $2.6 million credit. But it would have been a tax expense. But with that, that brought us into the negative territory. So no, there's nothing unusual, other than the $2.6 million discrete item that's going through the second quarter."
+      ],
+      "KG_terms": [
+        "effective tax rate",
+        "income tax",
+        "tax expense",
+        "tax benefit",
+        "cash flow",
+        "operating margin",
+        "operating income",
+        "operating profit",
+        "foreign exchange",
+        "operating earnings",
+        "deferred income tax",
+        "interest expense",
+        "book value",
+        "economic value",
+        "operating expense",
+        "tax liability",
+        "tax credit",
+        "net investment",
+        "deferred tax liability",
+        "restructuring charge",
+        "fixed income",
+        "gross margin",
+        "corporate tax",
+        "investment income",
+        "business insurance",
+        "deferred tax asset",
+        "present value",
+        "non-gaap earnings",
+        "run rate",
+        "tax return",
+        "operating loss",
+        "tax charge",
+        "deferred tax",
+        "non - gaap income"
+      ],
+      "question_terms": [
+        "tax rate"
+      ],
+      "answer_terms": [
+        "tax expense",
+        "tax rate",
+        "tax exempt",
+        "effective tax rate"
+      ],
+      "in_A_in_Q": [
+        "tax rate"
+      ],
+      "in_A_not_in_Q": [
+        "tax expense",
+        "tax exempt",
+        "effective tax rate"
+      ]
+    },
+    "1": {
+      "question": "Yes, thank you. Just wanted follow up on the investment securities portfolio? The yields ticked a little bit higher in 2Q, I was surprised. And given your commentary around the upcoming maturities, it sounds like you're saying that security yields should see a material decline, I think in the back half of the year, is that right? And then if so, how should we think about the magnitude of declines in security yield?",
+      "answer": [
+        "Yes. I haven't really addressed the significance of the decline. You know, I don't know that I've gotten fund requests coming off at what rate. Yes, improvement really between the first and the second quarter, some of it was really -- we had some maturities of some tactical securities that were below or I guess we had a sale to some securities that were below the average yield. So that kind of pumped up the yield in the second quarter, compared to the first.\nAnd I think that, obviously for anything that's maturing right now, yes, it's really difficult to find any sort of -- anything out there along the yield curve. So it is just going to be our guide, just continuing to see what we can look at. We will spend some of our liquidity. I think I said we spent about $200 million of it in the second quarter. Not a great rate there though, at 1.5%, but we're going to take a look at that and we'll probably spend a little bit more in the latter half of the year."
+      ],
+      "KG_terms": [
+        "net interest margin",
+        "net interest income",
+        "short-term investments",
+        "operating income"
+      ],
+      "question_terms": [
+        "investment securities"
+      ],
+      "answer_terms": [
+        "yield curve"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "yield curve"
+      ]
+    }
+  }
+}

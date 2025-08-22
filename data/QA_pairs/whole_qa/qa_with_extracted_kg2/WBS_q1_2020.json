@@ -1,0 +1,44 @@
+{
+  "WBS_q1_2020.txt": {
+    "0": {
+      "question": "Hi, fellas [Phonetic], so, I wanted to ask about the leveraged loans. You mentioned about how sponsors have been willing to step up and support their companies. If we look back to the financial crisis, how much -- do you have a sense of how much new capital was actually contributed by sponsors to support their companies, to support the challenges they faced back then?",
+      "answer": [
+        "I don't have a number, David, and I would be doing you a disservice if I guessed one. But what I can tell you, and if you remember in that call a year ago, I talked about that our credit performance in our sponsor and specialty business was actually better than many of our secured lending portfolios. It was one of the best performers in terms of actual loss. It had risk-rating migration in it, but what I can tell you, just again anecdotally and from experience is that if a sponsor has significant cash equity in a platform company unless there is some sort of paradigm shift that makes that company completely not valuable, if 70% of the capital structure is their equity and we're lending at 30%, 40% of the capital structure, they're not just going to turn over the keys if they think that this is a temporary crisis.\nSo again, I think it comes back to depth and duration. And we have evidence that during the financial crisis, if we're backing good sponsors who are buying good companies [Technical Issues] with bank providing covenant relief and additional liquidity, and the sponsors providing capital support, those businesses tend to make it through. And again that's anecdotal, can't make any promises, but that's what we've seen and we saw during the financial crisis.",
+        "Yeah, John, if you don't mind, I can jump in a little bit as well. I would say that as you all know, the level of dry powder that's out there sitting in private equity funds, right, to support existing investments has never been higher. And so -- and you couple that with the fact that the multiples for LBOs have gone up and so the percentage of equity that's in these capital structures, a disproportionate increase versus the amount of debt that had gone on. So, I think there's going to be a lot of incentive to support borrowers that have good business models, that are experiencing sort of a deep short-term impact. And we were actually already seeing that with some of the modification requests that we've gotten where sponsors have been willing to put in some equity, provide us with a little bit of a make-well to get access to more liquidity and things like that."
+      ],
+      "KG_terms": [
+        "labor market"
+      ],
+      "question_terms": [
+        "financial crisis"
+      ],
+      "answer_terms": [
+        "private equity"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "private equity"
+      ]
+    },
+    "1": {
+      "question": "I appreciate that. Thank you. Just on the PPP, wanted to -- just a point of clarification, how are you treating the fees, are those going to roll through NII or non-interest income, and then what is your average life of loan there?",
+      "answer": [
+        "So, we're assuming about 24 months on the average life of loan, and yes, it will roll through NII. To the extent there's any pull forward, obviously that would pop NIM, right, and net interest income."
+      ],
+      "KG_terms": [
+        "net interest income",
+        "income statement"
+      ],
+      "question_terms": [
+        "non-interest income"
+      ],
+      "answer_terms": [
+        "net interest"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "net interest"
+      ]
+    }
+  }
+}

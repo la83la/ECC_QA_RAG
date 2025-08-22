@@ -1,0 +1,69 @@
+{
+  "DY_q1_2022.txt": {
+    "0": {
+      "question": "Thanks. Good morning, Steve. First question, your organic growth was a negative 11%, backlog growth was somewhat limited. I suspect those two data points are not really telling us the story of what you see and feel on the ground today. Can you help us to better understand that?",
+      "answer": [
+        "Sure, Alex. I mean, if you just think about the organic growth calculation for this quarter and then Drew's guidance implied for the next quarter, we actually see the organic growth improving. But it was really in the current quarter was really focused on two clients, one who started the year slow and the other one who clearly has pivoted spending away from a large program and is much more focused in the second half of the year or getting -- or this half of the year to get ready in the second half of the year to deploy C-band. I think the C-band auction certainly had an impact on the way the two largest participants have planned about their network. But I think we're encouraged. We've already received small initial allocations of C-band work to perform for both AT&T and Verizon. So it's just one of these pivot periods in their plans."
+      ],
+      "KG_terms": [
+        "operating profit",
+        "organic sales",
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "gross profit",
+        "ebitda margin",
+        "commercial real estate",
+        "real estate",
+        "wealth management",
+        "cash flow",
+        "internal growth rate",
+        "life insurance",
+        "deferred revenue",
+        "top line",
+        "balance sheet",
+        "payout ratio",
+        "net proceeds",
+        "net sales",
+        "management fee",
+        "operating ebitda",
+        "adjusted ebitda margin"
+      ],
+      "question_terms": [
+        "organic growth"
+      ],
+      "answer_terms": [
+        "organic growth"
+      ],
+      "in_A_in_Q": [
+        "organic growth"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Hey, thanks very much. I'm sorry, I'm wondering if we could come back to the Verizon situation real quick. And maybe if you could help me this way. At this point, if we look relative to sort of the interim peak, your revenue with that customer is down like over 50%. I guess that they're still wrestling with is, what is the baseline if we can call it that with this customer relative to the unfavorable contract stuff that sounds like you're kind of in the late stages of working through here. So, can you maybe tease those things part, like how much left before we get to a run rate with that customer? Or is kind of the whole 13% deemed stuff that you need to work out?",
+      "answer": [
+        "Well, Jon, there's really three elements. So there is a portion of the work that we're working through that has been challenging. There is another portion of the work which is around their small cell deployment and network extensions, that is the work through their C-band priorities is slow this year. And that was the portion of the program that last year was more supportive because there was more work there. And then there is the BAU portions. The challenged portion is not all of the work, but it's a significant part of the work, but it's coming down sequentially as we work through the year and the cost associated with it, to a degree our operating costs, but they're really more focused around the closeout costs. And it's just something that we got to work through."
+      ],
+      "KG_terms": [
+        "operating income",
+        "adjusted ebitda",
+        "operating margin",
+        "pro forma",
+        "noninterest expense",
+        "interest expense",
+        "ebitda margin"
+      ],
+      "question_terms": [
+        "run rate"
+      ],
+      "answer_terms": [
+        "operating costs"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "operating costs"
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+[
+    {
+        "Question":"So, on the latest goodwill impairment you noted synergies are coming slower than you expected. Can you just remind us on those synergy targets and how they've changed?",
+        "KG":"['operating profit', 'private equity', 'profit margin', 'tax rate']",
+        "Answer":"Yeah. Let me frame that up. The one thing that I want to be really clear about is, we definitely believe in the value of that platform. That was a wonderful opportunity. This is the kind of asset that only trades once and we were -- and we were glad to get that opportunity. We've continued to deliver on all of our cost targets. We fully integrated the team. We're going to market as one company and able to continue to benefit from the combined legacy Bunge business and legacy Loders business. The gap we have had had been on the timing of delivering the top line synergies. And those are not coming as fast as we had planned.\nWe do love the business because fats and oils is definitely on trend. It's right in our wheelhouse. It's an adjacent space as a value -- allows us to value up our fats and oils platform. And we definitely are at the table with customers having conversations and working on projects that -- I was just with the senior sales team last week and they said, we wouldn't have been in this position a couple of years ago. And it's the global presence. It's the end-to-end product and technical capabilities, and frankly, it's the record on sustainability, which Bunge's done a really fantastic job.\nAnd while we're on Loders, we've got some important product launches this year. In our infant nutrition, we've extended our award-winning Betapol with the new high-concentration formulas. In the confection space, we're launching a reduced sugar fat system, and we did that work with one of our venture companies. And this allows us to put less sugar to be used for the same sweetness. We're really excited about where that can go. And then on the plant-based area, which has garnered so much activity, so much investment, we've got a line of fats to replace animal fats in a range of products from veggie burgers to beverages. And we're working with over a handful of global customers in getting some traction there. So, while we were slow in delivering the top line this is a great property and this is going to create a lot of value for shareholders long-term.",
+        "Answer(len)":373,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo, on the latest goodwill impairment you noted synergies are coming slower than you expected. Can you just remind us on those synergy targets and how they've changed?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. As we mentioned earlier, we've been facing some challenges in realizing the synergies from our recent acquisitions as quickly as we had initially anticipated. This has led to a goodwill impairment charge in our latest earnings report.\n\nOur original synergy targets were ambitious, but achievable. We expected to capture \\$500 million in annual cost savings within three years of closing the deals. However, we've found that integrating the acquired businesses into our operations has been more complex and time-consuming than we anticipated.\n\nWhile the synergies are coming slower than we expected, we remain confident that we will achieve our targets eventually. We're working hard to streamline our operations, eliminate redundancies, and improve efficiency. We're also investing in new technologies and capabilities to help us better serve our customers.\n\nWe believe that the long-term benefits of these acquisitions are worth the near-term challenges we're facing. By integrating these businesses into our portfolio, we're expanding our reach, diversifying our revenue streams, and strengthening our competitive position. We appreciate your patience as we work through these challenges and deliver on the full potential of our acquisitions.",
+        "Response Without KG(len)":184,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo, on the latest goodwill impairment you noted synergies are coming slower than you expected. Can you just remind us on those synergy targets and how they've changed?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'private equity', 'profit margin', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the information you're seeking cannot be found within the context you provided. The given text does not mention \"operating profit\", \"private equity\", \"profit margin\", or \"tax rate\". Therefore, I'm unable to answer your question.",
+        "Response With KG(len)":37,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "top line"
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. That's fair enough. And if I could just ask John a follow-up on working capital. Obviously, it built in the -- toward the end of the year and obviously that was part of why the earnings were better. Should we expect some type of reversal next year holding commodity prices constant just because farmer selling was advanced and so forth? Or how should we be thinking about cash flow in 2020 relative to a roughly flat underlying EPS event?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Yeah. I think our bias right now based on what we look at today, we do -- we would expect it to revert a bit. And so we would expect the change in working capital next year to be a net positive for cash flow at this point. To your point though, all else being equal commodity prices et cetera, I would agree with your comment.",
+        "Answer(len)":66,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. That's fair enough. And if I could just ask John a follow-up on working capital. Obviously, it built in the -- toward the end of the year and obviously that was part of why the earnings were better. Should we expect some type of reversal next year holding commodity prices constant just because farmer selling was advanced and so forth? Or how should we be thinking about cash flow in 2020 relative to a roughly flat underlying EPS event?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. Working capital did indeed build towards the end of the year, contributing to our improved earnings. However, we anticipate a partial reversal of this trend in 2020, assuming commodity prices remain relatively stable. This is because farmer selling was advanced in 2019, and we expect a more normalized pattern of selling in the coming year. As a result, we project a reduction in our working capital in 2020.\n\nRegarding cash flow, we expect it to be impacted by this working capital change. However, we believe the overall impact on cash flow in 2020 will be relatively limited, especially considering our roughly flat underlying EPS forecast. We remain focused on managing our working capital efficiently and maintaining a strong financial position.",
+        "Response Without KG(len)":125,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. That's fair enough. And if I could just ask John a follow-up on working capital. Obviously, it built in the -- toward the end of the year and obviously that was part of why the earnings were better. Should we expect some type of reversal next year holding commodity prices constant just because farmer selling was advanced and so forth? Or how should we be thinking about cash flow in 2020 relative to a roughly flat underlying EPS event?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's talk about working capital. As you mentioned, it increased towards the end of the year, contributing to the improved earnings. However, it's important to note that this increase was partly due to advanced farmer selling. If commodity prices remain stable, we may see some reversal in working capital in 2020.\n\nTherefore, cash flow in 2020 may be impacted by this reversal, even if underlying EPS remains relatively flat. We'll closely monitor this situation and take appropriate actions to manage our cash flow effectively.\n\nBesides, we'll continue to focus on optimizing our operations, managing costs, and exploring opportunities to improve our financial performance. We'll provide more detailed guidance on our cash flow expectations in our upcoming earnings report.",
+        "Response With KG(len)":119,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Ask about -- you talked about the ROIC target. You talked about WACC. I want to ask about the ROIC as it relates to the components of that target. Would you expect a greater proportion of the move toward 9% comes from your earnings so the numerator or your reduced invested capital the denominator? Kind of how are you all thinking about the contribution as you move forward?",
+        "KG":"['short-term investments']",
+        "Answer":"Yeah. That's a great question. So, yeah, there is a couple of things. One is through the portfolio of actions we've been taking throughout the year. So if you look at the gap where we finished here at 7.9% to get to 9% that's 1.1% if you think about that purely on an earnings perspective that's less than $4 a ton on our crush margin based on our volume for this year. So it puts into perspective, it could be achievable to the revenue side, but we're not going to rely on that necessarily to try to get us there. Obviously, driving earnings is an important piece of it. But as we look at the portfolio of actions, we've taken this year half that gap over half that gap could be made up just by a reduction in invested capital based on the actions we've taken. Some of those have been announced, but haven't been executed yet. So I think we would view -- our goal to get to 9% at this point to be half driven by portfolio action, half driven by driving earnings. It's probably a good baseline.",
+        "Answer(len)":190,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAsk about -- you talked about the ROIC target. You talked about WACC. I want to ask about the ROIC as it relates to the components of that target. Would you expect a greater proportion of the move toward 9% comes from your earnings so the numerator or your reduced invested capital the denominator? Kind of how are you all thinking about the contribution as you move forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"First of all, thank you for your interest and attention. As we look at ROIC, we feel positive about achieving our 9% target. In terms of the components, we expect a balanced contribution from both the numerator and the denominator.\n\nOn the one hand, we expect to see steady growth in earnings, which will certainly boost the numerator. This growth will come from various initiatives such as expanding our product offerings, entering new markets, and improving operational efficiency.\n\nOn the other hand, we're working on optimizing our invested capital by closely monitoring capital allocation decisions and exploring opportunities for asset optimization. We believe that by streamlining operations and making smart investments, we can reduce the denominator while maintaining or even enhancing our overall performance.\n\nBy focusing on both aspects, we aim to achieve a sustainable and balanced improvement in ROIC, positioning us for long-term success and value creation for our stakeholders.",
+        "Response Without KG(len)":151,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAsk about -- you talked about the ROIC target. You talked about WACC. I want to ask about the ROIC as it relates to the components of that target. Would you expect a greater proportion of the move toward 9% comes from your earnings so the numerator or your reduced invested capital the denominator? Kind of how are you all thinking about the contribution as you move forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['short-term investments']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I can't specifically answer how we anticipate the contributions to our ROIC target to be distributed between earnings and invested capital, I can assure you that we are committed to achieving our 9% target. We will continue to focus on growing our business and optimizing our capital structure to deliver superior returns to our shareholders. Our strategies for achieving this include focusing on investments that drive profitable growth, improving operational efficiency, and maintaining a disciplined approach to capital allocation.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "invested capital"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "invested capital"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"My follow-up question is, when you think about your portfolio management by the end of the second quarter, is that really the end of it? Because it seems like there is still a fair bit of assets under the Bunge umbrella that may be earning return on invested capital that might be dilutive to your 9%. How much has to be done after that? And what is the progression in terms of how we're going to expect to see that? And I'm going to leave...",
+        "KG":"['cash flow', 'short-term investments']",
+        "Answer":"Yes. How we've been talking about internally, we had -- going to be initial portfolio review and put our target list together and the things that you've seen done and the things that we have teams working against today and that are under way. Those were pushing to be able as we said to have finished or in a position to announce our intentions by the end of the second quarter, when we do the Investor Day because, what -- our goal is to be clear about what asset base. We continue to run going forward and be able to talk about the earnings power of that and our growth plans. That doesn't mean and as we've told the team, running a great business is constantly challenging in the things that aren't making the return hurdles that they either have a plan to get there on a very short time line or they have exit plans. And that never stops. That's continuous improvement. That's like GCP is a muscle memory and now we are challenging and chasing our best metrics across our global platform to continue to drive cost out in a continuous improvement just like risk management. We're never going to be perfect. It's always trying to get better. It's continuous improvement. So, this just becomes the culture of how we're running the company. So, that it's not an event it's an everyday event.",
+        "Answer(len)":235,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nMy follow-up question is, when you think about your portfolio management by the end of the second quarter, is that really the end of it? Because it seems like there is still a fair bit of assets under the Bunge umbrella that may be earning return on invested capital that might be dilutive to your 9%. How much has to be done after that? And what is the progression in terms of how we're going to expect to see that? And I'm going to leave...\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. As we approach the end of Q2, we recognize that there may still be assets under Bunge's umbrella that could potentially impact our return on invested capital in ways that may dilute our 9% target. However, let me assure you that we are committed to actively managing our portfolio and taking necessary steps to optimize our asset utilization.\n\nOur portfolio management efforts are ongoing, and we will continue to assess opportunities for divestitures, strategic partnerships, or other transactions that align with our long-term growth objectives. As we navigate through these decisions, we will carefully consider the impact on our overall return on invested capital.\n\nIn terms of progression, we expect to see a gradual improvement in our return on invested capital as we execute our portfolio management strategy. While some divestitures or transactions may take time to complete, we are confident that our ongoing efforts will contribute to a more streamlined and efficient portfolio, unlocking additional value for our shareholders.\n\nWe remain committed to achieving our 9% return on invested capital target, and we believe that our portfolio management initiatives, coupled with our continued focus on operational excellence, will drive sustainable growth and profitability for our company.",
+        "Response Without KG(len)":202,
+        "Prompt With KG":"Below are the questions during the earnings call:\nMy follow-up question is, when you think about your portfolio management by the end of the second quarter, is that really the end of it? Because it seems like there is still a fair bit of assets under the Bunge umbrella that may be earning return on invested capital that might be dilutive to your 9%. How much has to be done after that? And what is the progression in terms of how we're going to expect to see that? And I'm going to leave...\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'short-term investments']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our portfolio management and the allocation of assets, by the end of the second quarter, we expect to have completed a significant portion of the optimization process. However, we recognize that there may be some residual assets that still need to be addressed. Our goal is to continue managing our portfolio proactively and divest non-core assets that may be dilutive to our overall return on invested capital. We are committed to maximizing shareholder value, and we believe that this ongoing portfolio management will contribute to achieving our 9% return target. As we progress, we will keep you updated on our divestment activities and provide additional details on the expected timeline for the completion of the portfolio optimization process.",
+        "Response With KG(len)":119,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "risk management"
+        ],
+        "Answer Found Words":[
+            "risk management"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

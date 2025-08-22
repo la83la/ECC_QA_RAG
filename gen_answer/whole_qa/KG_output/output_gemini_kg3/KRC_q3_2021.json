@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Maybe as you expand the development pipeline, have you seen any issues with the supply chain disruption or especially since I feel like some of it's coming a little bit faster than you expected?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Yes. Manny, this is John. We obviously have a group that monitors all of that stuff. And there are some disruptions for sure. We made it a decision at Kilroy a couple of years ago that we were going to reduce our dependence upon offshore suppliers as much as we could possibly do. And we have, but we are still dependent because of steel, we don't fabricate any steel in China, but you have to buy the bulk steel, bring it here. We're very focused on what we can control. And so as you probably know, there's a lot of ships that are at anchor waiting to unload all of our ports, and we've been very focused on making sure that the stuff we have coming from offshore is going to ports that don't have the jam up that L.A. has as an example. In regards to delivery of things, we forecast everything that takes longer. And with regard to construction costs, we've been forecasting anywhere from 5% to 6% per annum increases across the board and cost, and we've done better than that. Everything that we have under development right now has been bought. Things that we are going to start, we will buy. We've had pretty good luck in that regard. We've been able to deliver everything at or below what we forecasted. But we're keeping a close eye. We've had to make some selections of alternative materials in a few cases to make sure that we don't have a supply problem. So that's kind of a general comments and more to come, but we do have a pretty robust risk management function within our construction development activities.",
+        "Answer(len)":280,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nMaybe as you expand the development pipeline, have you seen any issues with the supply chain disruption or especially since I feel like some of it's coming a little bit faster than you expected?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, the global supply chain disruptions have indeed impacted our operations, and we take these challenges very seriously. While certain aspects of the disruptions may have surfaced sooner than anticipated, we remain dedicated to mitigating these challenges and maintaining our growth trajectory.\n\nFirst and foremost, we proactively monitor and identify potential supply chain disruptions. We have established a cross-functional task force dedicated to addressing these issues promptly and effectively. This team works tirelessly to explore alternative sourcing options, secure additional inventory, and maintain open communication channels with our suppliers and partners.\n\nWe understand the critical importance of our suppliers in maintaining a stable supply chain. Therefore, we have strengthened our relationships with them and continue to provide them with the necessary support to navigate these disruptions together.\n\nAdditionally, we are actively seeking innovative solutions to optimize our supply chain efficiency. This includes investing in advanced technologies and exploring digital tools to enhance our supply chain visibility and flexibility.\n\nI can assure you that our team is laser-focused on addressing these challenges head-on. We are relentless in our pursuit of operational excellence. While we navigate these disruptions, we remain confident in our ability to deliver on our commitments and maintain a strong competitive position in the market.",
+        "Response Without KG(len)":206,
+        "Prompt With KG":"Below are the questions during the earnings call:\nMaybe as you expand the development pipeline, have you seen any issues with the supply chain disruption or especially since I feel like some of it's coming a little bit faster than you expected?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we're expanding our development pipeline, we've been fortunate to experience minimal disruptions in our supply chain. Our proactive approach to securing essential materials and components has enabled us to maintain production schedules and meet customer demand. However, we recognize the potential impact of supply chain challenges and are actively monitoring the situation to ensure we can respond swiftly to any disruptions that may arise.",
+        "Response With KG(len)":65,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "risk management"
+        ],
+        "Answer Found Words":[
+            "risk management"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

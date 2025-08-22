@@ -1,0 +1,28 @@
+{
+  "COF_q1_2021.txt": {
+    "0": {
+      "question": "Hey, guys. Thanks for taking my questions. Good afternoon. When we look at the noninterest income, particularly in the domestic card business, it seems to be decoupling and outperforming the increase in spend.\nI'm curious how much of that is being driven by some sort of release of suppressed fees or how we should be thinking about catalysts for that?",
+      "answer": [
+        "Hey, Rick, it's Andrew. The suppression is actually flowing through net interest income. So that's not driving it. I think the biggest driver, if you're looking at it on a margin basis is, we are seeing spend volume and interchange spend growing at a faster rate than loans.\nSo that's providing a little bit of a tailwind to noninterest income as it relates to overall revenue margin in card."
+      ],
+      "KG_terms": [
+        "coverage ratio",
+        "income ratio"
+      ],
+      "question_terms": [
+        "domestic card",
+        "noninterest income"
+      ],
+      "answer_terms": [
+        "noninterest income",
+        "net interest"
+      ],
+      "in_A_in_Q": [
+        "noninterest income"
+      ],
+      "in_A_not_in_Q": [
+        "net interest"
+      ]
+    }
+  }
+}

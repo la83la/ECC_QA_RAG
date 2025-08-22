@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thanks for that. Just as a quick follow-up. Could you comment on where you are with industry acts in terms of -- in terms of the innings of the growth of this business? I mean, clearly we've got huge supply chain problems currently. I mean, how long do you think supply -- these supply chain problems will last as you look around the globe?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Well, that's always -- we talk about that with our clients all the time, right, because the supply chain problem there is kind of be immediate issues, but there is the longer in term issues like the ports are not up to [Indecipherable] in most of the markets around the world, right? There is fundamental shifts going on in terms of how do you get, how do you build resilience which is and moving from sort of cost to resilience and so the work of supply chain is multi-year, but I think it's important just -- I always go back to kind of where we were. The new technologies have really only come online. Some of the newer platforms like [Indecipherable] or SSPs. As for supply chain work, in the last couple of years, right. And so they're just starting to really get the momentum and the -- the implementation and so I would say the digital supply chain work is very, very early innings. And the same with manufacturing. That's why we call it the next frontier. It's a big focus. I mean, I think Gartner had a survey that said 93% or 91% of Directors believe it's the biggest transformation opportunity, but we are in very, very early innings still.",
+        "Answer(len)":212,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks for that. Just as a quick follow-up. Could you comment on where you are with industry acts in terms of -- in terms of the innings of the growth of this business? I mean, clearly we've got huge supply chain problems currently. I mean, how long do you think supply -- these supply chain problems will last as you look around the globe?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. The industry is in a challenging phase due to supply chain disruptions. The global supply chain has been severely impacted by various factors such as geopolitical tensions, a surge in demand for goods due to e-commerce, and a shortage of labor and raw materials. These factors have caused delays, increased costs, and disruptions in the availability of products.\n\nAs a company executive, I believe that these supply chain issues will persist in the short to medium term. However, we are taking several measures to mitigate their impact on our business. We are working closely with our suppliers to secure raw materials and components. We are also exploring alternative sourcing options and diversifying our supply chain. Additionally, we are investing in technology and automation to improve our efficiency and agility.\n\nWe believe that these efforts will enable us to navigate the current supply chain challenges and position ourselves for long-term growth. We remain optimistic about the industry's prospects and are confident that we will emerge stronger from this period of disruption.",
+        "Response Without KG(len)":175,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks for that. Just as a quick follow-up. Could you comment on where you are with industry acts in terms of -- in terms of the innings of the growth of this business? I mean, clearly we've got huge supply chain problems currently. I mean, how long do you think supply -- these supply chain problems will last as you look around the globe?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer this question as the context does not mention anything about gross margin, price target, market share, operating margin, or public sector. Therefore, I do not have the information necessary to answer this question.",
+        "Response With KG(len)":36,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

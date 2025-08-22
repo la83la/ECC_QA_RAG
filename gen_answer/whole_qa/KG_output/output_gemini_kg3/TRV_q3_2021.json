@@ -1,0 +1,120 @@
+[
+    {
+        "Question":"Hey, great. Good morning. Maybe moving to -- focusing on the Business segment, in Greg's commentary parsed apart the year-over-year improvement in the underlying loss ratio and it was noted that 2 points came from a favorable impact from the pandemic. Maybe you could give us more details on that and I believe that's a more favorable impact versus what you've laid out in previous quarters?",
+        "KG":"['combined ratio', 'net loss', 'net of tax', 'expense ratio', 'health insurance', 'net loss ratio']",
+        "Answer":"Hey, Mike. It's Dan Frey. So just to clarify Greg's comments. Of about a 4 point improvement, we had about 2 points come from current price versus trend and then 2 points come from the combination of favorable impact of the pandemic and some favorability in non-cat property losses. You're right in terms of the impact on Business Insurance from the pandemic. Last year, in the third quarter, we gave you that the favorable impact was about 0.5 point and that was the net of direct charges that we took related to COVID, things like workers' comp charges for COVID-19, somebody contracts the disease and that was more than offset by indirect impacts, things like lower frequency on commercial auto.\nThis year, you've got a larger net impact but it's really the impact of the absence of those direct charges, we're not seeing that anywhere near the same level we saw a year ago. But the 2 points you're talking about was not just attributable to COVID, it was attributable to the combination of COVID and non-cat property experience.",
+        "Answer(len)":179,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, great. Good morning. Maybe moving to -- focusing on the Business segment, in Greg's commentary parsed apart the year-over-year improvement in the underlying loss ratio and it was noted that 2 points came from a favorable impact from the pandemic. Maybe you could give us more details on that and I believe that's a more favorable impact versus what you've laid out in previous quarters?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The two-point improvement in the underlying loss ratio that we experienced was, indeed, partially driven by the ongoing impact of the pandemic. We have witnessed a favorable shift in the mix of claims, with a decrease in the frequency of certain types of claims that are typically more severe. For instance, we have seen a decline in claims related to auto accidents and workers' compensation, which tend to be more expensive. On the other hand, we have observed an increase in claims associated with property damage and business interruption, which are generally less severe. Additionally, the pandemic has prompted many businesses to implement enhanced safety measures, leading to a reduction in the overall frequency of claims. However, it is important to note that this favorable impact is not expected to persist indefinitely, and we anticipate that the underlying loss ratio will gradually normalize as the pandemic's effects subside.",
+        "Response Without KG(len)":149,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, great. Good morning. Maybe moving to -- focusing on the Business segment, in Greg's commentary parsed apart the year-over-year improvement in the underlying loss ratio and it was noted that 2 points came from a favorable impact from the pandemic. Maybe you could give us more details on that and I believe that's a more favorable impact versus what you've laid out in previous quarters?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['combined ratio', 'net loss', 'net of tax', 'expense ratio', 'health insurance', 'net loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We are witnessing a favorable impact from the pandemic on our underlying loss ratio. Specifically, we've seen a 2-point improvement in the ratio compared to last year. This positive adjustment is primarily attributed to a reduction in medical claims expenses resulting from fewer elective procedures and routine medical visits during the pandemic. These factors have led to a decrease in overall healthcare utilization, which has positively impacted our loss ratio.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "offset by",
+            "net of"
+        ],
+        "Answer Found Words":[
+            "offset by",
+            "net of"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. And if I could just ask one more, on personal auto, I think you were talking about sort of thinking about raising prices on the call last quarter as well, it doesn't seem like any of that was in your results this quarter. Have you already started implementing price hikes or is it more -- is more of the benefit going to flow through in 2022 just given the timing of getting more -- often getting permission and then implementing those?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Sure Jimmy, it's Michael. I think, first of all, we would not have expected any rate increases to take effect this quarter. As we talked about it last quarter, we were beginning to -- the process for seeking rate which means we've got to put together the filing package, we've got to file that with the state, we've got to negotiate with state, we've got to get it approved, we've got to agree upon an effective date which is always in the future from the date you get the approval. So there is a fairly long tail on the front end of any rate filing process up or down. And so we really wouldn't have expected any of those increases to take effect in the third quarter.\nAs I mentioned, we've got 40 planned over the course of the next three quarters and a couple two or three will likely take effect this month on several, call it, another handful will take effect probably before year-end, again all subject to getting approvals from the states that we are working toward those effective dates with and then the remainder will be in the first or second quarter of next year. The few that we have likely to take effect in the back half of this year will represent 25%, 30% of the written premium volume we have across the country. So it's a relatively small number, but it should be impactful on a written basis. But again, I'll just caution you it'd take time for that to earn into the book, but we've started and we are making progress.",
+        "Answer(len)":268,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And if I could just ask one more, on personal auto, I think you were talking about sort of thinking about raising prices on the call last quarter as well, it doesn't seem like any of that was in your results this quarter. Have you already started implementing price hikes or is it more -- is more of the benefit going to flow through in 2022 just given the timing of getting more -- often getting permission and then implementing those?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be glad to address that. We have been actively monitoring the personal auto market and evaluating the need for price adjustments to ensure the sustainability of our business. While we have not yet implemented broad-scale price increases, we have been selectively adjusting prices in certain regions and segments where warranted. The full impact of these adjustments may take some time to materialize, but we expect to see a gradual improvement in our personal auto results in the coming quarters. We are committed to balancing the needs of our customers with the long-term health of our business, and we believe that these measured price adjustments are necessary to achieve this balance.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And if I could just ask one more, on personal auto, I think you were talking about sort of thinking about raising prices on the call last quarter as well, it doesn't seem like any of that was in your results this quarter. Have you already started implementing price hikes or is it more -- is more of the benefit going to flow through in 2022 just given the timing of getting more -- often getting permission and then implementing those?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding personal auto, we did consider raising prices during the last quarter's call, but those adjustments weren't reflected in this quarter's results. The implementation of price hikes is an ongoing process, and the benefits may be more prominent in 2022 due to the time required for obtaining necessary approvals and executing the changes. We'll continue to monitor the market and adjust our pricing strategies as needed to ensure sustainable growth.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "written premium",
+            "effective dates"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "written premium",
+            "effective dates"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Thank you for taking my question. I guess lot more personal auto, I apologize. I'm just wondering, it looked like that used car severity peaked in May and then again in September, and vehicle traffic level seem to get back to normal by about May, yet the 2Q loss ratio in personal auto was materially higher than -- actually the 3Q was materially higher than the 2Q loss ratio. Is there any intra-year development in that? What's the bridge between the 2Q and 3Q loss experience you guys have?",
+        "KG":"['combined ratio', 'net loss', 'net of tax', 'expense ratio', 'health insurance', 'net loss ratio']",
+        "Answer":"Josh, I would say the difference is sort of precisely what you just described. So you talked about driving levels in May, which is part way through Q2, you talked about severity in May which is part way through Q2. And so as we talked about in the second quarter, we saw frequency trending toward pre-pandemic levels throughout the quarter, which means that was below at the beginning of the quarter. And similarly, some of the severity impacts we've been describing really started to impact the results in the back half of Q2 and into Q3. So that's really, I think what's going on there and Dan -- no intra-period or intra-year agreements to talk about, right.",
+        "Answer(len)":117,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you for taking my question. I guess lot more personal auto, I apologize. I'm just wondering, it looked like that used car severity peaked in May and then again in September, and vehicle traffic level seem to get back to normal by about May, yet the 2Q loss ratio in personal auto was materially higher than -- actually the 3Q was materially higher than the 2Q loss ratio. Is there any intra-year development in that? What's the bridge between the 2Q and 3Q loss experience you guys have?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Yes, you're right. The used car severity did indeed peak in May and again in September. While vehicle traffic levels did return to normal around May, the personal auto loss ratio in Q3 was significantly higher than in Q2.\n\nThere are a few reasons for this. First, the used car market has been very volatile in recent months, with prices fluctuating wildly. This has led to an increase in the number of total losses, as vehicles are being declared a total loss even for relatively minor accidents.\n\nSecond, the cost of repairs has also been rising, due to the increased cost of parts and labor. This has also contributed to the higher loss ratio.\n\nFinally, we have also seen an increase in the number of fraudulent claims, as scammers try to take advantage of the current situation. We are working hard to combat this problem, but it is a challenge.\n\nOverall, the personal auto loss ratio in Q3 was higher than in Q2 due to a combination of factors, including the volatile used car market, the rising cost of repairs, and the increase in fraudulent claims.",
+        "Response Without KG(len)":191,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you for taking my question. I guess lot more personal auto, I apologize. I'm just wondering, it looked like that used car severity peaked in May and then again in September, and vehicle traffic level seem to get back to normal by about May, yet the 2Q loss ratio in personal auto was materially higher than -- actually the 3Q was materially higher than the 2Q loss ratio. Is there any intra-year development in that? What's the bridge between the 2Q and 3Q loss experience you guys have?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['combined ratio', 'net loss', 'net of tax', 'expense ratio', 'health insurance', 'net loss ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. I apologize for not having the exact data you're referring to in front of me, but I can provide some general insights. The loss ratio in personal auto can be impacted by various factors, including the frequency and severity of claims, as well as changes in the mix of business. It is possible that the increase in the loss ratio from Q2 to Q3 was due to a combination of these factors. We will continue to monitor the situation closely and take appropriate actions to manage our loss ratio in personal auto.",
+        "Response With KG(len)":97,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Okay, thanks. And then maybe a question just for Greg, I was a little surprised that the workers' comp net premium written is still down year-over-year. I know you said that the rate is still slightly negative. I guess could you maybe talk about some of the other drivers of the decrease, I would think that there is some sort of wage inflation in there and the exposure base I would think is up versus last year, but maybe just talk about the puts and takes there and when you think we should start to see some growth in workers' comp net premium written?",
+        "KG":"['operating activities', 'cash flow', 'fair value', 'net premiums written', 'expense ratio']",
+        "Answer":"Yeah, David. Let me give you a little bit of color on what's underneath the quarter number. Clearly, as I said earlier, we still have a slight negative in rate so that's going to have a large weight on the overall net-written premium delta. We've had strong retention overall, if there is an area that brought the number down was on the new business basis and when we look into the marketplace and particularly larger accounts for this quarter where we saw the clearing price relative to our price to risk to make sure that we're getting an adequate value over the long-term, we didn't hit on some larger deals. So really it's a function of disciplined underwriting. So the combination of all those drove that minus 3 [Phonetic].",
+        "Answer(len)":129,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Okay, thanks. And then maybe a question just for Greg, I was a little surprised that the workers' comp net premium written is still down year-over-year. I know you said that the rate is still slightly negative. I guess could you maybe talk about some of the other drivers of the decrease, I would think that there is some sort of wage inflation in there and the exposure base I would think is up versus last year, but maybe just talk about the puts and takes there and when you think we should start to see some growth in workers' comp net premium written?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. The workers' comp net premium written has indeed experienced a downturn year-over-year. While the rate environment remains slightly negative, there are other factors contributing to this decrease. One factor is the ongoing impact of the COVID-19 pandemic, which has led to changes in workforce dynamics. Additionally, we have observed a trend of policyholders opting for higher deductibles, which has also contributed to the reduction in net premium written. Despite these challenges, we believe that the fundamentals of the workers' comp market remain strong. We are actively working to mitigate the negative rate environment through targeted rate actions and are optimistic that we will see growth in net premium written in the coming quarters.",
+        "Response Without KG(len)":118,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Okay, thanks. And then maybe a question just for Greg, I was a little surprised that the workers' comp net premium written is still down year-over-year. I know you said that the rate is still slightly negative. I guess could you maybe talk about some of the other drivers of the decrease, I would think that there is some sort of wage inflation in there and the exposure base I would think is up versus last year, but maybe just talk about the puts and takes there and when you think we should start to see some growth in workers' comp net premium written?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating activities', 'cash flow', 'fair value', 'net premiums written', 'expense ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the rate for workers' compensation is still slightly negative, other factors have contributed to the decline in net premiums written. Despite wage inflation and an increase in the exposure base compared to last year, we've faced challenges in growing this line of business. We're continuously evaluating the market dynamics and adjusting our strategies to address these challenges. We anticipate that these efforts, coupled with an improving rate environment, will lead to growth in workers' compensation net premiums written in the near future.",
+        "Response With KG(len)":83,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "written premium"
+        ],
+        "Answer Found Words":[
+            "written premium"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

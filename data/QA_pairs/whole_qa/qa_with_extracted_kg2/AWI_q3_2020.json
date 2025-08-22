@@ -1,0 +1,45 @@
+{
+  "AWI_q3_2020.txt": {
+    "0": {
+      "question": "So if for whatever reason, because things out of your control, the pandemic worsens or maybe the macro deteriorates further and perhaps we see an air pocket emerge inactivity because the pipeline for whatever reason dwindles. That SG&A comment you made about some of those costs rolling back, would you potentially suspend that if you were to see things deteriorate on the top line?",
+      "answer": [
+        "Yes. If we have say more government-mandated shutdowns or more imposed restrictions that greatly reduced the volume back to kind of where we are today for example yes, I think we would be definitely looking at those costs -- that cost structure again and looking at what we want to feather back in. So again, we run this business to rightsize it relative to the conditions that we're in. And right now we're making investments back in our business to support the growth and the digitalization initiatives that we got going. So I expect those to continue."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "operating income",
+        "adjusted ebitda",
+        "operating profit",
+        "cash flow",
+        "net sales",
+        "operating leverage",
+        "gross margin",
+        "written premium",
+        "operating ratio",
+        "share repurchase",
+        "organic sales",
+        "tax benefit",
+        "restructuring charge",
+        "bottom line",
+        "balance sheet",
+        "financial performance",
+        "organic growth",
+        "efficiency ratio",
+        "expense ratio",
+        "non-gaap earnings",
+        "gross profit",
+        "ebit margin"
+      ],
+      "question_terms": [
+        "top line"
+      ],
+      "answer_terms": [
+        "cost structure"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cost structure"
+      ]
+    }
+  }
+}

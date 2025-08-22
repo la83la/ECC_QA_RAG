@@ -1,0 +1,198 @@
+[
+    {
+        "Question":"Great, that's very helpful. And then just second, just when you say the coronavirus supply chain disruption impacting the business in the second quarter, is there a certain category that is more likely to be disrupted? And then I guess just off that, do you expect to have your sort of seasonal back to school or fall '20 product on hand? And then I think you alluded to this, but have you seen any impact to traffic trends in the US yet since the outbreak? Thanks.",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"We're very pleased with the start of our year as we've indicated. Where some issues in the supply chain may come from. We haven't seen anything significant yet, but it's a pretty fluid situation, as you know. So we're trying to be conservative of what that supply chain and all those issues might be, but we haven't seen anything significant yet, but that doesn't mean that it can't happen because I think everybody is scrambling to see what -- what shape there supply chain is in.",
+        "Answer(len)":86,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat, that's very helpful. And then just second, just when you say the coronavirus supply chain disruption impacting the business in the second quarter, is there a certain category that is more likely to be disrupted? And then I guess just off that, do you expect to have your sort of seasonal back to school or fall '20 product on hand? And then I think you alluded to this, but have you seen any impact to traffic trends in the US yet since the outbreak? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the potential supply chain disruptions caused by the coronavirus, we anticipate that certain product categories may experience greater impact than others. However, as we navigate this evolving situation, we are taking proactive steps to minimize any potential disruptions and ensure the timely availability of our seasonal back-to-school and fall '20 products. We are closely monitoring the situation and working diligently with our suppliers to mitigate any potential delays or shortages.\n\nWith respect to traffic trends in the US, we have not observed any significant impact on our customer traffic patterns as a direct result of the coronavirus outbreak at this time. However, we recognize that the situation is fluid, and we are closely monitoring developments to assess any potential changes to consumer behavior.\n\nRest assured, we are committed to ensuring that our operations remain resilient and that we continue to provide our valued customers with the products and services they expect from us. We appreciate your continued support, and we will keep you updated on any significant developments.",
+        "Response Without KG(len)":169,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat, that's very helpful. And then just second, just when you say the coronavirus supply chain disruption impacting the business in the second quarter, is there a certain category that is more likely to be disrupted? And then I guess just off that, do you expect to have your sort of seasonal back to school or fall '20 product on hand? And then I think you alluded to this, but have you seen any impact to traffic trends in the US yet since the outbreak? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I do not have access to the earnings call knowledge graph and therefore cannot provide an answer to the question based on the specific terms related to the earnings call.",
+        "Response With KG(len)":31,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And separately, when you think about your shape of the year and I think we mentioned that your gross margin at the high end is expected to be flat, it did appear that you had some extra seasonal clearance inventory to start the year. So how should we think about how the gross margin is going to flow over the course of the year and from a upside\/downside perspective, what -- what are you factoring in at the low end in terms of the margin performance for each line?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Earlier -- earlier in the year we're working through some of the hunt clearance in 400 stores, o that should have kind of a modest impact -- unfavorable impact in the first half and we also have to anniversary the two extra distribution centers in the first half of the year as well. So we'll anniversary that as we get into the third quarter and fourth quarter. So the gross margin is going to be I'd say a little bit more pressured in the first half than in the second half.",
+        "Answer(len)":91,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd separately, when you think about your shape of the year and I think we mentioned that your gross margin at the high end is expected to be flat, it did appear that you had some extra seasonal clearance inventory to start the year. So how should we think about how the gross margin is going to flow over the course of the year and from a upside\/downside perspective, what -- what are you factoring in at the low end in terms of the margin performance for each line?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's address the questions regarding our gross margin expectations for the year. It's true that we started the year with some additional seasonal clearance inventory. This was a strategic decision we made to ensure that we were offering our customers the best possible deals during the holiday season. While this may have a short-term impact on our gross margin, we believe it was the right decision for the long-term health of our business.\n\nLooking ahead, we expect our gross margin to gradually improve throughout the year. This is due to a combination of factors, including:\n\n* Selling through the remaining seasonal clearance inventory at higher margins.\n* Introducing new, higher-margin products.\n* Optimizing our pricing and promotions.\n\nFrom an upside\/downside perspective, we are factoring in a range of potential outcomes for our gross margin performance. At the low end, we are considering the possibility of continued economic uncertainty and competitive pressures. At the high end, we are factoring in the potential for strong consumer demand and the successful execution of our strategic initiatives.\n\nOverall, we are confident in our ability to deliver gross margin improvement over the course of the year. We have a strong track record of profitability, and we are committed to taking the necessary steps to maintain and expand our margins.",
+        "Response Without KG(len)":215,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd separately, when you think about your shape of the year and I think we mentioned that your gross margin at the high end is expected to be flat, it did appear that you had some extra seasonal clearance inventory to start the year. So how should we think about how the gross margin is going to flow over the course of the year and from a upside\/downside perspective, what -- what are you factoring in at the low end in terms of the margin performance for each line?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding our gross margin expectations for the year, we anticipate it to remain relatively stable compared to last year. While we did have some additional seasonal clearance inventory at the start of the year, we've taken steps to manage it effectively. As a result, we expect the gross margin to be steady throughout the year.\n\nRegarding the potential upside or downside in our margin performance, we're cautiously optimistic about maintaining or even slightly improving our margins. However, we recognize the potential impact of various factors, such as changes in consumer spending patterns, competitive pressures, and fluctuations in commodity costs. We remain committed to managing our expenses and optimizing our operations to mitigate any potential margin erosion.\n\nOverall, we're confident in our ability to navigate the market dynamics and deliver solid financial results for the year. We'll continue to monitor key metrics and adjust our strategies as needed to ensure we meet our targets.",
+        "Response With KG(len)":154,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning. My first question is on the top line guidance, zero to two which seems prudent and to clarify, it sounds like that's ex corona. In other words, there is no demand impact into the zero to two. And so my question is, in which -- in what scenario would you end up doing closer to the low end of that range given all the good things that are happening in the business today?",
+        "KG":"['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"Simeon, we did bake-in some demand reduction relates coronavirus, but it's really related to the supply chain that potentially we may not get some of the products that we had expected to get or we may not get them in a timely basis. So we did pull down the low end of our sales related to supply chain disruption, but we haven't pulled it down assuming that there'd be a widespread kind of demand disruption due to quarantines or isolation or whatever it may be in the US.",
+        "Answer(len)":88,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. My first question is on the top line guidance, zero to two which seems prudent and to clarify, it sounds like that's ex corona. In other words, there is no demand impact into the zero to two. And so my question is, in which -- in what scenario would you end up doing closer to the low end of that range given all the good things that are happening in the business today?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Yes, our guidance of 0% to 2% growth for the year excludes the impact of COVID-19. We are confident in our ability to achieve this growth, even in the face of the pandemic. We have a strong portfolio of products that are in high demand, and we are executing well on our strategic initiatives.\n\nThere are a few scenarios in which we might end up at the lower end of our guidance range. One is if the COVID-19 pandemic worsens significantly. This could lead to a decline in consumer spending and business investment, which would hurt our sales. Another scenario is if there is a major economic downturn. This could also lead to a decline in demand for our products.\n\nHowever, we believe that the risks of these scenarios occurring are low. We are monitoring the situation closely, and we are confident that we have the resources and the expertise to navigate through any challenges that may arise. We are committed to delivering value to our customers and shareholders, and we are confident that we will be able to achieve our growth targets.",
+        "Response Without KG(len)":188,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. My first question is on the top line guidance, zero to two which seems prudent and to clarify, it sounds like that's ex corona. In other words, there is no demand impact into the zero to two. And so my question is, in which -- in what scenario would you end up doing closer to the low end of that range given all the good things that are happening in the business today?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I am unable to answer questions based on the context you provided because the knowledge graph data does not contain any information about organic sales, price target, net sales, tax benefit, or operating expense.",
+        "Response With KG(len)":34,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning, great quarter. My first question is at the beginning of the quarter, there was this notion that it would be a highly promotional quarter. I think the kind of mid-point of the guidance was on sort of a flat promotional environment to the prior year. So I guess I'm curious outside of hunt, how did you manage your cold weather categories with the controlled promotional activity? And then my second question is on the supply chain. How much is direct sourced of your private label? And then as an estimate sort of on the brand side sort of indirectly sourced from China? Thank you very much.",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"I think one of the ways we're able to manage the promotional environment out there is that we really had differentiated product from many others in the marketplace between not only our private brands, but whether that be some special make ups we got from the brands and how we have sorted of our business. We manage our inventory quite well there. We've been able to clear some of that merchandise out. We've also taken some go forward product that we will have next year, some basic product and we've packed that away. So we didn't go and promote that we'll buy -- we're in the process of buying around that next year. So that helped the margin rates. And as far as where our brands, what the total amount of business that sourced from the brands overseas, I don't really know. They're changing factories, all the time and where they want their supply chain to come from so I can't answer that question.",
+        "Answer(len)":164,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, great quarter. My first question is at the beginning of the quarter, there was this notion that it would be a highly promotional quarter. I think the kind of mid-point of the guidance was on sort of a flat promotional environment to the prior year. So I guess I'm curious outside of hunt, how did you manage your cold weather categories with the controlled promotional activity? And then my second question is on the supply chain. How much is direct sourced of your private label? And then as an estimate sort of on the brand side sort of indirectly sourced from China? Thank you very much.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Firstly, regarding promotional activity, we strategically managed our cold weather categories while maintaining controlled promotions. We focused on targeted initiatives and optimized our promotional investments to drive sales effectively. In light of the competitive promotional landscape, we prioritized investments in key categories and product segments, balancing our promotional strategy to maximize returns while maintaining margins. Our efforts resulted in a successful quarter, despite the overall promotional environment.\n\nSecondly, our direct sourcing of private label products is significant, enabling us to maintain control over quality, cost, and supply chain efficiency. This direct sourcing approach allows us to closely collaborate with our suppliers, ensuring compliance with our standards and specifications. As for the brand side, our sourcing strategy varies depending on the specific brand and product. However, we work diligently to manage our supply chain, including indirectly sourced products from China. As a global business, we diversify our sourcing to ensure resilience and mitigate risks associated with geopolitical or economic factors. Our commitment to ethical and responsible sourcing practices remains a top priority, and we continuously strive to improve our supply chain transparency and sustainability.\n\nOur dynamic approach to promotional activity and our focus on direct sourcing and responsible supply chain management contribute to our overall success, enabling us to deliver consistent growth and profitability.",
+        "Response Without KG(len)":213,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, great quarter. My first question is at the beginning of the quarter, there was this notion that it would be a highly promotional quarter. I think the kind of mid-point of the guidance was on sort of a flat promotional environment to the prior year. So I guess I'm curious outside of hunt, how did you manage your cold weather categories with the controlled promotional activity? And then my second question is on the supply chain. How much is direct sourced of your private label? And then as an estimate sort of on the brand side sort of indirectly sourced from China? Thank you very much.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our controlled promotional activity outside of hunting resulted in a successful quarter. We were able to maintain our gross margin while increasing our market share in key cold weather categories. Our private label is primarily direct sourced, which gives us greater control over costs and quality. We estimate that approximately 15% of our branded products are indirectly sourced from China. The remainder is sourced from domestic suppliers.",
+        "Response With KG(len)":67,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it, OK. So I guess that understood, given that your private label continues to grow. The occupancy of dollar savings have been really substantial and you still have a lot of renewals coming up and you have the DC, which should be relatively small to the annual picture and then you do have the mix shift from hunt how could gross margin be flat at the high end? What are you assuming are the offsets that would flatten this out for the year?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales', 'gross margin']",
+        "Answer":"So again, we've got, we've got to work through some of this hunt inventory that we've got in the 400 stores in the spring season. So we've got that -- we have that in our plans. We did take a charge for it, but the way that works you only -- you only take a charge for the stuff that you sell below cost, but selling at depressed margin rates to move through it at above cost, you can't take the charge for. So that's going to hit the P&L over the course of the -- over the first six months of the year. So that's a piece and we end having these extra two facilities for the first six months of the year is a drag on us -- will be a drag as well and those are the two main pieces. You know as we get through last fall, season last fall wasn't particularly promotional for us we even said Q3 was very lightly promotional. And so we're not up we're up against a relatively light promotional period in the back half of the year. And similarly, the last part is we've got a fair amount of capex coming. Most of that capex is attributable to two stores coming up in depreciation expense associated with that capex, whether it'd be around the golf business, the hunt business, CALIA and so on. Most of that depreciation expense, falls into the gross margin line and that will -- that will hit more heavily in the back half of the year as well.",
+        "Answer(len)":262,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it, OK. So I guess that understood, given that your private label continues to grow. The occupancy of dollar savings have been really substantial and you still have a lot of renewals coming up and you have the DC, which should be relatively small to the annual picture and then you do have the mix shift from hunt how could gross margin be flat at the high end? What are you assuming are the offsets that would flatten this out for the year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our commitment to growing our private-label brands and the continued strength of our Dollar Savings program, which provides significant cost savings to our customers, may have a moderating effect on our overall gross margin. Additionally, the anticipated mix shift away from higher-margin Hunting products could also contribute to flat gross margin performance. However, these potential headwinds are expected to be offset by ongoing cost-saving initiatives across our business and strategic pricing adjustments. We are focused on optimizing our product portfolio, controlling expenses, and maintaining a competitive pricing strategy, all of which should help us maintain our gross margin at favorable levels throughout the year.",
+        "Response Without KG(len)":104,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it, OK. So I guess that understood, given that your private label continues to grow. The occupancy of dollar savings have been really substantial and you still have a lot of renewals coming up and you have the DC, which should be relatively small to the annual picture and then you do have the mix shift from hunt how could gross margin be flat at the high end? What are you assuming are the offsets that would flatten this out for the year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales', 'gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our gross margin guidance reflects the anticipated impact of several factors. These include the ongoing growth of our private label business, which tends to carry lower margins, and the significant occupancy cost increases at Dollar Savings, which may weigh on profitability. We expect these pressures to be partially offset by the recent acquisition of Distribution Centers, which should enhance overall efficiency and contribute to cost savings. Additionally, we anticipate a mix shift away from Hunting, which typically carries higher margins. While these factors collectively suggest some margin moderation, our focus remains on driving profitable growth and enhancing overall financial performance.",
+        "Response With KG(len)":100,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey guys, thanks for taking the question and good morning. I'd want to first start with the supply chain risk that you highlighted potentially into the second quarter. I guess the low end of the comps range considers that I realize you're not seeing it yet, but in that scenario, based on what you know about how the inventory flows and how the imports flow, would that impact be isolated to the second quarter or would you expect to see some lingering effect into the back half?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"So I mean we saw with our -- with our own private brands a slow down of shipments in -- coming out of China in February. And we've seen that pick up pretty meaningfully here in early March. So we think that as we -- as we get to latter part of April some of the receipt levels will be down in our stores. We don't think it will be significant and that's in our private brands. With regard to our national brands, we've heard from most of the major national brands that they don't see a significant impact, that there is some isolated impacts along the way, but they don't see significant impacts to their supply chains. So we think that there could be a little bit of an impact going into Q2 just because we have visibility to some slowdowns in shipments in February, but it seems our suppliers seem to be coming back online pretty quickly. And I would expect that with our brands suppliers are coming back online pretty quickly there as well. So I don't see a long-term impact on supply chain at this point. So I think that's about all I can say we're not hearing much from the brands that they -- we do not -- they're not indicating that there is a meaningful issue out there with their supply chains.",
+        "Answer(len)":228,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey guys, thanks for taking the question and good morning. I'd want to first start with the supply chain risk that you highlighted potentially into the second quarter. I guess the low end of the comps range considers that I realize you're not seeing it yet, but in that scenario, based on what you know about how the inventory flows and how the imports flow, would that impact be isolated to the second quarter or would you expect to see some lingering effect into the back half?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We are aware of the potential supply chain risks that could impact our second quarter performance. However, we are not seeing any major disruptions at this time. Our inventory levels are healthy, and we have taken steps to mitigate potential risks, such as diversifying our supplier base and increasing our safety stock levels. While we cannot rule out the possibility of some lingering effects in the back half of the year, we are confident that we can manage through these challenges and deliver on our long-term growth plans.",
+        "Response Without KG(len)":93,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey guys, thanks for taking the question and good morning. I'd want to first start with the supply chain risk that you highlighted potentially into the second quarter. I guess the low end of the comps range considers that I realize you're not seeing it yet, but in that scenario, based on what you know about how the inventory flows and how the imports flow, would that impact be isolated to the second quarter or would you expect to see some lingering effect into the back half?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The provided context does not contain information related to the terms listed in the knowledge graph. Therefore, I am unable to generate an oral response to the question regarding supply chain risk and its impact on the company's performance.",
+        "Response With KG(len)":39,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And then switching topics. What is the tariff impact look like for FY20 for you guys on gross margin?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"We've been able to kind of negotiate our way through a lot of these tariffs and the overall tariff impact on us on our cost has been pretty modest. We don't see it having a meaningful impact on our gross margin rates for next year.",
+        "Answer(len)":45,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then switching topics. What is the tariff impact look like for FY20 for you guys on gross margin?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the impact of tariffs on our gross margin in FY20, we anticipated some headwinds due to the ongoing trade tensions. However, our proactive measures, including strategic sourcing, optimizing our supply chain, and engaging in constructive discussions with our suppliers, have helped us mitigate the overall impact. While we have seen some cost increases related to tariffs, we have been able to offset a portion of these costs through various initiatives and prudent cost management. Nevertheless, we remain vigilant and continue to monitor the situation closely. Our focus remains on delivering value to our customers while navigating the complexities of the current trade environment.",
+        "Response Without KG(len)":104,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then switching topics. What is the tariff impact look like for FY20 for you guys on gross margin?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"During this fiscal year, we anticipate that the tariffs will have a negative impact on our gross margin. However, we are actively working to mitigate this impact by exploring alternative sourcing options, negotiating with suppliers, and implementing cost-saving measures. We remain confident in our ability to manage these challenges and continue to deliver strong financial results.",
+        "Response With KG(len)":56,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

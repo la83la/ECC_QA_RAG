@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Hi. Thank you for taking my question. Welcome, Steve. Two questions for you. First, as you target a younger consumer for the Hanes brand, how are you thinking about use of marketing dollars? And do you think you need to increase your marketing budget? And then as a second question, I'd love to get your perspective on private label product in the Innerwear category and your view as a competitive threat or if it's not a competitive threat?",
+        "KG":"['gross margin']",
+        "Answer":"Sure. Thanks for the question. In terms of marketing spend, yes, I think we've underinvested in these brands, and I think we're going to have to find thoughtful ways to make sure that we are investing -- that the brands get the investment that they deserve over time. And it's something you have to stay on and you have to continue to do, and I'm not sure we've kind of met that threshold and that hurdle going forward. So we'll be looking holistically at how do we thoughtfully increase, probably not consistently across the portfolio, and I think it's just not all brands but pick our bets and lean in and make sure that we continue to develop those brands with the right demographics. Jumping to private label, whether I see private label as a threat. Absolutely, it's a threat. The challenge for us is what do we do about it. And when I -- when you think about my background, I've worked on both sides of the private label business. I've built private label, and I worked in branded companies before, so a pretty good feel for what it takes to compete on both sides. But when you think about private label on the retailer side, they want and expect brands like Hanes that we have to drive traffic to their store. That's our responsibility as a brand. So we need to make sure that the brands are -- they're in demand, they're relevant, we've got the right innovation and that consumers are seeking them out. And when consumers are seeking your brand, they rise up in the importance for retail over time. So I think when you look at the brands this company has, when you look at the capabilities that we have from an innovation and from a supply chain perspective, we should be able to compete very well, build our brands, deliver the right quality and the innovation at a pace that's needed to win against private label. And it doesn't mean private label is going away because it's not. It serves a purpose for the retailer. But well positioned brands that are running appropriately and are valued by the retailer should be able to compete extremely well.",
+        "Answer(len)":372,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Thank you for taking my question. Welcome, Steve. Two questions for you. First, as you target a younger consumer for the Hanes brand, how are you thinking about use of marketing dollars? And do you think you need to increase your marketing budget? And then as a second question, I'd love to get your perspective on private label product in the Innerwear category and your view as a competitive threat or if it's not a competitive threat?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions. Regarding our marketing efforts for the Hanes brand, we recognize the importance of reaching a younger consumer base. We aim to engage with them through various channels, including social media, digital advertising, and strategic partnerships. While we continuously evaluate the effectiveness of our marketing initiatives, we believe that increasing our marketing budget is essential to connect with this target audience and drive brand awareness.\n\nAs for private label products in the Innerwear category, we do not perceive them as a significant competitive threat. Private label products often lack the brand recognition and customer loyalty associated with established brands like Hanes. Additionally, our focus on innovation, quality, and comfort sets us apart from private label offerings. We believe that our commitment to delivering superior products and customer satisfaction will continue to differentiate us in the market.",
+        "Response Without KG(len)":140,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Thank you for taking my question. Welcome, Steve. Two questions for you. First, as you target a younger consumer for the Hanes brand, how are you thinking about use of marketing dollars? And do you think you need to increase your marketing budget? And then as a second question, I'd love to get your perspective on private label product in the Innerwear category and your view as a competitive threat or if it's not a competitive threat?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our marketing strategy for reaching a younger consumer base for the Hanes brand, we are exploring various options to optimize our marketing budget and enhance its effectiveness. We recognize the need to allocate our marketing dollars judiciously and efficiently to achieve maximum impact. In terms of the Innerwear category, we acknowledge the presence of private label products and view them as potential competitors. However, we believe that Hanes' strong brand recognition, quality products, and established customer loyalty provide us with a competitive edge. We are committed to maintaining our leadership position through continuous innovation, consumer-centricity, and strategic marketing initiatives.",
+        "Response With KG(len)":100,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "private label"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "private label"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

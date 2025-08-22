@@ -1,0 +1,136 @@
+{
+  "FE_q3_2020.txt": {
+    "0": {
+      "question": "Hey, good morning, team. Thanks for the time. I hope you're all hanging in there. I wanted to -- just picking up on the earning side of the equation here, if we can. Can you more expose the ability, the puts and takes here in terms of the balance sheet latitude, as well as the earnings trajectory outlook? Just -- so, if I hear you right, for instance, it sounds like there is some cost levers, one. Two, it sounds like the decoupling piece could be about $0.10 from $2.50 to $2.60 give or take. And then third, I'm curious if there is anything else in terms of potential impacts, if you can address it from a credit ratings change, on future financing assumptions you baked into the plan as well, if there is anything else?",
+      "answer": [
+        "Julien, that's a lot there. I mean, let me see if I can kind of address it. We're taking these steps to preserve balance sheet flexibility, that's -- I mean, we're in an uncertain period of time. This thing has to play out over a period of months, maybe into next year. And we think it's just prudent to take these steps to cut back on some capex, to maybe look at some operating expense reductions, so we can have some flexibility if something bad goes our way.\nI would say the decoupling mechanism is only about $0.04 or $0.05, not the $0.10 that you mentioned. So, I think in the grand scheme of things, that would be something that we would overcome in a year.",
+        "Yes. Julien, this is Steve. I would just add, in my prepared comments, we talked about reaffirming our business plan and it's very strong and it's very robust. In terms of confirming our CAGR for EPS through 2023, our plan remains unchanged at this point. I think what you're also seeing with our most recent quarter result, you're seeing the resiliency of that business plan that we've talked about before. So, I think that speaks very strongly for our company and for the potential next few -- well, the potential next year or two, of some level of uncertainty here.\nWe're not only sticking with that base business plan, but as we announced today, we are moving the Allegheny assets into formulaic rates from a transmission standpoint. And at that point, once that's concluded, you're going to see our transmission system 100% on formulaic rates moving ahead. So once again, it takes the strength that we have in our transmission program and it even deepens it more. So, that's the perspective that I would bring to it.",
+        "And Julien, this is Jon. I think you had a question on just financing costs. As you think about the ratings that we have today, we are still investment grade with all the rating agencies except for S&P, and that's at FirstEnergy HoldCo, and then FirstEnergy Transmission. The majority of our financings over the next few years are going to be at our subsidiaries, which have investment grade credit rating. So, I don't see that being too much of a challenge. We do have some holding company debt that comes to due in '22 and '23, but we'll be able to manage through that."
+      ],
+      "KG_terms": [
+        "cash flow",
+        "marketable securities",
+        "net interest income",
+        "net debt",
+        "book value",
+        "cash equivalents",
+        "short-term investments",
+        "operating activities",
+        "capital markets",
+        "credit facility",
+        "net cash",
+        "interest expense",
+        "share repurchase",
+        "deferred revenue",
+        "pro forma",
+        "debt-to-capital ratio",
+        "net interest margin",
+        "unrestricted cash",
+        "net debt-to-ebitda ratio",
+        "adjusted ebitda",
+        "foreign exchange",
+        "tax credit",
+        "credit rating",
+        "first mortgage",
+        "long-term debt",
+        "corporate finance",
+        "top line",
+        "unsecured debt",
+        "efficiency ratio",
+        "run rate",
+        "interest rate",
+        "tier 1 capital",
+        "funded debt",
+        "liquidity ratio",
+        "purchase price",
+        "level 3 assets",
+        "net premiums written",
+        "level 3",
+        "revolving credit",
+        "net interest revenue"
+      ],
+      "question_terms": [
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "investment grade",
+        "holding company",
+        "credit rating"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "investment grade",
+        "holding company",
+        "credit rating"
+      ]
+    },
+    "1": {
+      "question": "Hey, guys. Thank you for taking my question. First one is probably for Jon, which is, I'm trying to think about the accounting of the JCPL rate case. Can you walk us through the earnings impact of the rate increase versus the cash flow impact? I understand there are probably difference given the amortization of the reg liability. But just, does the rate increase not really impact earnings next year? Does it not really impact cash flow next year or does it not impact both?",
+      "answer": [
+        "It does not impact cash flow next year, but it will impact earnings next year because you will implement the base rate increase beginning January of '21, but that will be offset by our amortization of a regulatory liability. So, customers will not see the increase, but FirstEnergy will receive the earnings."
+      ],
+      "KG_terms": [
+        "net debt",
+        "share repurchase",
+        "balance sheet",
+        "marketable securities",
+        "operating activities",
+        "short-term investments",
+        "cash equivalents",
+        "net cash",
+        "leverage ratio",
+        "invested capital",
+        "adjusted ebitda",
+        "capital investment",
+        "investment income",
+        "trailing 12 months",
+        "run rate",
+        "common stock",
+        "capital expenditure",
+        "term loan",
+        "long term",
+        "dividend rate",
+        "payout ratio",
+        "net proceeds",
+        "crude oil",
+        "tax rate",
+        "revolving credit",
+        "cash dividend",
+        "unrestricted cash",
+        "operating profit",
+        "restricted cash",
+        "holding company",
+        "loyalty program",
+        "long-term investments",
+        "bottom line",
+        "top line",
+        "income tax",
+        "tax planning",
+        "short-term debt",
+        "credit facility",
+        "reinvestment rate",
+        "total return",
+        "interest expense",
+        "u.s. treasury",
+        "liquidity ratio",
+        "gross profit",
+        "book value",
+        "dividend yield",
+        "short term",
+        "capital investments",
+        "stock repurchase",
+        "net leverage"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

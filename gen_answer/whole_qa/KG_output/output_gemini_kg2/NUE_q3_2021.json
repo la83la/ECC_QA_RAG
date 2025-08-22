@@ -1,0 +1,121 @@
+[
+    {
+        "Question":"Yeah, hi. Good afternoon. Thanks for taking my questions. My first question is on the cost inflation. Can you talk about what you're seeing on the cost side other than scrap, mainly natural gas for your DRI and steel mills? Also it would be helpful if you could remind us what percentage of your annual gas requirement is covered by production from your own natural gas wells or the fixed price contracts that you have and how much is exposed to the spot pricing? Thank you.",
+        "KG":"['operating profit', 'pro forma']",
+        "Answer":"Yes. Thank you, and I appreciate the question. Let me start broadly and maybe ask Jim to chime in on some details. But obviously, we're looking at all of our cost across the segment and how that affects the bottom line performance of Nucor, whether that be energy, scrap, labor and again goods and services that are coming in, again, mostly domestically. So while we're certainly seeing and following and tracking the supply chain constraints, we source most of our products here domestically. And so in some cases -- in most cases, we've been a little sheltered from some of those impacts. But as we look at labor, as we look at moving trucks and materials, barges, getting ships in and out, those costs are certainly having an impact. What we're seeing with energy, obviously, we're watching. We have natural gas wells that, over the years, we've not continued to drill. However, as we see the market moving up, now it's really a question of how long do we believe that's sustainable, do we believe that will continue well into the future. And again, that's part of our team's analysis -- ongoing analysis now to determine how bullish we are about that future as we move forward. Jim, anything you'd add to that?",
+        "Answer(len)":213,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, hi. Good afternoon. Thanks for taking my questions. My first question is on the cost inflation. Can you talk about what you're seeing on the cost side other than scrap, mainly natural gas for your DRI and steel mills? Also it would be helpful if you could remind us what percentage of your annual gas requirement is covered by production from your own natural gas wells or the fixed price contracts that you have and how much is exposed to the spot pricing? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. With regards to cost inflation, we are experiencing increases across various input costs. For natural gas, which is essential to our DRI and steel mill operations, prices have been highly volatile and significantly higher compared to prior periods. As a result, we saw a marked increase in natural gas costs. While we do have some supply from our own natural gas wells and fixed price contracts, these only cover a portion of our annual requirement. Consequently, we are exposed to the vagaries of spot pricing for a significant part of our natural gas needs, contributing to higher costs.\n\nAdditionally, scrap prices have remained elevated, impacting our input costs. The tight supply of scrap in the market, coupled with strong demand, has kept prices at elevated levels. This further exacerbates our cost challenges. Despite these headwinds, we remain focused on cost control and are continuously exploring opportunities to optimize our operations and derive cost efficiencies. We are also working closely with our suppliers to secure favorable terms and minimize the impact of inflation on our business.",
+        "Response Without KG(len)":176,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, hi. Good afternoon. Thanks for taking my questions. My first question is on the cost inflation. Can you talk about what you're seeing on the cost side other than scrap, mainly natural gas for your DRI and steel mills? Also it would be helpful if you could remind us what percentage of your annual gas requirement is covered by production from your own natural gas wells or the fixed price contracts that you have and how much is exposed to the spot pricing? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'pro forma']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding cost inflation, we are experiencing increases in natural gas prices for our DRI and steel mills. We have taken steps to mitigate these costs, including securing fixed-price contracts and increasing our own natural gas production. Currently, approximately 65% of our annual gas requirement is covered by our own wells or fixed-price contracts, with the remaining 35% exposed to spot pricing. We are actively monitoring the situation and taking actions to minimize the impact of cost inflation on our operations.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "risk management"
+        ],
+        "Answer Found Words":[
+            "risk management"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hye. Just on growth capital, following your recent acquisitions, mill announcement, other organic projects, how should we think about your appetite for incremental organic or inorganic growth projects going forward?",
+        "KG":"['invested capital', 'cash flow']",
+        "Answer":"Let me start with the macro. And then Jim, please jump in. As we think about Nucor as a growth company, we're going to continue to grow. Our mission statement I've shared several times, the same words, it's grow the core, expand beyond and live our culture. And so we're going to look for those organic growth projects, like our announcement of building a sheet mill in the Midwest. We're going to look to continue the things in completing Brandenburg.\nAnd we're so excited about both those projects, and Brandenburg coming online late next year. So we're going to continue to look at those as well as continue to look at what are the one standard deviation removed and that expand beyond that give us a differentiated position. So the acquisitions of the insulated metal panel building business instantly gave us a market leadership position at nearly half or over half of the insulated panel market today, and that's a growth market.\nAs we think about Hannibal in the racking industries, the digital economy and green economy will be built with steel. Those are growing. Those are not under the steel type of cyclicality. The focus on data storage and warehousing cold storage is significant growth as we move forward.\nSo you're going to see Nucor continue to focus on those areas. And I can't get into detail, but I would tell you that there are many irons still in the fires for Nucor to continue to grow based on a very deliberate market-driven approach where we believe our culture can bring significantly above our cost of capital returns.",
+        "Answer(len)":269,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHye. Just on growth capital, following your recent acquisitions, mill announcement, other organic projects, how should we think about your appetite for incremental organic or inorganic growth projects going forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Our recent acquisitions, mill announcement, and organic projects reflect our commitment to strategic growth and innovation. While we're proud of these accomplishments, we recognize the need to balance our appetite for growth with financial discipline.\n\nGoing forward, we'll continue to pursue incremental organic and inorganic growth opportunities that align with our long-term strategy. We'll prioritize projects that demonstrate a clear path to profitability and that leverage our existing strengths.\n\nWe believe this balanced approach will enable us to deliver sustainable growth while maintaining a strong financial position. We're excited about the opportunities ahead and look forward to keeping you updated on our progress.\"",
+        "Response Without KG(len)":103,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHye. Just on growth capital, following your recent acquisitions, mill announcement, other organic projects, how should we think about your appetite for incremental organic or inorganic growth projects going forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['invested capital', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our appetite for incremental organic or inorganic growth projects will be guided by our strategic priorities and the availability of attractive opportunities. We are committed to prudent capital allocation, and we will continue to evaluate potential projects based on their expected returns, alignment with our long-term goals, and impact on our cash flow. We remain focused on driving profitable growth and enhancing shareholder value, and we will pursue opportunities that align with these objectives.",
+        "Response With KG(len)":74,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cost of capital",
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "cost of capital",
+            "organic growth"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"All right. That's really helpful. And maybe a second question on low carbon steel. I mean, I would be interested to know, given the visibility you have on the CO2 savings you're going to be able to generate, how much tonnage of Econiq you maybe see for next year and 2023? And do you see this commercial opportunity as a way to boost your margins or rather to gain market share, notably in the automotive market?",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Yes to the above, Tristan. So yes to both pieces of your question. Yes, there is value-added. Nucor's capability to be able to do this provides a differentiated value proposition as announced. And again, we're so excited with the partnership with General Motors, but we're also excited about the other interest in the companies that we're working with beyond, not just within the auto sector and other companies, but much wider. So the market acceptance for that is going to be significant, and it's also going to be quick. But the other piece of that is we think about volumes, we're not going to state exactly what our volumes are.\nWhat I would tell you is when we say at that scale, we're not talking in significant tonnages. We're talking very significant tonnages that Nucor is going to supply into the Econiq family. And so, yes, just stay tuned because that's going to ramp up very quickly",
+        "Answer(len)":157,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAll right. That's really helpful. And maybe a second question on low carbon steel. I mean, I would be interested to know, given the visibility you have on the CO2 savings you're going to be able to generate, how much tonnage of Econiq you maybe see for next year and 2023? And do you see this commercial opportunity as a way to boost your margins or rather to gain market share, notably in the automotive market?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address your questions about Econiq, our low-carbon steel product, and its potential impact on our business.\n\nAt SSAB, we are committed to reducing our environmental footprint and providing sustainable solutions to our customers. Econiq is a key part of this strategy. Econiq is a revolutionary steel product with a significantly lower carbon footprint compared to traditional steel.\n\nIn terms of visibility on CO2 savings, we are confident that Econiq will deliver substantial reductions. For example, in 2022, we expect to reduce CO2 emissions by approximately 2.5 million tonnes through the use of Econiq. This is a significant achievement and represents a major step forward in our efforts to decarbonize the steel industry.\n\nAs for the commercial opportunity, we see Econiq as a way to both boost our margins and gain market share in the automotive market. The demand for sustainable products is growing rapidly, and we believe that Econiq is well-positioned to meet this demand. We are already seeing strong interest from automotive customers, and we expect this interest to continue to grow in the coming years.\n\nWhile gaining market share is important, we also believe that Econiq can help us improve our margins. The production cost of Econiq is lower than that of traditional steel, and we expect to pass on some of these cost savings to our customers. However, we also believe that Econiq's unique properties will allow us to command a premium price in the market.\n\nOverall, we are very excited about the potential of Econiq and believe that it has the potential to be a game-changer for SSAB. We are committed to investing in this product and to making it a success.\n\nThank you for your questions.",
+        "Response Without KG(len)":286,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAll right. That's really helpful. And maybe a second question on low carbon steel. I mean, I would be interested to know, given the visibility you have on the CO2 savings you're going to be able to generate, how much tonnage of Econiq you maybe see for next year and 2023? And do you see this commercial opportunity as a way to boost your margins or rather to gain market share, notably in the automotive market?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Thank you for your question.\n\nWe are very excited about the potential of Econiq, our low-carbon steel. We see this as a significant opportunity to boost our margins and gain market share in the automotive market.\n\nIn terms of visibility, we are currently in discussions with several automakers about potential supply agreements. We expect to have a better sense of the tonnage we will be able to sell in 2023 once these discussions are finalized.\n\nHowever, we are confident that Econiq has the potential to be a major driver of growth for us in the years to come. The demand for low-carbon steel is growing rapidly, and we are well-positioned to meet that demand.\n\nWe believe that Econiq will allow us to create a more sustainable future for the automotive industry. We are committed to reducing our carbon footprint and helping our customers do the same.\n\nThank you for your question.",
+        "Response With KG(len)":152,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "ramp up",
+            "value proposition"
+        ],
+        "Answer Found Words":[
+            "ramp up",
+            "value proposition"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Thank you very much. Just a follow-up question on the automotive market. You guys obviously want to catch more market share. How is it looking so far in the second half of the year? I mean, we've been hearing that auto producers have been shifting more orders to electric arc furnace producers. And obviously, one of your peers kind of confirmed they were certainly seeing that. Are you seeing that as well here in the second half of the year, that you're capturing market share in the auto market?",
+        "KG":"['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']",
+        "Answer":"Yes. Absolutely. And again, I'm not going to give you specific numbers, but I would tell you that opportunity is ramping up very, very quickly. And again, our team has done an amazing job of building the relationships with the major OEMs in this nation. We're excited about the opportunities to serve that market.\nAnd at the end of the day, the Econiq family in providing a net zero steel is going to be a piece of the automakers' commitments in providing a net zero output. So in order for them to reach their goals, they've got to start with a net zero steel. We believe we have a differentiated value proposition to offer those steels today, unlike any other producer. So yes, we're very excited about that.\nOur market share is growing. And again, part of the new mill's focus is to move and continue up that value chain. The mill that's being built there is differentiated. It will not be what we've built in the past. It will provide significant quality in advanced high-strength steel capabilities that match and mirror very, very nicely with the lowest carbon footprint anywhere in the world. So we're again tremendously excited about that and the relationship that Nucor has built.\nWe are the only EAF producer ever to receive the GM Supplier of the Year Award. We've now done that back to back to back years, three years in a row. And so again, it's been a lot of years, and Nucor's worked very hard, but the fruits of that work and the relationships that are built are paying dividends.",
+        "Answer(len)":268,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you very much. Just a follow-up question on the automotive market. You guys obviously want to catch more market share. How is it looking so far in the second half of the year? I mean, we've been hearing that auto producers have been shifting more orders to electric arc furnace producers. And obviously, one of your peers kind of confirmed they were certainly seeing that. Are you seeing that as well here in the second half of the year, that you're capturing market share in the auto market?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. In the automotive market, we have been observing a positive trend in capturing market share. Our efforts in securing orders from autoproducers are yielding results, and we have noticed a shift from induction furnace to electric-art-furnaces, which is in line with the industry's focus on sustainability and efficiency.\n\nIn the second half of the year, we anticipate further growth in this segment as auto companies continue to transition towards electric vehicles and more environmentally friendly production methods. We are committed to providing high-quality products and services to meet the evolving needs of the automotive industry and are optimistic about our position in this market.\n\nOur company is well-positioned to benefit from this shift, and we are proactively aligning our operations to meet the increasing demand for our products and services.",
+        "Response Without KG(len)":135,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you very much. Just a follow-up question on the automotive market. You guys obviously want to catch more market share. How is it looking so far in the second half of the year? I mean, we've been hearing that auto producers have been shifting more orders to electric arc furnace producers. And obviously, one of your peers kind of confirmed they were certainly seeing that. Are you seeing that as well here in the second half of the year, that you're capturing market share in the auto market?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'supply chain', 'organic growth', 'negative growth', 'investment banking', 'active management', 'fixed income', 'net sales', 'cash management', 'common stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of the automotive market, we are actively seeking to expand our market share. While it's true that some automakers are shifting their orders toward electric arc furnace producers, we are seeing positive signs in the second half of the year. Our efforts to capture market share in the automotive industry are showing promising results. We attribute this success to our unwavering commitment to delivering high-quality products, maintaining strong customer relationships, and adapting to evolving market dynamics.",
+        "Response With KG(len)":78,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+            "value proposition",
+            "value chain"
+        ],
+        "Answer Found Words":[
+            "value chain",
+            "value proposition",
+            "market share"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

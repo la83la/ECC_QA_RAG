@@ -1,0 +1,24 @@
+{
+  "AGO_q3_2021.txt": {
+    "0": {
+      "question": "Thanks. You answered the second part of my question as well. And then just lastly, when do you expect the Asset Management segment to report its first full year of operating profitability?",
+      "answer": [
+        "Well, as we said, we continue to make substantial progress. And honestly, the growth fee turn is going to be when we finally get rid of the legacy funds and the administrative expenses regarding how we have to administer those funds, and we hope that that will be done by the end of this year -- I'm sorry, the end of 2022."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "administrative expenses"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "administrative expenses"
+      ]
+    }
+  }
+}

@@ -1,0 +1,93 @@
+[
+    {
+        "Question":"Thanks, guys. On the buyback, it looks like you guys were in the market more active in the fourth quarter. I'd have to assume if you thought the stock was attractive, then you'd have to think it's significantly undervalued here. Will you be more aggressive in the market at these levels under your current authorization? And I guess, following on on that, will you consider using or leveraging the balance sheet to take advantage of the near term dislocation?",
+        "KG":"['fair value', 'net interest income', 'retained earnings', 'operating lease', 'current assets', 'long-term debt', 'net of tax', 'tax liability', 'real estate', 'net proceeds', 'interest expense', 'common stock', 'purchase price', 'net cash', 'term loan', 'book value', 'deferred tax liability', 'investment securities', 'tax expense', 'currency exchange', 'income tax', 'interest rate', 'foreign exchange', 'cash equivalents', 'commercial paper', 'revolving credit', 'third party', 'deferred revenue', 'total liabilities', 'federal funds', 'deferred tax asset', 'interest rate swap', 'non-controlling interest', 'net interest margin', 'present value', 'credit facility', 'notional value', 'cash advance', 'additional paid-in capital', 'comprehensive income', 'operating activities', 'current ratio', 'paid-in capital', 'efficiency ratio', 'marketable securities', 'short-term debt', 'accumulated depreciation', 'currency swap', 'transaction fees', 'noninterest expense', 'level 1', 'underwriting fees', 'advance payment', 'administrative expenses', 'pro forma', 'net debt', 'long term', 'investment income', \"stockholders' equity\", 'net investment', 'accrued interest', 'restricted cash', 'money market', 'net loss', 'income tax payable', 'fixed asset', 'non-interest income', 'goodwill impairment', 'bad debt', 'tax asset', 'alternative investment', 'term credit', 'minority partner', 'social security', 'capital leases', 'effective tax rate', 'financial statements', 'income statement', 'residual value', 'equity method', 'credit rating', 'net tangible assets', 'deferred income tax', 'tax rate', 'consumer credit', 'preferred stock', 'lease payments', 'unrealized loss', 'net sales', 'past due', 'market price', 'contingent liability', 'licensing agreement', 'tax benefit', 'investment grade', 'long-term investments', 'real property', 'liquidation preference', 'interest rate floor', 'earnest money', 'investment servicing', 'open market', 'intangible asset', 'federal funds rate']",
+        "Answer":"Well, answering the first -- the last part of your question, I think the capital structure strategy isn't going to change a lot. I don't -- I think we believe having a flexible capital structure that allows us to have the resources to pursue growth opportunities is probably more important even in the short term and we do have a lot of liquidity right now. So, I don't think that we would leverage up in a significant way to buy stock.\nOn the existing program, the existing program has about $415 million or so remaining authorization and we're going to continue to run that program the way we have, trying to buy at a significant discount to what we feel is intrinsic value constrained only by regulatory and other regulations that we have to -- disclosure and regulations we have to follow in the buyback. So clearly, right now, with the stock trading where it is, it's more attractive than it was.",
+        "Answer(len)":162,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks, guys. On the buyback, it looks like you guys were in the market more active in the fourth quarter. I'd have to assume if you thought the stock was attractive, then you'd have to think it's significantly undervalued here. Will you be more aggressive in the market at these levels under your current authorization? And I guess, following on on that, will you consider using or leveraging the balance sheet to take advantage of the near term dislocation?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In the fourth quarter, we were particularly active in the market with our buyback program. This was largely driven by the fact that we view our stock as significantly undervalued. Given the current market conditions, we expect to continue to be active with our buybacks under our existing authorization. Additionally, we are open to exploring various options to maximize the utilization of our balance sheet, including the possibility of leveraging it, if it presents a strategic opportunity that aligns with our long-term objectives. We believe that these actions demonstrate our unwavering commitment to creating sustainable value for our shareholders.",
+        "Response Without KG(len)":99,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks, guys. On the buyback, it looks like you guys were in the market more active in the fourth quarter. I'd have to assume if you thought the stock was attractive, then you'd have to think it's significantly undervalued here. Will you be more aggressive in the market at these levels under your current authorization? And I guess, following on on that, will you consider using or leveraging the balance sheet to take advantage of the near term dislocation?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'net interest income', 'retained earnings', 'operating lease', 'current assets', 'long-term debt', 'net of tax', 'tax liability', 'real estate', 'net proceeds', 'interest expense', 'common stock', 'purchase price', 'net cash', 'term loan', 'book value', 'deferred tax liability', 'investment securities', 'tax expense', 'currency exchange', 'income tax', 'interest rate', 'foreign exchange', 'cash equivalents', 'commercial paper', 'revolving credit', 'third party', 'deferred revenue', 'total liabilities', 'federal funds', 'deferred tax asset', 'interest rate swap', 'non-controlling interest', 'net interest margin', 'present value', 'credit facility', 'notional value', 'cash advance', 'additional paid-in capital', 'comprehensive income', 'operating activities', 'current ratio', 'paid-in capital', 'efficiency ratio', 'marketable securities', 'short-term debt', 'accumulated depreciation', 'currency swap', 'transaction fees', 'noninterest expense', 'level 1', 'underwriting fees', 'advance payment', 'administrative expenses', 'pro forma', 'net debt', 'long term', 'investment income', \"stockholders' equity\", 'net investment', 'accrued interest', 'restricted cash', 'money market', 'net loss', 'income tax payable', 'fixed asset', 'non-interest income', 'goodwill impairment', 'bad debt', 'tax asset', 'alternative investment', 'term credit', 'minority partner', 'social security', 'capital leases', 'effective tax rate', 'financial statements', 'income statement', 'residual value', 'equity method', 'credit rating', 'net tangible assets', 'deferred income tax', 'tax rate', 'consumer credit', 'preferred stock', 'lease payments', 'unrealized loss', 'net sales', 'past due', 'market price', 'contingent liability', 'licensing agreement', 'tax benefit', 'investment grade', 'long-term investments', 'real property', 'liquidation preference', 'interest rate floor', 'earnest money', 'investment servicing', 'open market', 'intangible asset', 'federal funds rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. In the fourth quarter, we increased our buyback activity as we saw the stock price as undervalued. We will continue to be opportunistic in our buyback approach, taking into account market conditions and our overall capital allocation strategy. As for leveraging the balance sheet, we will consider various options, including debt issuance, to capitalize on potential opportunities arising from short-term market dislocations. However, we remain committed to maintaining a strong financial position and preserving our investment-grade credit rating.",
+        "Response With KG(len)":83,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "stock trading",
+            "capital structure",
+            "short term",
+            "intrinsic value"
+        ],
+        "Answer Found Words":[
+            "stock trading",
+            "capital structure",
+            "short term",
+            "intrinsic value"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Okay. I guess my last question would be, based on your comments for 2020 investments moderating, should we then assume the investments in Q4 not a run rate for the entirety of 2020?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"I think we were talking about the level of increment in 2020. Obviously, as we said, we have investments in 2019 that are going to continue into 2020, because they were made during 2019. I'd say that the run rate -- the existing run rate isn't going to go down in the first quarter if that's what you're asking.",
+        "Answer(len)":59,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. I guess my last question would be, based on your comments for 2020 investments moderating, should we then assume the investments in Q4 not a run rate for the entirety of 2020?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, the investments we made in Q4 are not necessarily indicative of the run rate for the entirety of 2020. As we navigate through these uncertain times, we are taking a cautious approach in our investment strategy. While we remain committed to investing in key areas to drive long-term growth, we will be mindful of our spending and ensure it aligns with our strategic objectives. We will continuously assess our investment needs and adjust accordingly to ensure we are making prudent decisions that support our overall financial health and long-term success.",
+        "Response Without KG(len)":91,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. I guess my last question would be, based on your comments for 2020 investments moderating, should we then assume the investments in Q4 not a run rate for the entirety of 2020?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our investment levels in Q4 2019 were indeed higher than what we're anticipating for the whole of 2020. This moderation in investments is a strategic decision to optimize our cost structure while still maintaining our growth trajectory. However, it's important to note that these investments are still significant and will drive long-term value creation for our stakeholders.",
+        "Response With KG(len)":57,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you. I was wondering if you could provide a little bit more color on some of the operating expenses that are driving the 2020 guide. You mentioned developing new sources of revenue. So, I was wondering if you could give us a little more color on what those might be. And you also mentioned resetting the performance-based management incentive comp. Why does that increase costs in 2020 as well, maybe, especially given the stock's down quite a bit over the last 12 months? And then I got a quick follow-up. Thank you.",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"So the cost areas increasing in 2020 are around the production. Again, we talked about the fact that we now do the SmackDown events four days later. We're going to have the full year effect of that. We have higher costs related to some of the initiatives, and I think we did say -- in the third quarter, we talked about the increase in talent expense and that will roll over. There are considerations around new production, developing new content and there are some costs in for that as well.\nWhat was your second question?",
+        "Answer(len)":95,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. I was wondering if you could provide a little bit more color on some of the operating expenses that are driving the 2020 guide. You mentioned developing new sources of revenue. So, I was wondering if you could give us a little more color on what those might be. And you also mentioned resetting the performance-based management incentive comp. Why does that increase costs in 2020 as well, maybe, especially given the stock's down quite a bit over the last 12 months? And then I got a quick follow-up. Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Let me address your questions. Firstly, our operating expenses are projected to rise due to several factors. One is the ongoing investments in research and development, as we strive to enhance our product offerings and stay ahead of the competition. Additionally, we are expanding our sales and marketing efforts to reach a broader customer base and drive growth. We are also making strategic investments in our infrastructure to support our long-term growth plans. As for developing new revenue sources, we are exploring opportunities in adjacent markets and considering new product lines that complement our existing offerings. We believe these initiatives will contribute to our future success and long-term profitability.\n\nRegarding the performance-based management incentive compensation, the increase in costs reflects our commitment to rewarding our employees for their achievements and contributions to the company's success. While the stock's performance over the last 12 months has been challenging, we believe in the long-term potential of our business and want to ensure that our employees are appropriately compensated for their hard work and dedication. We believe this investment in our employees will drive improved performance and ultimately benefit our shareholders in the long run.",
+        "Response Without KG(len)":193,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. I was wondering if you could provide a little bit more color on some of the operating expenses that are driving the 2020 guide. You mentioned developing new sources of revenue. So, I was wondering if you could give us a little more color on what those might be. And you also mentioned resetting the performance-based management incentive comp. Why does that increase costs in 2020 as well, maybe, especially given the stock's down quite a bit over the last 12 months? And then I got a quick follow-up. Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Absolutely. Let's begin with the operating expenses and what's causing the 2020 guidance. As you know, we're investing heavily in our team and our infrastructure. We're also expanding our distribution channel and developing new markets, which requires additional resources.\n\nNow, regarding the new sources of revenue, we see opportunities in expanding our product portfolio and exploring new markets. We're also exploring strategic partnerships and collaborations to further diversify our revenue streams.\n\nLastly, the adjustment to our performance-based management incentive compensation is intended to align our employee incentives more closely with long-term shareholder value creation. While this may lead to some costs in the short term, we believe it's necessary to create a sustainable compensation structure that drives long-term success.\n\nI hope this provides you with more clarity on our operating expenses and strategies to drive revenue growth.",
+        "Response With KG(len)":137,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

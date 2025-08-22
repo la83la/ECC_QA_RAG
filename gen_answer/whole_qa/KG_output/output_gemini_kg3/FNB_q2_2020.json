@@ -1,0 +1,117 @@
+[
+    {
+        "Question":"Just on the -- a follow-up on credit. As you guys point out, if you look at the reserve ratio with the -- including the acquired book, it seems to hold up well versus where peers are. But if I drill down into categories, at first glance, it seems to be a bit -- a little bit thinner in some areas than I would have expected. So, I just wonder if you could give maybe a little bit more detail or color around, for example, the retail CRE book where I think reserves are still just under 1%?",
+        "KG":"['nominal value']",
+        "Answer":"Yeah. When you look at that portfolio, Frank, we displayed very few problem credits in that book. We feel very good about our sponsors across that portfolio. And we've really focused our underwriting in that book at higher cash flow streams and required debt service coverages over the last few years due to the fact that some of it is retail focused as we've thought. One of the things that we have in there is an extremely low level of delinquency today. Naturally, the situation is fluid, but the delinquency in that book is 60 basis points with very low levels of any rated credit at this point. So that book has been very nicely underwritten from our perspective.\nAnd as mentioned in my earlier comments, the LTVs across it are right at 65%, so we're well-positioned in that portfolio at this point. So, really feel good about it and working with those clients. What's happening at this point, we are seeing rental streams start to increase as the economy has opened up. We'll continue to keep an eye on that as we move forward. But hopefully we'll continue to see positive momentum there as we are.",
+        "Answer(len)":197,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJust on the -- a follow-up on credit. As you guys point out, if you look at the reserve ratio with the -- including the acquired book, it seems to hold up well versus where peers are. But if I drill down into categories, at first glance, it seems to be a bit -- a little bit thinner in some areas than I would have expected. So, I just wonder if you could give maybe a little bit more detail or color around, for example, the retail CRE book where I think reserves are still just under 1%?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let me provide more details on the credit situation and the reserve ratio. While our overall reserve ratio, including the acquired book, compares favorably to peers, there are some categories where the reserves may appear thinner upon closer examination.\n\nIn the case of the retail CRE book, where reserves stand just under 1%, it's crucial to consider the underlying credit quality of the assets. Our retail CRE portfolio consists primarily of well-located properties with strong tenants, resulting in a very low historical loss rate. This loss rate, coupled with our conservative underwriting standards, explains the relatively low reserve coverage in this category.\n\nIt's worth noting that the acquired book, which contributed to the overall reserve ratio, has a higher reserve coverage compared to our legacy portfolio. This reflects the higher risk profile of the acquired assets and our prudent approach to managing credit risk.\n\nFurthermore, we continuously monitor the performance of our loan portfolio and adjust our reserves as necessary. Our credit team actively evaluates the economic outlook, market trends, and individual borrower circumstances to ensure appropriate reserve levels.\n\nRest assured that we are committed to maintaining a strong credit risk profile and managing our reserves prudently. We believe our current reserve levels are adequate to cover potential losses and support the long-term stability of our balance sheet.",
+        "Response Without KG(len)":219,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJust on the -- a follow-up on credit. As you guys point out, if you look at the reserve ratio with the -- including the acquired book, it seems to hold up well versus where peers are. But if I drill down into categories, at first glance, it seems to be a bit -- a little bit thinner in some areas than I would have expected. So, I just wonder if you could give maybe a little bit more detail or color around, for example, the retail CRE book where I think reserves are still just under 1%?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['nominal value']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"When it comes to our retail CRE portfolio, we're aware that our reserve coverage ratio is currently at just under 1%. We recognize that this may seem like a thin coverage level compared to some industry peers. However, it's important to clarify that our reserve levels are determined through a rigorous and comprehensive analysis of various factors, including historical loss data, current market conditions, and our forward-looking projections. Our goal is to maintain a balance between adequate coverage and prudent capital allocation.",
+        "Response With KG(len)":82,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow",
+            "debt service"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "debt service"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Great. Thanks. And then, just a quick one on expenses, if I could. You guys gave some guide for what to expect in the third quarter. Do you -- is there -- if you could just give us a little bit of a puts and takes in terms of getting there from this quarter? I know you had the tax credit would have increased expenses this quarter. So, just trying to get a sense of, if I look at -- if I take up the COVID-related expense, I guess I'm at like $174 million for the expense base in the quarter. So, is that kind of where you're talking off of in terms of steady to slightly up number and is that a good run rate, maybe beyond 3Q, if you can give us any sense there? Thanks.",
+        "KG":"['income tax', 'tax rate', 'tax benefit', 'effective tax rate', 'tax expense', 'deferred tax asset', 'federal income', 'foreign tax credit', 'net cash', 'financial statements', 'income tax expense', 'adjusted ebitda', 'deferred income tax', 'operating income', 'tax liability', 'deferred tax liability', 'income tax benefit', 'luxury tax', 'noninterest expense', 'taxable income', 'gross margin', 'u.s. treasury', 'operating expense', 'purchase price', 'long-term liabilities', 'parent company', 'operating profit', 'current assets', 'net proceeds', 'withholding tax', 'interest expense', 'one-time charge', 'maturity date', 'income tax rate', 'deferred income tax asset', 'noncash charge', 'withholding tax credit', 'management fee', 'operating margin', 'tier 1 capital', 'expiration date', 'current liabilities', 'long-term debt', 'foreign exchange', 'other long-term liabilities', 'loss carryforward', 'other current liabilities', 'loan servicing', 'tax refund', 'non-interest income', 'tax return', 'unfavorable variance', 'net of escrow']",
+        "Answer":"Sure. Yeah. On the slide, we mentioned that we had the $4.1 million impairment and then going the other way, because you didn't see much movement in that other non-interest expense line item. We had lower business development, we had lower OREOs -- quarer for OREO. We had lower miscellaneous losses and miscellaneous, so they kind of net out. As you can see, it was 21.9% in the first quarter and 21.9% in the second quarter. So, when you look forward to the third quarter, I mean, the comments that I made in my prepared remarks kind of the mid-$170 millions. I'd say, kind of somewhere between $175 million, $177 million-ish or so. There's -- that includes commissions on mortgage activity, which has been very heavy. So that comes through to that line item and you'll see some of that come through in the third quarter.\nSo, I mean, it's really right around -- I think last quarter I used like $178 million. I think we'd be south of that. We came in at $176 million kind of on a total basis, $174 million like you said. So, it's somewhere around there, Frank, $175 million to $177 million, I kind of use as a run rate for the third quarter. From the fourth quarter, we're not really giving any other direction there, but there's nothing unusual on the horizon that will hit that.",
+        "Answer(len)":233,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks. And then, just a quick one on expenses, if I could. You guys gave some guide for what to expect in the third quarter. Do you -- is there -- if you could just give us a little bit of a puts and takes in terms of getting there from this quarter? I know you had the tax credit would have increased expenses this quarter. So, just trying to get a sense of, if I look at -- if I take up the COVID-related expense, I guess I'm at like $174 million for the expense base in the quarter. So, is that kind of where you're talking off of in terms of steady to slightly up number and is that a good run rate, maybe beyond 3Q, if you can give us any sense there? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. As we mentioned in our prepared remarks, we do expect our expenses to increase slightly in Q3 relative to Q2. There are a few factors driving this. First, we've seen an increase in certain costs, such as travel and entertainment, as we've resumed more in-person activities. Second, we're continuing to invest in our business, both in terms of our people and our technology. Q2 expenses did benefit from a non-recurring tax credit. Excluding this credit, our expenses were up about 3% sequentially. We expect to see a similar level of increase in Q3. Looking beyond Q3, we believe that our expense base is generally in line with where we need to be given our current business mix and growth trajectory. However, we will continue to monitor our costs closely and make adjustments as needed.",
+        "Response Without KG(len)":135,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks. And then, just a quick one on expenses, if I could. You guys gave some guide for what to expect in the third quarter. Do you -- is there -- if you could just give us a little bit of a puts and takes in terms of getting there from this quarter? I know you had the tax credit would have increased expenses this quarter. So, just trying to get a sense of, if I look at -- if I take up the COVID-related expense, I guess I'm at like $174 million for the expense base in the quarter. So, is that kind of where you're talking off of in terms of steady to slightly up number and is that a good run rate, maybe beyond 3Q, if you can give us any sense there? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['income tax', 'tax rate', 'tax benefit', 'effective tax rate', 'tax expense', 'deferred tax asset', 'federal income', 'foreign tax credit', 'net cash', 'financial statements', 'income tax expense', 'adjusted ebitda', 'deferred income tax', 'operating income', 'tax liability', 'deferred tax liability', 'income tax benefit', 'luxury tax', 'noninterest expense', 'taxable income', 'gross margin', 'u.s. treasury', 'operating expense', 'purchase price', 'long-term liabilities', 'parent company', 'operating profit', 'current assets', 'net proceeds', 'withholding tax', 'interest expense', 'one-time charge', 'maturity date', 'income tax rate', 'deferred income tax asset', 'noncash charge', 'withholding tax credit', 'management fee', 'operating margin', 'tier 1 capital', 'expiration date', 'current liabilities', 'long-term debt', 'foreign exchange', 'other long-term liabilities', 'loss carryforward', 'other current liabilities', 'loan servicing', 'tax refund', 'non-interest income', 'tax return', 'unfavorable variance', 'net of escrow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding expenses, in Q3, there will be a slight increase from Q2. In Q2, we had a tax credit that boosted expenses. Excluding COVID-related costs, the expense base for Q2 was roughly $174 million. This figure serves as the foundation for our projection of a stable to marginally higher expense level in Q3. Beyond Q3, it's challenging to predict an exact run rate, but this provides a reasonable estimate for the time being.",
+        "Response With KG(len)":74,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+            "interest expense"
+        ],
+        "Answer Found Words":[
+            "run rate",
+            "interest expense"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. All right. And then I guess maybe switching gears to PPP. Just given the cost of servicing the PPP loans and some of the -- I guess the longer time line of working through forgiveness. Have you all considered, selling these loans to a third party like we've seen some smaller banks do?",
+        "KG":"['purchase price', 'real estate', 'net proceeds', 'common stock', 'fair value', 'excise tax', 'net cash', 'gross margin', 'net sales', 'credit facility', 'operating income', 'retained earnings', 'interest rate', 'offering price', 'transaction costs', 'cost of revenue', 'escrow agent', 'operating lease', 'balance sheet', 'operating expense', 'administrative expenses', 'market value', 'interest expense', 'net of tax', 'revenue recognition', 'liquidation preference', 'first mortgage', 'performance bond', 'operating cost', 'share repurchase', 'noninterest expense', 'interest rate risk', 'discontinued operations', 'loan commitment', 'par value', 'preferred stock', 'private placement', 'intangible asset', 'promissory note', 'public company', 'pension plan', 'long-term assets', 'operating ebitda']",
+        "Answer":"I mean we've received calls on that and the people who want to buy it want to kind of get all the income for free. So it really doesn't work. I mean, we've looked at it. For us, we think it's better to keep it on the balance sheet, just given the price points that people are talking about.",
+        "Answer(len)":59,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. All right. And then I guess maybe switching gears to PPP. Just given the cost of servicing the PPP loans and some of the -- I guess the longer time line of working through forgiveness. Have you all considered, selling these loans to a third party like we've seen some smaller banks do?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's consider the question of selling PPP loans to a third party.\n\nWhile it's true that servicing PPP loans can be costly and time-consuming, we believe that holding onto these loans is the best course of action for our company. Selling the loans would mean giving up the potential upside of loan forgiveness and potentially losing control over the servicing process. We are committed to working with our customers to help them through the forgiveness process and believe that we can better serve their needs by retaining ownership of the loans.\n\nAdditionally, selling the loans would likely result in a loss for our company, as we would have to sell them at a discount to market value. This would negatively impact our financial results and could potentially harm our reputation.\n\nTherefore, we have decided not to sell our PPP loans to a third party and will continue to work with our customers to help them through the forgiveness process. We believe that this is the best way to serve our customers and protect the interests of our company.",
+        "Response Without KG(len)":179,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. All right. And then I guess maybe switching gears to PPP. Just given the cost of servicing the PPP loans and some of the -- I guess the longer time line of working through forgiveness. Have you all considered, selling these loans to a third party like we've seen some smaller banks do?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['purchase price', 'real estate', 'net proceeds', 'common stock', 'fair value', 'excise tax', 'net cash', 'gross margin', 'net sales', 'credit facility', 'operating income', 'retained earnings', 'interest rate', 'offering price', 'transaction costs', 'cost of revenue', 'escrow agent', 'operating lease', 'balance sheet', 'operating expense', 'administrative expenses', 'market value', 'interest expense', 'net of tax', 'revenue recognition', 'liquidation preference', 'first mortgage', 'performance bond', 'operating cost', 'share repurchase', 'noninterest expense', 'interest rate risk', 'discontinued operations', 'loan commitment', 'par value', 'preferred stock', 'private placement', 'intangible asset', 'promissory note', 'public company', 'pension plan', 'long-term assets', 'operating ebitda']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"With respect to PPP, we recognize the implications of servicing these loans and their extended forgiveness timeline. While other smaller banks have considered selling their PPP loans to third parties, we are evaluating various options to determine the best course of action for our institution. This includes assessing the potential benefits and risks associated with selling the loans, as well as exploring alternative strategies to manage the associated costs and streamline the forgiveness process. We remain committed to supporting our customers and contributing to the economic recovery.",
+        "Response With KG(len)":87,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And then on the -- just going back to the margin. Liquidity you had a pretty significant increase in cash $370 million or so. I just wanted to understand how much of that was driven by PPP, if any? And sort of what you expect for cash balances moving forward?",
+        "KG":"['credit facility', 'interest expense']",
+        "Answer":"Yes. The influx of the deposits that we had, which exceeded the loans and loan to deposit ratio coming down to 92% kind of captures all of that. As Vince mentioned in his remarks, we went from having overnight borrowings to investing a few hundred million that he mentioned in there, which really isn't that being on our balance sheet and kind of as you sit here today, that's running at about zero. So as deposits at some point we'll get utilized that number will kind of flex up and down as that happens.\nAnd then in the meantime, the PPP is such a big driver to the numbers. We continue to add new relationships and new talents and gaining the business and to Vince's point, 25% of the PPP customers were prospects. So they were not customers. So that's a pool of clients that we're going to be actively...",
+        "Answer(len)":150,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then on the -- just going back to the margin. Liquidity you had a pretty significant increase in cash $370 million or so. I just wanted to understand how much of that was driven by PPP, if any? And sort of what you expect for cash balances moving forward?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address that. The increase in cash was primarily driven by the receipt of proceeds from the Paycheck Protection Program (PPP) loan, which contributed approximately $250 million. The remaining increase is mainly attributable to strong collections and disciplined expense management. Moving forward, we expect our cash balances to fluctuate based on various factors such as the timing of customer payments, investments, and operational requirements. However, we remain committed to maintaining a healthy cash position to support our business operations and strategic initiatives.",
+        "Response Without KG(len)":86,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then on the -- just going back to the margin. Liquidity you had a pretty significant increase in cash $370 million or so. I just wanted to understand how much of that was driven by PPP, if any? And sort of what you expect for cash balances moving forward?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I don't have information on PPP funds specifically, I can share that our cash balance increased significantly due to a combination of factors, including strong operational performance and prudent financial management. We expect to maintain healthy cash balances moving forward to support our ongoing operations and strategic initiatives.",
+        "Response With KG(len)":49,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

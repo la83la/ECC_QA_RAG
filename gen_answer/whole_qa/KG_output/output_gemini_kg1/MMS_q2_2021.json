@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Okay. Yes, that makes sense. And then I just want to ask about a capital allocation question. You guys had talked about your pro forma leverage. What's your view on deleveraging? Is that going to be a main priority? Are you comfortable letting EBITDA grow into it? Or what's your priority there?",
+        "KG":"['interest rate', 'net debt', 'price target', 'adjusted ebitda', 'dividend yield']",
+        "Answer":"Yes, Don, it's Rick. I'm sorry, Brendan, it's Rick. Yes, these are two respected companies that we want to do a very good job on with integration. This integration is going to take us a while, I think say at least two quarters to really get it done. We have good free cash flow each quarter. And I would say that we will pause significant M&A, get the integration done right, and have our debt paid down below 2.5 times. That is really our aim is to keep our leverage below 2.5 times. We're starting off at an area of 2.7 times that we're comfortable with, but I think overall, over the long term, staying below 2.5 times would be our aim.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Yes, that makes sense. And then I just want to ask about a capital allocation question. You guys had talked about your pro forma leverage. What's your view on deleveraging? Is that going to be a main priority? Are you comfortable letting EBITDA grow into it? Or what's your priority there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. We are committed to maintaining a strong balance sheet and managing our debt levels responsibly. While deleveraging is an important consideration, our primary focus is on driving EBITDA growth. We believe that by investing in our business and executing on our strategic initiatives, we can generate strong cash flows and reduce our leverage ratio over time. We are comfortable with our current leverage profile and believe that it provides us with the flexibility to pursue our growth objectives. We will continue to monitor our capital structure and make adjustments as needed to maintain a healthy financial position.",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Yes, that makes sense. And then I just want to ask about a capital allocation question. You guys had talked about your pro forma leverage. What's your view on deleveraging? Is that going to be a main priority? Are you comfortable letting EBITDA grow into it? Or what's your priority there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest rate', 'net debt', 'price target', 'adjusted ebitda', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding capital allocation, our priority is to maintain a balanced approach. While we're committed to reducing our leverage over time, we also recognize the importance of investing in our business to drive long-term growth. We believe that our pro forma leverage is appropriate given our current financial position and growth prospects. We're comfortable letting EBITDA grow into this leverage, allowing us to maintain financial flexibility and pursue strategic opportunities as they arise. We'll continue to monitor our leverage and make adjustments as needed to ensure we strike the right balance between deleveraging and investing for growth.",
+        "Response With KG(len)":96,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow",
+            "long term"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "long term"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Great. Yes, one question I meant to ask, I appreciate your time here. In the Federal Services segment, you mentioned that the addition of VES would sort of create a close to 10% margin I guess for the full year if you include that. That looks like you're signaling a fairly large step-up in operating margin, I guess, in the fiscal, in the September quarter. So I guess as we go into next year, can we think about like what -- can you help us think about what a normalized pro forma operating margin would be for the Federal Services with the higher-margin VES business? I'm thinking that's a pretty material change for next year.",
+        "KG":"['interest rate', 'net debt', 'operating income', 'price target', 'adjusted ebitda', 'dividend yield', 'tax rate', 'operating profit']",
+        "Answer":"Yes, Don. Yes, I do think that as we look forward, that should be able to give us a 10% or better operating income margin. I would say that you have to always recall that we have a large cost reimbursement style contract in that 1-800-Medicare contract that carries a lower margin. But yes, we should have higher margins from both Attain and VES, and some of our legacy work has also been somewhat tamped down by the pandemic and that should come back. So we should have 10% plus operating income margins in U.S. Federal in fiscal year 2022.",
+        "Answer(len)":100,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Yes, one question I meant to ask, I appreciate your time here. In the Federal Services segment, you mentioned that the addition of VES would sort of create a close to 10% margin I guess for the full year if you include that. That looks like you're signaling a fairly large step-up in operating margin, I guess, in the fiscal, in the September quarter. So I guess as we go into next year, can we think about like what -- can you help us think about what a normalized pro forma operating margin would be for the Federal Services with the higher-margin VES business? I'm thinking that's a pretty material change for next year.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"As we integrate VES into our Federal Services segment, we aim to achieve a normalized pro forma operating margin that reflects the combined strength of our businesses. While the addition of VES will undoubtedly have a positive impact, it's essential to consider several factors that will influence our overall margin performance. Firstly, we expect some initial costs and expenses associated with the integration process. Secondly, the timing of contract awards and project ramp-up will also play a role in determining our margin trajectory.\n\nThat being said, we are confident that the long-term benefits of this acquisition will be substantial. VES brings a strong track record of profitability and a complementary suite of services that will enhance our offerings to government clients. By leveraging our combined expertise and resources, we can optimize our operations and deliver even greater value to our customers.\n\nWhile it's challenging to provide a precise figure for our normalized pro forma operating margin at this stage, we anticipate it to be higher than our current margin profile. We will continue to execute our strategic initiatives and focus on operational efficiency to drive margin improvement over time. We remain committed to delivering profitable growth and enhancing shareholder value.\n\nAs we move forward, we will provide regular updates on our progress and share more insights into our margin performance. We appreciate your continued interest in our company, and we look forward to building a successful future together.",
+        "Response Without KG(len)":238,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Yes, one question I meant to ask, I appreciate your time here. In the Federal Services segment, you mentioned that the addition of VES would sort of create a close to 10% margin I guess for the full year if you include that. That looks like you're signaling a fairly large step-up in operating margin, I guess, in the fiscal, in the September quarter. So I guess as we go into next year, can we think about like what -- can you help us think about what a normalized pro forma operating margin would be for the Federal Services with the higher-margin VES business? I'm thinking that's a pretty material change for next year.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest rate', 'net debt', 'operating income', 'price target', 'adjusted ebitda', 'dividend yield', 'tax rate', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can help you think about what a normalized pro forma operating margin would be for the Federal Services with the higher-margin VES business.\n\nThe addition of VES is expected to significantly improve the operating margin of our Federal Services segment. We anticipate that the combined segment will achieve an operating margin close to 10% for the full year, assuming the acquisition is completed.\n\nLooking ahead to next year, it's important to consider a normalized pro forma operating margin that reflects the full impact of VES. While we expect margins to improve, we need to factor in potential integration costs and other adjustments related to the acquisition.\n\nAt this stage, I can't provide a specific normalized pro forma operating margin for the combined segment. However, we'll provide more detailed guidance on this matter as we progress through the integration process and gain a clearer understanding of the combined entity's financial performance.\n\nWe believe that the acquisition of VES is a strategic move that will enhance our capabilities in the federal services market and position us for long-term growth. We remain committed to delivering value to our shareholders and will continue to provide updates on our progress as we integrate VES into our operations.",
+        "Response With KG(len)":204,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "operating income"
+        ],
+        "Answer Found Words":[
+            "operating income"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

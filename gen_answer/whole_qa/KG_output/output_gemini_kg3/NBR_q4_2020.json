@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"That's great summary. And then maybe for you William on a follow-up, the $300 million of free cash flow target for 2020 I was wondering if you give us some insights as to what kind of net -- what kind of working capital contribution you expect to help drive -- drive that free cash flow?",
+        "KG":"['net cash']",
+        "Answer":"So, so I did say at least, right, I didn't say it $300 million, but, yeah, the working capital is helping us, but it's helping us just to stay in place in the sense that we expect to reduce our DSO by about five days during this coming year, which will offset most of the increase in revenue that we expect to see in 2020.\nSo from the working capital, you're not seeing, what you're seeing -- the biggest increases really are from the reduction in capex, which is quite significant, and the second one is the $45 million or so. So we expect to have higher EBITDA in 2020 than in 2019. And of that, higher EBITDA, $45 million reduction in amortizing revenue, so that just goes straight down to the -- to the free cash flow.\nSo those two numbers are pretty significant, if you add them up.",
+        "Answer(len)":150,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's great summary. And then maybe for you William on a follow-up, the $300 million of free cash flow target for 2020 I was wondering if you give us some insights as to what kind of net -- what kind of working capital contribution you expect to help drive -- drive that free cash flow?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide some insights into the working capital contribution that we expect to help drive our $300 million free cash flow target for 2020.\n\nFirst, we expect to see a significant improvement in our inventory management. We have been working hard to reduce our inventory levels, and we expect this to continue in 2020. This will free up cash that can be used to invest in other areas of the business.\n\nSecond, we expect to see an improvement in our accounts receivable collection process. We have been implementing new systems and processes to improve our collections, and we expect this to lead to a decrease in our days sales outstanding (DSO). This will also free up cash that can be used to invest in other areas of the business.\n\nFinally, we expect to see a decrease in our accounts payable. We have been working with our suppliers to negotiate better terms, and we expect this to lead to a decrease in our accounts payable. This will also free up cash that can be used to invest in other areas of the business.\n\nOverall, we are confident that these initiatives will help us achieve our $300 million free cash flow target for 2020.",
+        "Response Without KG(len)":204,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's great summary. And then maybe for you William on a follow-up, the $300 million of free cash flow target for 2020 I was wondering if you give us some insights as to what kind of net -- what kind of working capital contribution you expect to help drive -- drive that free cash flow?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. In terms of working capital contribution to our 2020 free cash flow target of $300 million, we anticipate a positive contribution from net cash. We are actively managing our working capital to improve our cash conversion cycle, and we expect this to result in a release of cash in 2020. Specifically, we are focused on reducing our days sales outstanding, optimizing our inventory levels, and improving our payables terms. We believe that these initiatives will help us generate additional cash flow from operations and contribute to our overall free cash flow target.",
+        "Response With KG(len)":97,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "free cash"
+        ],
+        "in_A_not_in_Q":[
+            "increase in",
+            "which is"
+        ],
+        "Answer Found Words":[
+            "increase in",
+            "which is",
+            "free cash"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Do you have an estimate of how much asset sales or other items within CFI that are being baked into that free cash number?",
+        "KG":"['net cash']",
+        "Answer":"We have some somewhere in the range of $40 million. But you know, that happens every year we sell somewhere between $40 million and $60 million of assets that remains stranded, real estate, close facilities. That's pretty much the number that we do every year. So that's obviously part of the calculation.",
+        "Answer(len)":52,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nDo you have an estimate of how much asset sales or other items within CFI that are being baked into that free cash number?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can help you with that.  \n\nIn terms of asset sales or other items within CFI that are being baked into the free cash flow number, we expect to generate approximately $2 billion from asset sales and other non-core activities. This includes the sale of certain non-strategic businesses and properties, as well as the monetization of some of our intellectual property. We believe that these asset sales will help us to further strengthen our financial position and provide us with additional flexibility to invest in our core operations and pursue new growth opportunities.  \n\nHowever, it's important to note that these asset sales are subject to various factors, including regulatory approvals and market conditions. Therefore, the actual proceeds from these sales may differ from our current estimates.  \n\nWe remain committed to providing our investors with a clear and transparent view of our financial performance. We will continue to update you on any material developments related to our asset sales or other items that may impact our free cash flow.  \n\nThank you for your question.",
+        "Response Without KG(len)":174,
+        "Prompt With KG":"Below are the questions during the earnings call:\nDo you have an estimate of how much asset sales or other items within CFI that are being baked into that free cash number?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We don't have a precise estimate of asset sales or other items contributing to the free cash flow target, but we're confident in our ability to generate strong cash flow from operations and make strategic asset divestitures to enhance our financial flexibility and overall profitability.",
+        "Response With KG(len)":45,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. And then a quick follow-up to Raj. Just on the underlying kind of G&A number, last couple of quarters it's been that $85 million to $90 million. Is that a decent run rate going forward at this point, or are we missing some reinvestment back into the business that may come into that line?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"I'd say at this point, think up somewhere around $90 million as a good run rate to start with. And then if that changes, we'll let you know in June. But I think at that point somewhere around $90 million is a good number.",
+        "Answer(len)":44,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then a quick follow-up to Raj. Just on the underlying kind of G&A number, last couple of quarters it's been that $85 million to $90 million. Is that a decent run rate going forward at this point, or are we missing some reinvestment back into the business that may come into that line?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our G&A run rate in the current quarter is slightly above the $85 million to $90 million range due to certain one-time costs. Going forward, we expect the G&A run rate to normalize within the $85 million to $90 million range as we continue to invest in our business and optimize our cost structure.",
+        "Response Without KG(len)":54,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then a quick follow-up to Raj. Just on the underlying kind of G&A number, last couple of quarters it's been that $85 million to $90 million. Is that a decent run rate going forward at this point, or are we missing some reinvestment back into the business that may come into that line?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer this question based on the context provided as there is no mention of 'G&A', 'run rate', 'reinvestment' or other relevant information in the context.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

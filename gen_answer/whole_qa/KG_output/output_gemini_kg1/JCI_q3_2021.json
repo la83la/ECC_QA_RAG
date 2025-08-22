@@ -1,0 +1,116 @@
+[
+    {
+        "Question":"So first question on supply chain. George, any revenue or orders, for that matter, that got pushed out as a function of what's going on in the market? And then on the kind of bottlenecks that you guys see, does field labor become an issue as we go through '22?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes. Let me start with the first question there. When you look at what we've done here in the last year, given all of the volatility, I would say that our team is operating at top quartile, that we have been able to navigate and be able to stay ahead of the disruption. We've been working closely with our suppliers. We're working closely with our customers. And ultimately, we've been able to deliver on our commitments. And so we're going to stay proactive. We're going to continue to work it.\nWith that all being said, we do believe that, in the quarter, that there was probably an impact of about 1% to 2% on top line as a result of the shortages that hindered our ability to be able to convert all that we could have. But the team, overall, has done a great job working with our suppliers to be able to mitigate the impact and ultimately secure the critical materials. Now as it relates to labor, because of our growth rates and the like, we have had a program management team globally to make sure that we're positioning ourselves to get all of the critical talent that's going to be required to support the growth strategies that we laid out during the Investor Day, which we feel very good about.\nAnd so we have been able to stay ahead of the curve in being able to bring on, whether it be the skilled technicians, the technical capability that we need to support OpenBlue, all of the different capabilities to be able to produce. Now with some of the demand, we have been -- we talked a little bit about the accelerated demand in unitary residential and as well as rooftops, we've had -- we've been stretched with capacity.\nThat being said, we have been bringing on new capacity. We just brought on some additional capacity here in the last month, which will help improve our abilities there. But overall, I feel very good, given the volatility and our ability to be able to attract and retain the talent we need, and ultimately work with our suppliers and work with our customers and try to mitigate the impact that we're seeing, both in orders as well as our ability to fulfill because of shortages.",
+        "Answer(len)":385,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo first question on supply chain. George, any revenue or orders, for that matter, that got pushed out as a function of what's going on in the market? And then on the kind of bottlenecks that you guys see, does field labor become an issue as we go through '22?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, I can address the supply chain-related questions. We've indeed experienced some revenue and order deferrals due to various supply chain disruptions. While we've taken proactive measures to mitigate these challenges, certain components and materials have been affected by global shortages and logistical constraints. We remain committed to working closely with our suppliers and logistics partners to minimize the impact on our customers and operations.\n\nRegarding potential bottlenecks in the field labor force in 2022, we recognize the importance of having a robust and skilled workforce to execute our projects successfully. We are actively engaged in talent acquisition and retention initiatives, including training and development programs, to ensure we have the necessary resources to meet our commitments. While the labor market remains competitive, we are confident in our ability to attract and retain top talent to support our continued growth.\n\nWe're also exploring innovative solutions to address these challenges, such as utilizing technology and automation to improve productivity and efficiency. Additionally, we're working with our partners to identify alternative sources of materials and components to diversify our supply chain and reduce the impact of disruptions. By taking a proactive and collaborative approach, we're committed to navigating the current supply chain environment and ensuring the successful execution of our projects.",
+        "Response Without KG(len)":209,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo first question on supply chain. George, any revenue or orders, for that matter, that got pushed out as a function of what's going on in the market? And then on the kind of bottlenecks that you guys see, does field labor become an issue as we go through '22?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to real-time information or the context of an earnings call, including the specific knowledge graph you mentioned. Therefore, I cannot provide a meaningful oral response regarding the impact of supply chain issues on revenue, orders, or field labor.",
+        "Response With KG(len)":42,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "top line",
+            "growth rates"
+        ],
+        "Answer Found Words":[
+            "top line",
+            "growth rates"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hey. Good morning, everyone. This is Pat on for us, Steve. A quick question just on the organic growth path for the year, starting off at mid-single digits in the first quarter and then accelerating to 7% to 9% for the year. Can you talk about the levers there? Just trying to understand the visibility of that. Is it supply chain relief? Is it a ramp in pricing or something else? Just want some color on that, that would be helpful.",
+        "KG":"['gross margin', 'price target', 'top line', 'life insurance', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Right. So in the growth, we have mentioned high single-digit organic growth, pricing is about 3% to 4% in that number. If I decompose the growth by vectors, services is expected to grow 6% to 7%. We mentioned why that is, at length, to some of the questions we had earlier. In terms of install -- install, it's a very strong business, particularly at the back of retrofit. This is a business we expect to see growing at about 6% to 8%. And Global Products, we expect this business to grow in the low teens. It's a strong vector growth for Johnson Controls.\nOur team is doing great work launching new products. The new products we're going to launch next year is accelerating. We mentioned more than 175. We launched about 150 this year. And the large proportion of those products, a large proportion use heat pump as a key technology. So we believe, today, we have many vectors to grow the enterprise, leveraging also the secular trends impacting this industry: decarbonization, indoor air quality, digitalization of the building space. And we are very excited about what we have in front of us and also what we're building at Johnson Controls, Steve.",
+        "Answer(len)":202,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey. Good morning, everyone. This is Pat on for us, Steve. A quick question just on the organic growth path for the year, starting off at mid-single digits in the first quarter and then accelerating to 7% to 9% for the year. Can you talk about the levers there? Just trying to understand the visibility of that. Is it supply chain relief? Is it a ramp in pricing or something else? Just want some color on that, that would be helpful.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Alright. So I'll break down the levers contributing to our organic growth trajectory for the year. Starting at mid-single digits in Q1, we expect a steady acceleration to a range of 7% to 9% by year-end. A few key factors are driving this growth:\n\nFirstly, we anticipate a gradual easing of supply chain constraints throughout the year. We're already seeing some positive signs, and expect the situation to continue improving, allowing us to fulfill more orders and meet customer demand.\n\nSecondly, our pricing actions are playing a role. While we're mindful of the market dynamics, we've implemented strategic price adjustments to help offset rising costs and maintain the value of our offerings. This contributes to revenue growth while also protecting our margins.\n\nThirdly, we're continuously innovating and expanding our product portfolio. By introducing new and improved products, we create excitement and attract new customers, driving organic growth.\n\nAdditionally, our investments in marketing and sales are paying off. We're reaching more customers through targeted campaigns and effective sales strategies, resulting in increased brand awareness and customer acquisition. Finally, we're optimistic about the overall economic recovery and the impact it will have on consumer spending. As economies reopen and confidence improves, we expect demand for our products to increase, further fueling our organic growth.",
+        "Response Without KG(len)":212,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey. Good morning, everyone. This is Pat on for us, Steve. A quick question just on the organic growth path for the year, starting off at mid-single digits in the first quarter and then accelerating to 7% to 9% for the year. Can you talk about the levers there? Just trying to understand the visibility of that. Is it supply chain relief? Is it a ramp in pricing or something else? Just want some color on that, that would be helpful.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'top line', 'life insurance', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The organic growth trajectory for the year is expected to follow a pattern, starting with mid-single-digit growth in Q1 and then accelerating to a range of 7% to 9% for the entire year. This projection is based on several key factors:\n\nSupply Chain Relief: We anticipate gradual improvements in the supply chain, leading to better product availability and reduced disruptions. This will enable us to fulfill customer orders more efficiently and support our growth.\n\nPricing Strategy: We have implemented strategic pricing adjustments to optimize revenue and offset rising costs. These adjustments are designed to maintain our competitive position while ensuring the sustainability of our business.\n\nContinued Innovation: Our commitment to innovation remains strong, with a focus on developing new products and enhancing existing offerings. These innovative solutions will cater to evolving customer needs and drive demand for our products.\n\nMarket Expansion: We are actively pursuing opportunities to expand our market reach, both domestically and internationally. This includes exploring new geographies and strengthening our presence in existing markets. By tapping into new customer segments and regions, we aim to accelerate our growth trajectory.",
+        "Response With KG(len)":182,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "organic growth"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "organic growth"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi good morning. Just wanted to touch on incremental margins and sort of operating leverage. So it looks like you're dialing in maybe a mid-20s rate for the year, closer to 20% incrementals for the first quarter. Is the key headwind sort of, for the year, just all about price\/cost? Anything else to call out? And maybe help us understand how you see that 40 bps price\/cost margin headwind sort of phasing through the year.",
+        "KG":"['ebitda margin', 'cash flow', 'operating expense']",
+        "Answer":"So you're right, the incremental in the P&L are in the range of mid-20s, so 25%. Adjusted for price\/cost, it would be in the 35% range, meaning we are aligned to what we had communicated to you. Our productivity program is intact. We expect to save about -- have a net saving of about $230 million this year, which will flow to the bottom line. And in addition to that, we'll have a 30 basis points improvement in margin. If you look at the phasing, the 40 basis point impact in margin for the year is going to be a bit higher in Q1, slightly higher. And I want to emphasize again, this is important, price\/cost, positive in dollar, negative in rate, including also extra freight cost, for example, Julian.",
+        "Answer(len)":130,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi good morning. Just wanted to touch on incremental margins and sort of operating leverage. So it looks like you're dialing in maybe a mid-20s rate for the year, closer to 20% incrementals for the first quarter. Is the key headwind sort of, for the year, just all about price\/cost? Anything else to call out? And maybe help us understand how you see that 40 bps price\/cost margin headwind sort of phasing through the year.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our objective is to achieve a balance between pricing and cost management to safeguard profitability. The headwind stemming from price\/cost dynamics is a significant factor affecting incremental margins. We expect this trend to continue throughout the year and influence our first-quarter results as well. The 40 basis points price\/cost margin headwind is likely to be pronounced in the first half of the year, gradually diminishing in the second half. This phasing is primarily driven by the timing of certain cost increases and our ongoing efforts to mitigate their impact through pricing actions and operational efficiencies. Despite these challenges, we remain committed to delivering sustainable growth and profitability by leveraging the strength of our business model and executing our strategic initiatives.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi good morning. Just wanted to touch on incremental margins and sort of operating leverage. So it looks like you're dialing in maybe a mid-20s rate for the year, closer to 20% incrementals for the first quarter. Is the key headwind sort of, for the year, just all about price\/cost? Anything else to call out? And maybe help us understand how you see that 40 bps price\/cost margin headwind sort of phasing through the year.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['ebitda margin', 'cash flow', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. As for our incremental margins and operating leverage, we expect to achieve a mid-20s rate for the year, with first quarter incrementals closer to 20%. The primary headwind for the year is price\/cost. We are experiencing a 40 basis point price\/cost margin headwind, which will impact our margins throughout the year. We expect this headwind to phase through the year as we continue to implement pricing actions and manage our costs effectively.",
+        "Response With KG(len)":73,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "bottom line"
+        ],
+        "Answer Found Words":[
+            "bottom line"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning. Thanks for taking the questions. Just a capital allocation question. Obviously, you provided a lot of color on the framework at Investor Day. But for 2022, can you first comment on the M&A pipeline strength, whether you're seeing some HVAC consolidation opportunities or other growth opportunities that are interesting? And then excluding any potential M&A, is sort of the default assumption in guidance that substantially all free cash flow is returned to shareholders?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"So we -- if you look at the free cash flow, so we said that in our prepared remarks, we are very convinced that we are 100%-plus free cash flow conversion company. We had a great performance in '21. Because of this strong free cash flow, we're going to do two things: one, grow dividend aligned with earnings; and two, deploy $1.4 billion of buyback in '22, more or less equally distributed among the four quarters.\nOn top of that, we believe, as we have said during Investor Day, we will add one to two points of revenue growth through M&A while staying into our leverage guide of 2% to 2.5%, M&A being focused on services, digital decarbonization mainly. And the pipeline is growing nicely. We have a new team today leading this particular part at Johnson Controls, and we are very pleased with the progress we are making in growing the pipeline.",
+        "Answer(len)":153,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Thanks for taking the questions. Just a capital allocation question. Obviously, you provided a lot of color on the framework at Investor Day. But for 2022, can you first comment on the M&A pipeline strength, whether you're seeing some HVAC consolidation opportunities or other growth opportunities that are interesting? And then excluding any potential M&A, is sort of the default assumption in guidance that substantially all free cash flow is returned to shareholders?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's discuss capital allocation. At our recent Investor Day, we shared our strategic framework, which provides the basis for our capital allocation decisions. As for 2022, the M&A pipeline remains robust. We see compelling opportunities in the HVAC consolidation space, as well as in other areas that align with our growth strategy. We're actively evaluating potential targets and are committed to making disciplined and value-creating acquisitions. Excluding any potential M&A, our default assumption in guidance is to return substantially all free cash flow to shareholders through dividends and share repurchases. This reflects our confidence in the strength of our business and our commitment to delivering long-term value to our investors.",
+        "Response Without KG(len)":111,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Thanks for taking the questions. Just a capital allocation question. Obviously, you provided a lot of color on the framework at Investor Day. But for 2022, can you first comment on the M&A pipeline strength, whether you're seeing some HVAC consolidation opportunities or other growth opportunities that are interesting? And then excluding any potential M&A, is sort of the default assumption in guidance that substantially all free cash flow is returned to shareholders?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. We are actively pursuing M&A opportunities, particularly in the HVAC sector, where we see potential for consolidation and expansion. We have a solid pipeline of potential targets, and we remain open to exploring strategic acquisitions that align with our growth objectives.\n\nExcluding potential M&A, our default assumption for capital allocation in 2022 is to return the majority of our free cash flow to shareholders. This may include a combination of dividends and share repurchases, with the specific allocation depending on market conditions and our assessment of the best use of capital at the time. We believe this approach balances our commitment to delivering value to our investors with the need to maintain a strong financial position and flexibility for future growth initiatives.",
+        "Response With KG(len)":123,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Thank you. Good morning. I just had one question and that is, you know, it sounds like the end markets, let's say [Phonetic] clients are pretty positive compared to what they were in the prior few years. And so I was just curious on what you are seeing on the competitive side. Is that -- is it -- are budgets of clients increasing because of that, is competition increasing? Just some overall dynamics there would be helpful.",
+        "KG":"['interest expense']",
+        "Answer":"Hey Manav, it's Phil. Thanks for the question. So I'd say it's a combination of things. We're really excited about the movement in our top line, and I attribute that really to the investments that we've made over the last year or two in both content and technology. So we're seeing a lot of good uptick in the research part of our business and the digital transformation in terms of opening the platform is allowing our clients to consume value from FactSet in new and interesting ways.\nSo the APIs are really driving some of the momentum we're seeing in both CTS and showing some strength now in the analytics business. And I do believe we're taking market share on the wealth side. I think it's pretty well understood who we're competing with there. And for the desktop business, that's a combination of firms, and analytics, again, it's a combination of firms.\nBut overall, I feel really good about the top line and how we are stacking up versus the competitors in the marketplace. And overall, yeah, I think we're seeing that clients are -- we can all see a return to some sort of normalcy in terms of how we're working and the underlying trends in the market are definitely positive.",
+        "Answer(len)":212,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning. I just had one question and that is, you know, it sounds like the end markets, let's say [Phonetic] clients are pretty positive compared to what they were in the prior few years. And so I was just curious on what you are seeing on the competitive side. Is that -- is it -- are budgets of clients increasing because of that, is competition increasing? Just some overall dynamics there would be helpful.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In terms of competition, we are certainly seeing an increase in activity from both traditional and emerging players. Established competitors are investing heavily in innovation and marketing to maintain their market share, while new entrants are bringing fresh perspectives and disrupting the industry. This has led to a more dynamic and competitive landscape, pushing us to stay ahead of the curve in terms of product development, customer service, and go-to-market strategies. Despite this, we remain optimistic about our position in the market. Our strong brand recognition, loyal customer base, and differentiated product offerings position us well to navigate these challenges and continue to drive growth. To stay competitive, we are focused on continuously enhancing our products and services, expanding into new markets, and strengthening our relationships with key partners. By staying agile and adaptable, we are confident in our ability to not only withstand but also thrive in this competitive environment.",
+        "Response Without KG(len)":151,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning. I just had one question and that is, you know, it sounds like the end markets, let's say [Phonetic] clients are pretty positive compared to what they were in the prior few years. And so I was just curious on what you are seeing on the competitive side. Is that -- is it -- are budgets of clients increasing because of that, is competition increasing? Just some overall dynamics there would be helpful.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the information you're seeking cannot be found in the context provided. The context does not mention anything about \"interest expense\" or competitive dynamics. Therefore, I am unable to generate a response.",
+        "Response With KG(len)":34,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "top line",
+            "market share"
+        ],
+        "Answer Found Words":[
+            "top line",
+            "market share"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Good morning. Helen, I was hoping you can provide a bit of context, it's obviously been four quarters in a row now where you guys have benefited from lower facility costs and T&E. How much of that benefiting operating margins this quarter? And how do we think about that going forward as you guys resume back to, I guess, a more normalized world, however that normalized wold is going to be?",
+        "KG":"['fair value', 'interest rate', 'dividend yield']",
+        "Answer":"Right. Thank you for the question. Yeah, it's one of those where -- when we first set our guidance, we were thinking around the fact that the back half of this year, we would be much more, I'll call it, back to whatever that new normal is. So we did expect an uptick. We didn't see that come in Q3, but we're also lapping. So I think on a go-forward basis, when we think about the amount of savings on a run rate, it will be somewhere in that, call it, 25 basis points to 50 basis points, based on our FY '19 run rate. We can't look at last year in particular. So that's how I would think about that.\nThe hybrid model allows us to manage our facility's footprint and expenses much better. And honestly, the learnings from operating virtually in terms of client interaction, implementation, which we can do remotely now, as we've shown in several of our larger wealth implementations and internal meetings are just going to allow us to have that much more productivity.",
+        "Answer(len)":179,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Helen, I was hoping you can provide a bit of context, it's obviously been four quarters in a row now where you guys have benefited from lower facility costs and T&E. How much of that benefiting operating margins this quarter? And how do we think about that going forward as you guys resume back to, I guess, a more normalized world, however that normalized wold is going to be?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"empty",
+        "Response Without KG(len)":1,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Helen, I was hoping you can provide a bit of context, it's obviously been four quarters in a row now where you guys have benefited from lower facility costs and T&E. How much of that benefiting operating margins this quarter? And how do we think about that going forward as you guys resume back to, I guess, a more normalized world, however that normalized wold is going to be?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'interest rate', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"empyt",
+        "Response With KG(len)":1,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "run rate"
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

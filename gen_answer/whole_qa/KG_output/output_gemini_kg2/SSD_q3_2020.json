@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Got it, OK. And maybe just elaborate Brian on your final comments prior to -- in the prepared remarks, I think you said, as we think about '21 expect gross margin and operating margins to pull back as we exit 2020. Is it mix, is it specific discrete investments, what is it that might, obviously you've got some difficult comps, but what is it specifically that would cause margins to pullback and magnitude?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Sure. 2020 obviously being a very interesting year with travel restrictions, being able to do some of the customer engagement efforts that we do large meetings, us attending trade shows and the like, I think those we are expecting to ramp up next year. And I don't have the magnitude on that for you yet. And then also as we think about growth initiatives and the like, we will be taking the balance of the fourth quarter to come up with our business plan and then be able to share that, but there may be some -- there will likely be some of that as well as we look to grow in other areas.",
+        "Answer(len)":114,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it, OK. And maybe just elaborate Brian on your final comments prior to -- in the prepared remarks, I think you said, as we think about '21 expect gross margin and operating margins to pull back as we exit 2020. Is it mix, is it specific discrete investments, what is it that might, obviously you've got some difficult comps, but what is it specifically that would cause margins to pullback and magnitude?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. As we look ahead to 2021, we anticipate gross and operating margins to moderate compared to the strong levels we've experienced in 2020. This is primarily driven by a few factors. Firstly, we expect a shift in product mix, with a higher proportion of sales coming from lower-margin products. Additionally, we plan to make strategic investments in areas such as research and development, sales and marketing, and infrastructure, which will impact margins in the short term. And lastly, we're mindful of the challenging economic environment and the potential impact it may have on consumer spending, which could affect our ability to maintain current margin levels. Despite these headwinds, we remain confident in our long-term strategy and our ability to deliver sustainable growth and profitability.",
+        "Response Without KG(len)":125,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it, OK. And maybe just elaborate Brian on your final comments prior to -- in the prepared remarks, I think you said, as we think about '21 expect gross margin and operating margins to pull back as we exit 2020. Is it mix, is it specific discrete investments, what is it that might, obviously you've got some difficult comps, but what is it specifically that would cause margins to pullback and magnitude?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly. Looking ahead to 2021, we anticipate a pullback in both gross and operating margins as we exit 2020. This is largely due to the unique dynamics we experienced this year. The exceptional demand surge for our products led to favorable product mix and higher absorption of fixed costs, resulting in inflated margins. Additionally, we made strategic investments in various areas, such as capacity expansion and new product development, which will impact our cost structure going forward. It's important to note that these investments are crucial for our long-term growth and will position us well to capture future opportunities. While we anticipate margin contraction, we remain committed to maintaining a strong focus on cost discipline and operational efficiency.",
+        "Response With KG(len)":118,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. That's helpful. And then one more capital allocation priorities shifting the focus back to M&A a little bit obviously, if you said this, and I missed it, I apologize, do you still plan to stick to the goal of returning at least 50% of cash flow to shareholders that you had previously? How does that sort of factor in on a go forward basis, given where we are now with the pandemic?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Sure. One thing that we definitely want to do is, is get the remaining balance on the line paid down. We'd like to get that done by the end of the year. And then, as we take a look at the other cash -- returning cash to shareholders in addition to the dividend, we'd evaluate, share repurchases, but as we're thinking about it today, get that line paid down and then evaluate from there. We're still evaluating the 50% of cash flow from operations return to shareholders. On a go forward basis beyond 2021 or beyond 2020, certainly would like to put that to use in acquisitions that help us fulfill our company's strategy, and other internal investments that help us make us more efficient, more profitable, help us serve our customers even better. But so that's where we're at today as far as that particular goal.",
+        "Answer(len)":147,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. That's helpful. And then one more capital allocation priorities shifting the focus back to M&A a little bit obviously, if you said this, and I missed it, I apologize, do you still plan to stick to the goal of returning at least 50% of cash flow to shareholders that you had previously? How does that sort of factor in on a go forward basis, given where we are now with the pandemic?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, we remain unwavering in our commitment to returning at least 50% of our cash flow to shareholders. This strategy has been a cornerstone of our capital allocation approach and has allowed us to consistently reward our loyal shareholders while maintaining a strong financial position.\n\nEven amidst the ongoing challenges posed by the pandemic, we recognize the importance of balancing our investment in growth opportunities with our commitment to returning capital to shareholders. While we may adjust our specific allocation mix from time to time, our goal of returning at least 50% of our cash flow to shareholders remains a top priority.\n\nBy maintaining this approach, we aim to strike a balance that allows us to continue investing in our business and pursuing strategic growth initiatives while also providing attractive returns to our shareholders. We believe this balanced approach will enable us to navigate the current uncertainties and emerge from this challenging period even stronger.",
+        "Response Without KG(len)":155,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. That's helpful. And then one more capital allocation priorities shifting the focus back to M&A a little bit obviously, if you said this, and I missed it, I apologize, do you still plan to stick to the goal of returning at least 50% of cash flow to shareholders that you had previously? How does that sort of factor in on a go forward basis, given where we are now with the pandemic?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We remain committed to our goal of returning at least 50% of our cash flow to shareholders. However, given the evolving economic landscape due to the pandemic, we may need to adjust our capital allocation priorities to ensure the long-term health and stability of our business. We will continue to evaluate our capital allocation strategy and make decisions that we believe are in the best interest of our shareholders. Our focus on M&A is part of our overall strategy to strengthen our position in the market and drive long-term growth. We will continue to pursue acquisitions that align with our strategic objectives and that we believe will create value for our shareholders.",
+        "Response With KG(len)":112,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

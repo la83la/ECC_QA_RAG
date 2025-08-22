@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"As a first question, I wonder if you could talk about the ramp up in hiring that's coming in the first half, should we think about that as being sort of commensurate with the kind of revenue growth that we're looking for. And then just the environment in terms of acquiring new talent in this kind of labor market that we're in now, whether things have become any tougher or easier?",
+        "KG":"['operating profit']",
+        "Answer":"Why don't I start and Lloyd might want to add as well. I'll take you back to last fall and in the middle of the pandemic, we had a number of operating priorities and we were operating at very high productivity levels. So, while hiring is always a priority at Booz Allen, it probably wasn't top three. We shifted that stance. It really in the winter months and we are now very focused on that. So, I fully expect our hiring to ramp up strongly and we'll get to the numbers if we want to get to probably by the second half of the year. We -- there is some choppiness as we accelerate into it, but it's a question of timing, not a question of -- there is no structural issue.\nAs I look further out into the fall and beyond, I've been talking to a lot of people and -- both in our industry and across industries about what they view as the market as post-pandemic and I think everybody is thinking about how the labor market is going to change. But frankly, I think Booz Allen is somewhat out in front on those conversations. We have a very strong talent brand, that was, if anything burnished over the last year with everything that we did that we described in the prepared remarks to support our people to have challenging conversations to get us to the place where we are today. We're having really good discussions with some of our clients about the opportunity for more flexibility and to distribute our labor force differently in support of them and there is more receptivity to those discussions and there was pre-pandemic. And we are imagining new ways of working that leverage our footprint differently that give people more flexibility, that I think, all of which is going to put us in an even better stead, not just for this year but beyond, as we look to attract the right kind of talent to our firm.",
+        "Answer(len)":336,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAs a first question, I wonder if you could talk about the ramp up in hiring that's coming in the first half, should we think about that as being sort of commensurate with the kind of revenue growth that we're looking for. And then just the environment in terms of acquiring new talent in this kind of labor market that we're in now, whether things have become any tougher or easier?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. We are indeed ramping up our hiring efforts in the first half of the year, aligning with our anticipated revenue growth. We believe this expansion in our workforce is crucial to support our growth strategy and capture the market opportunities ahead.\n\nRegarding the hiring landscape, we recognize that the current labor market presents both challenges and opportunities. On one hand, we are seeing a competitive market for talent, particularly in certain specialized areas. This may require us to invest more in attracting and retaining top-tier talent. On the other hand, we are also witnessing increased flexibility and willingness among professionals to explore remote work options. This opens up a broader pool of candidates and allows us to tap into a diverse talent base beyond traditional geographical boundaries.\n\nOur focus remains on recruiting individuals who align with our company culture and values, possess the necessary skills and expertise, and share our unwavering commitment to excellence. We are confident that our comprehensive recruitment strategies, coupled with our competitive compensation and benefits package, will enable us to attract and hire the best talent to drive our continued success.",
+        "Response Without KG(len)":186,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAs a first question, I wonder if you could talk about the ramp up in hiring that's coming in the first half, should we think about that as being sort of commensurate with the kind of revenue growth that we're looking for. And then just the environment in terms of acquiring new talent in this kind of labor market that we're in now, whether things have become any tougher or easier?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot answer your question regarding hiring plans and the labor market as the relevant information is not available in the context you provided, I can assure you that our company is committed to attracting and retaining top talent to support our continued growth. We are actively monitoring the labor market trends and implementing strategies to maintain a competitive edge in talent acquisition. Thank you for your question.",
+        "Response With KG(len)":69,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "ramp up"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "ramp up"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

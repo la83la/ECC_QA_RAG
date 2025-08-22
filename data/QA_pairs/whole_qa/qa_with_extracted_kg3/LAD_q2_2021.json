@@ -1,0 +1,48 @@
+{
+  "LAD_q2_2021.txt": {
+    "0": {
+      "question": "Got it. That's helpful. Just a question on Driveway as well. Can you give us a sense of, based on the regions that you have launched that platform, how many of the stores are opting in on to Driveway? And then relatedly, how are the in-person store sales force incentivized to list on Driveway? Is it based on procurement or turnover, etc.? Just curious if you can share any thoughts on that. Thanks.",
+      "answer": [
+        "Sure. So, we have 95% of the traditional Lithia network that's participating in Driveway. We also -- when we think about what the store's participation is, it is a non-customer facing role other than the last mile delivery that's completed by a non-negotiating valet, which makes up about two-thirds of our employee base. But it's typically that the store is doing some level of a paperwork. They're doing reconditioning. They're procuring inventory. And really they're doing behind the scenes VCE stuff for purchasing a vehicle. So, we keep it pretty straightforward that the stores continue to sell cars under their traditional model. We do share best practices, and hopefully overtime, they are able to take some of the cost out of their traditional model. But ultimately, today we're asking them to continue to sell and service cars the way that they traditionally do.\nNow, they're also beginning to behaviorally shift into in-home service, and we have a little over half of our stores that are performing in-home service for their traditional customers. But remember, at Lithia & Driveway, most -- all of our service experiences are one price, so those are very transferable into the Driveway experience as well, whereas our sales experiences have some level of negotiation, and obviously, in today's hyperinflated demand environment, there is probably a little less negotiation than normally occurs in the network."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "last mile",
+        "as well"
+      ],
+      "in_A_in_Q": [
+        "as well"
+      ],
+      "in_A_not_in_Q": [
+        "last mile"
+      ]
+    },
+    "1": {
+      "question": "Okay. And then one last question on supply. I guess, as you've seen a lot of M&A activity or in your pipeline, you must have some visibility as to broader days sales and inventory out there, do you -- would you say the smaller dealerships are materially different inventory levels than some of the public dealer groups we see numbers on?",
+      "answer": [
+        "Bret, this is Bryan. When we look at the businesses that we're buying, we're not seeing major differences in inventories. I would say if anything, it may be more geographically dispersed because you still have to remember that the pandemic is still about 60 days out of the box in the western states that were a little slower to reopen. So there inventories probably will look a little better than the Texas and Florida that you know went hog wild four months to six months ago. So I would say that's probably more of a dissimilarities and we do sit at that 23-day supply, which is quite nice and have that in-transit that should all look good and obviously with 58 days supply and use we sit quite nicely. You know, going into into Q3 and into Q4. And I will say this, that this is as much a demand driven environment than is a supply or chip driven shortage. And obviously now with a child credits that are -- that just started and are going to carry through the end of the year, we see no reason why demand shouldn't be strong and obviously the manufacturers are scrambling from other parts of the world that have higher COVID numbers and are able to pull some units, but like Chris said, I think we've seen the seen the worst of things and should be able to offset any differentiation in new cars with used car sales."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "net sales",
+        "operating profit"
+      ],
+      "question_terms": [
+        "sales and"
+      ],
+      "answer_terms": [
+        "which is"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"First question is with All Access Pass remaining and if you include the unbilled long-term deferred, you're growing in the upper teens in terms of the growth rate with the legacy business I assume it's relatively stable at this point with the new level of portion of the business. Just wondering to get your view on whether high single-digit growth rate for the overall business if All Access Pass continues to grow at high teens rate shouldn't we see the overall business grow a little bit faster than the upper single digits?",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"Yes. Thanks, Jeff. We should. And I think what you've seen in North America if you look at the -- the booking pace for invoiced sales over the last six quarters, pre-pandemic it was higher than 10% and it has been in recent quarters as well. So I think ultimately that drives that top line growth in the All Access Pass and related being high will ultimately -- should ultimately of course could pull the overall average up for some years as you noted, we've had offsetting that growth with some decline in the historic legacy business that's now as you pointed out on the flatter part of that curve and so as All Access Pass and related continues. Well, I think our point is we think we can achieve $10 million a year of EBITDA growth if we only grow in the high single digits because of the 50% flow through, but to the extent we got higher revenue growth and your point to one that we obviously believe that could be a bit better.",
+        "Answer(len)":176,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nFirst question is with All Access Pass remaining and if you include the unbilled long-term deferred, you're growing in the upper teens in terms of the growth rate with the legacy business I assume it's relatively stable at this point with the new level of portion of the business. Just wondering to get your view on whether high single-digit growth rate for the overall business if All Access Pass continues to grow at high teens rate shouldn't we see the overall business grow a little bit faster than the upper single digits?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question on the growth rates of our business segments. You're right that with the All Access Pass continuing to grow at high teens rates, we should expect the overall business to grow faster than the upper single digits. The legacy business, while stable, is still contributing to our overall growth. We are committed to driving growth in both our All Access Pass and legacy businesses, and we believe we have the strategies and initiatives in place to achieve this. We will continue to monitor the performance of our business segments and make adjustments as necessary to ensure we are meeting our growth targets. We appreciate your continued support and look forward to sharing our progress with you in the future.",
+        "Response Without KG(len)":124,
+        "Prompt With KG":"Below are the questions during the earnings call:\nFirst question is with All Access Pass remaining and if you include the unbilled long-term deferred, you're growing in the upper teens in terms of the growth rate with the legacy business I assume it's relatively stable at this point with the new level of portion of the business. Just wondering to get your view on whether high single-digit growth rate for the overall business if All Access Pass continues to grow at high teens rate shouldn't we see the overall business grow a little bit faster than the upper single digits?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While our All Access Pass continues to drive growth in the upper teens, the legacy business has stabilized at its current level, contributing to an overall business growth rate in the upper single digits. This is because the legacy business constitutes a significant portion of our revenue, and its stability balances out the rapid growth of the All Access Pass.\n\nTo achieve a higher overall growth rate, we need to accelerate the growth of the legacy business or increase the contribution of the All Access Pass to our total revenue. We are actively working on both fronts by investing in new product development and marketing initiatives for the legacy business and expanding the reach of the All Access Pass to new customer segments.\n\nWe believe that our focus on innovation and customer satisfaction will enable us to sustain high single-digit growth for the overall business in the long term. We are confident that our All Access Pass will continue to be a major growth driver, and we are exploring additional opportunities to unlock its full potential.",
+        "Response With KG(len)":176,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "top line"
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

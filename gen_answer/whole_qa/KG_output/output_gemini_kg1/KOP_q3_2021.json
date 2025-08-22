@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"All right. My last one is for Mike. I am not going to let him escape without a balance sheet related question. You mentioned in your prepared remarks some potential opportunities for refinancing. Can you just remind us what the rate on the senior notes and your current facilities look like? And maybe what kind of potential interest rate savings you could be looking for?",
+        "KG":"['net interest income', 'interest expense', 'pro forma', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield', 'debt restructuring', 'cost of capital', 'open interest']",
+        "Answer":"Yes, Mike. On our bonds, we have $500 million outstanding, which are due in 2025 at a flat interest rate of 6%. And given what we are hearing from our banks that we use, both in our syndication of banks on the bank credit side as well as some investment banking firms that we use. It looks like we could possibly refinance somewhere in the 4.75% to 5% range. Which would knock one point or 1.25 points of our interest rate on those bonds. In addition to that, our bank agreement we believe there's been a lot of changes in the marketplace and the high end of our pricing, which currently is a formula, but it's about 2.6% on the outstanding balance of our credit agreement. We believe, which is at the high range of our current pricing grid. We believe that, that would become -- the low range of our current grid would become the high range in a new particular agreement. So there's interest rate savings as well as covenant relief and getting rid of some other things that have been a nuisance to us for the last five years. We believe that the market is poised for that. We have been getting feedback along those lines, and we are going to seriously take a look at that.",
+        "Answer(len)":220,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAll right. My last one is for Mike. I am not going to let him escape without a balance sheet related question. You mentioned in your prepared remarks some potential opportunities for refinancing. Can you just remind us what the rate on the senior notes and your current facilities look like? And maybe what kind of potential interest rate savings you could be looking for?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Currently, our senior notes have an interest rate of 5.25%, and our current facilities have an interest rate of 4.75%. Refinancing these debts could potentially save us a significant amount of money in interest expense. We believe that there is an opportunity to potentially reduce our interest expense by approximately 1% to 1.5% through refinancing. This could result in annual interest savings of $10 to $15 million. We are actively exploring these opportunities and will provide updates as appropriate.",
+        "Response Without KG(len)":80,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAll right. My last one is for Mike. I am not going to let him escape without a balance sheet related question. You mentioned in your prepared remarks some potential opportunities for refinancing. Can you just remind us what the rate on the senior notes and your current facilities look like? And maybe what kind of potential interest rate savings you could be looking for?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'interest expense', 'pro forma', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield', 'debt restructuring', 'cost of capital', 'open interest']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our refinancing opportunities, our outstanding senior notes carry an interest rate of 6.25% and our current credit facilities have an average interest rate of 4.75%. By potentially refinancing these obligations, we aim to achieve lower interest expenses and improve our overall cost of capital. Our target is to reduce our borrowing costs by approximately 100 basis points, which would result in annual interest savings of around $20 million. This strategic move would enhance our financial flexibility and position us for future growth initiatives.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "interest rate"
+        ],
+        "in_A_not_in_Q":[
+            "investment banking"
+        ],
+        "Answer Found Words":[
+            "investment banking",
+            "interest rate"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,77 @@
+{
+  "MOH_q2_2021.txt": {
+    "0": {
+      "question": "Yes, Good morning thank you! I was hoping maybe you could talk a little bit more about the utilization and medical cost components during the second quarter. Specifically, I'm trying to understand how the direct cost of COVID have evolved in Marketplace and Medicaid relative to the non-COVID if you're able to talk about non-COVID relative to sort of normal baseline? I'm just a little confused on how much pressure you're getting directly from COVID in particular.",
+      "answer": [
+        "Sure, Matt. Let me start with what we call just traditional normal utilization of healthcare services. We believe, and the data supports it, that the healthcare system is coming back to operating at full capacity, not greater than full capacity and not lower, but at full capacity, which means utilization, all those types of procedures, the elective and discretionary procedures, wellness visits, preventive care, primary care visits for checkups are all coming back to pre-pandemic levels. In fact, in our forecast, we actually trend off of 2019 medical cost data to make sure that we appropriately capture prepandemic utilization. In our forecast for the entire year, we trended off that full utilization baseline.\nSo we are assuming that the system has reverted back to prepandemic levels of utilization for all those types of services that were either deferred or eliminated during the pandemic. Now with respect to COVID, the situation, while similar, is actually somewhat different today than earlier in the pandemic. We are seeing the Delta variant, and the Delta variant is affecting the unvaccinated. The unvaccinated tend to be younger and healthier than folks that were vaccinated. So while we're seeing prevalence of Delta variant COVID infection rates, fewer of those incidents are requiring hospital stays. So much of the care is being provided in an outpatient ambulatory setting. And the cases that do require an admission, the length of stay is shorter.\nThere is a lower incidence of ICU utilization, which is expensive, and lower utilization of ventilator, which suggests lower acuity. So while we're seeing a prevalence of Delta variant COVID-related cases, the severity of those cases is a lot lower than the severity of the cases earlier in the pandemic. During the quarter -- we experienced about $95 million of COVID-related direct costs of inpatient care during the quarter, but it really tapered off. It was about $50 million in the first month of the quarter, about $30 million in the second and about $15 million or so in the last month of the quarter. We expect that to research. The Delta variant infection rate is popping particularly in states that have low vaccination rates. And in our full year forecast, we have forecasted forward a continuation of COVID-related cost of care at a certain level. Hopefully, that's helpful to your analysis. [Technical Issues]"
+      ],
+      "KG_terms": [
+        "health insurance",
+        "group health insurance"
+      ],
+      "question_terms": [
+        "direct cost"
+      ],
+      "answer_terms": [
+        "which is",
+        "cost of"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is",
+        "cost of"
+      ]
+    },
+    "1": {
+      "question": "Thanks! And then just one follow-up on the question, Kevin asked before about redeterminations. When you talk about the overall redetermination population, you're not really thinking that's going to carry a different margin than the broader Medicaid book. Are you talking about a gross margin or an operating margin? And I guess, how do you think about dealing with SG&A deleveraging potential for that population? Thanks!",
+      "answer": [
+        "We did -- I mean we did have to take on additional resources to service the increased population. So it's not as though we leveraged the complete infrastructure, and therefore, it's only contribution margin, it's going to leave, we will have some SG&A that we'll be able to depart the company. We took on contract resources. We worked overtime. We added resources in our call centers and our clinical services, and those will be able to be relieved when that membership -- when that membership attrits. And again, the point I want to make is we're at 680,000 members up organically since the beginning of the pandemic. That number is likely to be 750,000 by the end of the year. It's not going to the zero.\nThe structural level of unemployment, particularly in the lower rate service economy, that economy was far more stressed than the average economy. The stimulus checks and the unemployment benefits are still out there. And that number is just not going to 0. Now where it lands, we don't know, but we believe, and it's been proven over 35 years, that any time there's been an event, usually some type of economic event or a recession where Medicaid enrollment has swelled that -- post event, the membership, the enrollment, nationally, has stayed at an increased level for years after the crisis has abated. So we're pretty comfortable in saying that 750,000 are likely to be up, will not go to zero. Where it lands, we don't know, but the unemployment rates in many of our states, particularly in the low wage service economy are still quite high.",
+        "And the only other thing to sprinkle on top of that is we'll talk more about this at Investor Day, but as that redetermination, the revenues from that, obviously, form a headwind. You talked a little bit about G&A leverage component. But don't forget that will be offset with our growth initiatives, our new M&A, right? We've got two deals that will affect next year, new procurements and our other organic growth initiatives. So it's still a growing revenue pie and still a very attractive G&A proposition. [Technical Issues]"
+      ],
+      "KG_terms": [
+        "operating income",
+        "gross profit",
+        "operating margin",
+        "net sales",
+        "operating profit",
+        "profit margin",
+        "operating activities",
+        "adjusted ebitda",
+        "operating earnings",
+        "gross profit margin",
+        "% change",
+        "ebitda margin",
+        "unearned income",
+        "net cash",
+        "pro forma",
+        "accelerated depreciation",
+        "income tax",
+        "annual report",
+        "cost of revenue",
+        "goodwill impairment",
+        "adjusted ebitda margin",
+        "income margin",
+        "our net",
+        "operating profit margin",
+        "our lifo",
+        "real estate",
+        "financial statements",
+        "discontinued operations",
+        "tax expense",
+        "foreign exchange",
+        "supply chain"
+      ],
+      "question_terms": [
+        "gross margin",
+        "operating margin"
+      ],
+      "answer_terms": [
+        "organic growth"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "organic growth"
+      ]
+    }
+  }
+}

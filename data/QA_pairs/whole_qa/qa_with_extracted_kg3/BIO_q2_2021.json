@@ -1,0 +1,28 @@
+{
+  "BIO_q2_2021.txt": {
+    "0": {
+      "question": "Okay. And is that $110 million-plus number, is that a net number net of the royalties you might owe them? Or is that what they'll owe you potentially between now and 2030?",
+      "answer": [
+        "So net of what are you referring to, Dan, exactly, sorry?"
+      ],
+      "KG_terms": [
+        "comprehensive income",
+        "financial statements",
+        "tax expense",
+        "income tax",
+        "annual report",
+        "net of tax"
+      ],
+      "question_terms": [
+        "net of"
+      ],
+      "answer_terms": [
+        "net of"
+      ],
+      "in_A_in_Q": [
+        "net of"
+      ],
+      "in_A_not_in_Q": []
+    }
+  }
+}

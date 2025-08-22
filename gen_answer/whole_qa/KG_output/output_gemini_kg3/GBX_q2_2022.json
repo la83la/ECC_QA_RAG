@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. And then you mentioned kind of the -- Lorie, you mentioned kind of -- sometimes you can benefit out of a war in terms of increasing demand. What about the -- from your Poland production, what -- where are your customers? Are they in Russia, Ukraine? Do you have exposure to ports? And you talked a bit about the supply chain before. Can you talk about your exposure there?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Sure. And most of our customers are Western European customers. So no customers in Russia or Ukraine. There are impacts to supply chain with the bulk of iron ore and steel coming out of those areas, Russia and Ukraine, but our global sourcing teams are very engaged and are determining areas where we can source commodities or the appropriate components in other areas.\nSo that's one of the benefits of having such a strong global sourcing team. So we're not seeing any pullback right now. It is a fluid situation. We're focused on maintaining our production, making certain that we've got the right inventory on the ground to build the wagons and satisfy our customers' needs.",
+        "Answer(len)":116,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then you mentioned kind of the -- Lorie, you mentioned kind of -- sometimes you can benefit out of a war in terms of increasing demand. What about the -- from your Poland production, what -- where are your customers? Are they in Russia, Ukraine? Do you have exposure to ports? And you talked a bit about the supply chain before. Can you talk about your exposure there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. So, regarding the impact of the war in Ukraine on our Poland production, we do have customers in both Russia and Ukraine. However, our exposure to these markets is relatively small. We are closely monitoring the situation and are taking steps to mitigate any potential impact. We also have exposure to ports in the region, but we are able to reroute shipments if necessary.\n\nIn terms of our supply chain, we are experiencing some disruptions due to the war. However, we have a diverse supplier base and are working to find alternative sources of supply. We are also taking steps to increase our inventory levels to mitigate the impact of any supply disruptions.\n\nOverall, we are confident that we can manage the challenges posed by the war in Ukraine and continue to meet the needs of our customers.",
+        "Response Without KG(len)":139,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then you mentioned kind of the -- Lorie, you mentioned kind of -- sometimes you can benefit out of a war in terms of increasing demand. What about the -- from your Poland production, what -- where are your customers? Are they in Russia, Ukraine? Do you have exposure to ports? And you talked a bit about the supply chain before. Can you talk about your exposure there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our Poland production, our customers are primarily located in Eastern Europe, with some exposure to Russia and Ukraine. However, we have been closely monitoring the situation and have taken steps to mitigate any potential risks. In terms of supply chain, we have been proactively diversifying our sourcing to reduce our reliance on any single region, and we have also been working with our suppliers to ensure continuity of supply. We remain committed to meeting the needs of our customers, and we are confident that we can navigate any challenges that may arise.",
+        "Response With KG(len)":93,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

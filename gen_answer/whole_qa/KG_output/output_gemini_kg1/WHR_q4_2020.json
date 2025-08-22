@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hey, thanks for the question. Just given all the moving pieces in free cash flow, what do you think the right way to think about long-term EBITDA to free cash conversion is?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Well, as we've always said, we see our long-term free cash flow goal around 5% to 6% of sales. So as we begin to exit this year, I think you start to look at a conversion that begins to get into the 85%-plus area. And again, I think 2020, as we mentioned, we still have some key onetime items that we need to do such as some legal settlements and other things. But once you get beyond that, we do expect to be in that 5% to 6% of sales as a free cash flow percentage.",
+        "Answer(len)":96,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, thanks for the question. Just given all the moving pieces in free cash flow, what do you think the right way to think about long-term EBITDA to free cash conversion is?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Looking at our long-term EBITDA to free cash flow conversion, we need to consider several moving pieces. \n\nFirst, we're focused on maintaining a healthy balance sheet, which may involve paying down debt or making strategic investments that impact cash flow in the short term but support long-term growth. \n\nSecond, we're committed to investing in our business. We see opportunities to expand our operations, launch new products, and enhance our technology. These investments can temporarily reduce free cash flow but are essential for our future success. \n\nFinally, we're mindful of economic cycles. We aim for a consistent EBITDA to free cash flow conversion over time, but there may be fluctuations due to external factors. \n\nOverall, we're dedicated to managing our business prudently, optimizing cash flow, and creating long-term value for shareholders.",
+        "Response Without KG(len)":131,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, thanks for the question. Just given all the moving pieces in free cash flow, what do you think the right way to think about long-term EBITDA to free cash conversion is?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, regarding the long-term EBITDA to free cash flow conversion, it's crucial to consider the moving pieces in free cash flow. However, we believe that our EBITDA is a solid indicator of our cash-generating capability. Our focus is on driving profitable growth, and we are confident in our ability to continue generating strong EBITDA margins. While free cash flow can fluctuate due to various factors, our EBITDA provides a consistent measure of our underlying operational performance. We are committed to maintaining a disciplined approach to capital allocation and investing in initiatives that will drive long-term growth.",
+        "Response With KG(len)":96,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

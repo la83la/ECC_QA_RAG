@@ -1,0 +1,32 @@
+{
+  "RWT_q3_2021.txt": {
+    "0": {
+      "question": "Great. And then Brooke, I wanted to touch on financing costs. You guys have really done a great job growing interest income almost 20%, right at 20% from a year ago, and your interest expense is roughly flat. You've been able to lower that. And I think you talked at the investor day about finding ways to turn loans faster. How much more room is there to increase the efficiency of financing and really expand that NIM from a net interest income standpoint?",
+      "answer": [
+        "Yeah, it's a good question. So, thank you for noticing me and we had guided last quarter that specifically, we thought there was some room particularly in the bridge asset class within our BPO business. We did execute our first securitization of that -- of that asset class this year, or in this quarter particularly, which definitely improved our terms both on a cost and advanced rate basis. In addition to that, we are focused on our warehouse lines and our other facilities. And that, in aggregate lowered our cost of funds, particularly for BPL by 20 basis points as we mentioned. It had about a $2.5 million improvement in our overall name on the quarter. We continue to find and explore innovative financing structures across our business, but in general, looking across our recourse debt, with a 3% cost of funds, we feel pretty good about where our financing stands relative to the health of the capital markets more broadly, and then Dash, do you want to add anything to that?"
+      ],
+      "KG_terms": [
+        "operating profit",
+        "share repurchase",
+        "operating income",
+        "dividend payout ratio",
+        "payout ratio",
+        "prime brokerage",
+        "operating margin",
+        "interest income"
+      ],
+      "question_terms": [
+        "interest income",
+        "interest expense",
+        "net interest income"
+      ],
+      "answer_terms": [
+        "asset class"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "asset class"
+      ]
+    }
+  }
+}

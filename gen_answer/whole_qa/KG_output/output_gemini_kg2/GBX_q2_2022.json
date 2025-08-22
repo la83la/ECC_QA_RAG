@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. And then you mentioned kind of the -- Lorie, you mentioned kind of -- sometimes you can benefit out of a war in terms of increasing demand. What about the -- from your Poland production, what -- where are your customers? Are they in Russia, Ukraine? Do you have exposure to ports? And you talked a bit about the supply chain before. Can you talk about your exposure there?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Sure. And most of our customers are Western European customers. So no customers in Russia or Ukraine. There are impacts to supply chain with the bulk of iron ore and steel coming out of those areas, Russia and Ukraine, but our global sourcing teams are very engaged and are determining areas where we can source commodities or the appropriate components in other areas.\nSo that's one of the benefits of having such a strong global sourcing team. So we're not seeing any pullback right now. It is a fluid situation. We're focused on maintaining our production, making certain that we've got the right inventory on the ground to build the wagons and satisfy our customers' needs.",
+        "Answer(len)":116,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then you mentioned kind of the -- Lorie, you mentioned kind of -- sometimes you can benefit out of a war in terms of increasing demand. What about the -- from your Poland production, what -- where are your customers? Are they in Russia, Ukraine? Do you have exposure to ports? And you talked a bit about the supply chain before. Can you talk about your exposure there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding our production in Poland, our customer base is diverse and not concentrated in Russia or Ukraine. We do have exposure to ports in the region, but we're taking steps to mitigate potential disruptions. Additionally, we're closely monitoring the supply chain situation and working with our suppliers to minimize any potential impacts.",
+        "Response Without KG(len)":52,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then you mentioned kind of the -- Lorie, you mentioned kind of -- sometimes you can benefit out of a war in terms of increasing demand. What about the -- from your Poland production, what -- where are your customers? Are they in Russia, Ukraine? Do you have exposure to ports? And you talked a bit about the supply chain before. Can you talk about your exposure there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the impact of the ongoing conflict on our Poland production and customer base, it's crucial to note that our customers are not located in Russia or Ukraine. Our primary markets for products manufactured in Poland are in Western Europe and other regions outside of the immediate conflict zone. As a result, we do not anticipate a direct impact on demand or sales due to the war.\n\nIn terms of our supply chain, we have taken proactive steps to mitigate potential disruptions caused by the conflict. We have diversified our sourcing options and established contingency plans to ensure continuity of operations. While there may be some short-term challenges, we are confident in our ability to navigate these disruptions and maintain a steady supply of products to our customers.\n\nIt's important to note that geopolitical events can have unpredictable consequences, and we are closely monitoring the situation. We remain committed to adapting to changing circumstances and taking necessary actions to protect our business and serve our customers effectively.",
+        "Response With KG(len)":167,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

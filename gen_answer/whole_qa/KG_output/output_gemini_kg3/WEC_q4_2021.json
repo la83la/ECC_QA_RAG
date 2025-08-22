@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Awesome. Thank you for that color. And then, just maybe your peers on the call today talked about just wanted to sort of be interested in your progress on your -- actually, your execution and your capital plan for '21. Your peers mentioned some supply chain concerns and that to push some of the renewable projects out.\nJust wondering, are you seeing any of those pressures? And how did you actually do in 2021 versus your targeted capex plan?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Well, and we'll ask Scott to give you his view as well. The one impact we had was really more from COVID than it was from supply chain, and that was a large solar farm, a large solar field called Badger Hollow 1, and that got delayed. It's now in service. That got delayed several months.\nAnd it was a decision that we helped to make at the point where we were deep in the pandemic in 2021 to continue the construction of PACE. We would have had to bring in about 150 crew people from outside the state to continue the construction at that point in time. In the middle of the pandemic, we thought that was really not a very good idea. So we agreed to a schedule delay, but it's got no significant cost delay at all, and that's now behind us.",
+        "Answer(len)":145,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAwesome. Thank you for that color. And then, just maybe your peers on the call today talked about just wanted to sort of be interested in your progress on your -- actually, your execution and your capital plan for '21. Your peers mentioned some supply chain concerns and that to push some of the renewable projects out.\nJust wondering, are you seeing any of those pressures? And how did you actually do in 2021 versus your targeted capex plan?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In 2021, we successfully executed our capital plan, achieving our targeted capex within the range we had projected. While our peers have faced supply chain challenges that have caused them to postpone renewable projects, we have been proactive in mitigating these pressures. Through strategic planning and collaboration with our partners, we secured the necessary components and materials in advance, ensuring the timely completion of our projects. As a result, we were able to avoid significant delays or cost overruns, allowing us to stay on track with our renewable energy goals. This proactive approach has enabled us to continue delivering on our commitment to providing clean, affordable energy to our customers while contributing to the transition to a sustainable future.",
+        "Response Without KG(len)":119,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAwesome. Thank you for that color. And then, just maybe your peers on the call today talked about just wanted to sort of be interested in your progress on your -- actually, your execution and your capital plan for '21. Your peers mentioned some supply chain concerns and that to push some of the renewable projects out.\nJust wondering, are you seeing any of those pressures? And how did you actually do in 2021 versus your targeted capex plan?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Regarding our capital plan execution in 2021, we did encounter some supply chain challenges that affected the progress of our renewable projects. However, our team worked diligently to mitigate these disruptions, and we were able to largely stay on track with our targeted capex plan. In fact, we exceeded our initial capex target by a small margin, as we saw opportunities to invest in additional projects that aligned with our strategic objectives.\n\nIt's important to note that the supply chain issues we faced were not unique to our company. Many industries have been impacted by these disruptions, and we expect them to continue to some extent in the near term. However, we are confident that we have the right strategies in place to manage these challenges and continue to execute our capital plan effectively.\n\nWe believe that our investments in renewable energy projects are critical to our long-term success. These projects will help us to reduce our carbon footprint, improve our environmental performance, and position ourselves for growth in a world that is increasingly focused on sustainability. We are committed to meeting our capex targets and delivering value to our shareholders.",
+        "Response With KG(len)":192,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

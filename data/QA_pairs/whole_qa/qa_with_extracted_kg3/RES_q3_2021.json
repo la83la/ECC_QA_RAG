@@ -1,0 +1,50 @@
+{
+  "RES_q3_2021.txt": {
+    "0": {
+      "question": "Thank you. Just one final quick one. Can you give us the product line breakdown?",
+      "answer": [
+        "Stephen, this is Jim. Yes, absolutely. Happy too. So the percentages I'm going to give are the percentage of consolidated RPC revenue that these major service lines comprised. So the largest was pressure pumping, which was 42.8% of consolidated RPC revenue for the quarter. The second largest was our downhole tools service business through Tubing Solutions, and that was 27.5% of revenue. Number three is coiled tubing at 11.9% of revenue. After that, we have nitrogen, which was 4% of revenue. Right behind that is rental tools, which is in our Support Services segment, that was 3.8% of revenue. And thanks for the question."
+      ],
+      "KG_terms": [
+        "net cash",
+        "net sales",
+        "gross profit",
+        "fair value",
+        "purchase price",
+        "administrative expenses",
+        "gross margin",
+        "balance sheet",
+        "transaction costs",
+        "operating profit",
+        "operating income",
+        "foreign exchange",
+        "non-cash charge",
+        "operating activities",
+        "accelerated depreciation",
+        "interest expense",
+        "cost of revenue",
+        "fixed asset",
+        "organic sales",
+        "effective tax rate",
+        "adjusted ebitda",
+        "operating margin",
+        "tax rate",
+        "net proceeds",
+        "non-operating income",
+        "net loss",
+        "net of tax",
+        "gross profit rate"
+      ],
+      "question_terms": [
+        "product line"
+      ],
+      "answer_terms": [
+        "which is"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "which is"
+      ]
+    }
+  }
+}

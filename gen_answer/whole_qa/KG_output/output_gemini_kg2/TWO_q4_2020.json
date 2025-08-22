@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"Hey, good morning it's Eric on for Bose. Can you just maybe walk through some of the book value decline since you know, agency spreads did tighten and MSRs, they were flat you know generally it's lot of just -- any clarity on actually what drove the book value decline, would be great? Thanks.",
+        "KG":"['unrealized investment', 'fair value', 'variable annuity']",
+        "Answer":"Hi, Eric. This is Bill. First, I'll remind you that the presence of MSR in the portfolio is really meant to reduce volatility to mortgage spreads in both directions. And so, in the earlier part of the year when mortgage spread widening, the presence of MSR benefited the outperformance. And in the fourth quarter when current coupon spread tightened, that had an effect of reducing potential returns that we would have had. So there's no doubt that, that portfolios that had only mortgages [Indecipherable] swaps would have outperformed a portfolio that had MSR in it. So, to a very large degree, the portfolio performed as it was designed and constructed to do by reducing the volatility.\nAnd I'd say, we did still have a little bit of exposure up in coupon as you see in the charts on Page 13, right and as we showed in the chart also, on that page, lower coupon MBS outperformed higher coupon MBS, so that hurt us a little bit. And as we also mentioned, on the credit side of our portfolio, which contributed negatively to our performance, that also contributed to the total return of 1.5% being slightly below what I would call, the natural run rate of the portfolio of some 12% per annum kind of number.",
+        "Answer(len)":215,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning it's Eric on for Bose. Can you just maybe walk through some of the book value decline since you know, agency spreads did tighten and MSRs, they were flat you know generally it's lot of just -- any clarity on actually what drove the book value decline, would be great? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, Eric. Thanks for your question. The decline in book value is primarily attributable to three factors. First, the tightening of agency spreads, which has led to a decrease in the value of our servicing portfolio. Second, the decline in the value of our MSRs, due to the overall flattening of the yield curve. Third, a modest increase in credit losses. Despite these challenges, we remain confident in the long-term prospects of our business. We are taking steps to mitigate the impact of these headwinds, including reducing our servicing costs and increasing our focus on higher-margin products. We believe that these actions will help us to improve our profitability and drive long-term shareholder value.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning it's Eric on for Bose. Can you just maybe walk through some of the book value decline since you know, agency spreads did tighten and MSRs, they were flat you know generally it's lot of just -- any clarity on actually what drove the book value decline, would be great? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['unrealized investment', 'fair value', 'variable annuity']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, Eric. The primary factor influencing the decline in book value was the unrealized investment losses we experienced during the quarter. These losses were driven by the tightening of agency spreads and the flat performance of MSRs. Additionally, we saw a decline in the fair value of our variable annuity liabilities, which contributed to the overall book value decline.",
+        "Response With KG(len)":59,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "total return",
+            "run rate"
+        ],
+        "Answer Found Words":[
+            "total return",
+            "run rate"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

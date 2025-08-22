@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Thank you. Good morning. I just want to touch on your holding company cash of $1.7 billion. Do you anticipate the need to downstream part of that amount back to the operating companies? Or is that amount truly fungible? I did hear your comments about a positive credit trajectory.",
+        "KG":"['coverage ratio', 'long-term debt']",
+        "Answer":"Yes. So when you think about the $1.7 million of cash, that sits there and actually is for our use. When you think about the overall course of our capital plans for the year, as we talked about at year-end, everything is contemplated in that. What we would have said at year-end is that we would expect the year to end in a similar spot to where we ended so we're up above that right now. And I think that number is roughly $1.5 billion. We've had some good positive things that have happened as a result of the transaction, leverage, etc. So we believe that's available for our use.\nTo go back, as Steve said, into core growth, to go into acquisitions, if we see the opportunity there and then dividends and share repurchase. So we feel good about that. There's no expectation that that any portion of that per se will be downstreamed into the companies.",
+        "Answer(len)":158,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning. I just want to touch on your holding company cash of $1.7 billion. Do you anticipate the need to downstream part of that amount back to the operating companies? Or is that amount truly fungible? I did hear your comments about a positive credit trajectory.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The holding company's $1.7 billion in cash is a strategic asset that provides flexibility to navigate various market conditions. Downstreaming the cash to operating companies is an option we continually evaluate, but currently, we believe it's prudent to maintain this liquidity. We're committed to optimizing capital allocation and ensuring that our operating companies have the resources they need to execute their growth strategies. The positive credit trajectory is encouraging, and we'll continue monitoring the situation to determine the optimal utilization of our cash reserves. We're confident that our balanced approach will enable us to adapt to evolving market dynamics and capitalize on growth opportunities while maintaining financial strength.",
+        "Response Without KG(len)":108,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning. I just want to touch on your holding company cash of $1.7 billion. Do you anticipate the need to downstream part of that amount back to the operating companies? Or is that amount truly fungible? I did hear your comments about a positive credit trajectory.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['coverage ratio', 'long-term debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can answer that. The holding company cash of $1.7 billion is a crucial aspect of our financial strategy. While we aim to maintain a strong credit trajectory, the fungibility of this cash provides flexibility in allocating resources to our operating companies. We recognize the need to balance cash retention for potential investments and growth opportunities with downstreaming funds to support the operating companies' needs. \n\nOur goal is to optimize cash utilization, strike a balance between financial prudence and operational agility, and make informed decisions regarding cash allocation based on evolving economic conditions and strategic priorities. This approach enables us to maintain a strong financial position while supporting the long-term growth and success of our operating companies.",
+        "Response With KG(len)":118,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

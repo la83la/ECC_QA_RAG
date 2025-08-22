@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Great. And one follow-up question, just on the supply chain. So one of your competitors called out some challenges with out of stocks during third quarter. So just curious where you guys are from the supply chain, especially in categories like home, where you just had really stellar growth during the quarter?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Hey Rupesh, thank you. This is Jeff. First of all, we've said this before, but our teams are out in front of this very early. So I think it's a testament to the collaboration of our merchant team, supply chain and the operators, and also the great relationships we have with our vendor partners. So we're seeing steady progress.\nAnd we still have, obviously, work to do, but what I can tell you is that the team has been very creative in finding solutions to get product on the shelf of the customer. You've heard us say before, we've stood up new SKUs during this, items we never carried before. We've looked at different pack sizes. And so real pleased with the progress of the team. And as we look forward, and we're still suffering from some constraints.\nBut as we look forward, we see that the supply chain that we have is incredibly nimble. And many of the initiatives we have in place have allowed us to get the products in and out of the supply chain and the distribution center fast. So we'll be ready for that customer when that -- when the inventory is ready for us to distribute to them. So we're pleased with the progress.",
+        "Answer(len)":210,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And one follow-up question, just on the supply chain. So one of your competitors called out some challenges with out of stocks during third quarter. So just curious where you guys are from the supply chain, especially in categories like home, where you just had really stellar growth during the quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our supply chain remains resilient despite industry-wide disruptions. We prioritize maintaining ample inventory levels and optimizing logistics to avoid stockouts. Particularly in the home category, we have forged strong partnerships with suppliers, allowing us to secure a steady flow of products. Moreover, we utilize advanced data analytics to predict demand patterns and adjust our supply chain accordingly. Our proactive approach has enabled us to fulfill customer orders promptly and maintain high levels of customer satisfaction.",
+        "Response Without KG(len)":75,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And one follow-up question, just on the supply chain. So one of your competitors called out some challenges with out of stocks during third quarter. So just curious where you guys are from the supply chain, especially in categories like home, where you just had really stellar growth during the quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding supply chain challenges, I can assure you that we're in a much better position compared to our competitors. Particularly in the home category, where we've experienced impressive growth, our supply chain has been resilient and well-managed. We've proactively addressed potential disruptions and maintained strong relationships with our suppliers, ensuring a steady flow of products to meet the surging demand.\n\nMoreover, we've invested in robust inventory management systems and expanded our distribution network to optimize efficiency and minimize the risk of stockouts. As a result, we've been able to fulfill customer orders promptly and maintain a high level of customer satisfaction. We remain committed to continuously monitoring and adapting to evolving supply chain dynamics to ensure uninterrupted product availability.",
+        "Response With KG(len)":119,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

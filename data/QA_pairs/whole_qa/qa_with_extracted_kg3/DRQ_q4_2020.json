@@ -1,0 +1,101 @@
+{
+  "DRQ_q4_2020.txt": {
+    "0": {
+      "question": "That's great, Blake. So I've been covering you guys for 15 years now, and this is the first time I've ever asked a question on one of your calls. So I'm asking a third question. I think I've waited long enough.\nSo I'm just curious on the supply chain. You talked about that a couple of times. Can you just give us an update on your forging operations? It's now being run by AFGlobal. Is that transition complete? How has it gone? Kind of what's your, I guess, thoughts and kind of where we stand right now?",
+      "answer": [
+        "Sure. Actually, it's very positive. So the transition is complete. AFGlobal is fully operational in that forge facility.\nWe do have a supply contract from them. Our supply chain people interact with AFGlobal probably almost daily looking at forward demand. They're setting up a stocking program for us. So we believe the lease arrangement of that forge facility at AFGlobal is beneficial to both companies.\nAnd quite honestly, Jeff and I meet with the leaders at AFGlobal on a regular basis just to do a health check to make sure things are going well because our view is, this arrangement is beneficial to both companies."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "gross profit",
+        "net cash",
+        "net sales",
+        "operating margin",
+        "gross profit margin",
+        "profit margin",
+        "operating income",
+        "purchase price",
+        "operating activities",
+        "adjusted ebitda",
+        "operating profit",
+        "cash flow",
+        "advance payment",
+        "capital expenditure",
+        "holding costs",
+        "non-cash charge",
+        "interest expense",
+        "tax benefit",
+        "days sales outstanding",
+        "capital benefit",
+        "intangible asset",
+        "long-term debt",
+        "capitalized interest",
+        "net of tax",
+        "unit sales"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Thanks. Good morning, Blake and Jeff. I also just wanted — sorry to flog the horse here on margins. So there is a lot that's moving.\nAnd Jeff, you still have $20-plus million of annualized benefits to capture this year. But I'm struggling to bridge from Q4 to Q1, given there will be some decremental with the revenue decline. And then you've got G&A and your engineering and product development expenditures higher as well. So in my mind, I am seeing $5 million to $10 million of EBITDA decrement from Q4 into Q1.\nIs that too extreme or not?",
+      "answer": [
+        "That's too extreme. And we're talking about it on an adjusted EBITDA basis. So let me just talk about the different elements there. If I look at it on the margin side, a little bit of headwind as we reposition the manufacturing from Singapore to Houston.\nThat's $1 million which we spoke about. On the SG&A side, because of the onetime nature of the stock comp charge, that makes that number look artificially low in the fourth quarter. But if you think about the $25 million that we guided on SG&A, that's really in line with exactly what we did on a full-year 2019. So that's $25 million a quarter.\nAnd that's in spite of the fact that we're returning to a more normal merit cycle. And then when you get to R&D or engineering, you're right to say there will be some headwinds there. On the engineering side, we said we're going to invest $8 million to $10 million in incremental R&D projects this year. That will ramp up throughout the year.\nProbably starting on the low side in Q1 and then ramping up to a full number by the fourth quarter. So if you think about that as, call it, $2 million to $2.5 million a quarter, it will start on that low side in Q1 and probably wouldn't be at the full $2.5 million run rate until the fourth quarter."
+      ],
+      "KG_terms": [
+        "net sales",
+        "distribution channel"
+      ],
+      "question_terms": [
+        "as well"
+      ],
+      "answer_terms": [
+        "run rate",
+        "ramp up"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "run rate",
+        "ramp up"
+      ]
+    },
+    "2": {
+      "question": "OK. That makes sense. I mean do you guys have any higher level targets for, if we're in a relatively flat market, just for the sake of argument, how much would you expect market share, innovation, etc. to drive growth relative to that market, might frame that up?",
+      "answer": [
+        "So right now, our market share is relatively low in trees, sub-5%. And so there's just a lot of runway there. And the other challenge that we've had is the breadth of the subsea tree products. We couldn't fulfill all the different varieties that our customer needs.\nSo what we've first seen is we've expanded our available market. So of the 300 to 350 trees a year, maybe we had 15% of them was our available market. We're moving that up now to the 20%, 30%, 40% of the available market. And that's just giving us more to bid on.\nThere are still some areas that are always challenging because of local content. So there are some areas that we won't participate in. But we believe with our new products, we definitely have a differentiated product that's attractive to our customers. Right now, we have four major operators reviewing our VXTe design as we make the first one, so that they can quickly qualify it and get it accepted, giving us an opportunity to bid.\nAnd that's something that we haven't had in the past, right? We've been really good with the independents, but getting a major operator interested in Dril-Quip's subsea production systems has been elusive. And like I said, we got four of them interested at the present moment."
+      ],
+      "KG_terms": [
+        "net sales",
+        "common stock",
+        "gross profit",
+        "crude oil",
+        "hsa custodian",
+        "spot price",
+        "product line",
+        "fair value",
+        "operating revenue",
+        "operating income",
+        "rule 10b5-1",
+        "organic sales",
+        "duty free"
+      ],
+      "question_terms": [
+        "market share"
+      ],
+      "answer_terms": [
+        "our market"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "our market"
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Great. And so in -- Sherry, can you help me think about the gross margin going forward? I mean, obviously there were a lot of cost savings come out with it, and it was much better than we thought. Kind of -- how do we -- we should think about that as some of the costs come in -- come back in?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"Yes. Hi, Derik. So, yeah, if you think about gross margins in the second half, and as you noted there, and in my prepared remarks, we did get a lot of benefit from the cost action. So while we still do have some remaining cost actions, they won't be as significantly impacted on the second half and gross margin really becomes more of a factor of our volume mix, FX and fixed cost absorption. So just maybe to look at our first half performance, our gross margins in Q1 were about 55%, largely that was a pretty depressed gross margin from at the end of a small quarter. We had some fixed cost absorption and kind of a one-time FX translation. Our Q2 was at 59% and was probably higher, just driven by the benefit of our temporary cost actions. So if I were to look at our full-year gross margin, I would book it in between kind of that high and low of our Q1 and Q2.",
+        "Answer(len)":168,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And so in -- Sherry, can you help me think about the gross margin going forward? I mean, obviously there were a lot of cost savings come out with it, and it was much better than we thought. Kind of -- how do we -- we should think about that as some of the costs come in -- come back in?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The gross margin we experienced in the last quarter was undoubtedly a positive outcome, and we were pleased to see it exceed our expectations. It was primarily driven by our stringent cost-saving measures. As we move forward, we anticipate that some of those costs will inevitably return, potentially impacting our gross margin to some extent. However, we are actively working on optimizing our operations and processes to mitigate the impact of these returning costs and maintain a competitive gross margin. Our focus will be on continuously exploring innovative ways to improve efficiency, productivity, and cost structure to protect and enhance our margins while continuing to deliver value to our customers.",
+        "Response Without KG(len)":110,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And so in -- Sherry, can you help me think about the gross margin going forward? I mean, obviously there were a lot of cost savings come out with it, and it was much better than we thought. Kind of -- how do we -- we should think about that as some of the costs come in -- come back in?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's discuss the gross margin. We witnessed substantial cost savings in the recently reported quarter, resulting in a higher-than-expected gross margin. As we move forward, we anticipate some costs to gradually return. However, we remain focused on maintaining a healthy gross margin by optimizing our operations and implementing cost-effective strategies. Our aim is to strike a balance between cost management and revenue growth to sustain profitability. We will keep you updated on our progress during future earnings calls.",
+        "Response With KG(len)":79,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "fixed cost"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "fixed cost"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Yeah, I think that's all fair. And then, I kind of [Phonetic] appreciate still expect revenue to decline in the second half of the year. I was hoping to get just a little bit more color on chemistry sales within the quarter just the performance for pharma. And as demand starts to stabilize into the second half of the year, do you think chemistry could actually turn positive in the third quarter? Or do you expect that to be negative as well?",
+        "KG":"['net sales', 'operating activities', 'adjusted ebitda', 'net cash', 'distribution channel']",
+        "Answer":"Yeah. Sure, that's a good one to close on because the strength of our chemistry franchise and that is a leading indicator on business coming back overall. So we actually headed into the quarter with an assumption on chemistry that we pretty handily beat. Our chemistry performance was actually quite a bit better in the quarter than we expected and that actually improved through the quarter a little bit, as I mentioned in one of the previous questions on gating.\nOur outlook for the remainder of the year assumes sort of the continuation of where we've been with a little bit of modest improvement. And certainly, as we see more laboratory operations moving toward normalization, some of the assumptions that we made on volumes and then purchasing activity around customers should continue to sort of brighten as we move over the course of the quarter and certainly could envision that particular type of category turning positive as we get toward the end of the year and in general with recurring revenue as well.\nSo we do see sort of the lead back if you will to positivity and growth probably first showing itself through the chemistry line and the service line and could be -- could see that as we get toward the fourth quarter. So anyway we feel really good about that franchise and it is a bit of a leading indicator as to where the business is headed. So maybe I'll pause there Jack. I know we're a little bit over time, so [Speech Overlap] wrap up the call.",
+        "Answer(len)":261,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, I think that's all fair. And then, I kind of [Phonetic] appreciate still expect revenue to decline in the second half of the year. I was hoping to get just a little bit more color on chemistry sales within the quarter just the performance for pharma. And as demand starts to stabilize into the second half of the year, do you think chemistry could actually turn positive in the third quarter? Or do you expect that to be negative as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Regarding the chemistry segment, we experienced a decline in sales during the quarter due to several factors, including the ongoing impact of COVID-19 and supply chain disruptions. While we anticipate demand to stabilize in the second half of the year, we expect chemistry sales to remain negative in the third quarter. However, we are implementing various strategies to mitigate these challenges, including diversifying our customer base and expanding into new markets. We remain committed to improving the performance of our chemistry segment and believe that these efforts will lead to positive results in the future.",
+        "Response Without KG(len)":100,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, I think that's all fair. And then, I kind of [Phonetic] appreciate still expect revenue to decline in the second half of the year. I was hoping to get just a little bit more color on chemistry sales within the quarter just the performance for pharma. And as demand starts to stabilize into the second half of the year, do you think chemistry could actually turn positive in the third quarter? Or do you expect that to be negative as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'operating activities', 'adjusted ebitda', 'net cash', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot generate a response as requested since the context provided does not contain information on the terms mentioned.",
+        "Response With KG(len)":20,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+            "recurring revenue"
+        ],
+        "Answer Found Words":[
+            "as well",
+            "recurring revenue"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

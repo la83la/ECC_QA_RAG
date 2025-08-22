@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"Got you. Okay. That helps square that up. And then looking at the run rate for expenses headed into 2021, if I back out the -- I guess, about $3.2 million in merger-related expenses in 4Q that, kind of, gets into the mid-50s [Phonetic] range or so, which was maybe a little lower than I had been expecting prior. Is that a good run rate heading into 2021? Or are there other factors and inflationary pressures that might kind of drive that higher? What are your expectations there?",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Yes. I think it's more like 60 [Phonetic] to 61 [Phonetic] in the first part of the year per quarter, the normal increases, the payroll tax stuff that we talked about. But also you had an unusual reversal of the credit provisions on off-balance sheet commitments this quarter that was $3.9 million favorable. We wouldn't expect to see that recur.",
+        "Answer(len)":60,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you. Okay. That helps square that up. And then looking at the run rate for expenses headed into 2021, if I back out the -- I guess, about $3.2 million in merger-related expenses in 4Q that, kind of, gets into the mid-50s [Phonetic] range or so, which was maybe a little lower than I had been expecting prior. Is that a good run rate heading into 2021? Or are there other factors and inflationary pressures that might kind of drive that higher? What are your expectations there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Looking into 2021, considering the merger-related expenses, I anticipate a run rate for expenses in the mid-50s range. While this may seem lower than initial estimates, it represents a solid starting point. We must acknowledge that inflationary pressures and other factors may drive expenses higher. However, we remain committed to effective cost management and exploring opportunities for optimization. By keeping a close watch on expenses, we aim to maintain a sustainable financial position and maximize efficiency throughout the year.",
+        "Response Without KG(len)":80,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you. Okay. That helps square that up. And then looking at the run rate for expenses headed into 2021, if I back out the -- I guess, about $3.2 million in merger-related expenses in 4Q that, kind of, gets into the mid-50s [Phonetic] range or so, which was maybe a little lower than I had been expecting prior. Is that a good run rate heading into 2021? Or are there other factors and inflationary pressures that might kind of drive that higher? What are your expectations there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Based on our current projections, the run rate for expenses heading into 2021 is expected to be in the mid-$50 million range. This takes into account the approximately $3.2 million in merger-related expenses incurred in the fourth quarter. We believe this is a reasonable run rate given our current business outlook and anticipated inflationary pressures. However, it is important to note that this is just an estimate, and actual results may vary depending on various factors, including the overall economic environment and our ability to successfully integrate the acquired company. We will continue to monitor our expenses closely and adjust our plans accordingly as needed.",
+        "Response With KG(len)":105,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "payroll tax",
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "payroll tax",
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"That's great, guys. I appreciate the thoughts there. And then the last one for me is just a follow-up. Tom, you mentioned the expense item that you wouldn't expect to run rate. Could you just clarify what that was? I apologize, I missed it.",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Sure. That's the provision for credit losses on off-balance sheet credit exposure, so the commitments to extend credit. Again, with the favorable economic forecast that we saw coming out of Moody's, we had a fairly significant decrease in that. We could see some additional decrease if conditions continue to improve. But I wouldn't expect to see anything of that magnitude.",
+        "Answer(len)":60,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's great, guys. I appreciate the thoughts there. And then the last one for me is just a follow-up. Tom, you mentioned the expense item that you wouldn't expect to run rate. Could you just clarify what that was? I apologize, I missed it.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to clarify. The expense item that I mentioned was related to the severance costs associated with the recent workforce reduction. These costs are non-recurring and will not continue at the same rate going forward. We expect these costs to moderate in the coming quarters as we move past this transition.",
+        "Response Without KG(len)":54,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's great, guys. I appreciate the thoughts there. And then the last one for me is just a follow-up. Tom, you mentioned the expense item that you wouldn't expect to run rate. Could you just clarify what that was? I apologize, I missed it.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to clarify. The expense item that I mentioned that we wouldn't expect to run rate was related to noninterest expense. Specifically, it was a one-time charge associated with the early extinguishment of debt. This charge had a material impact on our reported results for the quarter, but it's not something that we expect to recur on an ongoing basis. As a result, we believe that our adjusted EBITDA is a more accurate representation of our underlying performance.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

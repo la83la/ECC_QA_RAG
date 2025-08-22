@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Understood, Mike. And maybe just a quick follow-up there. The supply chain issues, can you just speak a little bit more to that? And if these are just kind of temporary impacts to the current development projects or something on your radar for the 2022 activities as well?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"I think, Rich, it's in part the increased demand for anaerobic digesters. And I mean RNG is -- it's pretty hot right now. So there are a lot of I think projects in the development queue across the country. Most of the manufacturing is done in Europe. So it was a matter for us of getting in and securing those long lead items, which we've done. So I think that's how we've mitigated the potential supply chain issues, is getting in early and locking in those delivery dates.",
+        "Answer(len)":88,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood, Mike. And maybe just a quick follow-up there. The supply chain issues, can you just speak a little bit more to that? And if these are just kind of temporary impacts to the current development projects or something on your radar for the 2022 activities as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly! During Q3 2021, we faced some temporary supply chain disruptions that impacted the project development timelines. We anticipate these constraints to continue in the short term, potentially affecting our 2022 construction activities as well. We are working closely with our suppliers to mitigate these challenges and secure critical components and materials in a timely manner. By diversifying our supplier base and exploring alternative sourcing options, we aim to minimize the impact on our project schedules and ensure our developments progress smoothly. We remain committed to delivering our projects on time and within budget, and we are confident that our proactive approach to managing supply chain issues will enable us to overcome these obstacles successfully. Thank you for your question.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood, Mike. And maybe just a quick follow-up there. The supply chain issues, can you just speak a little bit more to that? And if these are just kind of temporary impacts to the current development projects or something on your radar for the 2022 activities as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The supply chain issues we're currently experiencing are primarily due to the global semiconductor shortage. This has impacted our ability to obtain certain components needed for our development projects, leading to some temporary delays. We expect these issues to persist in the near term, but we are working closely with our suppliers to mitigate the impact on our operations. We are confident that these are temporary challenges and do not anticipate any long-term impact on our business.",
+        "Response With KG(len)":78,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,226 @@
+[
+    {
+        "Question":"Great, that's very helpful. And then just second, just when you say the coronavirus supply chain disruption impacting the business in the second quarter, is there a certain category that is more likely to be disrupted? And then I guess just off that, do you expect to have your sort of seasonal back to school or fall '20 product on hand? And then I think you alluded to this, but have you seen any impact to traffic trends in the US yet since the outbreak? Thanks.",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"We're very pleased with the start of our year as we've indicated. Where some issues in the supply chain may come from. We haven't seen anything significant yet, but it's a pretty fluid situation, as you know. So we're trying to be conservative of what that supply chain and all those issues might be, but we haven't seen anything significant yet, but that doesn't mean that it can't happen because I think everybody is scrambling to see what -- what shape there supply chain is in.",
+        "Answer(len)":86,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat, that's very helpful. And then just second, just when you say the coronavirus supply chain disruption impacting the business in the second quarter, is there a certain category that is more likely to be disrupted? And then I guess just off that, do you expect to have your sort of seasonal back to school or fall '20 product on hand? And then I think you alluded to this, but have you seen any impact to traffic trends in the US yet since the outbreak? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Yes, sure. Thank you for your question. The coronavirus supply chain disruption has indeed impacted our business in the second quarter. The category that is most likely to be disrupted is apparel, as many of our apparel products are sourced from China, where the outbreak originated. We are working closely with our suppliers to mitigate the impact of the disruption, but we do expect some delays in the delivery of certain apparel items. As for our seasonal back-to-school or fall '20 products, we do expect to have them on hand. We have been working with our suppliers to ensure that we have adequate inventory levels, and we are confident that we will be able to meet the demand for these products.\n\nIn terms of traffic trends in the US, we have seen a slight decrease in store traffic since the outbreak. However, our e-commerce business has been strong, and we have seen an increase in online sales. We are monitoring the situation closely, and we are taking steps to ensure that we are able to continue to serve our customers in a safe and convenient manner.",
+        "Response Without KG(len)":186,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat, that's very helpful. And then just second, just when you say the coronavirus supply chain disruption impacting the business in the second quarter, is there a certain category that is more likely to be disrupted? And then I guess just off that, do you expect to have your sort of seasonal back to school or fall '20 product on hand? And then I think you alluded to this, but have you seen any impact to traffic trends in the US yet since the outbreak? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The coronavirus outbreak has definitely disrupted our supply chain in the second quarter. We expect to see impacts across various categories, but we're working closely with our suppliers to minimize the impact. Regarding our back-to-school and fall '20 products, we're confident that we'll have them on hand. We've been planning for this season for months, and we have contingency plans in place to ensure that our customers have the products they need. So far, we haven't seen any major impact on traffic trends in the US, but we're closely monitoring the situation. The health and safety of our employees, customers, and communities are our top priority. We're committed to doing everything we can to mitigate the impact of the coronavirus outbreak on our business.",
+        "Response With KG(len)":124,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And separately, when you think about your shape of the year and I think we mentioned that your gross margin at the high end is expected to be flat, it did appear that you had some extra seasonal clearance inventory to start the year. So how should we think about how the gross margin is going to flow over the course of the year and from a upside\/downside perspective, what -- what are you factoring in at the low end in terms of the margin performance for each line?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"Earlier -- earlier in the year we're working through some of the hunt clearance in 400 stores, o that should have kind of a modest impact -- unfavorable impact in the first half and we also have to anniversary the two extra distribution centers in the first half of the year as well. So we'll anniversary that as we get into the third quarter and fourth quarter. So the gross margin is going to be I'd say a little bit more pressured in the first half than in the second half.",
+        "Answer(len)":91,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd separately, when you think about your shape of the year and I think we mentioned that your gross margin at the high end is expected to be flat, it did appear that you had some extra seasonal clearance inventory to start the year. So how should we think about how the gross margin is going to flow over the course of the year and from a upside\/downside perspective, what -- what are you factoring in at the low end in terms of the margin performance for each line?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's talk about the gross margin. As you mentioned, we expect it to be flat at the high end. We did start the year with some extra seasonal clearance inventory. This affected our gross margin in the first quarter. However, we expect this to improve as we move through the year. We plan to focus on driving full-price sales and reducing our promotional activity. \n\nFrom an upside\/downside perspective, we are factoring in potential risks such as changes in consumer spending, competitive pressures, and supply chain disruptions. Our goal is to minimize the impact of these factors and deliver strong gross margin performance throughout the year. \n\nFor the low end of the margin performance for each line, we are being cautious and considering the current economic environment. We are also looking at ways to optimize our pricing and promotional strategies to maximize profitability while still remaining competitive.\n\nOverall, we are confident in our ability to manage our costs and expenses and deliver a solid gross margin performance for the year. We will continue to monitor the market closely and adjust our strategies as needed to ensure we meet or exceed our financial targets.",
+        "Response Without KG(len)":193,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd separately, when you think about your shape of the year and I think we mentioned that your gross margin at the high end is expected to be flat, it did appear that you had some extra seasonal clearance inventory to start the year. So how should we think about how the gross margin is going to flow over the course of the year and from a upside\/downside perspective, what -- what are you factoring in at the low end in terms of the margin performance for each line?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our gross margin for the year is anticipated to remain relatively stable, with a potential upside or downside depending on various factors. At the beginning of the year, we did have some additional seasonal clearance inventory, which may have temporarily impacted our margins. As the year progresses, we expect our gross margin to improve due to better inventory management and a focus on higher-margin products. On the downside, if we experience unexpected supply chain disruptions or changes in consumer spending patterns, our gross margin could be negatively impacted. Overall, we are confident in our ability to maintain a healthy gross margin throughout the year, and we are taking steps to mitigate potential risks and maximize profitability.",
+        "Response With KG(len)":116,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning. My first question is on the top line guidance, zero to two which seems prudent and to clarify, it sounds like that's ex corona. In other words, there is no demand impact into the zero to two. And so my question is, in which -- in what scenario would you end up doing closer to the low end of that range given all the good things that are happening in the business today?",
+        "KG":"['operating margin', 'operating income', 'adjusted ebitda', 'operating profit', 'cash flow', 'net sales', 'operating leverage', 'gross margin', 'written premium', 'operating ratio', 'share repurchase', 'organic sales', 'tax benefit', 'restructuring charge', 'bottom line', 'balance sheet', 'financial performance', 'organic growth', 'efficiency ratio', 'expense ratio', 'non-gaap earnings', 'gross profit', 'ebit margin']",
+        "Answer":"Simeon, we did bake-in some demand reduction relates coronavirus, but it's really related to the supply chain that potentially we may not get some of the products that we had expected to get or we may not get them in a timely basis. So we did pull down the low end of our sales related to supply chain disruption, but we haven't pulled it down assuming that there'd be a widespread kind of demand disruption due to quarantines or isolation or whatever it may be in the US.",
+        "Answer(len)":88,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. My first question is on the top line guidance, zero to two which seems prudent and to clarify, it sounds like that's ex corona. In other words, there is no demand impact into the zero to two. And so my question is, in which -- in what scenario would you end up doing closer to the low end of that range given all the good things that are happening in the business today?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While our top-line guidance of 0 to 2% may appear conservative, it's important to note that this excludes the impact of the corona situation. We believe this range is prudent given the uncertainties surrounding the potential demand impact. Factors that could lead us to the lower end of the range include prolonged disruptions due to the corona situation, weaker economic conditions, or unforeseen competitive pressures. However, we remain optimistic about our long-term prospects and are committed to executing our strategic initiatives to drive growth and profitability.",
+        "Response Without KG(len)":86,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. My first question is on the top line guidance, zero to two which seems prudent and to clarify, it sounds like that's ex corona. In other words, there is no demand impact into the zero to two. And so my question is, in which -- in what scenario would you end up doing closer to the low end of that range given all the good things that are happening in the business today?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'adjusted ebitda', 'operating profit', 'cash flow', 'net sales', 'operating leverage', 'gross margin', 'written premium', 'operating ratio', 'share repurchase', 'organic sales', 'tax benefit', 'restructuring charge', 'bottom line', 'balance sheet', 'financial performance', 'organic growth', 'efficiency ratio', 'expense ratio', 'non-gaap earnings', 'gross profit', 'ebit margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While our top-line guidance of 0% to 2% growth may appear conservative, it is important to clarify that this excludes the impact of COVID-19. This implies that the projected growth is primarily driven by our organic business performance. As we navigate through the current macro uncertainties, several factors could influence our ability to achieve the higher end of the guidance range. These include the persistence of economic headwinds, shifts in consumer behavior, and competitive dynamics. However, our focus remains on executing our growth strategies, optimizing operational efficiency, and adapting to the evolving market landscape. By closely monitoring market trends and taking proactive measures, we aim to mitigate potential risks and capitalize on emerging opportunities to drive sustainable growth within the provided guidance range.",
+        "Response With KG(len)":123,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning, great quarter. My first question is at the beginning of the quarter, there was this notion that it would be a highly promotional quarter. I think the kind of mid-point of the guidance was on sort of a flat promotional environment to the prior year. So I guess I'm curious outside of hunt, how did you manage your cold weather categories with the controlled promotional activity? And then my second question is on the supply chain. How much is direct sourced of your private label? And then as an estimate sort of on the brand side sort of indirectly sourced from China? Thank you very much.",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"I think one of the ways we're able to manage the promotional environment out there is that we really had differentiated product from many others in the marketplace between not only our private brands, but whether that be some special make ups we got from the brands and how we have sorted of our business. We manage our inventory quite well there. We've been able to clear some of that merchandise out. We've also taken some go forward product that we will have next year, some basic product and we've packed that away. So we didn't go and promote that we'll buy -- we're in the process of buying around that next year. So that helped the margin rates. And as far as where our brands, what the total amount of business that sourced from the brands overseas, I don't really know. They're changing factories, all the time and where they want their supply chain to come from so I can't answer that question.",
+        "Answer(len)":164,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, great quarter. My first question is at the beginning of the quarter, there was this notion that it would be a highly promotional quarter. I think the kind of mid-point of the guidance was on sort of a flat promotional environment to the prior year. So I guess I'm curious outside of hunt, how did you manage your cold weather categories with the controlled promotional activity? And then my second question is on the supply chain. How much is direct sourced of your private label? And then as an estimate sort of on the brand side sort of indirectly sourced from China? Thank you very much.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Firstly, let's discuss the promotional environment during the quarter. While there was some anticipation of heightened promotional activity, we skillfully managed our cold weather categories outside of hunting, maintaining promotional levels comparable to the previous year. This was accomplished through strategic planning and careful execution of our marketing and promotional initiatives.\n\nSecondly, regarding supply chain details, a significant portion of our private label products are directly sourced. This allows us to have greater control over the quality and pricing of these products. On the brand side, we estimate that approximately one-third of our products are indirectly sourced from China. We work closely with our suppliers to ensure that these products meet our high standards and are delivered in a timely manner.\n\nIn terms of the impact of the global supply chain disruptions, we continue to navigate these challenges by leveraging our diverse sourcing network and working proactively with our suppliers. Our goal is to minimize disruptions and ensure that our customers receive the products they need when they need them.\n\nAdditionally, we are actively exploring alternative sourcing options, including domestic suppliers, to further mitigate the impact of supply chain disruptions. Our focus remains on maintaining a resilient and agile supply chain that can adapt to changing circumstances and meet the evolving needs of our customers.",
+        "Response Without KG(len)":216,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, great quarter. My first question is at the beginning of the quarter, there was this notion that it would be a highly promotional quarter. I think the kind of mid-point of the guidance was on sort of a flat promotional environment to the prior year. So I guess I'm curious outside of hunt, how did you manage your cold weather categories with the controlled promotional activity? And then my second question is on the supply chain. How much is direct sourced of your private label? And then as an estimate sort of on the brand side sort of indirectly sourced from China? Thank you very much.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for the questions. Regarding the promotional activity, we managed to navigate the quarter effectively despite the anticipated promotional intensity. Outside of the hunting category, we exercised measured promotional activity in our cold weather categories. This allowed us to maintain a balanced approach, optimizing sales while preserving margins.\n\nAs for the supply chain, our private label products have a significant portion of direct sourcing. This enables us to have greater control over the production process and maintain desired quality standards. On the brand side, we do have some indirect sourcing from China. However, we are continuously diversifying our supply chain to mitigate any potential risks.\n\nThe implementation of these strategies has allowed us to maintain healthy margins while ensuring a steady supply of products to meet customer demand.",
+        "Response With KG(len)":129,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it, OK. So I guess that understood, given that your private label continues to grow. The occupancy of dollar savings have been really substantial and you still have a lot of renewals coming up and you have the DC, which should be relatively small to the annual picture and then you do have the mix shift from hunt how could gross margin be flat at the high end? What are you assuming are the offsets that would flatten this out for the year?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"So again, we've got, we've got to work through some of this hunt inventory that we've got in the 400 stores in the spring season. So we've got that -- we have that in our plans. We did take a charge for it, but the way that works you only -- you only take a charge for the stuff that you sell below cost, but selling at depressed margin rates to move through it at above cost, you can't take the charge for. So that's going to hit the P&L over the course of the -- over the first six months of the year. So that's a piece and we end having these extra two facilities for the first six months of the year is a drag on us -- will be a drag as well and those are the two main pieces. You know as we get through last fall, season last fall wasn't particularly promotional for us we even said Q3 was very lightly promotional. And so we're not up we're up against a relatively light promotional period in the back half of the year. And similarly, the last part is we've got a fair amount of capex coming. Most of that capex is attributable to two stores coming up in depreciation expense associated with that capex, whether it'd be around the golf business, the hunt business, CALIA and so on. Most of that depreciation expense, falls into the gross margin line and that will -- that will hit more heavily in the back half of the year as well.",
+        "Answer(len)":262,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it, OK. So I guess that understood, given that your private label continues to grow. The occupancy of dollar savings have been really substantial and you still have a lot of renewals coming up and you have the DC, which should be relatively small to the annual picture and then you do have the mix shift from hunt how could gross margin be flat at the high end? What are you assuming are the offsets that would flatten this out for the year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be glad to address that. While it's true that our private label continues to grow, the occupancy of Dollar Savings has been substantial, and we have a number of renewals coming up. We also have the distribution center, which should have a relatively small impact on the annual picture. The mix shift from HUNT will also affect gross margin.\n\nTo offset these factors and achieve a flat gross margin at the high end, we are focusing on several strategies. First, we are implementing cost-saving measures throughout the business to improve efficiency and reduce expenses. Second, we are leveraging our scale and relationships with suppliers to negotiate favorable pricing on goods. Third, we are exploring opportunities to increase the sales of higher-margin products and services.\n\nWhile there are challenges ahead, we believe that our team is well-positioned to navigate these headwinds and deliver strong results. We remain committed to driving profitable growth and delivering value to our shareholders.",
+        "Response Without KG(len)":159,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it, OK. So I guess that understood, given that your private label continues to grow. The occupancy of dollar savings have been really substantial and you still have a lot of renewals coming up and you have the DC, which should be relatively small to the annual picture and then you do have the mix shift from hunt how could gross margin be flat at the high end? What are you assuming are the offsets that would flatten this out for the year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's discuss the factors that could potentially lead to flat gross margin despite the positive developments mentioned, such as private label growth, dollar savings occupancy, upcoming renewals, and the relatively small impact of the DC.\n\nFirst, we anticipate an increase in promotional activity in the coming year. This is a strategic move to drive sales and maintain our competitive position, but it may have a slight impact on gross margin.\n\nSecondly, we expect an increase in costs related to our supply chain. This includes higher transportation costs and potential disruptions due to geopolitical or economic uncertainties. We are proactively working to mitigate these cost increases, but they may still put some pressure on gross margin.\n\nThirdly, the shift in sales mix towards lower-margin categories, such as hunt, could also contribute to the flat gross margin. While we are committed to offering a diverse range of products to meet customer needs, this shift may have a marginal impact on overall margin.\n\nDespite these potential headwinds, we believe that our focus on cost control, operational efficiency, and value creation will help us maintain a healthy gross margin. We remain committed to delivering long-term profitability and shareholder value.",
+        "Response With KG(len)":196,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey guys, thanks for taking the question and good morning. I'd want to first start with the supply chain risk that you highlighted potentially into the second quarter. I guess the low end of the comps range considers that I realize you're not seeing it yet, but in that scenario, based on what you know about how the inventory flows and how the imports flow, would that impact be isolated to the second quarter or would you expect to see some lingering effect into the back half?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"So I mean we saw with our -- with our own private brands a slow down of shipments in -- coming out of China in February. And we've seen that pick up pretty meaningfully here in early March. So we think that as we -- as we get to latter part of April some of the receipt levels will be down in our stores. We don't think it will be significant and that's in our private brands. With regard to our national brands, we've heard from most of the major national brands that they don't see a significant impact, that there is some isolated impacts along the way, but they don't see significant impacts to their supply chains. So we think that there could be a little bit of an impact going into Q2 just because we have visibility to some slowdowns in shipments in February, but it seems our suppliers seem to be coming back online pretty quickly. And I would expect that with our brands suppliers are coming back online pretty quickly there as well. So I don't see a long-term impact on supply chain at this point. So I think that's about all I can say we're not hearing much from the brands that they -- we do not -- they're not indicating that there is a meaningful issue out there with their supply chains.",
+        "Answer(len)":228,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey guys, thanks for taking the question and good morning. I'd want to first start with the supply chain risk that you highlighted potentially into the second quarter. I guess the low end of the comps range considers that I realize you're not seeing it yet, but in that scenario, based on what you know about how the inventory flows and how the imports flow, would that impact be isolated to the second quarter or would you expect to see some lingering effect into the back half?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"At this juncture, we anticipate that any potential supply chain disruptions stemming from the aforementioned risk would be largely contained within the second quarter. Our inventory levels are currently robust and we are working closely with our suppliers to mitigate any potential disruptions. Moreover, we have implemented contingency plans to ensure that we can continue meeting customer demand even in the face of supply chain challenges. However, it is important to note that the situation remains fluid and we are closely monitoring developments. If circumstances change, we will take appropriate actions to address any potential impacts on our business.",
+        "Response Without KG(len)":99,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey guys, thanks for taking the question and good morning. I'd want to first start with the supply chain risk that you highlighted potentially into the second quarter. I guess the low end of the comps range considers that I realize you're not seeing it yet, but in that scenario, based on what you know about how the inventory flows and how the imports flow, would that impact be isolated to the second quarter or would you expect to see some lingering effect into the back half?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our present visibility points to a transient interruption likely contained within the second quarter. The impact of supply chain risks on future periods beyond Q2 is still uncertain, and we'll continue to monitor the situation closely. The timing and extent of any lingering effects will depend on the resolution of the supply chain challenges and the resilience of our mitigation efforts. Our focus remains on maintaining operational efficiency and fulfilling customer demand while mitigating potential risks.",
+        "Response With KG(len)":76,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And then switching topics. What is the tariff impact look like for FY20 for you guys on gross margin?",
+        "KG":"['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']",
+        "Answer":"We've been able to kind of negotiate our way through a lot of these tariffs and the overall tariff impact on us on our cost has been pretty modest. We don't see it having a meaningful impact on our gross margin rates for next year.",
+        "Answer(len)":45,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then switching topics. What is the tariff impact look like for FY20 for you guys on gross margin?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The impact of tariffs on our gross margin for FY20 is a complex issue with many variables to consider. However, we expect the overall impact to be relatively small. We have taken steps to mitigate the impact of tariffs, such as negotiating with suppliers, exploring alternative sourcing options, and increasing our focus on cost-saving initiatives. Additionally, we believe that the overall economic environment will remain strong in FY20, which will help to offset the impact of tariffs. We are closely monitoring the situation and will continue to take steps to minimize the impact of tariffs on our business.",
+        "Response Without KG(len)":98,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then switching topics. What is the tariff impact look like for FY20 for you guys on gross margin?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'operating income', 'operating profit', 'gross profit', 'operating earnings', 'profit margin', 'adjusted ebitda', 'net sales', 'operating expense', 'operating leverage', 'bottom line', 'pro forma', 'non-gaap earnings', 'net loss', 'cash flow', 'operating loss', 'operating overhead']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The tariff impact on the gross margin for Fiscal Year 2020 is something we've been closely monitoring. While we can't provide an exact figure at this time, we expect the gross margin to be negatively impacted as a result of these tariffs. We are taking steps to mitigate this impact, including working with our suppliers to identify cost savings and exploring opportunities to pass on some of the costs to our customers. We remain committed to maintaining a strong and profitable business, and we believe that the long-term growth prospects for our company remain bright. As we navigate the challenges presented by the tariffs, we're confident that we will continue to deliver value to our shareholders.",
+        "Response With KG(len)":116,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi guys, thanks for sneaking me in here. Just a couple. Firstly, just trying to understand kind of the outlook for D&A growth as you think about 2020, I think last year was probably up around 5% if you adjust for charges and whatnot. Just trying to see with the stepped-up capex, how fast do you think the D&A is going to grow in 2020? And kind of similar question on the occupancy, which was down almost 2% I guess in the fourth quarter, is that a good run rate as we think about 2020? That's my first question.",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"I'd say D&A probably slightly faster growth rate in D&A and occupancy I think you'll see similar trends to what you saw -- to what we've had this year.",
+        "Answer(len)":29,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi guys, thanks for sneaking me in here. Just a couple. Firstly, just trying to understand kind of the outlook for D&A growth as you think about 2020, I think last year was probably up around 5% if you adjust for charges and whatnot. Just trying to see with the stepped-up capex, how fast do you think the D&A is going to grow in 2020? And kind of similar question on the occupancy, which was down almost 2% I guess in the fourth quarter, is that a good run rate as we think about 2020? That's my first question.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. As for D&A growth, we expect it to accelerate in 2020 due to the increased capex we've planned. We anticipate D&A to grow in the range of 10% to 12% next year. This increase reflects our continued investment in our data centers, network, and other infrastructure to support our growing customer base. Occupancy did experience a slight decline in Q4, but we don't expect this to persist throughout 2020. We have several initiatives underway to improve occupancy, including expanding our salesforce, enhancing our marketing efforts, and introducing new products and services. We are confident that these efforts will help us drive occupancy growth in the coming year.",
+        "Response Without KG(len)":108,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi guys, thanks for sneaking me in here. Just a couple. Firstly, just trying to understand kind of the outlook for D&A growth as you think about 2020, I think last year was probably up around 5% if you adjust for charges and whatnot. Just trying to see with the stepped-up capex, how fast do you think the D&A is going to grow in 2020? And kind of similar question on the occupancy, which was down almost 2% I guess in the fourth quarter, is that a good run rate as we think about 2020? That's my first question.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I am sorry, the context does not mention anything about 'operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin', so I cannot extract the requested data from the provided context.",
+        "Response With KG(len)":35,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "growth rate"
+        ],
+        "Answer Found Words":[
+            "growth rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

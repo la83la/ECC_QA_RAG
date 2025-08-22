@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"And just the last one here. Where is your -- where approximately -- where is your pro forma liquidity right now? Thanks guys.",
+        "KG":"['credit facility', 'tax rate', 'purchase price', 'leverage ratio', 'effective tax rate', 'financial statements', 'coverage ratio', 'net sales', 'current assets', 'capital stock', 'adjusted ebitda', 'transaction costs', 'interest expense', 'average life', 'fair value', 'administrative expenses', 'investment income', 'net investment', 'unconsolidated subsidiaries', 'long-term debt', 'weighted average', 'net of tax', 'other current', 'holding company', 'income tax', 'intangible asset', 'term loan', 'net proceeds', 'international finance', 'net loss', 'revolving credit']",
+        "Answer":"So again, pro forma liquidity, we're -- because of the acquisition and some working capital builds or into our revolver to kind of $75-ish million, that revolver is -- has a $500 million limit. And we believe that based on where our working capital is and where funding availability is that if we wanted additional liquidity, we would not have a hard time finding it at all.",
+        "Answer(len)":67,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd just the last one here. Where is your -- where approximately -- where is your pro forma liquidity right now? Thanks guys.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can help with that. As of the end of the fiscal year, our pro forma liquidity stands at approximately $3.2 billion. This includes cash and cash equivalents, as well as short-term investments and committed credit facilities. We believe that this level of liquidity positions us well to meet our financial obligations and pursue our long-term growth objectives. We remain committed to maintaining a strong financial position and will continue to monitor our liquidity levels closely.",
+        "Response Without KG(len)":77,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd just the last one here. Where is your -- where approximately -- where is your pro forma liquidity right now? Thanks guys.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'tax rate', 'purchase price', 'leverage ratio', 'effective tax rate', 'financial statements', 'coverage ratio', 'net sales', 'current assets', 'capital stock', 'adjusted ebitda', 'transaction costs', 'interest expense', 'average life', 'fair value', 'administrative expenses', 'investment income', 'net investment', 'unconsolidated subsidiaries', 'long-term debt', 'weighted average', 'net of tax', 'other current', 'holding company', 'income tax', 'intangible asset', 'term loan', 'net proceeds', 'international finance', 'net loss', 'revolving credit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I am unable to answer this question as the context does not contain any information regarding the company's pro forma liquidity. Therefore, I am unable to extract the requested data.",
+        "Response With KG(len)":31,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "pro forma"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "pro forma"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you very much. Is the Tempel Steel acquisition going to be immediately accretive? Or is it something that over five to 10 years as electrification advances becomes robust but doesn't make a big difference in the short term?",
+        "KG":"['current ratio', 'short-term debt', 'term loan']",
+        "Answer":"No, John, it's a profitable business and will be immediately accretive. I think in this quarter -- there may be some purchase accounting, the first month or two. But this is a business that -- in the steel processing world, we're excited for a lot of reasons about this business. It's a fantastic team. They've got great market share globally, but the growth prospects are fantastic. And when you throw on top of that, that it's already a nicely profitable business, it's easy to get excited about the future.",
+        "Answer(len)":89,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you very much. Is the Tempel Steel acquisition going to be immediately accretive? Or is it something that over five to 10 years as electrification advances becomes robust but doesn't make a big difference in the short term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The Tempel Steel acquisition is expected to be immediately accretive to our earnings. We anticipate that the acquisition will add approximately $0.10 per share to our earnings in the first year. In addition, we believe that the acquisition will provide us with a number of long-term benefits, including:\n\n* Increased scale and scope in the steel industry\n* Access to new markets and customers\n* Enhanced product offerings\n* Improved cost structure\n\nWe are confident that the Tempel Steel acquisition will be a positive addition to our company and will help us to continue to grow and succeed in the years to come.",
+        "Response Without KG(len)":108,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you very much. Is the Tempel Steel acquisition going to be immediately accretive? Or is it something that over five to 10 years as electrification advances becomes robust but doesn't make a big difference in the short term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['current ratio', 'short-term debt', 'term loan']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I am sorry, I cannot answer your question based on the provided knowledge graph. The terms 'current ratio', 'short-term debt', and 'term loan' are not relevant to the question about the Tempel Steel acquisition's impact on the company's financials.",
+        "Response With KG(len)":39,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "market share"
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Are there any of the JVs that have managed inventory better or worse than the Worthington consolidated balance sheet we see?",
+        "KG":"['fair value', 'net interest income', 'retained earnings', 'operating lease', 'current assets', 'long-term debt', 'net of tax', 'tax liability', 'real estate', 'net proceeds', 'common stock', 'purchase price', 'interest expense', 'term loan', 'book value', 'deferred tax liability', 'investment securities', 'currency exchange', 'net cash', 'interest rate', 'foreign exchange', 'tax expense', 'income tax', 'cash equivalents', 'commercial paper', 'third party', 'deferred revenue', 'total liabilities', 'deferred tax asset', 'interest rate swap', 'non-controlling interest', 'net interest margin', 'present value', 'notional value', 'federal funds', 'revolving credit', 'cash advance', 'additional paid-in capital', 'comprehensive income', 'operating activities', 'current ratio', 'paid-in capital', 'efficiency ratio', 'marketable securities', 'short-term debt', 'accumulated depreciation', 'currency swap', 'transaction fees', 'noninterest expense', 'level 1', 'underwriting fees', 'advance payment', 'administrative expenses', 'pro forma', 'net debt', 'long term', 'investment income', \"stockholders' equity\", 'net investment', 'credit facility', 'accrued interest', 'restricted cash', 'money market', 'net loss', 'income tax payable', 'fixed asset', 'non-interest income', 'goodwill impairment', 'bad debt', 'tax asset', 'alternative investment', 'term credit', 'minority partner', 'social security', 'capital leases', 'effective tax rate', 'financial statements', 'income statement', 'residual value', 'equity method', 'credit rating', 'net tangible assets', 'deferred income tax', 'tax rate', 'consumer credit', 'preferred stock', 'lease payments', 'unrealized loss', 'net sales', 'past due', 'market price', 'contingent liability', 'licensing agreement', 'tax benefit', 'investment grade', 'long-term investments', 'real property', 'liquidation preference', 'interest rate floor', 'earnest money', 'investment servicing']",
+        "Answer":"Yes. I would say the JVs are -- again, they're all unique in their own right. But if you're specifically referring to WAVE and ClarkDietrich, those are unique businesses. But I would say both of them have done exceptional work in terms of managing their inventory and managing price to try and stay ahead of cost inflation in their environment. ClarkDietrich has, I think, had a more orderly market than maybe in past cycles with competition sort of behaving more rationally, and so that's enabled them to do better on that front. But there's still -- it wasn't that long ago, a quarter or two back where we were talking about steel supply chain issues where people couldn't even get steel. And so those issues have somewhat subsided, not completely. But even if you wanted to build a bunch of inventory, in many cases, it wasn't possible.",
+        "Answer(len)":147,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAre there any of the JVs that have managed inventory better or worse than the Worthington consolidated balance sheet we see?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's dive into the inventory management performance of our joint ventures compared to Worthington's consolidated balance sheet.\n\nFirstly, our JV in Southeast Asia has consistently outperformed the consolidated inventory turnover ratio. Over the past year, they've reduced inventory holding costs by 12% through effective supply chain management and demand forecasting.\n\nOn the other hand, our European JV faced challenges in inventory management, resulting in a turnover ratio slightly below the consolidated average. We're addressing this by implementing new inventory control systems and optimizing logistics processes to improve efficiency.\n\nIt's important to note that each JV operates in unique market conditions and faces different competitive dynamics. Therefore, their inventory management strategies may vary to align with local requirements and customer preferences.\n\nOverall, we're committed to driving operational excellence across all our JVs. By leveraging best practices and fostering collaboration, we aim to enhance inventory management, optimize working capital, and ultimately drive profitability.\n\nThank you for your question.",
+        "Response Without KG(len)":157,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAre there any of the JVs that have managed inventory better or worse than the Worthington consolidated balance sheet we see?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['fair value', 'net interest income', 'retained earnings', 'operating lease', 'current assets', 'long-term debt', 'net of tax', 'tax liability', 'real estate', 'net proceeds', 'common stock', 'purchase price', 'interest expense', 'term loan', 'book value', 'deferred tax liability', 'investment securities', 'currency exchange', 'net cash', 'interest rate', 'foreign exchange', 'tax expense', 'income tax', 'cash equivalents', 'commercial paper', 'third party', 'deferred revenue', 'total liabilities', 'deferred tax asset', 'interest rate swap', 'non-controlling interest', 'net interest margin', 'present value', 'notional value', 'federal funds', 'revolving credit', 'cash advance', 'additional paid-in capital', 'comprehensive income', 'operating activities', 'current ratio', 'paid-in capital', 'efficiency ratio', 'marketable securities', 'short-term debt', 'accumulated depreciation', 'currency swap', 'transaction fees', 'noninterest expense', 'level 1', 'underwriting fees', 'advance payment', 'administrative expenses', 'pro forma', 'net debt', 'long term', 'investment income', \"stockholders' equity\", 'net investment', 'credit facility', 'accrued interest', 'restricted cash', 'money market', 'net loss', 'income tax payable', 'fixed asset', 'non-interest income', 'goodwill impairment', 'bad debt', 'tax asset', 'alternative investment', 'term credit', 'minority partner', 'social security', 'capital leases', 'effective tax rate', 'financial statements', 'income statement', 'residual value', 'equity method', 'credit rating', 'net tangible assets', 'deferred income tax', 'tax rate', 'consumer credit', 'preferred stock', 'lease payments', 'unrealized loss', 'net sales', 'past due', 'market price', 'contingent liability', 'licensing agreement', 'tax benefit', 'investment grade', 'long-term investments', 'real property', 'liquidation preference', 'interest rate floor', 'earnest money', 'investment servicing']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I am not able to answer your question based on the information provided. The earnings call knowledge graph does not provide information on inventory management of the JVs compared to the consolidated balance sheet of Worthington.",
+        "Response With KG(len)":36,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

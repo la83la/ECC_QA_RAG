@@ -1,0 +1,47 @@
+{
+  "FET_q3_2020.txt": {
+    "0": {
+      "question": "Sure. Thank you. And then when we look at the orders that you're taking today, can you talk about what margins or profitability looks like on those orders compared to where we might have been in Q1 or Q2 of this year? Is it better or worse, the same?",
+      "answer": [
+        "Yes. I mean, one of the things we're trying to take advantage of here, Dan, is across our portfolio, we have product lines that have very strong margins even in today's market. And we have others, just given the low activity, the margins are low. I don't think it's such that we've had a significant change in the margins within a product line. But what we're trying to do is put the resources behind those product lines that have these higher margins and that we think will have the near-term benefit of the market recovery, such as in our completions area. High-margin products benefiting from this upturn will drive financial performance."
+      ],
+      "KG_terms": [
+        "interest expense"
+      ],
+      "question_terms": [
+        "compared to"
+      ],
+      "answer_terms": [
+        "financial performance",
+        "product line"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "financial performance",
+        "product line"
+      ]
+    },
+    "1": {
+      "question": "Great. And then one last one and I'll requeue and let others ask questions. Your working capital continues to be an increase in cash flows for you. You indicated I think in the prepared remarks that you expect that to be able to continue. Any sort of order of magnitude? You're kind of taking out somewhere between $10 million and $20 million a quarter of receivables and inventory. Do you think that trend can be sustained? And how much working capital do we think we might see in 2021, given you expect activity to improve and revenues to tick up?",
+      "answer": [
+        "Yes, Dan. This is Lyle. Good question. So I think as we see the orders begin to inflect and revenue pick up, one of the headwinds we'll have is building accounts receivable as the business begins to grow. We do still continue to have significant opportunity on the inventory side of our working capital reduction. The team's done a really nice job of reducing inventory over the past bunch of quarters, and we think that would continue and at least an initial part of a recovery in activity and revenue begin to accelerate. And then at some point, that would slow down as we need to build up some revenue in certain key areas where we're a little bit lighter. So we think that will continue and provide a source of cash above our EBITDA level so we can continue to have that cash flow conversion be higher."
+      ],
+      "KG_terms": [
+        "credit facility",
+        "interest expense"
+      ],
+      "question_terms": [
+        "increase in"
+      ],
+      "answer_terms": [
+        "cash flow",
+        "accounts receivable"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow",
+        "accounts receivable"
+      ]
+    }
+  }
+}

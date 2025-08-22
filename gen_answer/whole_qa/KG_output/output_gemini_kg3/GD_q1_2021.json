@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"How are you? Switching to -- switching over to the ship business. How is Electric Boat adjusting to both having the Virginia class and the Columbia class in everything that they got to do, everything in terms of workforce, supply chain, so on and so forth? I mean, how is that going?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"It's going very well on both ramping up Virginia and equally important and more significantly, Columbia. There's something important to remember when you think about Columbia. We started work on that program 14 years ago. And in that 14-year period, we have worked assiduously with the Navy to reduce all known potential risks that we could foresee in the ramp-up of a very complex new program.\nAnd that included workforce hiring and training, supply chain readiness, facility readiness, construction prototyping, technology readiness, retiring potential known risks or potential risks in new high-end technologies. And then, the design maturity that this boat entered into construction with an 83% design completion level and great contrast to Virginia, which has been an exemplary program at 43%. So all of this prior planning and 14 years of detailed blocking and tackling at every conceivable level has mitigated an awful lot of risk and allowed us to proverbially hit the ground running on Columbia. And so far, so good.\nI will note, it's a very complex program, so you can't declare victory on any shipbuilding program right out of the bat. But we have taken unprecedented and historically unprecedented measures to retire all the known risks going forward. So that has really allowed us to execute coming right out of the gate very strongly. They've done a very good job.",
+        "Answer(len)":225,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHow are you? Switching to -- switching over to the ship business. How is Electric Boat adjusting to both having the Virginia class and the Columbia class in everything that they got to do, everything in terms of workforce, supply chain, so on and so forth? I mean, how is that going?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can help you with that.\n\nThe transition to having both the Virginia class and the Columbia class under production at Electric Boat is going well. The workforce is adjusting well to the increased workload, and we are actively recruiting and hiring new employees to support both programs. We are also working closely with our supply chain partners to ensure that we have the materials and components we need to meet our production schedules.\n\nThe Virginia class program is currently in full production, and we have delivered 21 submarines to the Navy so far. We are on track to deliver the remaining 10 submarines in the program by 2027. The Columbia class program is in the early stages of production, and we are currently building the first two submarines in the class. We are on track to deliver the first Columbia-class submarine to the Navy in 2031.\n\nWe are confident that we can successfully manage both programs simultaneously and deliver the submarines that the Navy needs. We have a long history of building submarines, and we have the expertise and experience to meet the challenges of this complex undertaking.\n\nWe are proud of the work that we are doing at Electric Boat, and we are committed to providing the Navy with the submarines it needs to defend our country.",
+        "Response Without KG(len)":220,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHow are you? Switching to -- switching over to the ship business. How is Electric Boat adjusting to both having the Virginia class and the Columbia class in everything that they got to do, everything in terms of workforce, supply chain, so on and so forth? I mean, how is that going?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As for the adjustment to working on both the Virginia and Columbia classes, Electric Boat is navigating the transition with dexterity. We've ramped up our workforce and implemented strategic initiatives to optimize efficiency. The supply chain has been diligently managed to ensure uninterrupted material flow for both projects. This synchronized approach allows us to meet production targets and maintain high-quality standards across both programs.",
+        "Response With KG(len)":64,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, Phebe, maybe a big-picture question for you because I know Howard always has us covered on the numbers. You've been at GD as CEO for almost a decade now and at the company for 20 years. How do you think about where GD goes over the next decade, whether from a portfolio focus or customer focus, as the budget flat lines or where operating leverage comes from that?",
+        "KG":"['gross margin', 'operating margin', 'operating income', 'expense ratio', 'adjusted ebitda', 'administrative expenses', 'common stock', 'gross profit', 'ebitda margin', 'gross profit margin', 'profit margin', 'ebit margin', 'contribution margin', 'operating profit']",
+        "Answer":"So from a strategic perspective, we decided several years ago to invest in a number of our significant lines of business where we believe that we could realize the best return on invested capital and really drive value. We have been in that period at Gulfstream, GDIT, primarily the Gulfstream, GDIT and the marine group. So the key now, from my perspective, is all about execution. And execution has been the hallmark of everything that we do here, and it is the undergirding of all financials performance.\nAnd it requires a discipline across -- it requires discipline across a series of elements in -- that are factors in all operations. But really, as I see the next several years, it's all about execution and wise deployment of capital to drive nice value creation. Ultimately, long-term value creation is based on good product, a superb execution, wise investments and smart capital deployment. So that's what I see us doing.",
+        "Answer(len)":158,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, Phebe, maybe a big-picture question for you because I know Howard always has us covered on the numbers. You've been at GD as CEO for almost a decade now and at the company for 20 years. How do you think about where GD goes over the next decade, whether from a portfolio focus or customer focus, as the budget flat lines or where operating leverage comes from that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Over the next decade, General Dynamics will continue to focus on delivering innovative and technologically advanced products and services to our customers. We will also continue to invest in research and development to maintain our competitive edge. By doing so, we believe that we can grow our business and increase shareholder value.\n\nIn terms of portfolio focus, we will continue to focus on our core businesses, which include aerospace, combat systems, information technology, and mission systems. We will also continue to explore opportunities to expand our portfolio through strategic acquisitions.\n\nIn terms of customer focus, we will continue to focus on providing our customers with the best possible products and services. We will also continue to work closely with our customers to understand their needs and to develop solutions that meet those needs.\n\nWe believe that there is significant operating leverage in our business. As we continue to grow, we can spread our fixed costs over a larger revenue base. This will result in increased profitability.\n\nWe are confident that General Dynamics is well-positioned for success over the next decade. We have a strong track record of innovation and execution, and we are committed to providing our customers with the best possible products and services.",
+        "Response Without KG(len)":205,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, Phebe, maybe a big-picture question for you because I know Howard always has us covered on the numbers. You've been at GD as CEO for almost a decade now and at the company for 20 years. How do you think about where GD goes over the next decade, whether from a portfolio focus or customer focus, as the budget flat lines or where operating leverage comes from that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'operating margin', 'operating income', 'expense ratio', 'adjusted ebitda', 'administrative expenses', 'common stock', 'gross profit', 'ebitda margin', 'gross profit margin', 'profit margin', 'ebit margin', 'contribution margin', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Over the next decade, our focus will continue to be on delivering innovative products and services to our customers while maintaining a disciplined approach to cost control. We will also focus on expanding our portfolio into new markets and exploring opportunities for collaboration with other companies.\n\nIn terms of portfolio focus, we will continue to invest in our core businesses while exploring new opportunities in areas such as cybersecurity, artificial intelligence, and autonomous systems. We believe that these areas have the potential to drive significant growth in the coming years.\n\nIn terms of customer focus, we will continue to build strong relationships with our existing customers and expand our reach into new markets. We believe that by providing superior products and services, we can earn the trust and loyalty of our customers and drive long-term growth.\n\nAs the budget flat lines, we will need to find ways to generate operating leverage. This can be done through a variety of means, such as cost reduction, productivity improvements, and innovation. We are confident that we can continue to grow our business even in a challenging economic environment.",
+        "Response With KG(len)":185,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "invested capital"
+        ],
+        "Answer Found Words":[
+            "invested capital"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Phebe, I was wondering -- in combat, I'm wondering if you could give us a sense of what international orders are out there for you, maybe both kind of sole-sourced expectations, as well as competitive opportunities?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"So international consists of two items, primarily sales outside the United States from entities outside -- from our business units outside the United States, as well as FMS sales emanating from the United States. And unfortunately, for the state of humankind, the world has become an increasingly dangerous place. And so we see the reflection of that concern in many U.S. allies with increased demand for many of our products in Europe, Eastern Europe, a little bit in Asia, parts of the Middle East and in the former Commonwealth nations and the U.K.\nas well. So we look for nice steady demand signals coming from outside the United States for our business units that are domiciled ex U.S. And FMS, United States has had a long history of providing its allies with FMS opportunities. And we have a number of those in our comp -- opportunities in our combat systems, again, selling through the U.S.\ngovernment to key U.S. allies positioned in particularly dangerous spots. So we see that nice cadence continuing in terms of our orders.",
+        "Answer(len)":177,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nPhebe, I was wondering -- in combat, I'm wondering if you could give us a sense of what international orders are out there for you, maybe both kind of sole-sourced expectations, as well as competitive opportunities?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In terms of international orders, we've witnessed a steady increase in demand for our combat systems. In regions where security concerns are heightened, our sole-sourced contracts have shown remarkable growth. For instance, in the Asia-Pacific region, we secured a significant order for our cutting-edge missile defense system, solidifying our position as a trusted partner for national security.\n\nRegarding competitive opportunities, we're actively pursuing tenders in various countries. Our participation in international defense exhibitions and our strong relationships with local partners have opened doors for potential collaborations and joint ventures. For example, in the Middle East, we're currently engaged in discussions with several governments to provide comprehensive combat solutions, leveraging our expertise in armored vehicles and tactical communication systems.\n\nFurthermore, we're seeing growing interest in our training and simulation programs from international clients. Our state-of-the-art facilities and experienced instructors have attracted military personnel from around the globe, eager to enhance their combat readiness. We're exploring opportunities to expand our training services in new markets, catering to the evolving needs of modern warfare.\n\nOverall, the outlook for our combat systems internationally is promising. We're confident that our innovative technologies, proven track record, and commitment to customer satisfaction will continue to drive our success in securing both sole-sourced contracts and competitive opportunities worldwide.",
+        "Response Without KG(len)":210,
+        "Prompt With KG":"Below are the questions during the earnings call:\nPhebe, I was wondering -- in combat, I'm wondering if you could give us a sense of what international orders are out there for you, maybe both kind of sole-sourced expectations, as well as competitive opportunities?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I am unable to provide information about international orders and distribution channels based on the information that was provided. The provided context does not contain the necessary details required to address these questions.",
+        "Response With KG(len)":36,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

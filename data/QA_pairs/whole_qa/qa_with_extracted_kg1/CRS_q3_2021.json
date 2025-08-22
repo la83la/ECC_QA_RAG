@@ -1,0 +1,30 @@
+{
+  "CRS_q3_2021.txt": {
+    "0": {
+      "question": "Good point. And Tony, last one. Anything on supply chain constraints, either that affected Carpenter's ability to put on output or among customers, where they couldn't -- they're not able to move product for whatever reason agnostic to Carpenter? But I'm just curious, like, is there anything -- any sales that you think are left on the table or that are unusual with respect to backlog growth?",
+      "answer": [
+        "Well, I think -- yes, I think the entire supply chain shortages, those are real. They manifest themselves most from a bigger -- biggest impact standpoint from the labor shortage. I mean it's really difficult to get talented employees to come in. We've adjusted our wages upwardly and many sites to attract and retain. On some of the other areas, you know from some of our -- or not some, but all of our raw materials primarily nickel, we have mechanisms in place where we pass that -- those price changes through our contracts, so not a lot of impact there.\nBut some of the other packaging materials and process materials like lubricants and acids, yes, we've seen increases in those as well. And we've had to make some changes in some cases on where we allocate some of those -- some of that supply. Not to a standpoint that it was a significant event for us and we do see that easy as we go forward. But Carpenter Technology, like everyone else, is dealing with that -- those types of shortages and disruptions, if you will, on a day-to-day basis."
+      ],
+      "KG_terms": [
+        "gross margin",
+        "price target",
+        "market share",
+        "operating margin",
+        "public sector"
+      ],
+      "question_terms": [
+        "supply chain"
+      ],
+      "answer_terms": [
+        "raw materials",
+        "supply chain"
+      ],
+      "in_A_in_Q": [
+        "supply chain"
+      ],
+      "in_A_not_in_Q": [
+        "raw materials"
+      ]
+    }
+  }
+}

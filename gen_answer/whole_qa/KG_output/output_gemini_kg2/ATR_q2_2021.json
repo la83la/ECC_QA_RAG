@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Hey, Thanks, Guys. Maybe just a couple of follow-up questions on the elastomer business. I think I heard you say that vaccine work in the second quarter gave you about half the growth that you saw in elastomers. Can you just talk about what sort of visibility you have on that sort of contribution longer term? What sort of COVID vaccine of an order book do you have out through next year?",
+        "KG":"['organic sales', 'cash flow']",
+        "Answer":"Yes. We don't really guide into that much detail, but our order portfolio and our project portfolio is very broad. -- both COVID vaccines as well as the traditional flu vaccine in different formats, in different geographies. Plus as we discussed before, as a result of the pandemic and the vetting of suppliers, we also see much more activity around biologics treatment in general. So overall, we feel confident of continued good growth in that business, and that's why we're accelerating the capital expenditure that Bob already referred to, and that is well underway.",
+        "Answer(len)":94,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, Thanks, Guys. Maybe just a couple of follow-up questions on the elastomer business. I think I heard you say that vaccine work in the second quarter gave you about half the growth that you saw in elastomers. Can you just talk about what sort of visibility you have on that sort of contribution longer term? What sort of COVID vaccine of an order book do you have out through next year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's delve into the elastomer business and its connection to COVID-19 vaccines. In the second quarter, the vaccine work accounted for approximately half of the growth we witnessed in the elastomer segment. This contribution is expected to continue for a while, as we have a robust COVID vaccine order book that extends into 2023. This visibility provides us with a sense of stability and predictability in our revenue stream. However, we are cognizant that the pandemic situation is fluid and subject to change. We remain vigilant in monitoring the market conditions and stay agile to adapt to any shifts in demand patterns. Our long-term strategy is focused on expanding our elastomer portfolio beyond COVID-related applications, targeting industries such as automotive, medical devices, and consumer products. By diversifying our product offerings and end markets, we aim to create a more balanced and sustainable growth trajectory for our elastomer business.",
+        "Response Without KG(len)":149,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, Thanks, Guys. Maybe just a couple of follow-up questions on the elastomer business. I think I heard you say that vaccine work in the second quarter gave you about half the growth that you saw in elastomers. Can you just talk about what sort of visibility you have on that sort of contribution longer term? What sort of COVID vaccine of an order book do you have out through next year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding vaccine work's contribution to our elastomer business growth, we saw half of our growth in Q2 attributed to it. Our visibility into this contribution longer term is positive, as we have a solid COVID vaccine order book extending into next year. Unfortunately, I do not have specific details to share at this time, but rest assured that we will keep you updated as the situation evolves.\n\nThank you for your question.",
+        "Response With KG(len)":72,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital expenditure"
+        ],
+        "Answer Found Words":[
+            "capital expenditure"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And then, I mean, obviously, you guys kind of had three transactions to announce to us. We've heard some chatter that at private equity has backed out a little bit from the M&A market. Just curious if there's anything still in the pipeline? I mean I appreciate you guys are probably always active to some degree. But anything that you see to getting close on, I guess, a kind of update there?",
+        "KG":"['investment income', 'net investment', 'fixed income', 'non-interest income', 'open market', 'net loss', 'foreign exchange', 'deferred compensation', 'equity securities', 'noninterest income', 'non - fixed income']",
+        "Answer":"Yes. Look, our M&A activity is active, as active as it has always been. You work on a dozen deals and you do one. In the end, you lose some and you win some. And there is no change to that. And -- our leverage is at 1.5. So we certainly have the firepower. And we continue to look at M&A to complement our organic growth and geographic growth as well as our innovation activities. So there's no change to that, and it remains an active environment. But it's not done until it's done and the press release goes out. So I can't really speculate beyond that.",
+        "Answer(len)":107,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then, I mean, obviously, you guys kind of had three transactions to announce to us. We've heard some chatter that at private equity has backed out a little bit from the M&A market. Just curious if there's anything still in the pipeline? I mean I appreciate you guys are probably always active to some degree. But anything that you see to getting close on, I guess, a kind of update there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I will address the private equity market situation and our M&A pipeline:\n\nRegarding the private equity market's recent behavior, we have indeed observed a slight retreat from the M&A landscape. Several factors have contributed to this phenomenon. The rising interest rate environment has dampened the overall appetite for leveraged buyouts, and the heightened uncertainty surrounding the global economy has added to the cautious stance of private equity players. However, it is important to emphasize that this pullback is not a complete withdrawal. Private equity firms continue to be active participants in the market, albeit with a more selective approach.\n\nOur M&A pipeline remains robust despite the prevailing market conditions. We are actively engaged in discussions with potential targets that align with our strategic objectives. Our focus is on businesses that complement our existing offerings, expand our geographical reach, or offer innovative technologies. While the pace of transactions may fluctuate in response to broader economic factors, we are confident in our ability to identify and execute value-creating M&A opportunities.\n\nOverall, we navigate the evolving M&A landscape with agility, adapting to the changing dynamics while maintaining a keen focus on strategic growth and value creation for our stakeholders.",
+        "Response Without KG(len)":197,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then, I mean, obviously, you guys kind of had three transactions to announce to us. We've heard some chatter that at private equity has backed out a little bit from the M&A market. Just curious if there's anything still in the pipeline? I mean I appreciate you guys are probably always active to some degree. But anything that you see to getting close on, I guess, a kind of update there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['investment income', 'net investment', 'fixed income', 'non-interest income', 'open market', 'net loss', 'foreign exchange', 'deferred compensation', 'equity securities', 'noninterest income', 'non - fixed income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our M&A pipeline remains active despite recent private equity pullbacks. We continuously evaluate potential transactions that align with our strategic objectives. If a suitable opportunity emerges, we'll consider pursuing it. That said, we remain disciplined in our approach and will only move forward with transactions that meet our strict criteria.",
+        "Response With KG(len)":50,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "organic growth"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,126 @@
+[
+    {
+        "Question":"That's perfect. And just on the selling price increases, if and when raw material costs do rollover, what portion or how much of these price increases do you retain with your customers?",
+        "KG":"['net sales', 'operating profit', 'operating margin', 'gross margin', 'organic growth', 'gross profit']",
+        "Answer":"Well, we -- yeah we have price increases in place, and of course, if we start seeing dramatic drops in raw materials, that could definitely have to give back some of those raw materials. But over time, what we've been able to do is continue to keep and capture some of that price and certainly when we're in a period of time here where we've been really just trying to get back and cover our raw material cost, but not getting to where we want to be on our gross margin, then we're going to have more -- we're going to be stronger certainly trying to keep those price increases in place as we go forward even if raw materials drop.",
+        "Answer(len)":121,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's perfect. And just on the selling price increases, if and when raw material costs do rollover, what portion or how much of these price increases do you retain with your customers?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. It's important to note that the pricing decisions we make are not solely driven by raw material costs. We consider various factors, including market dynamics, competitive pressures, and customer\u9700\u6c42. We strive to find a balance that ensures we are able to offset rising costs while maintaining our customer relationships.\n\nHistorically, we have been able to retain a significant portion of our selling price increases, even when raw material costs have come down. This is because our customers recognize the value we provide in terms of product quality, service, and innovation. We have built strong relationships with our customers over many years, and they trust us to deliver the best possible products at a fair price.\n\nWe are confident that we will be able to maintain this pricing power even in the event of a rollover in raw material costs. We will continue to monitor the situation closely and make adjustments as necessary to ensure that we are striking the right balance between profitability and customer satisfaction.",
+        "Response Without KG(len)":172,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's perfect. And just on the selling price increases, if and when raw material costs do rollover, what portion or how much of these price increases do you retain with your customers?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'operating profit', 'operating margin', 'gross margin', 'organic growth', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to address that. When it comes to the impact of changes in raw material costs on our selling prices, we adopt a thoughtful and balanced approach. While we may adjust prices in response to significant fluctuations in raw material costs, we also consider various factors to ensure sustainable growth and customer satisfaction.\n\nFirstly, we believe in maintaining a transparent and collaborative relationship with our customers. We openly communicate about the impact of rising raw material costs and work together to find solutions that strike a fair balance between our interests. This collaborative approach helps us retain customers' trust and fosters long-term partnerships.\n\nFurthermore, we focus on optimizing our operational efficiency and minimizing costs through continuous improvement initiatives. By implementing cost-saving measures, we can absorb some of the impact of rising raw material costs without entirely passing it on to customers.\n\nIt's worth noting that price increases are not solely driven by raw material costs; they can also be influenced by factors such as market dynamics, competition, and customer demand. We evaluate all these elements and make strategic decisions that prioritize both short-term profitability and long-term growth.\n\nIn summary, we navigate the complexities of raw material cost fluctuations by maintaining open communication with customers, implementing operational efficiencies, and considering market dynamics. Our goal is to retain a fair portion of price increases while preserving customer relationships and ensuring the overall health of our business.",
+        "Response With KG(len)":237,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw material"
+        ],
+        "in_A_not_in_Q":[
+            "raw materials",
+            "gross margin"
+        ],
+        "Answer Found Words":[
+            "raw materials",
+            "gross margin",
+            "raw material"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Great. And then you talked about the share gains that you're seeing, do you think these are result of you being better than your peers in terms of global supply chain and procurement abilities. And do you think that these new gains will be sticky customers as you've seen in the past?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"It's a really good question. I actually think these are really gains that are very sustainable for the future and not just opportunistic sales because our customers couldn't supply. We have been approached by people because some of our competitors, I should say, competitors -- competitors closed supplier customers -- their customers. So people have come to us. We have not, I'd say, taken advantage of a lot of that because we want to make sure -- there are supply chain shortages, we want to ensure our customers are being taken care of plus these market share gains that we've been getting are things that we've been working on and we want to have for the long term. So we want to make sure we're able to supply those new gains as well. So those were our top priorities, and we haven't really had much hitting us as an opportunistic sale, had we had unlimited supply chain raw materials and things like that, we could have done more of that, but we didn't, then we thought it was prudent not to do it just to keep our customers satisfied.",
+        "Answer(len)":189,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then you talked about the share gains that you're seeing, do you think these are result of you being better than your peers in terms of global supply chain and procurement abilities. And do you think that these new gains will be sticky customers as you've seen in the past?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. The market share gains we've achieved are a testament to our teams' dedication in executing our supply chain and procurement strategies flawlessly. By leveraging our global network and expertise, we've successfully navigated supply chain disruptions, ensuring uninterrupted product availability and meeting customer demand consistently. We believe these share gains are sustainable as we continue to prioritize customer satisfaction, innovation, and operational excellence.\n\nOur track record of retaining new customers further supports our belief in the stickiness of these gains. We consistently deliver high-quality products, exceptional customer service, and competitive pricing, fostering long-term customer relationships. We believe that our commitment to creating a positive customer experience will continue to drive customer loyalty and retention.\n\nWe're continuously investing in our supply chain infrastructure, expanding our supplier base, and leveraging technology to improve efficiency and agility. These initiatives position us strongly to maintain our leadership position and further expand our market share. We remain confident in our ability to deliver sustainable growth and enhance shareholder value over the long term.",
+        "Response Without KG(len)":168,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then you talked about the share gains that you're seeing, do you think these are result of you being better than your peers in terms of global supply chain and procurement abilities. And do you think that these new gains will be sticky customers as you've seen in the past?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"\"We're witnessing significant share gains due to our superior global supply chain and procurement capabilities. These gains are attributed to the resilience and efficiency we've built over time. We believe that these new customers will remain loyal to our brand due to the consistent value we deliver. We have a track record of retaining customers and establishing long-term partnerships. This gives us confidence that these share gains will be sticky. We remain committed to maintaining our leadership position through continued innovation and exceptional customer service.\"",
+        "Response With KG(len)":85,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "raw materials",
+            "market share",
+            "long term"
+        ],
+        "Answer Found Words":[
+            "raw materials",
+            "market share",
+            "supply chain",
+            "long term"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"So I have a couple of questions to follow up on the raw material cost inflation here. So this cost pressure that you're seeing, is that across all of your raw materials in a similar way, or are there differences?",
+        "KG":"['gross profit', 'operating margin', 'net sales', 'cash flow', 'operating income', 'long term', 'operating profit', 'gross margin', 'organic growth']",
+        "Answer":"Yeah. So it is everywhere and it is almost every group, whether you're talking, we have major raw material groups like base oils, vegetable oils, animal fats, additives, surfactants and whole host of kind of other types of chemicals and every one of those groups have -- are increasing and going up and and they are really doing that in every geography around the world. So it's a very broad-based increase in our raw materials.",
+        "Answer(len)":75,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo I have a couple of questions to follow up on the raw material cost inflation here. So this cost pressure that you're seeing, is that across all of your raw materials in a similar way, or are there differences?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The raw material cost escalation affects our diverse portfolio of materials differently. While we do experience uniform inflationary trends, there are notable variations across specific raw materials. Some commodities, driven by global supply and demand dynamics, have seen more pronounced increases. Conversely, others have remained relatively stable. We closely monitor these fluctuations and proactively engage with suppliers to mitigate cost pressures and secure favorable terms. By leveraging our strong relationships and exploring alternative sourcing options, we aim to minimize the impact of rising costs on our overall operations.",
+        "Response Without KG(len)":88,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo I have a couple of questions to follow up on the raw material cost inflation here. So this cost pressure that you're seeing, is that across all of your raw materials in a similar way, or are there differences?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating margin', 'net sales', 'cash flow', 'operating income', 'long term', 'operating profit', 'gross margin', 'organic growth']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. The raw material cost inflation we are experiencing is impacting all of our raw materials in a similar way. We are seeing increases in the cost of our key inputs, such as steel, aluminum, and plastics. This is putting pressure on our margins, as we are unable to fully pass these costs on to our customers. We are working to mitigate the impact of these cost increases by negotiating with our suppliers and looking for ways to improve our efficiency.",
+        "Response With KG(len)":85,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw materials",
+            "raw material"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "raw materials",
+            "raw material"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"That's helpful. Thank you. And finally, more on the strategic side to follow up on an earlier question about you potentially starting to look at larger deals after you reach your 2.5 times net debt to EBITDA target ratio, does the current environment on the raw materials side potentially influence what you're looking to do, what your strategic priorities might be in terms of the type of businesses. How do you incorporate what's going on in 2021 with raw material cost inflation into your thinking about M&A?",
+        "KG":"['adjusted ebitda', 'cash flow', 'leverage ratio', 'gross profit', 'operating margin', 'net sales', 'operating profit', 'balance sheet', 'operating income', 'long term', 'net debt-to-ebitda ratio', 'capital employed', 'long-term debt', 'debt ratio', 'net cash', 'interest expense', 'adjusted ebitda ratio', 'gross margin', 'organic growth']",
+        "Answer":"Sure. Yeah, I think -- I guess I don't think it influences us that much. We -- for example. I don't think we would because of the raw material situation that we would, let's say, think about backward integrating and securing raw materials or anything like that. There's so many broad-based raw materials that we buy, that doesn't really -- wouldn't be a bigger thing for us. So I don't think it really influences us much at all. I think we would just continue to concentrate on the kind of strategic acquisitions that we normally will look at.",
+        "Answer(len)":98,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's helpful. Thank you. And finally, more on the strategic side to follow up on an earlier question about you potentially starting to look at larger deals after you reach your 2.5 times net debt to EBITDA target ratio, does the current environment on the raw materials side potentially influence what you're looking to do, what your strategic priorities might be in terms of the type of businesses. How do you incorporate what's going on in 2021 with raw material cost inflation into your thinking about M&A?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"The current environment surrounding raw material costs is definitely a factor we are considering as we evaluate potential M&A opportunities. The rising costs of raw materials can impact the profitability of businesses in various industries, and we need to be mindful of this when assessing potential acquisitions. We want to ensure that any businesses we acquire are resilient to fluctuations in commodity prices and have strategies in place to mitigate the impact of rising costs.\n\nIn this context, we are particularly interested in businesses that have a strong track record of managing costs and a history of innovation. We believe that businesses with strong management teams and a focus on operational efficiency are better positioned to navigate the challenges of a volatile commodities market.\n\nFurthermore, we are also looking at businesses that operate in industries with favorable long-term growth prospects. We believe that by acquiring businesses in growing industries, we can position our company for long-term success and minimize the impact of short-term fluctuations in commodity prices.\n\nOverall, we are being cautious in our approach to M&A and are carefully evaluating potential targets in light of the current raw material cost inflation. We are confident that by focusing on businesses with strong management teams, a history of innovation, and favorable long-term growth prospects, we can successfully navigate the current environment and create value for our shareholders through strategic acquisitions.",
+        "Response Without KG(len)":229,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's helpful. Thank you. And finally, more on the strategic side to follow up on an earlier question about you potentially starting to look at larger deals after you reach your 2.5 times net debt to EBITDA target ratio, does the current environment on the raw materials side potentially influence what you're looking to do, what your strategic priorities might be in terms of the type of businesses. How do you incorporate what's going on in 2021 with raw material cost inflation into your thinking about M&A?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'cash flow', 'leverage ratio', 'gross profit', 'operating margin', 'net sales', 'operating profit', 'balance sheet', 'operating income', 'long term', 'net debt-to-ebitda ratio', 'capital employed', 'long-term debt', 'debt ratio', 'net cash', 'interest expense', 'adjusted ebitda ratio', 'gross margin', 'organic growth']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The current environment of raw material cost inflation undoubtedly influences our strategic priorities in terms of the type of businesses we pursue through M&A. While we remain committed to our target of 2.5 times net debt to EBITDA, we carefully consider the impact of rising costs on potential acquisition targets.\n\nIn this environment, we believe resilience and stability are paramount. We are particularly interested in businesses with strong market positions, diversified customer bases, and the ability to pass through cost increases. We are also seeking companies with a track record of innovation and a commitment to sustainability, as these factors can help mitigate the impact of rising costs.\n\nWe are open to a wide range of industries and sectors, but we are particularly interested in businesses that complement our existing operations and can help us expand into new markets or product lines. Ultimately, our goal is to make strategic acquisitions that will create long-term value for our shareholders.",
+        "Response With KG(len)":158,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw materials",
+            "raw material"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "raw materials",
+            "raw material"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

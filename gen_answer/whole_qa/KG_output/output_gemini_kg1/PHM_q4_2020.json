@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. That's helpful, Ryan. And second question, maybe for Bob. Just kind of thinking about the capital allocation thinking at this point here, your net debt to cap is at the lowest level we've seen in many years, and at the same time buybacks decelerated this quarter and then for the year were down fairly meaningfully from the prior few years. So how are you thinking about the balance sheet, the capital allocation at this point? Is there another kind of use of that cash that's being earmarked at this point, or is it a function of where the stock price is? And any commentary you can give there?",
+        "KG":"['price target', 'net interest income', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield', 'balance sheet', 'credit rating']",
+        "Answer":"Yeah. It's going to sound a little bit redundant and boring but it's kind of the same playbook we've been working from for the last several years. We pulled every lever this year. We bought stock, we increased our dividend, we retired some debt, we've invested in the business. We've indicated we'll be investing more this year. Obviously, we've got an investment we just made in ICG. And I think you'll continue to see all of those things be in our windshield.\nWe obviously expect pretty strong cash generation in fiscal '20. What we've highlighted and been consistent with I think is we'll report the news on the share repurchase activity, but I think any and all of those are still run of mine but nothing new or different to report beyond that.",
+        "Answer(len)":133,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. That's helpful, Ryan. And second question, maybe for Bob. Just kind of thinking about the capital allocation thinking at this point here, your net debt to cap is at the lowest level we've seen in many years, and at the same time buybacks decelerated this quarter and then for the year were down fairly meaningfully from the prior few years. So how are you thinking about the balance sheet, the capital allocation at this point? Is there another kind of use of that cash that's being earmarked at this point, or is it a function of where the stock price is? And any commentary you can give there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address that. Our capital allocation priorities remain unchanged. We're committed to maintaining a strong balance sheet and returning excess cash to shareholders through dividends and share repurchases. The recent decline in buybacks is primarily due to market conditions. We believe that our shares are currently undervalued, and we're taking a more opportunistic approach to repurchases. We'll continue to evaluate our capital allocation strategy on an ongoing basis and make adjustments as necessary to maximize shareholder value. We remain confident in our ability to generate strong cash flow and believe that we have ample flexibility to execute on our capital allocation priorities.",
+        "Response Without KG(len)":106,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. That's helpful, Ryan. And second question, maybe for Bob. Just kind of thinking about the capital allocation thinking at this point here, your net debt to cap is at the lowest level we've seen in many years, and at the same time buybacks decelerated this quarter and then for the year were down fairly meaningfully from the prior few years. So how are you thinking about the balance sheet, the capital allocation at this point? Is there another kind of use of that cash that's being earmarked at this point, or is it a function of where the stock price is? And any commentary you can give there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'net interest income', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield', 'balance sheet', 'credit rating']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding capital allocation, our net debt to cap ratio is at its lowest in years, while buybacks have slowed down. We're mindful of maintaining a strong balance sheet and considering various options for utilizing our cash resources. We'll continue to assess our capital allocation strategy based on market conditions and opportunities that align with our long-term objectives.",
+        "Response With KG(len)":57,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

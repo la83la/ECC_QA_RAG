@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hi, everybody. This is Min Cho for Alex Regal at B. Riley Securities. Just one question really, Derrick, given your continuation of strong cash flow and liquidity. Just wanted to know if there was any shift in change to your capital allocation strategy and want to know if there were any more kind of opportunistic M&A opportunities that you're seeing in the current market? Thank you.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"No, I'd say, that we're still committed to the same allocation strategy really that we've held for a number of years. We look at first leaning into the growth of the business, on the working capital and CapEx front. Very much still yet look at the acquisition and investment side of the equation, partly as an example, as highlighted to Duke's comments here for the minority interposition here this quarter.\nAnd then, as well with the buyback of stock and dividends. We still look at all of those. We like to have our balance sheet positioned well to be able to lean into all of those areas at any given time, not having to choose which one creates the most value at a point in time.\nI would say that acquisitions has historically been kind of the largest component of recent years and we still see an active market there, ability to find good acquisitions. It will be sporadic, because we're opportunistic with the deployment of capital there, looking for strong management teams that supplement who we are. You can see over the last four or five years, we probably averaged about $300 million on average deployment there. And I wouldn't take exception to that kind of view as we go forward.",
+        "Answer(len)":212,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, everybody. This is Min Cho for Alex Regal at B. Riley Securities. Just one question really, Derrick, given your continuation of strong cash flow and liquidity. Just wanted to know if there was any shift in change to your capital allocation strategy and want to know if there were any more kind of opportunistic M&A opportunities that you're seeing in the current market? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question, Min. Our strong cash flow and liquidity position allow us to continue pursuing our capital allocation strategy. We remain committed to investing in our core business to drive organic growth and operational efficiency. We also continue to explore opportunistic M&A opportunities that align with our strategic objectives and provide value for our shareholders. In the current market environment, we see potential opportunities to acquire businesses that complement our existing operations or expand our geographic reach. While we remain disciplined in our approach to M&A, we are well-positioned to execute transactions that create long-term value.",
+        "Response Without KG(len)":99,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, everybody. This is Min Cho for Alex Regal at B. Riley Securities. Just one question really, Derrick, given your continuation of strong cash flow and liquidity. Just wanted to know if there was any shift in change to your capital allocation strategy and want to know if there were any more kind of opportunistic M&A opportunities that you're seeing in the current market? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, Min. We're pleased with our strong cash flow and liquidity, and we're actively evaluating opportunities to allocate capital in a way that maximizes shareholder value. We'll continue to focus on strategic acquisitions that align with our growth strategy, and we're seeing a number of attractive opportunities in the current market. We'll also explore share repurchases and other initiatives to return capital to shareholders. Our capital allocation strategy remains flexible, and we'll make decisions based on the specific circumstances and opportunities that arise. We're committed to creating long-term value for our shareholders, and we believe our strong financial position gives us the flexibility to do that.",
+        "Response With KG(len)":106,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

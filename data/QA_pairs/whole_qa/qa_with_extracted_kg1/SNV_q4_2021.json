@@ -1,0 +1,27 @@
+{
+  "SNV_q4_2021.txt": {
+    "0": {
+      "question": "Thanks for taking my questions. Jamie, I was just curious if you could offer maybe a little more color around just how asset sensitive you are. I know you give the interest rate table in the deck. But I was curious if you could, maybe define just maybe in basis points kind of what you feel like each rate increase would have in terms of impacting the NIM? And how much are rates apart? I know you have three in there, but maybe on a percentage basis.\nWhat percentage is that of your revenue guidance in 2022 that would be related to rates?",
+      "answer": [
+        "Yeah. So first off, as you can look at our core balance sheet and you look at the ratio of floating rate loans to total loans, you can see that increasing over time. So our native asset sensitivity is increasing and we're pleased with that gives our outlook for interest rates. Further, the exposure -- relative exposure to the front in the curve will increase as long-term rates increase and premium amortization declines.\nSo you'll see that happening as we have these increases and longer-term interest rates that we're seeing. But as of the year-end, that's what our metrics are in the earnings deck. Our relative exposure between the short and the long in the curve was relatively balanced when you assume 35% beta and that's ours through the cycle estimate that's embedded in our NII sensitivity tables. But we believe it's likely, depending on the velocity and the magnitude of rate moves, that -- the deposit data is lower in the initial stages of a fed tightening cycle.\nAnd so if you were to isolate that sensitivity to the front end of the curve and hold the back end of the curve constant and use a 20% beta, for example. And that's what's consistent with our revenue guidance. We would expect the margin to expand approximately three basis points in the first-rate move and four basis points thereafter. And to your question, around the total impact, as far as our guidance of 4% to 7% revenue growth, our expectations for rate moves are April, August, December.\nSo obviously, December does not have much of an impact for this year. But you can think about the partial year impact of April and August, which is less than 1% of that total revenue."
+      ],
+      "KG_terms": [
+        "interest expense",
+        "pro forma",
+        "debt restructuring",
+        "cost of capital",
+        "open interest"
+      ],
+      "question_terms": [
+        "interest rate"
+      ],
+      "answer_terms": [
+        "balance sheet"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "balance sheet"
+      ]
+    }
+  }
+}

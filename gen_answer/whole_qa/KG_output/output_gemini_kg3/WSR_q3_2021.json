@@ -1,0 +1,67 @@
+[
+    {
+        "Question":"Okay. That's helpful. Jim, you made a decision to make the acquisition in Dallas, you made some commentary, you're looking at Austin and Dallas as well and Phoenix for other acquisitions, but can you talk about sort of your expectations here? Is it -- are we far enough along in fourth quarter that's probably too late close something or might we see something this quarter and maybe kind of what you're thinking about early next year as well.",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Sure. We do have a contract in Austin on a property and we're under confidentiality agreement. So I can't say -- I cannot say anything more than that, it's a great property, it fits our portfolio, the pickings are very thin in Austin, but we've got our people on the ground that have really looked at it -- looked at the market. And we have two other properties that we are very attracted to there. Our goal is to grow each one of the regions.\nFor example, Dallas, San Antonio -- Dallas and Fort Worth and Austin and San Antonio, as well as Houston to the same size as Phoenix, where we can -- where we control or rank about the top one or two owners of real estate in that marketplace. If we do that we would be on track for our strategic growth plan of about $5 billion. We'll try to keep making headway toward that next year. And at some point in time as our cost of capital come down -- comes down the assets are much easier to acquire.",
+        "Answer(len)":183,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. That's helpful. Jim, you made a decision to make the acquisition in Dallas, you made some commentary, you're looking at Austin and Dallas as well and Phoenix for other acquisitions, but can you talk about sort of your expectations here? Is it -- are we far enough along in fourth quarter that's probably too late close something or might we see something this quarter and maybe kind of what you're thinking about early next year as well.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While the fourth quarter is coming to a close, we might still be able to acquire a company before the end of the year. We are actively looking into opportunities in Dallas, Austin, and Phoenix. Furthermore, we are considering acquisitions early next year as well, so there might be something in the pipeline.\n\nWe are excited about the potential of these markets and believe that they are a good fit for our company. We see a lot of growth potential in these areas and believe that our products and services would be well-received by the customers there.\n\nWe are committed to making smart acquisitions that will help us grow our business and create value for our shareholders. We will continue to evaluate potential targets and make decisions based on what we believe is in the best interests of the company.",
+        "Response Without KG(len)":140,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. That's helpful. Jim, you made a decision to make the acquisition in Dallas, you made some commentary, you're looking at Austin and Dallas as well and Phoenix for other acquisitions, but can you talk about sort of your expectations here? Is it -- are we far enough along in fourth quarter that's probably too late close something or might we see something this quarter and maybe kind of what you're thinking about early next year as well.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our acquisition plans, we are actively considering opportunities in Dallas, Austin, Phoenix, and potentially other markets. Our goal is to expand our footprint and strengthen our distribution channels in these regions. While Q4 is typically a busy period for closing acquisitions, there is still a possibility that we may be able to finalize something before the end of the year. However, we are also looking ahead to early next year, as we believe there may be additional opportunities that align with our strategic objectives. We will continue to evaluate potential acquisitions carefully and make decisions based on what we believe is in the best long-term interest of our company and shareholders.",
+        "Response With KG(len)":112,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+            "cost of capital",
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "cost of capital",
+            "real estate",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Hey guys. Thanks for taking my questions. I'm wondering if you can give us some thoughts on underwriting standards for new deals within the portfolio today. Obviously, you have somewhat of a pipeline. Are you looking for simply stabilized deals? Are you looking for more deals like the one you've recently did where there's upside, the occupancy gain and new captured better effective cap rate? Any parameters around deal flow would be helpful?",
+        "KG":"['mortgage insurance']",
+        "Answer":"Sure, I'll give you a couple. We look at a property in a marketplace that -- and we determine what it takes to stabilize that property. And stabilization to us is 95% leased and receiving market rates. And I think you know from previous conversations we've had Aaron, we're heavy on the artificial intelligence in the company. We run AI all the time on each of our properties down corporate wide. So, let's say we buy a property that's 95% occupied, but it might be 20% under the market rent. So if it's $30 a square foot, it's probably and it might be getting $0.24 -- $24 a square foot, which obviously tells you why it's under market, but it's fully leased. So one criteria is what do we need to do is stabilize it with little -- very little additional cost.\nThe second thing we look for as we always make sure there is a parcel of land that comes with it. So, when we announce that we buy something at a 7 cap rates are 6.5 cap rate or 6.2 cap rate, whatever that might be, it usually has the first criteria and also has a piece of land within it, so we can expand it. And then the third criteria, we have about 10 things we look at. Third criteria is when we're looking at a center, if it's say a 100,000 square feet, we won't buy it if there is a box on it and the box is over 50% of the center. So we like to break down boxes into smaller spaces, but we don't want to do it if a percentage is too high. We also want to make sure the boxes, the corner -- a corner piece of the property, so that we can carve it up into different sections and make it into smaller areas.\nSo those are some of the criteria and I might add that we look at the neighborhood. We don't like any low income tax credit properties behind it. We like to see really great neighborhoods. We always look at the rear and the delivery systems of properties to make sure they're clean. I personally look at every property at least two or three times before we go to an LOI. We have drones that we fly on these properties and we look at them very carefully. So when we take it to our Investment Committee, they then look at what it looks like from the air as well.\nAnd then our process for this is, we sign an LOI, we go from an LOI to a contract, but prior to do that, we've done a lot of due diligence, we go to the contract after we've taken it to the full investment committee, which is the Board of Trustees. Once in the -- and it's a thick packet about an inch on every property we do. Once the Board of Trustees likes the property and agrees to it, of course, we make, we run through the financial trap, so we look at how we finance it to make it accretive and once we do all of that then -- and then of course we sign a contract. When we sign a contract, we have never walked from a property after we've signed the contract. We have 100% closing rate on our side. So I hope that helps a little bit. Dave, do you want to add anything there.",
+        "Answer(len)":581,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey guys. Thanks for taking my questions. I'm wondering if you can give us some thoughts on underwriting standards for new deals within the portfolio today. Obviously, you have somewhat of a pipeline. Are you looking for simply stabilized deals? Are you looking for more deals like the one you've recently did where there's upside, the occupancy gain and new captured better effective cap rate? Any parameters around deal flow would be helpful?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thank you for your question. In terms of underwriting standards for new deals within our portfolio, we are primarily focused on stabilized deals that offer a stable and predictable income stream. These deals typically have a strong track record of occupancy and rental rates, and they are located in markets with solid economic fundamentals. We are also interested in deals that have potential for upside, such as those with the opportunity to increase occupancy or capture a better effective cap rate through renovations or other improvements. However, we are cautious about deals that require significant upfront investment or that are located in markets with weaker economic conditions. Overall, our goal is to acquire deals that meet our strict underwriting criteria and that will contribute to the long-term growth of our portfolio.",
+        "Response Without KG(len)":132,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey guys. Thanks for taking my questions. I'm wondering if you can give us some thoughts on underwriting standards for new deals within the portfolio today. Obviously, you have somewhat of a pipeline. Are you looking for simply stabilized deals? Are you looking for more deals like the one you've recently did where there's upside, the occupancy gain and new captured better effective cap rate? Any parameters around deal flow would be helpful?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['mortgage insurance']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In terms of underwriting standards for new deals within our portfolio, we are taking a cautious approach. Our focus is on stabilized deals that offer a stable stream of cash flow and predictable returns. While we may consider deals with upside potential, such as the one we recently completed, these will be carefully evaluated to ensure they align with our overall risk appetite. Additionally, we are closely monitoring mortgage insurance trends and factoring them into our underwriting process to mitigate potential risks.",
+        "Response With KG(len)":82,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "due diligence",
+            "income tax",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "due diligence",
+            "income tax",
+            "as well"
+        ],
+        "Answer Found Words(len)":4
+    }
+]

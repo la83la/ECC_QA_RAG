@@ -1,0 +1,25 @@
+{
+  "CMP_q3_2020.txt": {
+    "0": {
+      "question": "Thanks. It's helpful. And then, just you -- you mentioned maybe the COVID-19 impacts from lost sales and incremental operating costs, I think there were about $7 million through Q3. Have you made any offsetting COVID-19 related savings? And if you have maybe sustainable looking into '21?",
+      "answer": [
+        "We've got -- we've got a number of things that have offset some of those costs, thinking about T&E and just constraints spending through SG&A. But we think of many of those costs being offset by our enterprisewide optimization efforts. So we still see it within that number we've seen a little bit of benefit in our business from -- on the sanitation and the chemical side down in Brazil. But it's not that significant. Most of our offsets there have been just our own internal improvements through procurement, logistics operations and commercial."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "net sales",
+        "operating profit"
+      ],
+      "question_terms": [
+        "sales and"
+      ],
+      "answer_terms": [
+        "offset by"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "offset by"
+      ]
+    }
+  }
+}

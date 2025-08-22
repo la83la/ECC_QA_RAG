@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Thank you and good afternoon, guys. Great job on the quarter. I had a question about the interest expense or the margin I guess and related to the interest expense. I'm guessing your comments around margins going up 50 basis points is that outside of the impact of your interest capitalization and all that?",
+        "KG":"['net interest income', 'interest rate', 'income tax', 'net loss', 'comprehensive income', 'net cash', 'tax rate', 'operating activities', 'tax expense', 'effective tax rate', 'taxable income', 'at par', 'tax benefit', 'fair value', 'credit facility', 'interest rate swap', 'term loan', 'operating income', 'net proceeds', 'deferred tax asset', 'revolving credit', 'cash flow', 'discontinued operations', 'retained earnings', 'capitalized interest', 'imputed interest', 'pro rata', 'financial statements', 'pro forma', 'net sales', 'cash equivalents', 'long-term debt', 'common stock', 'net interest margin', 'investment securities', 'unrealized loss', 'non-operating expense', 'operating margin', 'operating expense', 'non-gaap earnings', 'administrative expenses', 'realized gain', 'net investment', 'effective yield', 'non-cash charge', 'yield maintenance', 'net interest', 'gross margin', 'real estate', 'adjusted ebitda', 'balance sheet', 'realized loss', 'par value', 'present value', 'fixed interest rate', \"stockholders' equity\", 'transaction costs', 'annual report', 'debt issue', 'non-operating income', 'maturity date', 'long-term assets', 'debt financing', 'interest rate change', 'fixed-rate mortgage', 'ended december', 'our interest rate', 'term credit', 'year ended', 'effective interest', 'change interest', 'adjusted taxable', 'hedging transaction', 'we record', 'commercial loan', 'gross profit', 'subordinated debt', 'convertible preferred stock', 'debt instrument', 'credit rating', 'currency exchange', 'purchase price', 'deferred income tax', 'preferred stock', 'net debt', 'short-term investments', 'foreign exchange', 'accrued interest', 'commercial paper', 'weighted average', 'operating profit', 'current assets', 'unrealized gain', 'federal funds', 'one-time charge', 'unsecured debt', 'net of tax', 'absorption rate', 'non-controlling interest', 'pension plan', 'tender offer', 'first mortgage', 'income tax benefit', 'adjusted earnings', 'imputed interest rate']",
+        "Answer":"So just to be clear, Alex the comment very clearly was slight increase on a year-over-year basis in the gross margin in Q2, and up more than 50 basis points in the back half of the year. And yeah, that's excluding the interest.",
+        "Answer(len)":43,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you and good afternoon, guys. Great job on the quarter. I had a question about the interest expense or the margin I guess and related to the interest expense. I'm guessing your comments around margins going up 50 basis points is that outside of the impact of your interest capitalization and all that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Yes, the 50 basis point improvement in margins is excluding the impact of interest capitalization. We're seeing this improvement due to a number of factors, including higher pricing, lower costs, and improved operational efficiency. Specifically, our pricing actions have helped to offset the impact of higher input costs, and we've been able to reduce our costs through a variety of initiatives, including process improvements and cost-cutting measures. Additionally, we've been able to improve our operational efficiency, which has also contributed to the margin improvement.\n\nGoing forward, we remain focused on driving margin improvement through a combination of pricing actions, cost control, and operational efficiency initiatives. We believe that these efforts will allow us to continue to improve our profitability and deliver value for our shareholders.",
+        "Response Without KG(len)":130,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you and good afternoon, guys. Great job on the quarter. I had a question about the interest expense or the margin I guess and related to the interest expense. I'm guessing your comments around margins going up 50 basis points is that outside of the impact of your interest capitalization and all that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'interest rate', 'income tax', 'net loss', 'comprehensive income', 'net cash', 'tax rate', 'operating activities', 'tax expense', 'effective tax rate', 'taxable income', 'at par', 'tax benefit', 'fair value', 'credit facility', 'interest rate swap', 'term loan', 'operating income', 'net proceeds', 'deferred tax asset', 'revolving credit', 'cash flow', 'discontinued operations', 'retained earnings', 'capitalized interest', 'imputed interest', 'pro rata', 'financial statements', 'pro forma', 'net sales', 'cash equivalents', 'long-term debt', 'common stock', 'net interest margin', 'investment securities', 'unrealized loss', 'non-operating expense', 'operating margin', 'operating expense', 'non-gaap earnings', 'administrative expenses', 'realized gain', 'net investment', 'effective yield', 'non-cash charge', 'yield maintenance', 'net interest', 'gross margin', 'real estate', 'adjusted ebitda', 'balance sheet', 'realized loss', 'par value', 'present value', 'fixed interest rate', \"stockholders' equity\", 'transaction costs', 'annual report', 'debt issue', 'non-operating income', 'maturity date', 'long-term assets', 'debt financing', 'interest rate change', 'fixed-rate mortgage', 'ended december', 'our interest rate', 'term credit', 'year ended', 'effective interest', 'change interest', 'adjusted taxable', 'hedging transaction', 'we record', 'commercial loan', 'gross profit', 'subordinated debt', 'convertible preferred stock', 'debt instrument', 'credit rating', 'currency exchange', 'purchase price', 'deferred income tax', 'preferred stock', 'net debt', 'short-term investments', 'foreign exchange', 'accrued interest', 'commercial paper', 'weighted average', 'operating profit', 'current assets', 'unrealized gain', 'federal funds', 'one-time charge', 'unsecured debt', 'net of tax', 'absorption rate', 'non-controlling interest', 'pension plan', 'tender offer', 'first mortgage', 'income tax benefit', 'adjusted earnings', 'imputed interest rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our recent interest expense comments were related to the impact of our interest capitalization and other factors. We anticipate a 50 basis point increase in our margins. This is after considering the reduction in capitalized interest resulting from our lower level of construction activity.",
+        "Response With KG(len)":44,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin"
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. Now if we focus on the interest that's running through cost of goods sold, obviously, you guys have been paying down the debt. And last year the interest that ran through cost of goods sold was higher than the interest incurred. Should we expect the interest in cost of goods sold to start kind of narrowing a little bit more than interest incurred this year?",
+        "KG":"['operating cost']",
+        "Answer":"Yeah, Alex. We've talked about it before. Remember of the interest, it's amortized through cost of goods sold, it's a function of the capitalized balance and our inventory turnover. And so as the capitalized balance starts to kind of move its way down, you'll see those two numbers converge. It's going to take some time. It's not going to be right away, but you will eventually get to that point, we see some convergence.",
+        "Answer(len)":74,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Now if we focus on the interest that's running through cost of goods sold, obviously, you guys have been paying down the debt. And last year the interest that ran through cost of goods sold was higher than the interest incurred. Should we expect the interest in cost of goods sold to start kind of narrowing a little bit more than interest incurred this year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. As you've rightly observed, we've been diligently paying down our debt, which has had a positive impact on our financial position. Last year, the interest expense recorded in the cost of goods sold exceeded the interest incurred. However, we anticipate a shift in this trend this year, where the interest running through the cost of goods sold will start to narrow down in comparison to the interest incurred. This is a direct result of our ongoing debt reduction efforts, which are helping us lower the overall interest expense. We expect this trend to continue as we continue to make progress in reducing our debt burden.",
+        "Response Without KG(len)":106,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Now if we focus on the interest that's running through cost of goods sold, obviously, you guys have been paying down the debt. And last year the interest that ran through cost of goods sold was higher than the interest incurred. Should we expect the interest in cost of goods sold to start kind of narrowing a little bit more than interest incurred this year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating cost']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Yes, we have been diligently paying down our debt, which is reflected in our balance sheet. Last year, the interest running through cost of goods sold exceeded the interest incurred. As we continue to make progress in reducing our debt, we expect the interest expense in cost of goods sold to narrow in comparison to the interest incurred. This trend should become more evident throughout the year.",
+        "Response With KG(len)":67,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cost of"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cost of"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

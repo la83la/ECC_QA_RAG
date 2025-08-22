@@ -1,0 +1,62 @@
+{
+  "TDG_q1_2021.txt": {
+    "0": {
+      "question": "OK. Mike, I just had a quick one for you, just major moving cash flow pieces for this year. Anything we can focus on?",
+      "answer": [
+        "Sure. No, no. Nothing significant other than what we already discussed before. The interest expense changed slightly because of the refi we did.\nIt's from prior guidance down to $1.07 billion, but no other major cash flow items."
+      ],
+      "KG_terms": [
+        "price target",
+        "unit cost",
+        "inflection point",
+        "equity market",
+        "gross margin",
+        "net debt",
+        "market value",
+        "payout ratio",
+        "pro forma",
+        "deficit spending",
+        "dry powder"
+      ],
+      "question_terms": [
+        "cash flow"
+      ],
+      "answer_terms": [
+        "cash flow",
+        "interest expense"
+      ],
+      "in_A_in_Q": [
+        "cash flow"
+      ],
+      "in_A_not_in_Q": [
+        "interest expense"
+      ]
+    },
+    "1": {
+      "question": "OK. And then I think the Cobham acquisition, you noted a tax benefit as part of the deal. Can you tell us what exactly that is and how much of the purchase price that accounted for?",
+      "answer": [
+        "Yes. We got a sizable tax benefit. Depending on what discount rate you use, somewhere between $40 million and $60 million, $65 million. That, obviously, is included.\nWe paid for that in the $965 million that we bought. But it reduces -- that tax structure that arises from the deal will basically reduce the annual cash expenditures for taxes on the Cobham business. But it's roughly $40 million to $60 million of NPV the way we sized it."
+      ],
+      "KG_terms": [
+        "price target",
+        "gross margin",
+        "tax rate",
+        "consumer credit"
+      ],
+      "question_terms": [
+        "purchase price",
+        "tax benefit"
+      ],
+      "answer_terms": [
+        "tax benefit",
+        "discount rate"
+      ],
+      "in_A_in_Q": [
+        "tax benefit"
+      ],
+      "in_A_not_in_Q": [
+        "discount rate"
+      ]
+    }
+  }
+}

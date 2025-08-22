@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. So good organic growth even beyond that purchase. Okay. That's good to know. And then, on the residential front, it looks like you guys retained more on the balance sheet and so then had a resulting decrease on the mortgage banking income. What's the outlook or how is the pipeline for that business right now and what's your plans right now as far as retaining more on the balance sheet versus selling? How should we be looking at portfolio growth versus gain on sale revenue?",
+        "KG":"['price target', 'top line', 'life insurance', 'net interest income', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yes. So, Andrew, on resi production for Q3, we're looking at a $250 million to $260 million range. We feel pretty confident on resi production for the second half of the year. We have several projects -- big projects that are completing in the early fourth quarter, where that's been a super-sized resi production. And then, to your question with regard to the mix between portfoling and selling, we're at the near term, we're portfoling more of the loans just because we are -- as you know, we are doing really well with our PPP forgiveness process, and we're getting a lot of resolving acceleration of fee income there. So we think that near-term is opportunistic for us to just go ahead and put more in the portfolio.",
+        "Answer(len)":128,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. So good organic growth even beyond that purchase. Okay. That's good to know. And then, on the residential front, it looks like you guys retained more on the balance sheet and so then had a resulting decrease on the mortgage banking income. What's the outlook or how is the pipeline for that business right now and what's your plans right now as far as retaining more on the balance sheet versus selling? How should we be looking at portfolio growth versus gain on sale revenue?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our residential mortgage banking business experienced a reduction in mortgage banking income due to the strategic decision to retain more loans on our balance sheet. This strategy was driven by several factors. The current interest rate environment has made it more attractive to hold loans, as the net interest margin we can earn on these loans has increased. Additionally, the gain-on-sale margins have compressed, making it less profitable to sell loans in the secondary market.\n\nMoving forward, we will continue to evaluate the market conditions and make decisions about whether to retain or sell loans based on what is most advantageous for the company and its shareholders. We believe that our strong balance sheet and ample liquidity position allow us to retain more loans, which will provide a stable source of income and reduce our reliance on the more volatile gain-on-sale revenue.\n\nWe are confident that this strategy will help us to continue to grow our residential mortgage banking business and generate strong returns for our shareholders. Furthermore, we remain committed to providing our customers with the best possible mortgage products and services.",
+        "Response Without KG(len)":183,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. So good organic growth even beyond that purchase. Okay. That's good to know. And then, on the residential front, it looks like you guys retained more on the balance sheet and so then had a resulting decrease on the mortgage banking income. What's the outlook or how is the pipeline for that business right now and what's your plans right now as far as retaining more on the balance sheet versus selling? How should we be looking at portfolio growth versus gain on sale revenue?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'top line', 'life insurance', 'net interest income', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding residential mortgages, we retained a larger portion of loans on our balance sheet, resulting in a decrease in mortgage banking income. However, our pipeline for this business remains robust, and we will continue to evaluate the balance between portfolio growth and gain on sale revenue based on market conditions and our overall strategic goals.",
+        "Response With KG(len)":55,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "near term"
+        ],
+        "Answer Found Words":[
+            "near term"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

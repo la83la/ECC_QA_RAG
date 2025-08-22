@@ -1,0 +1,26 @@
+{
+  "GHL_q4_2019.txt": {
+    "0": {
+      "question": "OK. And then the final cleanup one is, in the past, you've given the interest income number for the quarter. I know it wasn't in this release. Is there any way you could size that for the quarter?",
+      "answer": [
+        "I would just call it trivial, really. We've tried over the years, I mean we used to, many years ago, be in the investment business in a pretty big way. And then for years, we broke out investment income, and then later, we changed it to interest income. I mean we're actually have become, over time, a very simple business.\nAnd in today's very low interest rate world, interest income is really trivial for us. So we decided it was easiest to just have one line of revenue. We don't really have, in some ways, different lines of business. Yes, M&A restructuring and capital advisory are all somewhat different, but they're all advisory and they all overlap with each other in various ways.\nSo we just consolidated on the one simple line."
+      ],
+      "KG_terms": [
+        "share repurchase"
+      ],
+      "question_terms": [
+        "interest income"
+      ],
+      "answer_terms": [
+        "interest income",
+        "interest rate"
+      ],
+      "in_A_in_Q": [
+        "interest income"
+      ],
+      "in_A_not_in_Q": [
+        "interest rate"
+      ]
+    }
+  }
+}

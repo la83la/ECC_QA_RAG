@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"OK. Mike, I just had a quick one for you, just major moving cash flow pieces for this year. Anything we can focus on?",
+        "KG":"['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']",
+        "Answer":"Sure. No, no. Nothing significant other than what we already discussed before. The interest expense changed slightly because of the refi we did.\nIt's from prior guidance down to $1.07 billion, but no other major cash flow items.",
+        "Answer(len)":38,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. Mike, I just had a quick one for you, just major moving cash flow pieces for this year. Anything we can focus on?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. For this year, we expect to see a few significant shifts in our cash flow. Firstly, we anticipate a rise in capital expenditures as we invest in expanding our production capacity and upgrading our technology. This strategic move is crucial to meet the growing demand for our products and maintain our competitive edge. Secondly, we are projecting an increase in working capital requirements due to the expansion of our operations. This entails investing in inventory, receivables, and other current assets necessary to support our revenue growth. Lastly, we expect to witness an uptick in debt repayments as we continue to manage our debt profile responsibly. Despite these cash flow movements, we remain committed to generating strong positive cash flow from operations and maintaining a healthy liquidity position.",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. Mike, I just had a quick one for you, just major moving cash flow pieces for this year. Anything we can focus on?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'share repurchase', 'balance sheet', 'marketable securities', 'operating activities', 'short-term investments', 'cash equivalents', 'net cash', 'leverage ratio', 'invested capital', 'adjusted ebitda', 'capital investment', 'investment income', 'trailing 12 months', 'run rate', 'common stock', 'capital expenditure', 'term loan', 'long term', 'dividend rate', 'payout ratio', 'net proceeds', 'crude oil', 'tax rate', 'revolving credit', 'cash dividend', 'unrestricted cash', 'operating profit', 'restricted cash', 'holding company', 'loyalty program', 'long-term investments', 'bottom line', 'top line', 'income tax', 'tax planning', 'short-term debt', 'credit facility', 'reinvestment rate', 'total return', 'interest expense', 'u.s. treasury', 'liquidity ratio', 'gross profit', 'book value', 'dividend yield', 'short term', 'capital investments', 'stock repurchase', 'net leverage']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's talk about the major moving cash flow pieces for this year.\n\nFirstly, we are expanding our capital investments to maximize our growth potential, which will impact our cash flow.\n\nSecondly, we plan to continue our share repurchase program, returning value to our shareholders.\n\nLastly, we saw an increase in net cash from operating activities due to better cost control and improved efficiency.\n\nWe expect these factors to influence our overall cash flow for the year.",
+        "Response With KG(len)":77,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "interest expense"
+        ],
+        "Answer Found Words":[
+            "interest expense",
+            "cash flow"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"OK. And then I think the Cobham acquisition, you noted a tax benefit as part of the deal. Can you tell us what exactly that is and how much of the purchase price that accounted for?",
+        "KG":"['tax rate', 'effective tax rate', 'income tax', 'cash flow', 'operating profit', 'net debt', 'pro forma', 'gross margin', 'debt financing', 'interest expense', 'intangible asset', 'common stock', 'u.s. treasury', 'private placement', 'tax expense', 'operating activities', 'tax liability', 'tax credit', 'operating income', 'fixed income', 'investment income', 'run rate', 'short term']",
+        "Answer":"Yes. We got a sizable tax benefit. Depending on what discount rate you use, somewhere between $40 million and $60 million, $65 million. That, obviously, is included.\nWe paid for that in the $965 million that we bought. But it reduces -- that tax structure that arises from the deal will basically reduce the annual cash expenditures for taxes on the Cobham business. But it's roughly $40 million to $60 million of NPV the way we sized it.",
+        "Answer(len)":78,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. And then I think the Cobham acquisition, you noted a tax benefit as part of the deal. Can you tell us what exactly that is and how much of the purchase price that accounted for?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The Cobham acquisition presented a unique opportunity for us to gain access to advanced technology and expand our product offerings. In addition to the strategic benefits, there was also a notable tax advantage associated with the deal.\n\nThe tax benefit arose from the fact that Cobham had accumulated significant net operating losses (NOLs) over the years. Under U.S. tax law, these NOLs can be utilized to offset future taxable income, resulting in potential tax savings. By acquiring Cobham, we effectively gained the ability to utilize these NOLs to reduce our future tax liability.\n\nIn terms of the impact on the purchase price, the tax benefit played a significant role. It allowed us to negotiate a more favorable price for the acquisition, as the NOLs represented a valuable asset that could generate future tax savings.\n\nThe exact amount of the tax benefit is confidential, but it was a material factor in determining the final purchase price. We believe that acquiring Cobham's NOLs was a strategic move that will provide long-term financial benefits to our company.",
+        "Response Without KG(len)":175,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. And then I think the Cobham acquisition, you noted a tax benefit as part of the deal. Can you tell us what exactly that is and how much of the purchase price that accounted for?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['tax rate', 'effective tax rate', 'income tax', 'cash flow', 'operating profit', 'net debt', 'pro forma', 'gross margin', 'debt financing', 'interest expense', 'intangible asset', 'common stock', 'u.s. treasury', 'private placement', 'tax expense', 'operating activities', 'tax liability', 'tax credit', 'operating income', 'fixed income', 'investment income', 'run rate', 'short term']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The Cobham acquisition involved a tax benefit associated with the step-up in the tax basis of certain assets acquired. This step-up increased the depreciable basis of the assets, which resulted in an increase in depreciation and amortization expense. The increased depreciation and amortization expense reduced our taxable income, generating a tax saving. The total tax benefit was approximately $1.5 billion, representing a significant portion of the purchase price. This tax benefit will reduce our future cash taxes, providing a financial advantage to the company.",
+        "Response With KG(len)":85,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "tax benefit"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "tax benefit"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

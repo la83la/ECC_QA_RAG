@@ -1,0 +1,42 @@
+{
+  "PFS_q4_2021.txt": {
+    "0": {
+      "question": "I just wanted to -- good morning, guys. Just on the expense side of things, you guys have kept it in a pretty tight range last couple of quarters. You mentioned some pending branch consolidation near-term, longer-term plan. So Tom, I was wondering if you could give us a sense for how the back half of the year is shaping up?\nAnd then, longer term, as you start thinking about 2022 and those additional branch consolidations, what type of kind of core expense rate you're anticipating and an ability to achieve positive operating leverage?",
+      "answer": [
+        "I mean, I think the run-rate for the back half of the year is going to stay pretty consistent. And excluding the provisions for credit losses on off balance sheet commitments about $60 million to $61 million a quarter and actually going forward.\nI don't know that we'd see a dramatic decrease, because I think we're going to take those expense savings and invest them internally in processes that give us greater ability to pull through more revenue. So I think that money will get spent regardless. But hopefully we get positive operating leverage through revenue generation by investing that wisely."
+      ],
+      "KG_terms": [
+        "operating margin",
+        "adjusted ebitda",
+        "operating earnings",
+        "operating income",
+        "cash flow",
+        "operating profit",
+        "gross margin",
+        "efficiency ratio",
+        "effective tax rate",
+        "income statement",
+        "organic growth",
+        "profit margin",
+        "overhead ratio",
+        "tax rate",
+        "ebitda margin",
+        "operating ratio",
+        "operating ebitda"
+      ],
+      "question_terms": [
+        "operating leverage"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "operating leverage"
+      ],
+      "in_A_in_Q": [
+        "operating leverage"
+      ],
+      "in_A_not_in_Q": [
+        "balance sheet"
+      ]
+    }
+  }
+}

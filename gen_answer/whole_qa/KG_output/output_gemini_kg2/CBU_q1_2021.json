@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"I really appreciate the detailed thoughts there, Mark. And then, my last question guys is on the expense side of things. So in prepared remarks, you mentioned expense initiatives, and results this quarter showed positive momentum or below consensus. So just be curious to get a sense for your thoughts on the expense run rate going forward? And any detail on the type of initiatives you were referring to in your prepared remarks? Thank you.",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Good question, Russell. We saw back last year, second and third quarter that we are running into some margin headwinds, and actually organized a management group to look hard at some of the expense line items and some opportunities on the revenue side. We started to actually implement some of those initiatives in the fourth quarter -- third and fourth quarters, and now into the first quarter, which we're working with our vendors on certain contract negotiations. We've done a handful of branch consolidations to reduce expenses on that side. We've looked at some other revenue line items in some of our -- some of the commercial space to try to generate some additional revenues there. So that's kind of the initiatives we put in place. On a going-forward basis, we would expect to kind of contain certain year-over-year growth rate around expenses to something in the very low single digits from a -- on a annual quarter comparative basis, whereas I'll say in normal times we might -- the line item for opex might grow 3% or 4% or 5% and here we're trying to contain it below that, really to make up for some of the challenges around margin.",
+        "Answer(len)":201,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI really appreciate the detailed thoughts there, Mark. And then, my last question guys is on the expense side of things. So in prepared remarks, you mentioned expense initiatives, and results this quarter showed positive momentum or below consensus. So just be curious to get a sense for your thoughts on the expense run rate going forward? And any detail on the type of initiatives you were referring to in your prepared remarks? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address the expense initiatives and run rate. In the prepared remarks, we mentioned expense initiatives and positive momentum in results below consensus. We're pleased with the progress made in controlling expenses, and we're committed to continuing these efforts moving forward.\n\nIn terms of the expense run rate, we expect to see a modest increase in the coming quarters as we invest in strategic initiatives to drive long-term growth. However, we remain confident in our ability to manage expenses efficiently and deliver profitable growth.\n\nThe expense initiatives referred to in the prepared remarks encompass various areas. One key focus is on optimizing our operational efficiency by leveraging technology and streamlining processes. We're also working on centralizing certain functions and consolidating our vendor base to gain better economies of scale. Additionally, we're implementing cost-saving measures across the organization without compromising the quality of our products or services.\n\nThese initiatives are helping us to reduce costs, improve productivity, and enhance overall operational efficiency. We believe that by continuing to focus on expense management, we can maintain a lean cost structure and position the company for sustainable profitability.",
+        "Response Without KG(len)":187,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI really appreciate the detailed thoughts there, Mark. And then, my last question guys is on the expense side of things. So in prepared remarks, you mentioned expense initiatives, and results this quarter showed positive momentum or below consensus. So just be curious to get a sense for your thoughts on the expense run rate going forward? And any detail on the type of initiatives you were referring to in your prepared remarks? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding expenses, we've undertaken several initiatives to optimize our cost structure. The positive momentum in this quarter's results is a testament to the success of these efforts. Moving forward, we're committed to maintaining a disciplined approach to expense management. We're continuously evaluating our operations to identify areas for improvement, leveraging technology and automation to enhance efficiency. Additionally, we're focusing on optimizing our workforce by upskilling and reskilling our talented employees to drive greater value. By implementing these initiatives, we aim to drive long-term profitability and position the company for sustainable growth.",
+        "Response With KG(len)":91,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "growth rate"
+        ],
+        "Answer Found Words":[
+            "growth rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Understood. Okay. And maybe tying this discussion back into Alex's earlier question, in regards to net interest income. If I strip away PPP, I'm looking at core NII this quarter in around $86 million. As you deploy or think about deploying half of liquidity, do you think that number -- that $86 million represents a floor for where we are in this current economic and interest rate environment?",
+        "KG":"['interest expense', 'fixed income', 'net interest income', 'investment income', 'unrestricted cash', 'net investment', 'long-term debt', 'tender offer', 'term loan', 'cash flow', 'income statement', 'fair value', 'non-cash charge', 'investment management', 'variable annuity', 'pension plan', 'investment grade', 'interest rate swap', 'cost of debt', 'wholesale banking', 'short-term debt', 'non-interest income', 'insurance premium', 'parent company', 'fixed rate']",
+        "Answer":"Good question, Matt. I think it's pretty close to the floor. If we do deploy some of that excess liquidity, that certainly will help. And I think, for Alex's question, we had a -- late in the fourth quarter, we had a significant maturity of investment securities and we redeployed some of that during the first quarter and it wasn't -- not all of it was deployed right at the beginning of the quarter. So we do have a little momentum from the deployment of that $400 plus million of investment securities. And I know, we're looking at the PPP as non-core, and I do understand that. I mean, the other side of that, it was earned and that was the part where we've dealt and we did, I think, a pretty good job of playing that card and originating PPP. And we will have some recognition, I think, of the deferred fees throughout this year. And if we continue to deploy some of that securities and have some loan growth, we potentially start to restore some of that net interest income outlook. So we're obviously hopeful that that $86 million is in the floor, and I think that we do have some potential momentum filling in behind the PPP recognition after we conclude 2021.",
+        "Answer(len)":215,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood. Okay. And maybe tying this discussion back into Alex's earlier question, in regards to net interest income. If I strip away PPP, I'm looking at core NII this quarter in around $86 million. As you deploy or think about deploying half of liquidity, do you think that number -- that $86 million represents a floor for where we are in this current economic and interest rate environment?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. It's important to note that the core net interest income of $86 million this quarter, excluding PPP, is indeed a solid baseline in the current economic and interest rate environment. As we strategically deploy approximately half of our available liquidity, we anticipate a gradual increase in net interest income.\n\nOur focus remains on maintaining a balanced approach, ensuring prudent risk management while optimizing earnings potential. We are actively exploring opportunities to expand our loan portfolio in targeted sectors and geographies, diversifying our revenue streams and enhancing overall financial performance.\n\nWhile it's challenging to provide a precise estimate of the exact impact on core net interest income, we're confident that this strategic deployment of liquidity will contribute positively to our future earnings. We will continue to monitor market conditions, adjust our strategies as needed, and strive to deliver sustained growth in net interest income over time.",
+        "Response Without KG(len)":150,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood. Okay. And maybe tying this discussion back into Alex's earlier question, in regards to net interest income. If I strip away PPP, I'm looking at core NII this quarter in around $86 million. As you deploy or think about deploying half of liquidity, do you think that number -- that $86 million represents a floor for where we are in this current economic and interest rate environment?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'fixed income', 'net interest income', 'investment income', 'unrestricted cash', 'net investment', 'long-term debt', 'tender offer', 'term loan', 'cash flow', 'income statement', 'fair value', 'non-cash charge', 'investment management', 'variable annuity', 'pension plan', 'investment grade', 'interest rate swap', 'cost of debt', 'wholesale banking', 'short-term debt', 'non-interest income', 'insurance premium', 'parent company', 'fixed rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the core net interest income of $86 million, excluding PPP, we believe it represents a solid foundation in the current economic and interest rate environment. As we strategically deploy approximately half of our available liquidity, we anticipate a potential increase in net interest income. The deployment of these funds into higher-yielding assets should contribute to an expansion of our interest-earning portfolio. While interest rate fluctuations can impact our results, we remain confident in our ability to generate attractive net interest income over the long term. We will continue to monitor market conditions and adjust our strategies as needed to optimize our financial performance.",
+        "Response With KG(len)":104,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "net interest"
+        ],
+        "in_A_not_in_Q":[
+            "investment securities"
+        ],
+        "Answer Found Words":[
+            "net interest",
+            "investment securities"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

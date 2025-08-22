@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Understood, Mike. And maybe just a quick follow-up there. The supply chain issues, can you just speak a little bit more to that? And if these are just kind of temporary impacts to the current development projects or something on your radar for the 2022 activities as well?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'distribution channel', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"I think, Rich, it's in part the increased demand for anaerobic digesters. And I mean RNG is -- it's pretty hot right now. So there are a lot of I think projects in the development queue across the country. Most of the manufacturing is done in Europe. So it was a matter for us of getting in and securing those long lead items, which we've done. So I think that's how we've mitigated the potential supply chain issues, is getting in early and locking in those delivery dates.",
+        "Answer(len)":88,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood, Mike. And maybe just a quick follow-up there. The supply chain issues, can you just speak a little bit more to that? And if these are just kind of temporary impacts to the current development projects or something on your radar for the 2022 activities as well?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. The supply chain challenges we are experiencing are multifaceted, stemming from various factors. The ongoing COVID-19 pandemic continues to disrupt global manufacturing and logistics, leading to extended lead times and component shortages. The semiconductor industry, in particular, has been severely impacted, exacerbating the situation. Furthermore, geopolitical uncertainties, such as the recent Russia-Ukraine conflict, have further strained the supply chain, causing delays and cost increases. While we anticipate these disruptions to persist in the near term, our team is actively working to mitigate their impact on our development projects. We are exploring alternative sourcing options, collaborating closely with our suppliers, and implementing proactive inventory management strategies to minimize the risk of project delays. Rest assured that we are committed to adapting to these challenges and ensuring the successful execution of our 2022 activities.",
+        "Response Without KG(len)":133,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood, Mike. And maybe just a quick follow-up there. The supply chain issues, can you just speak a little bit more to that? And if these are just kind of temporary impacts to the current development projects or something on your radar for the 2022 activities as well?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'distribution channel', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can address that. The supply chain issues we're currently experiencing are primarily related to the ongoing global chip shortage. This has impacted the availability of certain components we need for our development projects, leading to some temporary delays. We're working closely with our suppliers to mitigate these challenges and expect the situation to improve in the coming months. As for our 2022 activities, we're closely monitoring the supply chain situation and taking steps to minimize any potential impact on our projects. We're confident that we'll be able to navigate these challenges and continue executing our plans successfully.",
+        "Response With KG(len)":99,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

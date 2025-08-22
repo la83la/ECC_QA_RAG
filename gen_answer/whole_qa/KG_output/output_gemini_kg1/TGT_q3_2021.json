@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Got it. And then I will take a second cut. I probably have many on the gross margin and the gross margin outlook. You know, seasonally, usually, you know, gross margin does sort of go down to 300 basis points just relative to the third quarter rate.\nHowever, you talked about a lot of -- I think there's like two components here to think about. One, you talked a lot about expediting product in during the third quarter. So, there is some sort of periodic costs there. But then you have, you know, a lot of the products that comes in overseas has all that ocean freight.\nAnd I think that products hung up, that cost is hung up in the inventory. So, I guess as you sort of roll those two pieces together and, you know, ignoring mix for a second, how are you thinking about, you know, those two relative costs as sort of the freight component? Does hung up in inventory get worse, but the periodic cost of bringing it in 3Q comes down, and those two things sort of net to neutral, or in which direction?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Yeah. Chris, you're thinking about it conceptually, I'd say, in the right way in that the third quarter and fourth quarter kind of straddle the big inventory build and relief that happens for us in advance of the holiday season every year. And so, those will be the factors at play. Well, I won't, you know, begin to get into the specifics at that level of gross margin for what that means in Q4, but I just zoom out and say I feel really good about our ability to manage all of the levers and to see EPS growth of almost 9% in the third quarter.\nAnd yes, some investment in gross margin, but also a ton of leverage on the SG&A line. And we feel really good about how that positions us for the fourth quarter and the investments in inventory. And importantly, the investments in value for our guests, I think will be investments that continue to pay off.",
+        "Answer(len)":161,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And then I will take a second cut. I probably have many on the gross margin and the gross margin outlook. You know, seasonally, usually, you know, gross margin does sort of go down to 300 basis points just relative to the third quarter rate.\nHowever, you talked about a lot of -- I think there's like two components here to think about. One, you talked a lot about expediting product in during the third quarter. So, there is some sort of periodic costs there. But then you have, you know, a lot of the products that comes in overseas has all that ocean freight.\nAnd I think that products hung up, that cost is hung up in the inventory. So, I guess as you sort of roll those two pieces together and, you know, ignoring mix for a second, how are you thinking about, you know, those two relative costs as sort of the freight component? Does hung up in inventory get worse, but the periodic cost of bringing it in 3Q comes down, and those two things sort of net to neutral, or in which direction?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the gross margin outlook, there are two main factors to consider. Firstly, we expedited products during the third quarter, resulting in some periodic costs. Secondly, we have products overseas that are subject to ocean freight costs. These costs are reflected in the inventory.\n\nAs we move forward, we expect that the periodic costs associated with expediting products will decrease. However, the ocean freight costs may remain elevated due to the ongoing supply chain disruptions. These two factors will have a combined impact on our gross margin.\n\nOverall, we anticipate that the gross margin in the current quarter will be slightly lower than the third quarter, primarily due to the higher ocean freight costs. However, we expect the gross margin to gradually improve in the coming quarters as the supply chain disruptions ease and we are able to optimize our product mix.",
+        "Response Without KG(len)":142,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And then I will take a second cut. I probably have many on the gross margin and the gross margin outlook. You know, seasonally, usually, you know, gross margin does sort of go down to 300 basis points just relative to the third quarter rate.\nHowever, you talked about a lot of -- I think there's like two components here to think about. One, you talked a lot about expediting product in during the third quarter. So, there is some sort of periodic costs there. But then you have, you know, a lot of the products that comes in overseas has all that ocean freight.\nAnd I think that products hung up, that cost is hung up in the inventory. So, I guess as you sort of roll those two pieces together and, you know, ignoring mix for a second, how are you thinking about, you know, those two relative costs as sort of the freight component? Does hung up in inventory get worse, but the periodic cost of bringing it in 3Q comes down, and those two things sort of net to neutral, or in which direction?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding gross margin, we witnessed a seasonal decline of around 300 basis points compared to the third quarter. During Q3, we expedited product deliveries, resulting in certain periodic costs. Additionally, we encountered challenges with overseas products due to ocean freight delays. While these products were held up, the associated costs were reflected in our inventory. As we analyze these factors, the periodic costs associated with expediting products in Q3 are expected to decrease, while the inventory costs related to delayed freight may potentially worsen. However, it is difficult to predict the precise impact of these opposing forces on gross margin.",
+        "Response With KG(len)":100,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"That's helpful. And maybe just to follow up on the supply chain. Obviously, you've been ahead of that year -- ahead of it this year in pulling inventory ahead of schedule. What is your expectation on when that resolves? And are you still pulling inventory ahead of schedule for early next year?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Kelly, I'll start, and then I'll ask John to provide any additional comments, but we've certainly seen supply chain challenges going all the way to the start of the pandemic as demand across the U.S. continue to build. So, we've done a terrific job, and I think our teams have shown great agility. They've adjusted to the marketplace to make sure that we've been able to meet the demand in our system.\nBut we don't expect those supply chain challenges to go away as we go into the start of next year. And I think they'll dissipate overtime. So, we're doing our fair share to make sure that we're alleviating some of the congestion in the ports and making sure that we're unpacking containers in off-peak hours. We've utilized other ports across the country to try to release some of the congestion in L.A.\nLong Beach. But as John can attest, we know that we're going to still face some supply chain challenges as we go into 2022. There's still uncertainty as we think about supply from Asia as different factories from time to time were closed. And we're just going to have to show great flexibility and agility to provide the products that our guests are looking for and our system requires as we plan for the next fiscal year.",
+        "Answer(len)":221,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's helpful. And maybe just to follow up on the supply chain. Obviously, you've been ahead of that year -- ahead of it this year in pulling inventory ahead of schedule. What is your expectation on when that resolves? And are you still pulling inventory ahead of schedule for early next year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Navigating the complexities of the global supply chain remains a top priority for our company. We have taken proactive steps to mitigate potential disruptions and ensure uninterrupted service to our customers. Our strategy of pulling inventory ahead of schedule has proven effective in securing the necessary materials and components to meet anticipated demand.\n\nRegarding the timeline for the resolution of supply chain challenges, we remain cautiously optimistic. While we have witnessed some improvements in recent months, various factors, including geopolitical tensions, raw material shortages, and logistical bottlenecks, continue to impact the global supply landscape. Therefore, we expect some level of supply chain volatility to persist in the near term.\n\nAs we enter the early stages of planning for the coming year, we are maintaining a prudent approach to inventory management. We will continue to assess market conditions and collaborate closely with our suppliers to ensure we have the necessary resources to fulfill customer orders and maintain our trajectory of growth.\n\nBy staying agile and responsive to evolving supply chain dynamics, we aim to minimize the impact on our operations and deliver exceptional products and services to our valued customers.",
+        "Response Without KG(len)":189,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's helpful. And maybe just to follow up on the supply chain. Obviously, you've been ahead of that year -- ahead of it this year in pulling inventory ahead of schedule. What is your expectation on when that resolves? And are you still pulling inventory ahead of schedule for early next year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question. Regarding the supply chain, we have indeed been proactive in pulling inventory ahead of schedule to stay ahead of potential disruptions. While we have made significant progress in securing our supply chain, we anticipate that the challenges will likely persist for the rest of this year and possibly into early next year. Therefore, we will continue to take necessary steps to mitigate risks and ensure we have the inventory levels needed to meet customer demand.",
+        "Response With KG(len)":80,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, thanks, guys. I know you don't give guidance, and so you didn't for third quarter gross margin. I'm sure you had some view on where it would shake out. So I'm curious just how much of what we saw in the third quarter was unexpected to you and maybe tied to decisions that you made during the inter-quarter, and how much was tied to higher-than-expected sales.\nAnd just want to make sure I'm clear. I don't know if you'd answered the question earlier. Was there an aspect of some costs getting pulled forward into 3Q out of 4Q? Thanks.",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Paul, I'll start. I think one of the positive surprises for us in Q3 was just the continued strength in traffic. To see our traffic growth by almost 13% was something that we actually didn't anticipate. We certainly we're planning for a very strong quarter and continued market share gains.\nBut to see that type of performance across our business, the strength of stores combing up almost 10% in a period when we were comping over a 9.9% growth rate the prior year, to see our digital business grew by almost 30% comping over a 155% growth the year before, those numbers are actually stronger than we might have expected. To see the consistent growth across every one of our major merchandising categories, double-digit growth, just the way the guest was responding to, our assortment, the value we were delivering, the great in-store experience, those were all really positive results in the quarter, and actually exceeded our expectations when we are planning for Q3. Operator, we have time for one more question today.",
+        "Answer(len)":173,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, thanks, guys. I know you don't give guidance, and so you didn't for third quarter gross margin. I'm sure you had some view on where it would shake out. So I'm curious just how much of what we saw in the third quarter was unexpected to you and maybe tied to decisions that you made during the inter-quarter, and how much was tied to higher-than-expected sales.\nAnd just want to make sure I'm clear. I don't know if you'd answered the question earlier. Was there an aspect of some costs getting pulled forward into 3Q out of 4Q? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In Q3, gross margin performance had some unexpected outcomes. Higher-than-expected sales certainly played a role, but we also made some strategic decisions during the quarter that impacted the results. Regarding cost distribution, there was indeed some pull forward of certain expenses from Q4 into Q3. This was a deliberate strategy to optimize our financial performance and ensure we meet our long-term objectives. While gross margin was affected, we believe these decisions will ultimately benefit the company's overall profitability and position us for continued success.",
+        "Response Without KG(len)":84,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, thanks, guys. I know you don't give guidance, and so you didn't for third quarter gross margin. I'm sure you had some view on where it would shake out. So I'm curious just how much of what we saw in the third quarter was unexpected to you and maybe tied to decisions that you made during the inter-quarter, and how much was tied to higher-than-expected sales.\nAnd just want to make sure I'm clear. I don't know if you'd answered the question earlier. Was there an aspect of some costs getting pulled forward into 3Q out of 4Q? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the gross margin for the third quarter, we did have certain expectations. However, there were factors that led to some unexpected outcomes. One factor was higher-than-anticipated sales, which positively influenced the top line. On the other hand, certain costs were pulled forward into the third quarter from the fourth quarter, impacting the overall margin. It's important to note that we continuously evaluate and adjust our strategies and decisions based on market conditions and evolving business dynamics. While we do not provide specific guidance, we remain committed to driving operational efficiency and profitability over the long term.",
+        "Response With KG(len)":97,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "market share"
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

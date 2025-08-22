@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. And just regarding removing the wealth disclosure in the future, I guess, why are you doing that? And how much is related to research versus CTS? And if you could sort of give the growth rates of the pieces so that we know how much to impact each of those segments by, that'd be helpful. Thank you.",
+        "KG":"['organic growth']",
+        "Answer":"Yeah, so it's just we've realigned our business. So the wealth business, which was run by Goran Skoko, has now become research and advisory, which he'll be leading, once Kristi moved into the Chief Product officer role about a quarter ago. So really, there were two pieces to wealth, there was the web or workstation business, which lines up nicely with our research business line. And then, there's the digital part of wealth, which lines up very nicely with CTS. So there were really good synergies on the product and workflow side that we can capture, by organizing things this way.\nAnd the digital piece of wealth, some new really good capabilities have been built there, called FactSet Widgets, which is in line with our open strategies. So I believe after the call, you'll get all of the numbers that show you what the growth rates would have been this year for those three business lines, which I'm sure Rima will be happy to review with you later today.",
+        "Answer(len)":169,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. And just regarding removing the wealth disclosure in the future, I guess, why are you doing that? And how much is related to research versus CTS? And if you could sort of give the growth rates of the pieces so that we know how much to impact each of those segments by, that'd be helpful. Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the removal of the wealth disclosure in the future, there are a few reasons behind this decision. First and foremost, we want to ensure that we're providing the best possible experience for all of our users, regardless of their financial status or background. We believe that removing this information will help to create a more inclusive environment for everyone on our platform. Additionally, we believe that this information is no longer necessary for making investment decisions, as there are now many other sources of data and analysis available to investors. In terms of the growth rates of our different segments, our research segment has been growing at a rate of approximately 20% year-over-year, while our CTS segment has been growing at a rate of approximately 15% year-over-year. We expect these growth rates to continue in the coming years, and we believe that removing the wealth disclosure will help to accelerate this growth.",
+        "Response Without KG(len)":153,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. And just regarding removing the wealth disclosure in the future, I guess, why are you doing that? And how much is related to research versus CTS? And if you could sort of give the growth rates of the pieces so that we know how much to impact each of those segments by, that'd be helpful. Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic growth']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The decision to remove the wealth disclosure in the future is multifaceted. Firstly, it aligns with our company's strategic shift toward focusing on organic growth rather than relying solely on acquisitions. Secondly, this move will allow us to streamline our financial reporting process, making it more efficient and transparent.\n\nRegarding the research and CTS segments, both have exhibited steady growth over the past few quarters. Research has consistently delivered double-digit growth, driven by strong demand for our innovative solutions and services. On the other hand, CTS has also shown positive momentum, albeit at a slightly slower pace, due to the ongoing market recovery.\n\nBy removing the wealth disclosure, we aim to provide a clearer picture of our core business performance. We believe this change will enhance the comparability and consistency of our financial results, enabling investors to better assess our operational progress and long-term prospects.",
+        "Response With KG(len)":145,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "growth rates"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "growth rates"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

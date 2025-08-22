@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"And you spoke to the increased capacity particularly on the NovaPure and FluroTec, and I realized that acceleration is partially driven by the vaccine demand in the short run. How about in the long run, it's these vaccines are not here forever or there are other options for these vaccine providers. Do you run the risk of overhead or unused overhead absorption? They put some of this increased capacity?",
+        "KG":"['long term']",
+        "Answer":"Larry, the capacity that we've added was already baked into our five-year strap plan. So really what we've done is accelerated that capex by probably two to three years. So that this is capacity we were going to add in any case and say a vaccine didn't happen and we all want vaccines to be successful, but if it didn't, there would be some cost to cover really in the short term, but that -- it's perfectly within our capability to do that. So we don't see any -- no specific risk with this.\nIt's technologies that we already have in our business, and that we are running today. So it's really expanding the current technology base. So from that perspective, there's not a huge risk, and we would not see that capacity sitting there idle for -- within the medium to long-term, if that vaccines were not successful.",
+        "Answer(len)":149,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd you spoke to the increased capacity particularly on the NovaPure and FluroTec, and I realized that acceleration is partially driven by the vaccine demand in the short run. How about in the long run, it's these vaccines are not here forever or there are other options for these vaccine providers. Do you run the risk of overhead or unused overhead absorption? They put some of this increased capacity?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"It's true that the increased capacity we've invested in, particularly for NovaPure and FluroTec, is partly driven by the current surge in demand for vaccines. However, we're confident that this expansion will continue to benefit us in the long run. Even if the demand for COVID-19 vaccines eventually wanes, we expect the overall market for vaccines and biologics to continue growing. Additionally, we're actively exploring new applications for our products and technologies beyond the vaccine market. This includes developing treatments for chronic diseases, which have a much longer shelf life than vaccines. By diversifying our product portfolio and expanding into new markets, we can ensure that our increased capacity will continue to be utilized efficiently. We recognize the risk of potential overhead absorption if demand for vaccines declines significantly, but we believe the long-term growth prospects for our business justify this investment. We're committed to managing our costs effectively and adapting to changing market conditions to mitigate this risk.",
+        "Response Without KG(len)":159,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd you spoke to the increased capacity particularly on the NovaPure and FluroTec, and I realized that acceleration is partially driven by the vaccine demand in the short run. How about in the long run, it's these vaccines are not here forever or there are other options for these vaccine providers. Do you run the risk of overhead or unused overhead absorption? They put some of this increased capacity?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['long term']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In the long term, the increased capacity of our NovaPure and FluroTec facilities, while driven in part by the current demand for vaccines, is also part of our strategic plan for sustained growth. We recognize that vaccine demand may fluctuate over time, and we have invested in versatile manufacturing capabilities that can be adapted to produce a wide range of biologics and vaccines.\n\nThis forward-thinking approach allows us to serve a diverse customer base and minimize the risk of underutilized capacity in the future. By leveraging our expanded production capabilities, we can respond to evolving market needs and continue to deliver innovative products that improve patient outcomes.\n\nWe believe that our investments in capacity expansion will position us well for long-term success and contribute to our mission of improving global health.",
+        "Response With KG(len)":131,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "short term"
+        ],
+        "Answer Found Words":[
+            "short term"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

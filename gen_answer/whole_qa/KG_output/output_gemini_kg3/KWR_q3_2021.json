@@ -1,0 +1,150 @@
+[
+    {
+        "Question":"Thank you and good morning. And Mike, again, congrats as well for your retirement in the future. And Andy, welcome aboard. Mike and Andy, just on the guidance, can you just unpack the guidance, it sounds like you're guiding toward sales growth in the high single digits, and this is for 2022, and EBITDA growth of low double digits. Am I in the right ballpark in those long-term trend directional numbers?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yeah, I mean. Yeah, I might phrase it a little differently. But I'm not going to argue, I mean in general, I think we -- when I think when I used to term, long-term trends when I think about that, and let's talk for sales. So we have sales in our markets that typically grow 1 to 3 percentage points and then course we -- let's say on average 2 and then we grow, let's say, another 2 to 4 percentage points due to market share gains. So let's say on average 3, so you have 3 plus 2, maybe normally we would expect to see 5 percentage in our growth -- sales growth and what we're saying now is that just as our markets begin the rebound, we just -- things haven't really come back from COVID yet number. Our markets are going to be increasing next year, we actually see that being higher than that kind of a longer-term expectation of growth there. So that's -- and then of course from a profit perspective, if we were normally growing 5%, maybe we were growing our EBITDA, let's say, at 8% or something like that -- some higher than that as we leveraged our growth to the bottom line. And now that will be higher than that. So that's kind of what we're pointing to, so I think that I need to stop there, I think to -- what you're saying.",
+        "Answer(len)":242,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you and good morning. And Mike, again, congrats as well for your retirement in the future. And Andy, welcome aboard. Mike and Andy, just on the guidance, can you just unpack the guidance, it sounds like you're guiding toward sales growth in the high single digits, and this is for 2022, and EBITDA growth of low double digits. Am I in the right ballpark in those long-term trend directional numbers?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Indeed, our long-term direction is to achieve high single-digit sales growth and low double-digit EBITDA growth in 2022. This guidance reflects our confidence in the strategies we have implemented, which are geared toward driving sustainable growth over the long term.\n\nOur strategy focuses on capitalizing on market opportunities, investing in product innovation and customer service, and optimizing our operations to deliver superior financial performance. We believe these initiatives will continue to position us for ongoing success.\n\nIn the current market scenario, we recognize the need to be agile and adaptable. Our guidance takes into account various factors, including the current economic conditions, competitive landscape, and market trends. We are confident in our ability to navigate these challenges and maintain our growth trajectory.\n\nWe are excited about the prospects ahead and believe that our long-term targets are achievable. We remain committed to delivering value to our stakeholders and are confident in our team's ability to execute our strategy successfully.",
+        "Response Without KG(len)":158,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you and good morning. And Mike, again, congrats as well for your retirement in the future. And Andy, welcome aboard. Mike and Andy, just on the guidance, can you just unpack the guidance, it sounds like you're guiding toward sales growth in the high single digits, and this is for 2022, and EBITDA growth of low double digits. Am I in the right ballpark in those long-term trend directional numbers?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Yes, you're in the right ballpark. By 2022, we're guiding towards net sales growth in the high single digits and EBITDA growth in the low double digits. This growth will be fueled by continued strength in our core \u7386 channel, as well as growth from new products and channels.",
+        "Response With KG(len)":49,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "market share"
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Great. And then you talked about the share gains that you're seeing, do you think these are result of you being better than your peers in terms of global supply chain and procurement abilities. And do you think that these new gains will be sticky customers as you've seen in the past?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"It's a really good question. I actually think these are really gains that are very sustainable for the future and not just opportunistic sales because our customers couldn't supply. We have been approached by people because some of our competitors, I should say, competitors -- competitors closed supplier customers -- their customers. So people have come to us. We have not, I'd say, taken advantage of a lot of that because we want to make sure -- there are supply chain shortages, we want to ensure our customers are being taken care of plus these market share gains that we've been getting are things that we've been working on and we want to have for the long term. So we want to make sure we're able to supply those new gains as well. So those were our top priorities, and we haven't really had much hitting us as an opportunistic sale, had we had unlimited supply chain raw materials and things like that, we could have done more of that, but we didn't, then we thought it was prudent not to do it just to keep our customers satisfied.",
+        "Answer(len)":189,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And then you talked about the share gains that you're seeing, do you think these are result of you being better than your peers in terms of global supply chain and procurement abilities. And do you think that these new gains will be sticky customers as you've seen in the past?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our company's recent share gains can be attributed to our superior global supply chain and procurement capabilities, which enable us to deliver products to our customers consistently and reliably, even amid ongoing supply chain disruptions. Our proactive approach to managing supplier relationships and securing access to critical raw materials has allowed us to maintain a stable supply of products, while our competitors have struggled to keep up.\n\nWe believe that these new customers will remain loyal to our brand due to the exceptional service and quality they have come to expect from us. Our commitment to innovation and continuous improvement ensures that we stay ahead of the curve and meet the evolving needs of our \u0917\u094d\u0930\u093e\u0939\u0915\u094b\u0902. We have a track record of retaining customers even during challenging economic times, and we are confident that these new gains will be sticky and contribute to our long-term growth.\n\nAdditionally, our investments in technology and digital transformation have enhanced the customer experience and made it easier for our customers to do business with us. This has further strengthened our competitive advantage and contributed to our share gains.\n\nWe are grateful for the trust that our customers have placed in us, and we remain committed to delivering exceptional products and services that exceed their expectations. We believe that our strong supply chain, commitment to innovation, and focus on customer satisfaction will continue to drive our success and enable us to maintain our leadership position in the market.",
+        "Response Without KG(len)":243,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And then you talked about the share gains that you're seeing, do you think these are result of you being better than your peers in terms of global supply chain and procurement abilities. And do you think that these new gains will be sticky customers as you've seen in the past?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our global supply chain and procurement capabilities have certainly been instrumental in driving our share gains. By optimizing our sourcing strategies, we've been able to secure essential materials and components at competitive prices, helping us maintain our cost structure and pass on savings to our customers. Additionally, our investments in technology and digital transformation have enabled us to streamline operations and improve our responsiveness to changing market conditions. We believe that these advantages, combined with our reputation for quality and reliability, will help us retain these new customers and further strengthen our market position.",
+        "Response With KG(len)":94,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "long term",
+            "market share",
+            "as well",
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "long term",
+            "raw materials",
+            "market share",
+            "as well"
+        ],
+        "Answer Found Words(len)":5
+    },
+    {
+        "Question":"Great. And the last one from me, you talked about some of the deals that you've seen on the smaller side here. Just as you approach your target leverage ratio and get to where you want to be. Wondering what the landscape looks like, and your thoughts on larger deals?",
+        "KG":"['credit facility', 'revolving credit', 'term loan', 'cash flow', 'excess cash flow', 'interest rate', 'grace period', 'preferred stock', 'cash equivalents', 'notional value', 'maturity date', 'financial statements', 'net cash', 'dividend rate', 'tangible net worth', 'net worth', 'unrestricted cash', 'private placement', 'cash dividend', 'interest rate swap', 'stock dividend', 'adjusted ebitda', 'borrowing base', 'short-term investments', 'long-term debt', 'weighted average', 'interest expense', 'locked in', 'balance sheet', 'loan commitment', 'insurance premium', 'net proceeds', 'funded debt', 'capital stock']",
+        "Answer":"Sure. Yeah. As we said, I guess when we finalize things with the combination over two years ago we said in the next -- these first two years, we want to concentrate on integration, paying down debt. We're getting rate close to that point now to be at our targeted ratio and we said in the meeting we've got -- we will continue to look at in the meantime, smaller acquisitions, and that's what we've done, we made a number of those since the combination was completed. But you're right, we said that as we kind of get to the targeted ratio within which is the end of this year, we would expect to look and entertain and be more -- I'll say more proactive and looking at larger deals. So that's something as we enter into next year, we will be doing that, we do feel there's some opportunities out there, they're not instantaneous things, that would turn on -- have a meeting and get it but those things we'll be working on as we enter into '22.",
+        "Answer(len)":179,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And the last one from me, you talked about some of the deals that you've seen on the smaller side here. Just as you approach your target leverage ratio and get to where you want to be. Wondering what the landscape looks like, and your thoughts on larger deals?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. In terms of the landscape for larger deals, we're seeing a few key trends. Firstly, there's an increasing number of strategic buyers looking to acquire companies that can help them expand into new markets or enhance their product offerings. This is creating opportunities for us to divest larger, non-core assets at attractive valuations. Secondly, there's a growing appetite for private equity firms to invest in larger deals. This is due in part to the availability of cheap debt and the search for higher returns in a low-interest-rate environment. Lastly, we're seeing a number of companies looking to merge with or acquire competitors in order to gain scale and market share. This is especially prevalent in industries that are undergoing consolidation.\n\nAs we approach our target leverage ratio, we'll be more selective in the larger deals that we pursue. We'll focus on transactions that are a good strategic fit for the company and that can generate strong returns for our shareholders. We'll also be mindful of maintaining a disciplined approach to capital allocation and ensuring that we don't overpay for assets. That said, we believe that the current M&A landscape provides us with a number of attractive opportunities to create value for our shareholders.",
+        "Response Without KG(len)":204,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And the last one from me, you talked about some of the deals that you've seen on the smaller side here. Just as you approach your target leverage ratio and get to where you want to be. Wondering what the landscape looks like, and your thoughts on larger deals?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'revolving credit', 'term loan', 'cash flow', 'excess cash flow', 'interest rate', 'grace period', 'preferred stock', 'cash equivalents', 'notional value', 'maturity date', 'financial statements', 'net cash', 'dividend rate', 'tangible net worth', 'net worth', 'unrestricted cash', 'private placement', 'cash dividend', 'interest rate swap', 'stock dividend', 'adjusted ebitda', 'borrowing base', 'short-term investments', 'long-term debt', 'weighted average', 'interest expense', 'locked in', 'balance sheet', 'loan commitment', 'insurance premium', 'net proceeds', 'funded debt', 'capital stock']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. When it comes to larger deals, we're keeping a close eye on the market. We want to make sure the right opportunities come along that align with our strategic goals and allow us to maintain our target leverage ratio. We're not actively pursuing larger deals at the moment, but we're open to them if they make sense. Our primary focus remains on executing our current smaller deals and integrating them successfully. That being said, we have the capacity to take on larger deals if the right opportunity arises and doesn't jeopardize our financial stability.",
+        "Response With KG(len)":95,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"So I have a couple of questions to follow up on the raw material cost inflation here. So this cost pressure that you're seeing, is that across all of your raw materials in a similar way, or are there differences?",
+        "KG":"['net cash', 'gross margin', 'adjusted ebitda', 'gross profit', 'net sales', 'operating activities', 'production costs', 'operating earnings', 'obsolete inventory', 'replacement cost', 'promissory note']",
+        "Answer":"Yeah. So it is everywhere and it is almost every group, whether you're talking, we have major raw material groups like base oils, vegetable oils, animal fats, additives, surfactants and whole host of kind of other types of chemicals and every one of those groups have -- are increasing and going up and and they are really doing that in every geography around the world. So it's a very broad-based increase in our raw materials.",
+        "Answer(len)":75,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo I have a couple of questions to follow up on the raw material cost inflation here. So this cost pressure that you're seeing, is that across all of your raw materials in a similar way, or are there differences?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The raw material cost inflation we are experiencing is not uniform across all our materials. We have seen significant increases in the cost of certain commodities, while others have remained relatively stable. For example, the cost of steel has increased significantly due to supply chain disruptions and increased demand. In contrast, the cost of plastic resins, while still elevated compared to historical levels, has shown some signs of moderation in recent months. We are working closely with our suppliers to mitigate the impact of these cost increases through various strategies, including renegotiating contracts, exploring alternative sourcing options, and implementing cost-saving measures in our manufacturing processes.",
+        "Response Without KG(len)":110,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo I have a couple of questions to follow up on the raw material cost inflation here. So this cost pressure that you're seeing, is that across all of your raw materials in a similar way, or are there differences?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'gross margin', 'adjusted ebitda', 'gross profit', 'net sales', 'operating activities', 'production costs', 'operating earnings', 'obsolete inventory', 'replacement cost', 'promissory note']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"During this earnings call, we've received questions about our raw material cost inflation. I'd like to provide some insight into this matter. The cost pressures we are experiencing are not uniform across all of our raw materials. We've observed varying degrees of inflation impacting different materials. However, we have implemented strategic measures to mitigate these pressures and safeguard our profitability. Our teams have worked diligently to identify alternative suppliers, optimize our procurement processes, and explore cost-saving initiatives. We remain committed to managing these challenges effectively while maintaining the quality and competitiveness of our products.",
+        "Response With KG(len)":94,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw materials"
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in",
+            "raw materials"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"That's helpful. Thank you. And finally, more on the strategic side to follow up on an earlier question about you potentially starting to look at larger deals after you reach your 2.5 times net debt to EBITDA target ratio, does the current environment on the raw materials side potentially influence what you're looking to do, what your strategic priorities might be in terms of the type of businesses. How do you incorporate what's going on in 2021 with raw material cost inflation into your thinking about M&A?",
+        "KG":"['net cash', 'interest expense', 'foreign exchange', 'credit facility', 'leverage ratio', 'common stock', 'operating activities', 'purchase price', 'fair value', 'gross margin', 'adjusted ebitda', 'gross profit', 'net sales', 'third party', 'production costs', 'operating earnings', 'obsolete inventory', 'cash flow', 'stock option', 'term loan', 'revolving credit', 'forward contract', 'net settlement', 'replacement cost', 'promissory note']",
+        "Answer":"Sure. Yeah, I think -- I guess I don't think it influences us that much. We -- for example. I don't think we would because of the raw material situation that we would, let's say, think about backward integrating and securing raw materials or anything like that. There's so many broad-based raw materials that we buy, that doesn't really -- wouldn't be a bigger thing for us. So I don't think it really influences us much at all. I think we would just continue to concentrate on the kind of strategic acquisitions that we normally will look at.",
+        "Answer(len)":98,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's helpful. Thank you. And finally, more on the strategic side to follow up on an earlier question about you potentially starting to look at larger deals after you reach your 2.5 times net debt to EBITDA target ratio, does the current environment on the raw materials side potentially influence what you're looking to do, what your strategic priorities might be in terms of the type of businesses. How do you incorporate what's going on in 2021 with raw material cost inflation into your thinking about M&A?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. As we've discussed previously, reaching our target ratio of 2.5 times net debt to EBITDA will enable us to consider larger, more transformative acquisitions. The recent volatility in raw material costs is a factor we're closely monitoring and incorporating into our strategic thinking. We recognize the potential impact it can have on certain industries and businesses. Our approach to M&A will consider the specific dynamics of each target company and industry. We'll evaluate how they're managing these challenges and their long-term resilience. We'll prioritize companies demonstrating adaptability, innovation, and a clear strategy for navigating these raw material cost headwinds. By doing so, we aim to mitigate potential risks and position ourselves for continued success in the face of these evolving market conditions.",
+        "Response Without KG(len)":123,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's helpful. Thank you. And finally, more on the strategic side to follow up on an earlier question about you potentially starting to look at larger deals after you reach your 2.5 times net debt to EBITDA target ratio, does the current environment on the raw materials side potentially influence what you're looking to do, what your strategic priorities might be in terms of the type of businesses. How do you incorporate what's going on in 2021 with raw material cost inflation into your thinking about M&A?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'interest expense', 'foreign exchange', 'credit facility', 'leverage ratio', 'common stock', 'operating activities', 'purchase price', 'fair value', 'gross margin', 'adjusted ebitda', 'gross profit', 'net sales', 'third party', 'production costs', 'operating earnings', 'obsolete inventory', 'cash flow', 'stock option', 'term loan', 'revolving credit', 'forward contract', 'net settlement', 'replacement cost', 'promissory note']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the impact of raw material cost inflation on our strategic priorities for M&A, we carefully consider the current environment in our decision-making process. We recognize that rising raw material costs could potentially affect the profitability and sustainability of businesses we may acquire. Therefore, we are implementing strategies to mitigate these risks. Firstly, we thoroughly assess the cost structure and supply chain resilience of potential targets to ensure they can withstand fluctuations in raw material prices. Secondly, we negotiate favorable terms in acquisition agreements that allow for adjustments based on changes in commodity prices. Additionally, we explore opportunities to enhance operational efficiency and implement cost-saving initiatives within acquired businesses to offset the impact of rising costs. By taking these steps, we aim to ensure that our M&A activities align with our long-term strategic goals and create sustainable value for our shareholders.",
+        "Response With KG(len)":141,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw materials"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "raw materials"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

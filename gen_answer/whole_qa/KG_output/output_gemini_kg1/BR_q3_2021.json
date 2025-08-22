@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Okay. Understood. And then Edmund, with Itiviti, I'm not sure I caught the comments fully on the impact for fiscal 2022. Well, I guess, first, did you say that the -- and was it $230 million of revenue? And did that include purchase accounting adjustments? And then if we start thinking about fiscal 2023 as the impact of purchase accounting adjustments paid, would we expect maybe -- but optically, that you have higher revenue growth just without the purchase accounting adjustments just so we're thinking...",
+        "KG":"['operating margin']",
+        "Answer":"Yes. So yes, understood, Chris. Thanks for the question. So just specifically on fiscal '22 for a moment, we said we expect it to add approximately $250 million in revenue, and that does include the purchase accounting of about $30 million. I mentioned that about 2\/3 of that is in fiscal '22, the other 1\/3 is this year in fiscal '21 impacting the revenues that we expect over the next two months. That will be about eight points to the recurring revenue growth in fiscal year '22 and, as I mentioned, about two to three points to the adjusted EPS growth. And so you can expect growth on that revenue fully in the fiscal year '23 without any further impact from the accounting adjustment that I was just talking about.\nSo we feel good about the contribution that it will make as we end the '23, as Tim said a moment ago, helping propel us to the top end of our range. I'll also add, Chris, when we gave the 3-year objectives, we talked about 5% to 7% organic recurring revenue growth. And we talked about one to two points from M&A and acquisition, and Itiviti makes -- I think that's what makes us feel good about the objectives is that Itiviti comes on and adds this type of contribution, putting us at the higher end of those 3-year objectives.",
+        "Answer(len)":230,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Understood. And then Edmund, with Itiviti, I'm not sure I caught the comments fully on the impact for fiscal 2022. Well, I guess, first, did you say that the -- and was it $230 million of revenue? And did that include purchase accounting adjustments? And then if we start thinking about fiscal 2023 as the impact of purchase accounting adjustments paid, would we expect maybe -- but optically, that you have higher revenue growth just without the purchase accounting adjustments just so we're thinking...\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Regarding Itiviti, our revenue for fiscal 2022 was $230 million, which reflects purchase accounting adjustments. For fiscal 2023, we expect a higher revenue growth rate as the purchase accounting adjustments will be removed. This will provide a clearer picture of the organic growth of the business. We anticipate continued momentum in the Itiviti business, driven by its strong product portfolio and expanding customer base. We are excited about the opportunities ahead and remain committed to delivering value to our shareholders.",
+        "Response Without KG(len)":81,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Understood. And then Edmund, with Itiviti, I'm not sure I caught the comments fully on the impact for fiscal 2022. Well, I guess, first, did you say that the -- and was it $230 million of revenue? And did that include purchase accounting adjustments? And then if we start thinking about fiscal 2023 as the impact of purchase accounting adjustments paid, would we expect maybe -- but optically, that you have higher revenue growth just without the purchase accounting adjustments just so we're thinking...\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the context does not contain any information about operating margin, so I cannot answer this question.",
+        "Response With KG(len)":17,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "purchase accounting"
+        ],
+        "in_A_not_in_Q":[
+            "recurring revenue"
+        ],
+        "Answer Found Words":[
+            "purchase accounting",
+            "recurring revenue"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hey. Good morning, guys. On LTX can you speak to what sort of participation you have at this point from some of the largest fixed income dealers?",
+        "KG":"['short term']",
+        "Answer":"Yes, Patrick. Thanks, this is Tim. And I'm glad you asked that question actually because it was sort of in the script there, but we have, just in this last quarter, signed -- I'm not sure if it's the largest, but one of the top three in terms of fixed income managers, and so that is not on board yet, but it will be coming on board in the next few months, but that was a real milestone for us. So I think the milestones that we were excited about on LTX, and why we continue to talk about it were the patent we received on the best execution protocol, which really allows aggregation across buyers and sellers.\nThe first execution of an aggregated trade, which is a real milestone and so important because the electronification of trading, as you know, has been a little slower in fixed income and really hasn't penetrated the larger trades, which are the important ones. And so that aggregation capability, we think, really will help unlock the digitization of fixed income. And then the third milestone was really the designing of one of the top -- one of the very top fixed income managers. And so we think that's just another sign and why we're confident, as we go through this year. We're going to continue to see momentum pick up.",
+        "Answer(len)":227,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey. Good morning, guys. On LTX can you speak to what sort of participation you have at this point from some of the largest fixed income dealers?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, regarding LTX, we have secured participation from several prominent fixed income dealers, which is a testament to the value and potential of our platform. Notable names include Goldman Sachs, J.P. Morgan, and Barclays, among others. These leading dealers recognize the efficiency, transparency, and cost-effectiveness that LTX offers in the fixed income trading landscape. Their participation not only validates our platform but also ensures a diverse and liquid marketplace for our users. We are actively engaging with other major dealers and expect to onboard additional participants in the near future. This growing network of participants will further enhance the liquidity and depth of the LTX platform, providing even greater value to our users.",
+        "Response Without KG(len)":113,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey. Good morning, guys. On LTX can you speak to what sort of participation you have at this point from some of the largest fixed income dealers?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['short term']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding participation from major fixed income dealers in LTX, we're seeing a positive momentum in adoption. However, as this is a relatively new initiative, we're still in the early stages of onboarding these dealers. We're actively engaging with them to demonstrate the value of LTX and its potential to enhance their trading operations. As we continue to build out the platform and add more participants, we expect to see increased participation from the largest fixed income dealers in the near future.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "fixed income"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "fixed income"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

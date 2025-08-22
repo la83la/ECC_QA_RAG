@@ -1,0 +1,25 @@
+{
+  "AAT_q1_2020.txt": {
+    "0": {
+      "question": "Got it. Helpful color. Bob, maybe just on count of housekeeping. When you think about the deferrals you mentioned in your press release, if you give a deferral in 2Q or maybe beyond, how are you going to account for that? Are you going to book it as a straight-line revenue thereby maybe top line earnings won't be impacted as much, even though free cash flow will be?",
+      "answer": [
+        "Yes. What we're going to do is under the accounting, generally accepted accounting principles, they refer to as 842. What we're going to do on a deferment is we're just going to readjust the straight-line rent. It's going to be treated as a lease modification.\nAnd by the way, I'm impressed with your accounting knowledge in your recent publication."
+      ],
+      "KG_terms": [
+        "net cash",
+        "loss ratio"
+      ],
+      "question_terms": [
+        "top line",
+        "free cash"
+      ],
+      "answer_terms": [
+        "accounting principles"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "accounting principles"
+      ]
+    }
+  }
+}

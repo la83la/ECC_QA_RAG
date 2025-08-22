@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Yes. I mean, that absolutely makes sense. Maybe if I could ask one on the labor side. You've heard some management team saying that staffing will be a huge issue and others may be not as concerned as some others might be. Do you see this as a temporary issue due to the supply demand imbalance for labor that exists due to the government unemployment benefits? Just really wondering what the house view is on the current state of the labor market, whether it's temporary or you see it, this is a longer term issue?",
+        "KG":"['operating expense', 'bottom line']",
+        "Answer":"Yes. I'll take that. It's John Peyton again for both brands. And I would start by saying that Applebee's and IHOP are both places where people want to work, right? They're restaurants that are in the center of their neighborhoods and they're aspirational for the people who work in those brands, and they love working there. And we've actually been hiring for the past couple of months, even though we're talking about 20,000 people who we need, we've been hiring consistently, and we're leveraging the campaigns we have to do that. We think this is a point in time. We think this is a point in time where the labor market is sorting itself out as we transition from the federal funding and support and stimulus and enhanced unemployment benefits to a post-pandemic economic environment. And I think it's going to take, we think, three to six months for us to get on the other side of what a steady state labor market looks like.",
+        "Answer(len)":165,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. I mean, that absolutely makes sense. Maybe if I could ask one on the labor side. You've heard some management team saying that staffing will be a huge issue and others may be not as concerned as some others might be. Do you see this as a temporary issue due to the supply demand imbalance for labor that exists due to the government unemployment benefits? Just really wondering what the house view is on the current state of the labor market, whether it's temporary or you see it, this is a longer term issue?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the labor market, we acknowledge the varying perspectives among management teams. Some view staffing as a significant challenge due to the supply-demand imbalance, while others are less concerned. Our house view is that this situation is likely a temporary issue influenced by the government's unemployment benefits. The current imbalance is driven by a unique set of circumstances, including the pandemic's impact on the economy and the government's intervention through unemployment benefits. As the economy recovers and government support programs wind down, we anticipate that the labor market will stabilize. In the meantime, we are actively working to address the staffing challenges by implementing various strategies, such as enhancing our recruitment efforts, providing competitive compensation and benefits, and investing in training and development programs. We believe that these measures will help us attract and retain the talent we need to continue delivering exceptional results.",
+        "Response Without KG(len)":144,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. I mean, that absolutely makes sense. Maybe if I could ask one on the labor side. You've heard some management team saying that staffing will be a huge issue and others may be not as concerned as some others might be. Do you see this as a temporary issue due to the supply demand imbalance for labor that exists due to the government unemployment benefits? Just really wondering what the house view is on the current state of the labor market, whether it's temporary or you see it, this is a longer term issue?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating expense', 'bottom line']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I understand the concerns surrounding labor availability and its potential impact on staffing, it's essential to recognize that this is likely a transitory issue influenced by the supply-demand dynamics resulting from government unemployment benefits. We anticipate that this situation will improve as the economy continues to recover and the labor market stabilizes. We are also exploring various strategies to address any potential labor challenges, such as enhancing our recruitment efforts, providing competitive compensation packages, and implementing innovative workforce solutions. Our ultimate goal is to ensure that we have the necessary talent to support our operations without compromising our bottom line.",
+        "Response With KG(len)":101,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "labor market"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "labor market"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got you. And then you mentioned the cash usage, obviously, you did a big debt paydown in March. I think in the release you're now the way you calculate your leverage is sitting at roughly seven turns. I'm just wondering where you target that to go in the short or long term? And you mentioned your allocation options, but just wondering how you prioritize once that paydown is at more desired levels, how would you prioritize the repurchase versus dividend versus other alternatives?",
+        "KG":"['operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'cash flow', 'dividend yield', 'deferred balance']",
+        "Answer":"We really have a quantitative goal. We're in a very strong cash position. We have shown adjusted free cash flow. So we're quite happy with where we are right now in terms of our financial flexibility.",
+        "Answer(len)":36,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you. And then you mentioned the cash usage, obviously, you did a big debt paydown in March. I think in the release you're now the way you calculate your leverage is sitting at roughly seven turns. I'm just wondering where you target that to go in the short or long term? And you mentioned your allocation options, but just wondering how you prioritize once that paydown is at more desired levels, how would you prioritize the repurchase versus dividend versus other alternatives?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions regarding our cash usage and allocation priorities. Regarding our leverage, we aim to maintain a disciplined approach to debt management. While we've achieved a significant milestone with our recent debt reduction, we plan to further optimize our capital structure over time. Our target leverage ratio will depend on various factors, including market conditions, access to capital, and our long-term strategic objectives.\n\nAs for our allocation priorities once our debt is at more desired levels, we will consider a balanced approach. We recognize the importance of returning value to our shareholders, and we are committed to evaluating opportunities for share repurchases and dividend increases. Additionally, we will continue to invest in our business, exploring growth opportunities and strategic acquisitions that align with our long-term vision.\n\nWe view share repurchases as a way to enhance shareholder value by returning excess cash to investors. However, we will make these decisions based on prevailing market conditions and our assessment of the company's valuation. Dividend payments represent a consistent and reliable form of shareholder return, and we are committed to maintaining a sustainable dividend policy. We will also consider other alternatives, such as debt reduction or strategic investments, to maximize shareholder value.\n\nOur goal is to strike a balance between these options, considering the company's financial position, growth prospects, and the evolving needs of our shareholders. We believe this approach will enable us to create sustainable long-term value for all stakeholders.",
+        "Response Without KG(len)":241,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you. And then you mentioned the cash usage, obviously, you did a big debt paydown in March. I think in the release you're now the way you calculate your leverage is sitting at roughly seven turns. I'm just wondering where you target that to go in the short or long term? And you mentioned your allocation options, but just wondering how you prioritize once that paydown is at more desired levels, how would you prioritize the repurchase versus dividend versus other alternatives?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'cash flow', 'dividend yield', 'deferred balance']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Concerning our cash usage, we prioritized debt reduction and successfully made a substantial debt payment in March, resulting in our leverage ratio now sitting around seven times. As we move forward, we aim to strike a balance between various allocation options, considering our financial health and strategic objectives.\n\nOnce our debt levels reach more desired levels, we will carefully evaluate our allocation priorities, taking into account share repurchases, dividend payments, and other potential investments. Our goal is to optimize our capital structure, enhance shareholder returns, and drive long-term sustainable growth.\n\nWe believe these allocation options offer distinct advantages. Share repurchases can boost earnings per share and potentially increase shareholder value. Dividends provide a steady stream of income for shareholders and signal our commitment to returning capital. Reinvesting in the business through capital expenditures and strategic acquisitions can fuel growth and expand our market position.\n\nUltimately, our allocation decisions will be guided by a thorough analysis of our financial performance, market conditions, and growth opportunities. We will strive to make prudent choices that align with our long-term strategic goals and maximize value for our shareholders.",
+        "Response With KG(len)":184,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "share repurchase"
+        ],
+        "Answer Found Words":[
+            "share repurchase"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

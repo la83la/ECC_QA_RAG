@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Just a couple of questions. First, has your business been impacted in any way by all of the supply chain and logistical challenges that you can basically read about sort of every day, whether it has to do with microprocessors or again, just challenges with freight, etc.?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes. Matt, this is Owen. I would say to date, we have been really comfortable with our position. I think as you may recall, over the last year or so, we talked quite a bit about what we had done to reevaluate our supply chain as we reestablished our manufacturing footprint around the globe, moving more localized with the supply chains, but also creating redundancies.\nAnd quite candidly, over the last year, those redundancies were tested as COVID hit certain geographies that are in Brazil or Chennai. So we were able to put the supply chain infrastructure that we put in place to the test. We are pretty comfortable going forward that we have what we need. We have certainly looked and are aware of the microprocessor issues, but we believe that we have the supply chain and redundancy, and alternatives in place that we need.\nThat is given current conditions if things really moved in a materially bad way, and then we'd have to reassess where we are at. But right now, Adrian and his team have done a really good job getting us well-positioned.",
+        "Answer(len)":186,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJust a couple of questions. First, has your business been impacted in any way by all of the supply chain and logistical challenges that you can basically read about sort of every day, whether it has to do with microprocessors or again, just challenges with freight, etc.?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the supply chain and logistical challenges, our business has not remained immune to the widespread disruptions that have affected many industries. The global microprocessors shortage has posed significant hurdles, impacting our ability to procure critical components for our products. This has resulted in production delays and adjustments to our manufacturing schedules. Additionally, we have encountered freight-related challenges, leading to increased transportation costs and occasional delays in the delivery of our products to customers.\n\nDespite these obstacles, we have taken proactive steps to mitigate their impact on our operations. We have collaborated with our suppliers to explore alternative sourcing options and secure a steady supply of components, albeit at potentially higher costs. To address freight-related issues, we have diversified our transportation routes and modes to enhance flexibility and minimize disruptions.\n\nWhile these challenges have presented short-term hurdles, we remain committed to maintaining our service levels and fulfilling customer orders in a timely manner. We believe that our proactive approach and ongoing efforts to adapt to the evolving supply chain landscape will enable us to navigate these headwinds effectively and emerge stronger.",
+        "Response Without KG(len)":181,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJust a couple of questions. First, has your business been impacted in any way by all of the supply chain and logistical challenges that you can basically read about sort of every day, whether it has to do with microprocessors or again, just challenges with freight, etc.?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we've certainly encountered some supply chain and logistical challenges, I'm pleased to report that our business has remained resilient. Our strong relationships with suppliers and our proactive inventory management strategies have enabled us to mitigate the impact of these disruptions. As a result, our gross margin and operating margin have remained stable. Looking ahead, we anticipate that the supply chain environment will continue to be challenging, but we are confident in our ability to navigate these obstacles and maintain our market share.",
+        "Response With KG(len)":83,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

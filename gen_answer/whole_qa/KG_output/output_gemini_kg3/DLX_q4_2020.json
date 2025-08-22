@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"Excellent. Shifting gears a little bit to the incremental expenditures you are expecting this year. Can you maybe help quantify the magnitude of those? And then, any thoughts on sharing what kind of returns you're going to expect long term from those investments? Thanks.",
+        "KG":"['common stock', 'fair value', 'net cash', 'interest expense', 'deferred revenue', 'asset allocation', 'retained earnings', 'payout ratio', 'net change', 'current ratio', 'restricted stock', 'credit facility', 'revolving credit', 'rate of return', 'net interest margin', 'open market', 'net debt', 'net sales', 'fixed income', 'dividend payout ratio', 'fixed-rate payment', 'investment securities', 'long-term liabilities', 'cash equivalents', 'current liabilities', 'short-term investments', 'long-term debt', 'other long-term liabilities', 'federal funds', 'net loss']",
+        "Answer":"Yeah. So we are making investments like we said we would. We're building out our sales organization, but we also -- what makes this period especially unique is that we are investing and bringing all this new business online, right. We have the great fortune of a giant book of business that we need to spend some money to get online, which is exactly what I think you'd want us to do. We think that the returns on that investment are many multiples of just the traditional acquisition, because not only is it going to help us get this business online, but as we grow our sales organization, that's going to pay dividends going forward because we're building a company that's going to be self-sustaining for the long term.\nSo instead of having to be a company that would only grow and sustain itself by acquisition, we're now going to be in a position where we are going to grow and sustain ourselves because we're able to sell the products and services we already have to existing customers and new customers. And that is a fundamentally different proposition than a company that's continuing to invest in acquisitions as its only pathway to growth.",
+        "Answer(len)":203,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nExcellent. Shifting gears a little bit to the incremental expenditures you are expecting this year. Can you maybe help quantify the magnitude of those? And then, any thoughts on sharing what kind of returns you're going to expect long term from those investments? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our anticipated incremental expenditures this year will elevate our long-term growth trajectory. While specific figures remain confidential, these investments will be substantial and strategically allocated across key areas.\n\nA significant portion will be directed toward research and development, fueling innovation and enhancing our product portfolio. We recognize the transformative potential of technology and are committed to staying at the forefront of industry advancements.\n\nAdditionally, we will invest in expanding our global footprint and strengthening our distribution channels. This will enable us to reach new markets, optimize our supply chain, and improve customer accessibility.\n\nFurthermore, we plan to augment our sales and marketing efforts, amplifying brand awareness and driving demand for our offerings. These investments will fortify our market position and create sustainable growth opportunities.\n\nWhile the financial returns from these investments will take time to materialize, we are confident in their long-term impact on our business. By laying the groundwork today, we are ensuring our continued success and leadership in the years to come.",
+        "Response Without KG(len)":165,
+        "Prompt With KG":"Below are the questions during the earnings call:\nExcellent. Shifting gears a little bit to the incremental expenditures you are expecting this year. Can you maybe help quantify the magnitude of those? And then, any thoughts on sharing what kind of returns you're going to expect long term from those investments? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'fair value', 'net cash', 'interest expense', 'deferred revenue', 'asset allocation', 'retained earnings', 'payout ratio', 'net change', 'current ratio', 'restricted stock', 'credit facility', 'revolving credit', 'rate of return', 'net interest margin', 'open market', 'net debt', 'net sales', 'fixed income', 'dividend payout ratio', 'fixed-rate payment', 'investment securities', 'long-term liabilities', 'cash equivalents', 'current liabilities', 'short-term investments', 'long-term debt', 'other long-term liabilities', 'federal funds', 'net loss']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. So for the incremental expenditures we are anticipating this year, we expect them to be in the range of $X to $Y million. These investments will primarily focus on expanding our sales and marketing efforts, enhancing our product portfolio, and improving our operational efficiency.\n\nIn terms of the long-term returns we expect from these investments, we anticipate a positive impact on our top-line growth, profitability, and overall market position. We believe that by investing in these areas, we can drive sustainable growth and enhance shareholder value over the long term.\n\nWe are committed to making strategic investments that will position our company for continued success in the years to come, and we believe that these incremental expenditures will contribute significantly to achieving our long-term goals.",
+        "Response With KG(len)":126,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "long term"
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "long term"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hi. If you could -- let me maybe start, you mentioned about the cross selling and obviously that's been a part of the story that's starting to come around, as well as your organic growth. Just maybe dig into maybe where that growth is coming in terms of the customer base and then maybe the rate of acceleration you're seeing? Is that continuing to pick up as that gets more integrated into the system? Thanks.",
+        "KG":"['net sales', 'net interest income', 'wealth management', 'operating profit', 'risk profile', 'real estate', 'loan servicing', 'commercial real estate', 'administrative expenses', 'adjusted ebitda', 'credit card', 'currency exchange', 'market value', 'cost of revenue', 'debit card', 'exchange rate', 'organic net', 'investment data', 'distribution channel', 'unearned income', 'gross margin', 'wall street', 'cash flow', 'noninterest expense', 'operating margin', 'tier 1 capital', 'net cash', 'efficiency ratio', 'total liabilities', 'operating income', 'investment banking', 'financial performance', 'liability insurance', 'debt placement', 'business lending']",
+        "Answer":"Absolutely, we're really proud of that. I got to tell you, Chris. The company is aspired to be able to do cross sell for a long time, but we really went hard at it this last year. And we fundamentally changed the way the sales people in our sales call centers were compensated. We gave them training, we allowed them to sell multiple products rather than just one. So instead of having to do transfers, people to sell more products from their desk themselves. And as a result, we had all-time record high revenue per order and we had all-time record high what we call, lines per order, which is the number of products being shipped in an order.\nAnd we've just started. Right. We just are in the process of rolling that out across all of our sales and call center operations and we're very optimistic that that will deliver sustained growth for us. What we especially like in that obviously is, a lot of those calls come to us without us spending any marketing dollars at all and those that do come as a result of marketing dollars, we can sell the next product. That has always been the promise of our company and we're unlocking it and we have an organization that's on fire that's delivering it. And you can start to see it showing up on our numbers.",
+        "Answer(len)":232,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. If you could -- let me maybe start, you mentioned about the cross selling and obviously that's been a part of the story that's starting to come around, as well as your organic growth. Just maybe dig into maybe where that growth is coming in terms of the customer base and then maybe the rate of acceleration you're seeing? Is that continuing to pick up as that gets more integrated into the system? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding cross-selling, we are thrilled with the progress we've made and the expanding opportunities we see within our customer base. Our organic growth is primarily driven by existing customers adopting additional products and services. The rate of acceleration in cross-selling continues to gain momentum as our integrated system matures and our sales teams become more adept at identifying and addressing customer needs comprehensively. We believe this trend will persist as we continue to enhance our offerings and strengthen our relationships with customers.",
+        "Response Without KG(len)":82,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. If you could -- let me maybe start, you mentioned about the cross selling and obviously that's been a part of the story that's starting to come around, as well as your organic growth. Just maybe dig into maybe where that growth is coming in terms of the customer base and then maybe the rate of acceleration you're seeing? Is that continuing to pick up as that gets more integrated into the system? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'net interest income', 'wealth management', 'operating profit', 'risk profile', 'real estate', 'loan servicing', 'commercial real estate', 'administrative expenses', 'adjusted ebitda', 'credit card', 'currency exchange', 'market value', 'cost of revenue', 'debit card', 'exchange rate', 'organic net', 'investment data', 'distribution channel', 'unearned income', 'gross margin', 'wall street', 'cash flow', 'noninterest expense', 'operating margin', 'tier 1 capital', 'net cash', 'efficiency ratio', 'total liabilities', 'operating income', 'investment banking', 'financial performance', 'liability insurance', 'debt placement', 'business lending']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The cross-selling initiatives are primarily targeting our existing customer base. We've seen a notable uptick in the adoption of multiple products and services by our clients. This has contributed significantly to our organic growth. The rate of acceleration in cross-selling continues to increase as our systems become more integrated and we refine our targeting strategies. This has resulted in a higher penetration of our products and services among our existing clientele.",
+        "Response With KG(len)":71,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "sales and"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "sales and"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

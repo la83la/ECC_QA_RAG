@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"And in terms of commercial real estate, over all, we have been seeing through the CMBS market a gradual improvement in delinquency rates. However, loans in grace period have been modestly picking up, suggesting there could be potentially an increase in the delinquency rate in the months to come. Do you think that the industry, over all, is sort of the worst is behind it in terms of credit resolution? Or 2021 is really going to be a continued story of commercial real estate credit loan workouts?",
+        "KG":"['purchase price']",
+        "Answer":"I think it's a complicated question because a lot of it depends on what happens with the economy, going forward. I think the optimistic view would be that we seem to be on a path toward recovery in terms of addressing the pandemic and where the economy is headed. And the other added benefit for real estate is that there is an abundance of capital in the world that can either be accessed by those already facing credit challenges on their assets or those looking to opportunistically step into assets that are challenged.\nAnd I think our sale of the hotel in Anaheim is reflective of that. I think it really depends on the trajectory, going forward, and I think your question really hinges on, do we continue along the path that most believe we're on right now or is there another unexpected shock to the system, over all. It's not to say there won't be workouts that take place. It's not to say that there still aren't, broadly speaking, in the real estate market assets that need to be addressed. But I think, to your question, which is, do things change dramatically, I think it really depends on what happens with the overall economy and the path of recovery.",
+        "Answer(len)":210,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd in terms of commercial real estate, over all, we have been seeing through the CMBS market a gradual improvement in delinquency rates. However, loans in grace period have been modestly picking up, suggesting there could be potentially an increase in the delinquency rate in the months to come. Do you think that the industry, over all, is sort of the worst is behind it in terms of credit resolution? Or 2021 is really going to be a continued story of commercial real estate credit loan workouts?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While the CMBS market has shown signs of improvement in delinquency rates, the recent uptick in loans in grace periods suggests a potential increase in delinquencies in the coming months. However, it is difficult to say definitively whether the industry as a whole has weathered the worst of its credit resolution challenges.\n\nThe real estate market is complex and influenced by various factors, including economic conditions, interest rates, and government policies. It is possible that 2021 will continue to see commercial real estate credit loan workouts as the industry adjusts to these changing dynamics.\n\nHowever, it is also important to note that the industry has shown resilience in the face of adversity, and many companies have taken proactive measures to manage their debt and maintain financial stability. Therefore, while there may be continued challenges in the near term, it is important to remain optimistic about the long-term prospects of the commercial real estate sector.",
+        "Response Without KG(len)":154,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd in terms of commercial real estate, over all, we have been seeing through the CMBS market a gradual improvement in delinquency rates. However, loans in grace period have been modestly picking up, suggesting there could be potentially an increase in the delinquency rate in the months to come. Do you think that the industry, over all, is sort of the worst is behind it in terms of credit resolution? Or 2021 is really going to be a continued story of commercial real estate credit loan workouts?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['purchase price']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The question pertains to the commercial real estate market and delinquency rates, but does not mention anything about purchase prices. Therefore, I cannot answer this question.",
+        "Response With KG(len)":26,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "real estate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

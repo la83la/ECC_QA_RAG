@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Okay, yeah. I just -- I figured that this was primarily going to impact non-tipped because tipped I think generally makes more. So to kind of confirm that, but -- my follow-up question to that is, how does your hourly staffing level today compare to pre-COVID levels. So I guess what percentage of your hourly employees you have in the restaurants right now?",
+        "KG":"['interest expense', 'change interest']",
+        "Answer":"We have -- I haven't seen the number for last week, but the week before we were at a about 115,000 versus 165,000 active pre-COVID, and that number is increasing every week. And I think our greatest challenge right now is staffing. It's staffing, trying to attract people to come to work. That's why we're strengthening our employment proposition which is already strong. We've got to staff it, we've got to train people, we're training people now in a very high volume environment, and so as I really think about what we're focused on is really back to basic restaurant operations, and part of that, one of those -- one of those things that we focus on there is hiring great people and having great certified trainers that are able to train those people to bring our brands to life. And so that's our number one -- that's really our number one priority right now.",
+        "Answer(len)":155,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, yeah. I just -- I figured that this was primarily going to impact non-tipped because tipped I think generally makes more. So to kind of confirm that, but -- my follow-up question to that is, how does your hourly staffing level today compare to pre-COVID levels. So I guess what percentage of your hourly employees you have in the restaurants right now?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide an oral response to that. Overall, the impact of minimum wage increases has been primarily felt by non-tipped employees, as they generally earn less than their tipped counterparts. In terms of our hourly staffing levels today compared to pre-COVID levels, we have seen a gradual increase in the number of hourly employees in our restaurants. Currently, we have approximately 90% of our pre-COVID hourly staffing levels, and we anticipate that this number will continue to increase as business conditions improve. We remain committed to providing our customers with the best dining experience possible, and we believe that having adequate hourly staffing levels is essential to achieving this goal.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, yeah. I just -- I figured that this was primarily going to impact non-tipped because tipped I think generally makes more. So to kind of confirm that, but -- my follow-up question to that is, how does your hourly staffing level today compare to pre-COVID levels. So I guess what percentage of your hourly employees you have in the restaurants right now?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense', 'change interest']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the context you have provided does not contain any information related to interest expenses or changes in interest. Therefore, I cannot answer questions related to these topics.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay. And then a quick follow-up to Raj. Just on the underlying kind of G&A number, last couple of quarters it's been that $85 million to $90 million. Is that a decent run rate going forward at this point, or are we missing some reinvestment back into the business that may come into that line?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"I'd say at this point, think up somewhere around $90 million as a good run rate to start with. And then if that changes, we'll let you know in June. But I think at that point somewhere around $90 million is a good number.",
+        "Answer(len)":44,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then a quick follow-up to Raj. Just on the underlying kind of G&A number, last couple of quarters it's been that $85 million to $90 million. Is that a decent run rate going forward at this point, or are we missing some reinvestment back into the business that may come into that line?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Our underlying G&A number has been in the range of $85 million to $90 million over the last few quarters, and that's a decent run rate going forward. We are planning some reinvestments back into the business, but those are already factored into that range. For example, we plan to increase our sales and marketing efforts, and we'll also be investing in new product development. But we're confident that we can manage these investments while still maintaining a disciplined approach to our cost structure.",
+        "Response Without KG(len)":85,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then a quick follow-up to Raj. Just on the underlying kind of G&A number, last couple of quarters it's been that $85 million to $90 million. Is that a decent run rate going forward at this point, or are we missing some reinvestment back into the business that may come into that line?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"For the past couple of quarters, our G&A expenses have generally ranged between $85 million and $90 million. This figure is expected to remain consistent moving forward, as it accurately reflects our current level of operations and reinvestments in the business. However, please note that unforeseen circumstances or changes in our business strategy may necessitate adjustments to these expenses in the future.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "run rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "run rate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

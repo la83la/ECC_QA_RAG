@@ -1,0 +1,92 @@
+{
+  "OGE_q2_2021.txt": {
+    "0": {
+      "question": "Yes. So I'll let Bryan take a swing and get his voice ready. But we look at earnings growth and dividend policy is both part of our total shareholder proposition. The way we're thinking about your reference to the exit of the midstream business and proceeds there, we've said repeatedly, our first preference is to reinvest in our business and grow our company. And so that's first preference. We're committed to growing the dividend as well. but that's probably the primary focus area. Bryan, do you want to add anything to that?",
+      "answer": [
+        "Yes, absolutely. Good morning Constantine, you mentioned the exit from Enable, and that's important because it certainly improves our business mix as a company we'll be a pure play electric utility, that will help our credit metrics have the best, we'll call excellent business mix. And as you're aware, that's going to allow us to have even more headroom under our credit metrics. So you put that aside and what we focus on that utility is outstanding customer service. And as you see here in 2021, we've increased our capital plan to deliver on the great investments needed to support customer growth. And that's a trend I think you should expect going into the out years as well. And Sean's discussed our capital investment needs coming out of the IRP. So you look at those in combination, and it's -- this company has set itself up really well with a strong balance sheet, constructive regulatory regimes and a capital plan that really works for our customers. So it's an exciting time and it really dovetails nicely with our exit from midstream."
+      ],
+      "KG_terms": [
+        "cash dividend",
+        "net sales",
+        "distribution channel",
+        "voting shares",
+        "taxable income",
+        "common stock"
+      ],
+      "question_terms": [
+        "as well",
+        "dividend policy"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "capital investment",
+        "customer service",
+        "as well"
+      ],
+      "in_A_in_Q": [
+        "as well"
+      ],
+      "in_A_not_in_Q": [
+        "balance sheet",
+        "capital investment",
+        "customer service"
+      ]
+    },
+    "1": {
+      "question": "Good morning, I just had a couple of questions. What's the remaining book value on all the coal plants? And if you accelerate the -- Do you have plans to accelerate the retirement? And how do you plan to get recovery if you think?",
+      "answer": [
+        "Yes. Yes. So good question. So our coal plants have a pretty sizable useful life in regulatory terms. But the way we look at this, we look at -- we're looking at all of our assets all the time. But the principal driver of the IRP is really the next five-year action plan. And so it's really focused on these prompt years, and we're always looking at an economic conditions change, but we've made no decisions about future generation. All of those will be, under current plans will be, retired well before 2050. But you'll always look at economic conditions and operating performance and things like that. But where we're focused on right now are the next five years as it relates to the three units at Horseshoe Lake and the units at Tinker Air Force Base."
+      ],
+      "KG_terms": [
+        "net sales",
+        "goodwill impairment",
+        "fair value",
+        "real estate",
+        "effective tax rate",
+        "tax rate",
+        "equity method",
+        "credit facility",
+        "term loan",
+        "net of tax",
+        "common stock",
+        "noninterest expense",
+        "purchase price",
+        "deferred revenue",
+        "investment management",
+        "accumulated depreciation",
+        "additional paid-in capital",
+        "comprehensive income",
+        "financial statements",
+        "gross profit",
+        "accelerated depreciation",
+        "tax credit",
+        "paid-in capital",
+        "weighted average",
+        "non-cash charge",
+        "non-controlling interest",
+        "tax liability",
+        "deferred tax liability",
+        "unfavorable variance",
+        "operating return",
+        "realized gain",
+        "restricted stock",
+        "rule 10b5-1",
+        "non-interest income",
+        "cash surrender value",
+        "licensing expense"
+      ],
+      "question_terms": [
+        "book value"
+      ],
+      "answer_terms": [
+        "economic conditions",
+        "useful life"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "economic conditions",
+        "useful life"
+      ]
+    }
+  }
+}

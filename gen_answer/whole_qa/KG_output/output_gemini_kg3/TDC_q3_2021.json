@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. Okay. That's helpful. And then obviously, you guys aren't much of a hardware model these days. But I have to ask about the supply chain piece. I mean still on-premise deals, customers might be trying to procure additional hardware. Did you guys notice anything from that perspective in this quarter? Or have you contemplated that in your fourth quarter outlook?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Yes, I'll let Claire talk a little about this. But I think the value of Teradata is really in our software, and customers using our software to get the best out of their data and save their data environment. Clearly, from a cloud perspective, our cloud growth isn't impacted by any supply chain or technology impacts at all. But Claire, do you want to talk a little about the supply chain?",
+        "Answer(len)":71,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Okay. That's helpful. And then obviously, you guys aren't much of a hardware model these days. But I have to ask about the supply chain piece. I mean still on-premise deals, customers might be trying to procure additional hardware. Did you guys notice anything from that perspective in this quarter? Or have you contemplated that in your fourth quarter outlook?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. While we're no longer heavily invested in hardware sales, we do recognize that on-premise deals may involve customers seeking to procure additional hardware. In this quarter, we haven't observed any significant impact on our business due to supply chain challenges related to hardware procurement. However, we are closely monitoring the situation and have taken steps to mitigate potential risks. As we move into the fourth quarter, we've factored in the possibility of supply chain disruptions and adjusted our outlook accordingly. We remain committed to supporting our customers' needs and ensuring that they have the necessary hardware to run their operations smoothly.",
+        "Response Without KG(len)":106,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Okay. That's helpful. And then obviously, you guys aren't much of a hardware model these days. But I have to ask about the supply chain piece. I mean still on-premise deals, customers might be trying to procure additional hardware. Did you guys notice anything from that perspective in this quarter? Or have you contemplated that in your fourth quarter outlook?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"We're not heavily invested in hardware, but we're aware that on-premise deals often involve hardware procurement. This quarter, we didn't observe any significant supply chain challenges that impacted our business. As for our Q4 outlook, we're confident in our ability to navigate potential supply chain disruptions, given our strong relationships with suppliers and our proactive planning.",
+        "Response With KG(len)":56,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Right, understood. And then on that front, in terms of the guidance for the margins in VITAS for the year. So, the guidance implies sort of 120 basis points or so increase year-over-year obviously in Q4 alone, this -- the margin increase much more dramatic, so I assume it's the dynamic of Q4 of 2020 having a normalized revenue growth rate lapping the rebasing those higher rate. So, is that the way to think about it that we should expect the first three quarters have nice or about 100 basis points margin expansion and then things will normalize in Q4 of 2020?",
+        "KG":"['operating earnings', 'gross profit']",
+        "Answer":"Certainly things will normalize in the fourth quarter of 2020 when we see what our October 1, 2020 increase is. And it would be probably reasonably conservative to keep that in a range of 1% to 2%. But typical of our business model, when you get all of the price increase on the federal government on October 1, well, certainly October 1 inflation hasn't eroded any of that price increase. So you expect more of that to fall to your EBITDA line, but then as you go out throughout the quarter and then you go into the following year, as people pass through pricing -- wage increases, as inflation erodes that, you certainly, all things held constant, economically you'd have to expect an erosion of that margin from the fourth quarter.",
+        "Answer(len)":131,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nRight, understood. And then on that front, in terms of the guidance for the margins in VITAS for the year. So, the guidance implies sort of 120 basis points or so increase year-over-year obviously in Q4 alone, this -- the margin increase much more dramatic, so I assume it's the dynamic of Q4 of 2020 having a normalized revenue growth rate lapping the rebasing those higher rate. So, is that the way to think about it that we should expect the first three quarters have nice or about 100 basis points margin expansion and then things will normalize in Q4 of 2020?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. The guidance for VITAS margins reflects a dynamic shift compared to Q4 of 2020. We expect a more normalized revenue growth rate in 2023, which will contribute to the margin increase. While the first three quarters will experience a steady margin expansion of approximately 100 basis points, Q4 will witness a more pronounced margin improvement due to the rebasing effect of the higher revenue growth rate in Q4 of 2020. This trend is consistent with our expectations, and we anticipate a strong overall margin performance throughout the year.",
+        "Response Without KG(len)":89,
+        "Prompt With KG":"Below are the questions during the earnings call:\nRight, understood. And then on that front, in terms of the guidance for the margins in VITAS for the year. So, the guidance implies sort of 120 basis points or so increase year-over-year obviously in Q4 alone, this -- the margin increase much more dramatic, so I assume it's the dynamic of Q4 of 2020 having a normalized revenue growth rate lapping the rebasing those higher rate. So, is that the way to think about it that we should expect the first three quarters have nice or about 100 basis points margin expansion and then things will normalize in Q4 of 2020?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating earnings', 'gross profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"When considering the margin guidance for VITAS in the forecasted year, we anticipate an increase of approximately 120 basis points year-over-year. This rise in margins may appear more dramatic in Q4 due to the dynamic of Q4 2020 having a normalized revenue growth rate that overlaps with the rebasing of those higher rates. Hence, it is reasonable to expect a steady margin expansion of about 100 basis points in the first three quarters, followed by a normalization in Q4 of 2020.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "business model"
+        ],
+        "Answer Found Words":[
+            "business model"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

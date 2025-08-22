@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Yeah, thanks. Good morning, guys. I guess first question on the second quarter guidance as it relates to the balance sheet. Should we just assume that earning assets track loan growth here because securities book was flattish and deposits were down, just trying to get a sense as to what kind of balance sheet we can expect in the second quarter?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yeah. It will probably be a little lighter than that because the investment portfolio actually shrank during the quarter just given reinvestment. I think we reduced it almost $200 million, $191 million during the first quarter. So my guess is the cash flow on that -- it's a $1.6 billion over 12 months. So I would expect that to kind of run down a little bit from there. Again, a function of prepayments, I mean, we're doing some investing just not fully reinvesting the cash flow. So the earning assets would be a little bit lower than that.",
+        "Answer(len)":98,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, thanks. Good morning, guys. I guess first question on the second quarter guidance as it relates to the balance sheet. Should we just assume that earning assets track loan growth here because securities book was flattish and deposits were down, just trying to get a sense as to what kind of balance sheet we can expect in the second quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. Regarding the second-quarter guidance and its impact on the balance sheet, we anticipate that earning assets will generally align with loan growth. While the securities portfolio is expected to remain relatively stable, we have seen a slight decrease in deposits. This dynamic suggests that the overall balance sheet composition may experience some adjustments. However, we remain committed to maintaining a balanced and prudent approach to our asset and liability management strategies. We will continue to monitor market conditions and adjust our balance sheet accordingly to optimize profitability and support our long-term growth objectives.",
+        "Response Without KG(len)":99,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, thanks. Good morning, guys. I guess first question on the second quarter guidance as it relates to the balance sheet. Should we just assume that earning assets track loan growth here because securities book was flattish and deposits were down, just trying to get a sense as to what kind of balance sheet we can expect in the second quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to real-time information or the context of an earnings call, including the one you referenced. Therefore, I cannot provide an oral response to your query.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

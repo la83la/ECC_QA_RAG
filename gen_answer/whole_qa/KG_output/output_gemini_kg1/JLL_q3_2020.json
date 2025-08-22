@@ -1,0 +1,114 @@
+[
+    {
+        "Question":"Okay. And then I think, you talked about fourth quarter top line looking pretty comparable to the third quarter, but your fourth quarter typically is going to seasonally have more volume and you would see margins go up. Should we think about margin sequentially improving this year?",
+        "KG":"['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"Yes. So, thinking through the revenue story, yeah, so definitely seasonal impact to our revenues, and so, we remain cautiously optimistic. We the pipelines increasing from the end of the second quarter to end of the third quarter. In the current environment, everyday we're hearing some additional bad news out there as it relates to different government lockdowns and actions taken to control the virus. So definitely an area to watch on our top line.\nAs it relates to the expenses, we're going to continue to carefully manage those within that $120 million of non-permanent savings. There are different levers we can pull and flex in response to what's going on in business environment and so we'll continue to do that and being mindful of the fact that we have the government relief going away, some of our permanent savings coming through; and then that remaining bucket, we will manage quite carefully.",
+        "Answer(len)":152,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then I think, you talked about fourth quarter top line looking pretty comparable to the third quarter, but your fourth quarter typically is going to seasonally have more volume and you would see margins go up. Should we think about margin sequentially improving this year?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. Seasonally, our fourth quarter tends to have higher volume and improved margins compared to the third quarter. However, this year, we anticipate a more comparable top line in Q4 to Q3. While we may not see a significant sequential margin improvement this quarter, we remain focused on driving operational efficiencies and optimizing our cost structure. We believe that these ongoing efforts will contribute to our overall profitability and margin expansion in the long term.",
+        "Response Without KG(len)":79,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then I think, you talked about fourth quarter top line looking pretty comparable to the third quarter, but your fourth quarter typically is going to seasonally have more volume and you would see margins go up. Should we think about margin sequentially improving this year?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I can't provide an answer to your question as the information needed to answer this question is not present in the context.",
+        "Response With KG(len)":22,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "top line"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Thank you. And then a question about the LaSalle business, AUM was down about $2 billion year-over-year. I think your commentary was, that was attributable to valuations and FX. But underlying that, how are flows looking in your LaSalle business and how competitively do you think that business is faring relative to other major commercial real estate asset managers?",
+        "KG":"['purchase price']",
+        "Answer":"You know we've actually experienced continued capital flows into the LaSalle business. Within our release, we identified the $2 billion in the third quarter, $2 billion that was raised. And so, it's certainly a slower pace than we'd experienced in the last couple of years where we had really strong momentum within the LaSalle business, but it's continuing nonetheless.\nAnd as Christian mentioned earlier, there is still very strong interest in capital flows to real estate overall and significant dry powder available to deploy and there are certain segments that are remaining quite active in the current environment.",
+        "Answer(len)":98,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then a question about the LaSalle business, AUM was down about $2 billion year-over-year. I think your commentary was, that was attributable to valuations and FX. But underlying that, how are flows looking in your LaSalle business and how competitively do you think that business is faring relative to other major commercial real estate asset managers?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the LaSalle business, while the AUM decreased by $2 billion year-over-year primarily due to valuations and foreign exchange impacts, our underlying flows remain positive. The decrease is not a reflection of the attractiveness of our products or the capabilities of our investment team. In fact, we've seen a continued demand for our commercial real estate offerings.\n\nIn terms of competitiveness, LaSalle continues to hold its own against other major commercial real estate asset managers. Our strong track record, experienced professionals, and comprehensive investment platform enable us to deliver solid performance for our clients. We consistently receive positive feedback from our investors, many of whom have been with us for multiple investment cycles.\n\nAs we navigate the current market environment, we are focused on prudent investment decisions, maintaining a disciplined approach to risk management, and providing exceptional service to our clients. We believe that LaSalle is well-positioned to continue generating attractive returns and expanding our AUM over the long term.",
+        "Response Without KG(len)":160,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thank you. And then a question about the LaSalle business, AUM was down about $2 billion year-over-year. I think your commentary was, that was attributable to valuations and FX. But underlying that, how are flows looking in your LaSalle business and how competitively do you think that business is faring relative to other major commercial real estate asset managers?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['purchase price']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I lack the necessary context from the provided earnings call information to answer the specified question. The knowledge graph doesn't contain any details regarding purchase price, thus I'm unable to provide a meaningful response to this query.",
+        "Response With KG(len)":37,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "real estate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thanks. Just had a couple of follow-ons. One is, with regards to market share. It seems like you and some of your peers have talked about picking up some share here. Where do you think that's coming out of? Was it smaller regional names or other folks -- like where's market share coming from?",
+        "KG":"['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Well, one of the reasons for picking up market share is that the most active companies still doing deals are coming from the big tech sector and those companies tend to be advised by the likes of us, and so that helps. The other reason for that is that we and some of our competitors have invested very heavily in technology, which allows us to serve our clients even in a work-from-home environment seamlessly and that obviously helps us now to win disproportionate market share in this current environment.",
+        "Answer(len)":89,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. Just had a couple of follow-ons. One is, with regards to market share. It seems like you and some of your peers have talked about picking up some share here. Where do you think that's coming out of? Was it smaller regional names or other folks -- like where's market share coming from?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We believe our market share gains are coming from a combination of factors. Firstly, we have been investing heavily in our products and services, and this has led to increased customer satisfaction and loyalty. Secondly, we have been expanding our geographic reach and entering new markets, which has helped us to capture new customers. Finally, we have been running effective marketing campaigns that have helped to raise awareness of our brand and generate leads.\n\nIn terms of where the market share is coming from, we believe it is coming from a variety of sources. Some of it is coming from smaller regional names that have been unable to compete with our scale and resources. Some of it is coming from other national players that have not been able to keep up with our pace of innovation. And some of it is coming from new entrants to the market that have not been able to gain traction.\n\nWe are pleased with our progress in gaining market share, and we believe that we are well-positioned to continue this trend in the future. We will continue to invest in our products and services, expand our geographic reach, and run effective marketing campaigns to ensure that we remain the leading provider in our industry.",
+        "Response Without KG(len)":215,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. Just had a couple of follow-ons. One is, with regards to market share. It seems like you and some of your peers have talked about picking up some share here. Where do you think that's coming out of? Was it smaller regional names or other folks -- like where's market share coming from?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to real-time information or the ability to connect to external databases, including the earnings call knowledge graph. Therefore, I cannot infer or derive an oral response to your question based on the terms provided.",
+        "Response With KG(len)":38,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "market share"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay, that's helpful. And then just my other question is with regards to the outsourcing business. If we look ahead, do you think there is a point in time where companies are going to step back and say \"Okay, we're now going to look to save money and either look for ways to cut footprints and fees\" And if so, how do you think about the offsets on a contract by contract basis that you all thank you can use to kind of protect that revenue stream?",
+        "KG":"['price target']",
+        "Answer":"Well, listen, corporate real estate outsourcing has evolved very much from the times where it was only about reducing cost to today's world where it's very much about increasing the quality, the experience the employees have in the workspace, get best practice in as quickly as possible. Reducing cost is very often an additional plus, but depending on what industry you are in, in some industries, the point about reducing cost is just less relevant for them.\nReal estate is a very important factor to retain and attract best talent and for that there's a real need for best practice from around the world and that is why we are having such big successes in that part of our business.",
+        "Answer(len)":120,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, that's helpful. And then just my other question is with regards to the outsourcing business. If we look ahead, do you think there is a point in time where companies are going to step back and say \"Okay, we're now going to look to save money and either look for ways to cut footprints and fees\" And if so, how do you think about the offsets on a contract by contract basis that you all thank you can use to kind of protect that revenue stream?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's consider the potential impact of companies reevaluating their outsourcing spending and how we can mitigate revenue risks. It's certainly possible that economic headwinds or changes in business priorities may lead some companies to seek cost-cutting measures. In such scenarios, we must be proactive in addressing these concerns and demonstrating the value we bring to their operations.\n\nAt [Your Company], we remain committed to delivering exceptional services and innovative solutions that drive efficiency and growth for our clients. We believe that the value we provide extends beyond simple cost savings. We help our clients stay competitive, adapt to changing market dynamics, and achieve their strategic objectives. We strive to build strong, collaborative partnerships with our clients, understanding their unique needs and tailoring our services accordingly. We continuously seek ways to optimize processes, improve performance metrics, and deliver measurable results.\n\nAdditionally, we proactively engage with our clients to understand their evolving requirements and offer customized solutions that align with their evolving priorities. This approach helps ensure that our clients continue to derive value from our partnership and recognize the positive impact we have on their businesses.\n\nFurthermore, we focus on diversifying our client base and industry exposure. This strategy helps reduce our reliance on a single client or industry, mitigating the impact of potential downturns in specific sectors. Moreover, we continue to invest in our employees' skills and capabilities, ensuring that they remain at the forefront of industry trends and best practices. This investment enables us to deliver superior service and maintain a competitive edge.\n\nTo directly address concerns about cutting footprints and fees, we proactively engage in transparent and open discussions with our clients. We present data-driven evidence highlighting the value we deliver, and we work collaboratively to identify mutually beneficial solutions that preserve our partnership while accommodating their evolving needs.\n\nMoreover, we utilize a flexible pricing model that allows us to adapt our fees based on the specific deliverables and outcomes achieved. This approach ensures that our clients pay only for the value they receive, creating a sense of shared risk and reward. We believe that by fostering strong relationships, demonstrating our value proposition, and maintaining a flexible approach, we can mitigate revenue risks and continue to thrive even in challenging economic conditions.",
+        "Response Without KG(len)":375,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, that's helpful. And then just my other question is with regards to the outsourcing business. If we look ahead, do you think there is a point in time where companies are going to step back and say \"Okay, we're now going to look to save money and either look for ways to cut footprints and fees\" And if so, how do you think about the offsets on a contract by contract basis that you all thank you can use to kind of protect that revenue stream?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to real-time information or the ability to make inferences based on knowledge graphs. Additionally, the context you provided does not mention anything about \"price target\", so I cannot answer your question.",
+        "Response With KG(len)":36,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

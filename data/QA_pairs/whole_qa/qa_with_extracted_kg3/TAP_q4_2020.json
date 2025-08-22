@@ -1,0 +1,45 @@
+{
+  "TAP_q4_2020.txt": {
+    "0": {
+      "question": "And in terms of capital allocation going forward, if you can kind of elaborate more. How do you see the company like in five years?",
+      "answer": [
+        "Obviously, capital allocation is the critical decision that we make. But if you're asking me indirectly, are we planning to sell Europe, the answer is no."
+      ],
+      "KG_terms": [
+        "common stock"
+      ],
+      "question_terms": [
+        "capital allocation"
+      ],
+      "answer_terms": [
+        "capital allocation"
+      ],
+      "in_A_in_Q": [
+        "capital allocation"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Thank you. Good afternoon, everybody. I'd like to understand a little bit more about your EBIT guide for 2020. It looks like Coors Light and Miller Lite at least sequentially are showing some momentum. You've got considerable cost savings strategy and benefit next year and then obviously also you have some, I guess, one-times in the G&A line this year from incentive comp and this vendor benefit. So why do you then expect for kind of a similar rate of decline of revenues to lead to quite a bit higher decline in EBITDA? I think this year you'll end that EBITDA down 4%, on revenues down 2% roughly but for next year, you're looking at revenues may be down 2% but EBITDA high single-digits with all of these things, that seem to be going kind of moving in your favor next year.",
+      "answer": [
+        "Thanks, Kaumil and good morning to you. Look 2020 is a transition year for us. It's going to take time to get the $150 million of savings out of the business and we're implementing major actions that are fundamentally going to impact our portfolio and many of these actions are going to take time for us to impact the top-line. I think I said earlier on, innovations take time to scale and spending more money on marketing doesn't necessarily have a day one positive impact. We believe that the changes that we're making now which are meaningful will set us up for success in 2021. We're also taking very seriously the industry trends that we're seeing in Canada and the impact that those trends are having on our overall business and the overall top-line of our business.\nWe're obviously implementing the revitalization plan in Canada as well, and we'll be investing more behind those brands, but Canada has been in decline for quite some time. And it's not a trend that we're going to be able to reverse overnight. Having said that, we are working very hard to do exactly that."
+      ],
+      "KG_terms": [
+        "operating activities",
+        "adjusted ebitda",
+        "net cash",
+        "net sales"
+      ],
+      "question_terms": [
+        "decline in"
+      ],
+      "answer_terms": [
+        "as well"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "as well"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "OFG_q4_2020.txt": {
+    "0": {
+      "question": "Okay. And then just a final question for me. You guys are sitting at $9.3 billion in assets. Is 2020 going to be a remixing year where you -- you talked about driving 200 miles an hour, while changing the tires. Is that 200 miles an hour just going to be on the loan growth side and funded with the security side of the balance sheet? Or do you think the balance sheet could actually approach $10 billion and potentially cross it at some point in next couple of years?",
+      "answer": [
+        "No. We are not targeting crossing the $10 billion mark anytime soon. As you know, there is an incremental cost to operate at that -- at that level. So, we will continue to manage the balance sheet strategically to make sure that we grow as expected. And when we talk about growth, we're talking on the loan side, and manage the balance sheet, so that we don't cross the $10 billion mark."
+      ],
+      "KG_terms": [
+        "net interest income",
+        "price target",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "net debt",
+        "deferred revenue",
+        "dividend yield"
+      ],
+      "question_terms": [
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "incremental cost",
+        "balance sheet"
+      ],
+      "in_A_in_Q": [
+        "balance sheet"
+      ],
+      "in_A_not_in_Q": [
+        "incremental cost"
+      ]
+    }
+  }
+}

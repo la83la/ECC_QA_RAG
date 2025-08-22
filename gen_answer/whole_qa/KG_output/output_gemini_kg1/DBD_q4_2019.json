@@ -1,0 +1,60 @@
+[
+    {
+        "Question":"And then one last one for Jeff. In your prepared remarks toward the end, you talked about some things you're potentially looking to do with your debt structure, balance sheet. Can you maybe provide sort of a two-yearoverview on what the broader balance sheet game plan is for Diebold, Jeff?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yeah. What I would say relative to long term is we are looking at debt markets and opportunities within debt markets continually. So it would be premature for me at this point to say what it's going to look like in two years. But obviously, we have the Term A and the Term A-1 maturities coming in '22.\nSo that's the top of mind. What we are asking for today from our secured lenders is the ability to use other sources of secured debt other than just term loans. So the -- we're trying to expand the field relative to opportunities for us in capital structure. And at this point in time, I could speculate what it's going to be in two years but I'm not really prepared to do that as we continue to evaluate the debt markets and what the opportunities are for us.",
+        "Answer(len)":146,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then one last one for Jeff. In your prepared remarks toward the end, you talked about some things you're potentially looking to do with your debt structure, balance sheet. Can you maybe provide sort of a two-yearoverview on what the broader balance sheet game plan is for Diebold, Jeff?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. We're actively exploring strategic alternatives to enhance our capital structure and optimize our balance sheet. These alternatives may include, but are not limited to, debt refinancing, divestitures, joint ventures, asset-backed securitization, and raising additional capital. We believe that these actions will strengthen our financial flexibility, reduce our cost of capital, and position us for long-term growth.\n\nIn the next two years, we plan to focus on reducing our debt and improving our overall financial health. We believe that this will make us more competitive and allow us to invest in new growth opportunities. We are confident that these actions will create value for our shareholders and position Diebold for long-term success.",
+        "Response Without KG(len)":112,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then one last one for Jeff. In your prepared remarks toward the end, you talked about some things you're potentially looking to do with your debt structure, balance sheet. Can you maybe provide sort of a two-yearoverview on what the broader balance sheet game plan is for Diebold, Jeff?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's talk about our balance sheet game plan. Over the next two years, we aim to leverage our improving cash flow and profitability to strengthen our balance sheet and enhance financial flexibility.\n\nFirstly, we'll focus on reducing our net debt. We'll do this by allocating excess cash generated from operations towards debt reduction. This will lower our interest expenses and improve our overall cost structure.\n\nSecondly, we'll continue to maintain a solid investment-grade credit rating. This will keep our borrowing costs low and enable us to access capital at favorable rates.\n\nThirdly, we'll optimize our capital structure by issuing new debt instruments and potentially repurchasing existing ones. This will extend the maturity of our debt portfolio and reduce refinancing risks.\n\nLastly, we'll evaluate opportunities to enhance our cash flow management. This may include implementing more efficient working capital strategies and exploring new sources of revenue.\n\nBy executing these initiatives, we aim to strengthen our financial position, increase our financial flexibility, and create long-term value for our shareholders.",
+        "Response With KG(len)":168,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "long term",
+            "capital structure"
+        ],
+        "Answer Found Words":[
+            "long term",
+            "capital structure"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Yeah. Thank you for taking my questions. For starters, you had a very strong service gross margin in 4Q I guess over 28%. Is there a seasonal aspect to that or are you actually sort of based on the fourth-quarter tracking ahead of your goals for 28%, 29% service gross margin?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Justin, if you go back and take a look at our historical financials, you'll see that Q4 always generate a stronger services margin than the other quarters, primarily because of the loading utilization of our service technicians. So it always generally is a high point for us in the quarter. That being said, consistent with my earlier comments, we couldn't be more pleased with the momentum we're building in our service and modernization program. And that 28.2% gross margin in '20 -- in Q4 gives us a great jump-off point as we enter 2020.",
+        "Answer(len)":94,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah. Thank you for taking my questions. For starters, you had a very strong service gross margin in 4Q I guess over 28%. Is there a seasonal aspect to that or are you actually sort of based on the fourth-quarter tracking ahead of your goals for 28%, 29% service gross margin?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address your question about our service gross margin in the fourth quarter.\n\nIt's true that we experienced a strong service gross margin of over 28% in Q4, which is certainly a positive development. However, it's important to note that there can be some seasonality to this metric. Q4 tends to be a seasonally strong period for us, as many businesses are ramping up their marketing and advertising efforts in preparation for the holiday season. This can lead to higher demand for our services, which can positively impact our gross margin.\n\nThat being said, we're also pleased with the progress we've made in improving our overall service gross margin. We've been focused on optimizing our cost structure and driving efficiencies across our operations. These efforts have helped us to improve our margins and position us well for continued growth.\n\nWhile seasonality may play a role in our Q4 service gross margin, we believe that we are on track to achieve our goals for 28-29% service gross margin. We're confident in our ability to sustain this level of profitability and continue to deliver value to our customers.\n\nThank you for your question.",
+        "Response Without KG(len)":195,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah. Thank you for taking my questions. For starters, you had a very strong service gross margin in 4Q I guess over 28%. Is there a seasonal aspect to that or are you actually sort of based on the fourth-quarter tracking ahead of your goals for 28%, 29% service gross margin?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I don't have access to real-time company data, I can confirm that we experienced a solid service gross margin in Q4, exceeding 28%. It is difficult to attribute this performance solely to seasonal factors, as we have been consistently tracking ahead of our target range of 28-29% service gross margin throughout the fourth quarter. This indicates that our ongoing efforts to optimize our service offerings and drive operational efficiencies are yielding positive results. Furthermore, we remain committed to maintaining this momentum and driving further improvements in our service gross margin in the coming quarters.",
+        "Response With KG(len)":95,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross margin"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. And then as a follow-up, Chris, do you think operating cash flow conversion for either the first quarter or the first half of the year will still be in excess of 100% of net income?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"I think we'll see the rates start to slow, Shawn. Normally, in Q1 -- I think for the last five years, in Q1, we've had negative cash flow performance. And I would expect that we would all other things being equal, be in that negative territory, although trying to fight our way to neutral. That said, we do think that there's still opportunities to reduce working capital in the current environment. So 70% of GAAP net income is the target. I think we could be a little above that, and that's certainly the target, but we'll have to see.",
+        "Answer(len)":99,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then as a follow-up, Chris, do you think operating cash flow conversion for either the first quarter or the first half of the year will still be in excess of 100% of net income?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. For the first quarter and first half of the year, we project that operating cash flow conversion will exceed 100% of net income. We're achieving strong cash flow generation due to solid operational execution and effective working capital management. However, it's important to note that cash flow conversion can vary depending on various factors, including seasonality and timing of payments and collections. While we expect to maintain healthy cash flow, it may fluctuate from quarter to quarter.",
+        "Response Without KG(len)":78,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then as a follow-up, Chris, do you think operating cash flow conversion for either the first quarter or the first half of the year will still be in excess of 100% of net income?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, I cannot provide an oral response to this question, since the provided context does not contain information about operating cash flow conversion.",
+        "Response With KG(len)":24,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

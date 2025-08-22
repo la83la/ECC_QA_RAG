@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Very good. And then circling back, Bruce, on capital or capital return, I should say. Obviously, you guys had a nice increase in the dividend today. It looks like it's about a $1.56 annualized now, which is about, I guess, between 35% and 40% of 2020 earnings estimates. Is that the long term kind of dividend payout ratio we should think about 35% to 40%? Or would you consider similar to some of your peers that are now talking about 40% to 50% dividend payout ratios over the longer term?",
+        "KG":"['price target', 'organic growth', 'net interest income']",
+        "Answer":"Look, I think it's important to have a good yield on the bank stock and so have a good dividend payout ratio. So we've always aspired to do that when we took the Company public and I think we're getting it up to around 40% and for now I think that's a good level to be at. We still have significant organic growth opportunities, and I want to make sure we're balanced in terms of how much we pay out and how much we retain to support growth. So that's where I'd see it for now.",
+        "Answer(len)":96,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nVery good. And then circling back, Bruce, on capital or capital return, I should say. Obviously, you guys had a nice increase in the dividend today. It looks like it's about a $1.56 annualized now, which is about, I guess, between 35% and 40% of 2020 earnings estimates. Is that the long term kind of dividend payout ratio we should think about 35% to 40%? Or would you consider similar to some of your peers that are now talking about 40% to 50% dividend payout ratios over the longer term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Our recent dividend increase reflects our commitment to returning capital to shareholders and demonstrates our confidence in the company's long-term prospects. While the current payout ratio is within the range you mentioned, we continually evaluate our capital allocation priorities.\n\nWe prioritize strategic investments that drive growth and enhance shareholder value. We will consider various factors, such as our earnings outlook, capital requirements, and market conditions to determine the appropriate dividend payout ratio in the future. Our goal is to maintain a balanced approach that rewards shareholders with a sustainable dividend while also allowing for investment in the business.",
+        "Response Without KG(len)":103,
+        "Prompt With KG":"Below are the questions during the earnings call:\nVery good. And then circling back, Bruce, on capital or capital return, I should say. Obviously, you guys had a nice increase in the dividend today. It looks like it's about a $1.56 annualized now, which is about, I guess, between 35% and 40% of 2020 earnings estimates. Is that the long term kind of dividend payout ratio we should think about 35% to 40%? Or would you consider similar to some of your peers that are now talking about 40% to 50% dividend payout ratios over the longer term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'organic growth', 'net interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to information obtained from earnings calls. Therefore, I cannot answer your question using the relevant terms obtained from the earnings call knowledge graph.",
+        "Response With KG(len)":28,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "payout ratio"
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "organic growth",
+            "payout ratio"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

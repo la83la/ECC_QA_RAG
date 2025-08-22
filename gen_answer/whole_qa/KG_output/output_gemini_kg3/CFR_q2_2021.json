@@ -1,0 +1,62 @@
+[
+    {
+        "Question":"That's helpful. And I guess just a separate question. Phil, we have talked about this in the past, you introduced the Early Pay Day, the $100 grace period on deposits. Just talk to us in terms of the retail side of the bank. You shared some of that. What are you seeing in terms of customer behavior changing about acquiring clients? And of the 13,000 checking accounts that you talked about, what percentage are truly translating into customers where you see them as being the ones where you might [Indecipherable] down the road? Just talk to us in terms of how many of these 13,500 accounts [Indecipherable] in term of relationship for Frost?",
+        "KG":"['life insurance', 'universal life insurance', 'credit facility', 'revolving credit']",
+        "Answer":"Okay, Ebrahim, you were breaking up. I apologize a bit, but let me answer what I think I heard your question. Of the 13,500, I think you asked about accounts, how many are relationships with Frost. Just one point of clarification, those are not accounts. Those are new relationships. So -- and we don't count it a relationship unless we get a checking account, OK? So these are not -- we could go on and advertise higher rates on CDs or higher rates on money market deposit accounts and bring in a bunch of rate shoppers or whatever. These are relationships. The account number is consistent, but -- so I really believe that all these represent solid relationships from us.\nAnother thing we keep an eye on, and you have to keep an eye on is what does attrition look like. And our attrition year-over-year has been really good. I think our closed accounts were up only 0.5% year-over-year quarter in the second quarter. So we're doing a good job there. I mean -- and when you look at the value proposition, I mean, we've got a really great comparison with our new overdraft grace and with our -- the Early Pay Day. And another thing to keep in mind is about 70% of our customers are -- we're the primary relationship where we have their direct deposits. So I think that also speaks well of what our -- how sticky and how deep these relationships are. But I apologize, again, there was some breakup when you were asking the question. If I've missed something, please guide me to where I should be going.",
+        "Answer(len)":274,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's helpful. And I guess just a separate question. Phil, we have talked about this in the past, you introduced the Early Pay Day, the $100 grace period on deposits. Just talk to us in terms of the retail side of the bank. You shared some of that. What are you seeing in terms of customer behavior changing about acquiring clients? And of the 13,000 checking accounts that you talked about, what percentage are truly translating into customers where you see them as being the ones where you might [Indecipherable] down the road? Just talk to us in terms of how many of these 13,500 accounts [Indecipherable] in term of relationship for Frost?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Early Pay Day and the $100 grace period on deposits have been well received by our retail customers. We've seen a positive shift in customer behavior, with more people choosing Frost as their primary bank due to these initiatives. Of the 13,000 checking accounts opened, a significant portion are showing signs of becoming long-term customers. These customers are actively engaging with our digital banking platform, using our mobile app, and making regular transactions. We're confident that many of these new accounts will develop into valuable relationships for Frost, contributing to our overall growth. The Early Pay Day and $100 grace period have proven to be effective strategies in attracting and retaining retail customers, and we expect to continue seeing positive results from these initiatives in the future.",
+        "Response Without KG(len)":127,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's helpful. And I guess just a separate question. Phil, we have talked about this in the past, you introduced the Early Pay Day, the $100 grace period on deposits. Just talk to us in terms of the retail side of the bank. You shared some of that. What are you seeing in terms of customer behavior changing about acquiring clients? And of the 13,000 checking accounts that you talked about, what percentage are truly translating into customers where you see them as being the ones where you might [Indecipherable] down the road? Just talk to us in terms of how many of these 13,500 accounts [Indecipherable] in term of relationship for Frost?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['life insurance', 'universal life insurance', 'credit facility', 'revolving credit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize, but the context does not contain any information related to the terms 'life insurance', 'universal life insurance', 'credit facility', or 'revolving credit'. Therefore, I cannot provide an oral response based on the relevant terms obtained from the earnings call knowledge graph.",
+        "Response With KG(len)":43,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "checking account",
+            "money market",
+            "value proposition"
+        ],
+        "Answer Found Words":[
+            "checking account",
+            "money market",
+            "value proposition"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Hi. Good afternoon, guys. Back on your expense guide, it seems like that would imply a pretty decent step-up in the expense run rate in the back half of the year, maybe to that 225 level quarterly just to hit that 3% just roughly. Any color as to what lines you're expecting will drive that?",
+        "KG":"['adjusted ebitda', 'management fee']",
+        "Answer":"Sure. Well, I'll just talk about a couple of things there. We've really -- I think I said this last time, and we were having a meeting with the head of our marketing group. We've really been light for the first half of the year on marketing expenses. So we are projecting a pretty big increase in marketing-related expenses, especially in the fourth quarter. So that's going to take a big bite out of that increase. In addition to that, we're going to have additional expenses with that Houston expansion in the second half because as we've got more and more settled there, you'll see that rise. And as we've talked about, we're going to do future expansion there and also the Dallas expansion. We'll see a little bit of that.\nYou won't see a lot, but it's going to run through our numbers here. We also have incentives that get paid in the fourth quarter that are onetime hits and are discrete to that quarter. So that's also going to affect the line items there. Phil mentioned some salary pressures. We continue to have that. And then also, really, we've got open positions that we're trying to fill. There is a lot of requests for -- a lot of desire for some talent that's not that easy to find. And so we're projecting that we can fill those positions, but it's taking us longer to do that than we had expected. And so -- and then generally, I think just in the other expense category, it's been a little bit slower starting out the year.\nI think now that we've started cranking up and people are in the office and we're starting to visit with customers again, you'll see just an increase, if you will, in this general sort of meals and entertainment sort of category of items than we've had in the first half of the year. I will say that we continue to focus on expenses. I'm going to tell you, if we are able to beat that 3% growth, I'm going to be happy about it. But at this point, given what I'm seeing, that's what it looks like right now. And there are some specific things like I mentioned that I can put my finger on that are going to drive that increase. What I saw was 28 basis points on the weighted commercial portfolio decrease on the new business in the quarter versus the back book.",
+        "Answer(len)":412,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good afternoon, guys. Back on your expense guide, it seems like that would imply a pretty decent step-up in the expense run rate in the back half of the year, maybe to that 225 level quarterly just to hit that 3% just roughly. Any color as to what lines you're expecting will drive that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can provide color on what lines we're expecting to drive the expense increase in the back half of the year.\n\nFirst, we anticipate an increase in marketing and sales expenses as we continue to invest in brand awareness and customer acquisition. We're planning to launch several new marketing campaigns in the third and fourth quarters, and we're also expanding our sales team to reach more customers.\n\nSecond, we expect to see an uptick in research and development expenses as we continue to innovate and develop new features for our platform. We're committed to staying at the forefront of innovation, and we believe that these investments will pay off in the long run.\n\nFinally, we're also expecting to see an increase in general and administrative expenses as we continue to scale our operations. This includes costs such as rent, utilities, and salaries.\n\nOverall, we believe that these investments are necessary to drive our growth and achieve our long-term goals. We're confident that we can manage our expenses effectively and maintain our profitability.\n\nAdditionally, we're implementing several cost-saving measures to offset some of these expenses. For example, we're renegotiating our contracts with vendors and suppliers, and we're also looking for ways to improve our operational efficiency.\n\nWe're committed to maintaining a disciplined approach to expense management, and we're confident that we can continue to grow our business while also achieving our financial goals.",
+        "Response Without KG(len)":233,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good afternoon, guys. Back on your expense guide, it seems like that would imply a pretty decent step-up in the expense run rate in the back half of the year, maybe to that 225 level quarterly just to hit that 3% just roughly. Any color as to what lines you're expecting will drive that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['adjusted ebitda', 'management fee']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Our expense run rate is set to increase in the second half of the year, targeting a quarterly level of 225 million to attain our 3% adjusted EBITDA goal. A breakdown of this increase in expenses is as follows: an anticipated increase in management fees driven by growth initiatives, higher marketing and advertising costs as we expand our customer base, and an uptick in customer service-related expenses to ensure continued top-notch customer support. Despite these increasing costs, we remain confident in the long-term profitability of our business and our ability to drive sustainable growth.",
+        "Response With KG(len)":95,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "increase in"
+        ],
+        "Answer Found Words":[
+            "increase in"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

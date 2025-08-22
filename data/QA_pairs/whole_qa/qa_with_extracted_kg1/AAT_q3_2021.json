@@ -1,0 +1,35 @@
+{
+  "AAT_q3_2021.txt": {
+    "0": {
+      "question": "Thanks, good morning. Maybe just going back on the $70 million of cash on the balance sheet I guess I'm just wondering, is that your mark for the development program or what do you think is the capacity for acquisitions on the balance sheet today?",
+      "answer": [
+        "Well, this -- we had a question comparable to that earlier. And there's a constant debate. Obviously, we have more than enough cash on the balance sheet to complete our construction. And then we would love to acquire something, both Bob and I would love to acquire something that's accretive for our stockholders. We do have in mind our liquidity as being a significant factor in the valuation of our securities. So with that in mind, we're going to do what we can to enhance the value. Real estate, the replacement cost of real estate is -- I hate to use the word, but it's going up dramatically, maybe even going through the roof. So anything you can buy today is going to cost us a lot more to replace tomorrow. And that's what drives me. And of course, Bob provides a balanced approach and that liquidity is important also. So we weigh those two factors going forward, and we hope that we make the right decisions for all our stockholders."
+      ],
+      "KG_terms": [
+        "net interest income",
+        "price target",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "net debt",
+        "deferred revenue",
+        "dividend yield"
+      ],
+      "question_terms": [
+        "balance sheet"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "real estate"
+      ],
+      "in_A_in_Q": [
+        "balance sheet"
+      ],
+      "in_A_not_in_Q": [
+        "real estate"
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Thanks. I appreciate that. Scott, one for you on bad debt. Can you tell us what that was in the quarter and the impact? I think you said it did have a positive impact on same-store and that's been the case, I guess, for kind of many years now. But can you give us an update on that?",
+        "KG":"['gross margin']",
+        "Answer":"Dave, it was effectively zero for the second quarter, which means for the first six months of this year at zero bad debt expense. So credit metrics are doing fabulously and that added about 17 basis points to our same store, which is one of the reasons why we increased our guidance. So very good showing, very low bad debt.",
+        "Answer(len)":60,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks. I appreciate that. Scott, one for you on bad debt. Can you tell us what that was in the quarter and the impact? I think you said it did have a positive impact on same-store and that's been the case, I guess, for kind of many years now. But can you give us an update on that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. Bad debt did have a positive impact on same-store in the quarter. The provision benefited same-store sales by approximately 30 basis points. This was driven by a combination of factors, including improved underwriting, proactive management of our portfolio, and a favorable economic environment. We are pleased with the progress we have made in reducing bad debt and believe this trend will continue in the quarters ahead.",
+        "Response Without KG(len)":67,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks. I appreciate that. Scott, one for you on bad debt. Can you tell us what that was in the quarter and the impact? I think you said it did have a positive impact on same-store and that's been the case, I guess, for kind of many years now. But can you give us an update on that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot respond to your query because the earnings call knowledge graph you provided does not contain any information related to gross margin. Therefore, I am unable to answer the question regarding gross margin impact on same-store sales.",
+        "Response With KG(len)":39,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "bad debt"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "bad debt"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"All right. Thank you for that. Last one, I'm just going to go back to Pier 1. Is that a long-term hold asset for you guys if you get it leased up? I guess going back to Craig's very first question is I mean does it have the parking, the truck courts, the height, the column spacing that you want in a building long term?",
+        "KG":"['price target', 'organic growth', 'net interest income']",
+        "Answer":"So we really like that. It's Peter Schultz, Dave. We really like that submarket. As we've talked about in prior calls, high barriers, supply constrained. And we look at all of our assets as we say, asset management is an ongoing basis. So we'll continue to evaluate that. But we like that submarket. The assets are very functional. There's this one and the one next to it, which is a little bit smaller, certainly meet the market and compete favorably.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAll right. Thank you for that. Last one, I'm just going to go back to Pier 1. Is that a long-term hold asset for you guys if you get it leased up? I guess going back to Craig's very first question is I mean does it have the parking, the truck courts, the height, the column spacing that you want in a building long term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Pier 1 is a property that we are currently evaluating for its long-term potential. While it does have some desirable features like ample parking and truck courts, we must carefully assess if it aligns with our long-term investment strategy and meets our requirements for building specifications and operational efficiency. We will conduct thorough due diligence and consider factors such as the local market dynamics, the property's condition, and the potential for redevelopment or repositioning to determine if it aligns with our long-term objectives. Our goal is to make informed decisions that align with our commitment to delivering value to our stakeholders.",
+        "Response Without KG(len)":106,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAll right. Thank you for that. Last one, I'm just going to go back to Pier 1. Is that a long-term hold asset for you guys if you get it leased up? I guess going back to Craig's very first question is I mean does it have the parking, the truck courts, the height, the column spacing that you want in a building long term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'organic growth', 'net interest income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the information you requested is not found in the context. Therefore, I'm unable to answer your question.",
+        "Response With KG(len)":20,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "asset management"
+        ],
+        "Answer Found Words":[
+            "asset management"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

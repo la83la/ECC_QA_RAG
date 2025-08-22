@@ -1,0 +1,59 @@
+[
+    {
+        "Question":"Got it, OK. Thank you. And then on the revenue recognition change with the HIVE [Phonetic] customer. I understand the lower revenue, how does that impact your gross profit dollars and operating profit dollars because I imagine there were some margin that you made on some of the pass-through of those components. I know there is a carrying cost [indecipherable] recently and you did mention that earlier, but could you just quantify that any impact on the operating margin or operating profits?",
+        "KG":"['operating income', 'operating profit', 'gross margin', 'profit margin', 'net sales', 'incremental cost', 'operating margin', 'operating profit margin', 'ebitda margin', 'tax rate']",
+        "Answer":"Hey Matt, this is Marshall, yes, our expectations are that operating profit dollars are anticipated to grow. Operating margin will improve and don't lose sight what Dennis had mentioned to you that we will see overall working capital needs go down, which will help our debt level and lower our interest expense.",
+        "Answer(len)":52,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it, OK. Thank you. And then on the revenue recognition change with the HIVE [Phonetic] customer. I understand the lower revenue, how does that impact your gross profit dollars and operating profit dollars because I imagine there were some margin that you made on some of the pass-through of those components. I know there is a carrying cost [indecipherable] recently and you did mention that earlier, but could you just quantify that any impact on the operating margin or operating profits?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, absolutely. The revenue recognition change with the HIVE customer did indeed impact our gross profit dollars and operating profit dollars. The lower revenue resulted in lower gross profit dollars. While we did make some margin on the pass-through of those components, the overall impact on our gross margin was negative. Additionally, there was a carrying cost associated with these components as we had them in inventory for a longer period of time, which further impacted our gross profit dollars. The combined effect of these factors resulted in a decrease in our operating profit dollars. We are working to mitigate the impact of this change going forward and expect to return to our normal gross and operating margins in the coming quarters.",
+        "Response Without KG(len)":122,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it, OK. Thank you. And then on the revenue recognition change with the HIVE [Phonetic] customer. I understand the lower revenue, how does that impact your gross profit dollars and operating profit dollars because I imagine there were some margin that you made on some of the pass-through of those components. I know there is a carrying cost [indecipherable] recently and you did mention that earlier, but could you just quantify that any impact on the operating margin or operating profits?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating profit', 'gross margin', 'profit margin', 'net sales', 'incremental cost', 'operating margin', 'operating profit margin', 'ebitda margin', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can address that. The change in revenue recognition with the HIVE customer has resulted in lower revenue recognition, which directly impacts our gross profit dollars. Since we recognize less revenue, the associated costs and expenses remain the same, leading to a decrease in gross profit. This, in turn, affects our operating income and operating profit, as the lower gross profit flows through to these line items. Additionally, the carrying cost associated with the HIVE project has impacted our profitability. We have incurred costs related to the project that have not yet been recognized as revenue, further pressuring our gross and operating margins. We are actively working to optimize our cost structure and identify opportunities to minimize the financial impact of this change.",
+        "Response With KG(len)":124,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating profit"
+        ],
+        "in_A_not_in_Q":[
+            "interest expense"
+        ],
+        "Answer Found Words":[
+            "operating profit",
+            "interest expense"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Good afternoon, this is Madison on for Adam and thanks for taking my questions. Marshall, I know it's early, but I was hoping you could help us better understand some of the balance sheet dynamics between the two businesses, maybe anything related to cash conversion cycle and how can we think about the allocation of debt between the businesses post spin?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Yeah, we expect it to be about 50-50. In our prepared remarks and in what I had said, we absolutely believe given where we're projecting in terms of strong balance sheets for both entities, additional improvement in operating performance and cash flow. So that will only bolster that comment.",
+        "Answer(len)":49,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood afternoon, this is Madison on for Adam and thanks for taking my questions. Marshall, I know it's early, but I was hoping you could help us better understand some of the balance sheet dynamics between the two businesses, maybe anything related to cash conversion cycle and how can we think about the allocation of debt between the businesses post spin?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, Madison. While it's still early to provide detailed balance sheet dynamics between the two businesses, I can share some preliminary insights. Regarding the cash conversion cycle, we anticipate that both businesses will have distinct characteristics. The healthcare segment typically experiences a shorter cash conversion cycle due to quicker reimbursement cycles and strong working capital management. On the other hand, the technology segment may have a longer cash conversion cycle due to extended sales cycles and a higher reliance on inventory.\n\nAs for the allocation of debt post-spin, we aim to maintain a balanced and prudent approach. The healthcare segment, with its stable cash flows and lower risk profile, may carry a larger portion of the debt. This would allow the technology segment to have more financial flexibility to invest in growth initiatives and reduce its overall leverage. However, the final allocation will depend on various factors, including market conditions, credit ratings, and the specific financing needs of each business.\n\nWe believe this approach will optimize the capital structure for both businesses, enabling them to pursue their respective strategies effectively while maintaining financial strength and flexibility.",
+        "Response Without KG(len)":186,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood afternoon, this is Madison on for Adam and thanks for taking my questions. Marshall, I know it's early, but I was hoping you could help us better understand some of the balance sheet dynamics between the two businesses, maybe anything related to cash conversion cycle and how can we think about the allocation of debt between the businesses post spin?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I apologize for the lack of context, but I cannot answer questions about balance sheet dynamics, cash conversion cycles, or debt allocation between businesses based on the terms you provided. These terms are not relevant to the specific inquiries you have asked. For accurate and comprehensive information, kindly refer to the original earnings call transcript or consult with the company's financial experts.",
+        "Response With KG(len)":62,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

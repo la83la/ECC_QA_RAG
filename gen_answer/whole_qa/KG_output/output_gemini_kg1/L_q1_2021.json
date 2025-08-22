@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"We have a number of questions from shareholders. Every quarter, we encourage shareholders to send us questions in advance they would like us to address in our earnings call. The first question goes to Jim. Jim, would you please comment on CNA's recent cyberattack?",
+        "KG":"['organic sales']",
+        "Answer":"Sure, Mary. On CNA's earnings call earlier today, Dino Robusto, the CEO of CNA mentioned that in March of 2021 CNA had sustained what he called a sophisticated cybersecurity attack. The attack caused a network disruption and impacted some of CNA's systems. As soon as they detected the attack, the CNA took steps to address the incident, including, among other things, engaging a team of third-party forensic experts and notifying law enforcement and also key regulators. CNA has restored the network systems and resumed full normal operations. The company's continuing to assess the full extent of the impact from the incident as well as determining any additional actions that it might take in order to improve its existing systems. Based on what CNA knows now, it does not appear -- it's important -- it does not appear that the cyberattack will have a material impact on CNA's business either financially or operationally.",
+        "Answer(len)":152,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nWe have a number of questions from shareholders. Every quarter, we encourage shareholders to send us questions in advance they would like us to address in our earnings call. The first question goes to Jim. Jim, would you please comment on CNA's recent cyberattack?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, I can address that. At CNA, we take information security and data protection very seriously. In response to the recent cyberattack, we swiftly activated our incident response plan and engaged leading cybersecurity experts to assist in the investigation and remediation efforts. The attack was immediately contained, and we have found no evidence to suggest that customer or employee data was compromised.\n\nWe understand the importance of transparency and communication during such incidents, and we have been actively keeping our stakeholders informed throughout the process. We have also taken steps to enhance our cybersecurity measures and controls to mitigate the risk of future attacks.\n\nThe safety and security of our customers' and employees' personal information remain our top priority. We are committed to continuously improving our cybersecurity posture and investing in the latest technologies and practices to protect our systems and data. We sincerely appreciate the trust that our stakeholders place in us, and we are working diligently to address this incident and prevent similar occurrences in the future.",
+        "Response Without KG(len)":169,
+        "Prompt With KG":"Below are the questions during the earnings call:\nWe have a number of questions from shareholders. Every quarter, we encourage shareholders to send us questions in advance they would like us to address in our earnings call. The first question goes to Jim. Jim, would you please comment on CNA's recent cyberattack?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot answer this question as the knowledge graph does not include any information about CNA's recent cyberattack or organic sales. Therefore, I am unable to provide an oral response to this question.",
+        "Response With KG(len)":34,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "earnings call"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "earnings call"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

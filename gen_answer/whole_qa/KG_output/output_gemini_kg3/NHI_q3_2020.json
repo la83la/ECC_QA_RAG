@@ -1,0 +1,32 @@
+[
+    {
+        "Question":"The one that I wanted to hone in on here in terms of your operators that seems to have not really stabilized, and we did just talk about Holiday. The occupancy there continues to slide. It sounds like Eric, you're saying that, that continues to be a pressure point likely through October as well. Are they current on rent? And do you foresee any issues? And how to think about what would be happening in terms of coverage there real time?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes. They're current on rent. And recall that we do have credit on that. We've got deposits and they've got working capital deposits, what we call a sinking fund on their balance sheet as a result of our restructure. So, their occupancy decline is worrisome, but they seem to be managing through it.",
+        "Answer(len)":53,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThe one that I wanted to hone in on here in terms of your operators that seems to have not really stabilized, and we did just talk about Holiday. The occupancy there continues to slide. It sounds like Eric, you're saying that, that continues to be a pressure point likely through October as well. Are they current on rent? And do you foresee any issues? And how to think about what would be happening in terms of coverage there real time?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. The occupancy at Holiday has indeed been a pressure point for us, and we anticipate it will continue to be so through October. However, I want to assure you that our operators are current on rent, and we do not foresee any issues in that regard.\n\nIn terms of coverage, we are working closely with our operators to ensure that they have the support they need to navigate this challenging period. We are also exploring various strategies to improve occupancy at Holiday, including targeted marketing campaigns and operational adjustments.\n\nWe are committed to supporting our operators and ensuring the long-term success of Holiday. We believe that once the current economic headwinds subside, we will see a positive turnaround in occupancy and profitability.",
+        "Response Without KG(len)":127,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThe one that I wanted to hone in on here in terms of your operators that seems to have not really stabilized, and we did just talk about Holiday. The occupancy there continues to slide. It sounds like Eric, you're saying that, that continues to be a pressure point likely through October as well. Are they current on rent? And do you foresee any issues? And how to think about what would be happening in terms of coverage there real time?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the earnings call you referenced touched upon various aspects of our business, it did not specifically address net sales, distribution channels, or the questions raised regarding occupancy, rent payments, or coverage. Therefore, I'm unable to provide a response based on the information provided.",
+        "Response With KG(len)":44,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "sinking fund"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "sinking fund"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Right. Hi Noah. This is Dave. We've got a record backlog right now, and it should have been a record -- or 4Q should definitely have been a record quarter, but we haven't gotten the trains fully back going. A lot of it is upstream on the supply chain side, and some of it are hiring and training and productivity-related. We've mentioned prior. We feel like we're about a quarter behind on our HSL ramp, so that is impacted. And so I think that -- I don't -- I guess, Mike, you can dimension for Noah what you think the shortfalls were, but it's -- Noah, it's absolutely -- the other part of your question is it's mostly a TPPL issue. And as noted, all three businesses sell TPPL. And I think the largest portion of the backlog is probably the transportation sector, right, Mike?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes. So Noah, we expect to have a sequential improvement in our top line compared to the third quarter of about $60 million to $70 million. So that would be the step up. Now that higher number for Q4 is still about that same amount as the amount by which we're missing our originally pre-COVID budgeted amount. So you can kind of see, we're kind of making up half of the progress of where we wanted to be. In terms of the overall capacity on TPPL, we feel like we're somewhere in that $700 million to $750 million, with the high-speed line at its full, operating 24\/7. That should add about $150 million to $200 million to our top line, so that would reset somewhere just $850 million to $900 million. And then to the $1.2 billion that we've spoken to in our analyst call, that's in capex expansions that would go on throughout our fleet of five factories that produce TPPL. So they will be all incremental bottleneck-directed to try to expand each of those networks over the factories over the next three years.",
+        "Answer(len)":185,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nRight. Hi Noah. This is Dave. We've got a record backlog right now, and it should have been a record -- or 4Q should definitely have been a record quarter, but we haven't gotten the trains fully back going. A lot of it is upstream on the supply chain side, and some of it are hiring and training and productivity-related. We've mentioned prior. We feel like we're about a quarter behind on our HSL ramp, so that is impacted. And so I think that -- I don't -- I guess, Mike, you can dimension for Noah what you think the shortfalls were, but it's -- Noah, it's absolutely -- the other part of your question is it's mostly a TPPL issue. And as noted, all three businesses sell TPPL. And I think the largest portion of the backlog is probably the transportation sector, right, Mike?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"While we achieved a record backlog, the 4th quarter was not a record quarter as we anticipated, due to challenges in ramping up our HSL production. This delay is primarily due to upstream supply chain issues and hiring and training-related matters. We are approximately a quarter behind on ramping up our HSL production, which contributed to the shortfall. Most of the backlog is related to TPPL, which is sold by all three of our businesses. The transportation sector accounts for the largest portion of the backlog. We are working diligently to address these challenges and ramp up production to fulfill the backlog.",
+        "Response Without KG(len)":102,
+        "Prompt With KG":"Below are the questions during the earnings call:\nRight. Hi Noah. This is Dave. We've got a record backlog right now, and it should have been a record -- or 4Q should definitely have been a record quarter, but we haven't gotten the trains fully back going. A lot of it is upstream on the supply chain side, and some of it are hiring and training and productivity-related. We've mentioned prior. We feel like we're about a quarter behind on our HSL ramp, so that is impacted. And so I think that -- I don't -- I guess, Mike, you can dimension for Noah what you think the shortfalls were, but it's -- Noah, it's absolutely -- the other part of your question is it's mostly a TPPL issue. And as noted, all three businesses sell TPPL. And I think the largest portion of the backlog is probably the transportation sector, right, Mike?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot provide an oral response as a company executive based on the information you have provided because the context does not contain any information related to the terms you have mentioned: \"gross margin\", \"price target\", \"market share\", \"operating margin\", or \"public sector\". Therefore, I am unable to generate a suitable response.",
+        "Response With KG(len)":53,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "top line"
+        ],
+        "Answer Found Words":[
+            "top line"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

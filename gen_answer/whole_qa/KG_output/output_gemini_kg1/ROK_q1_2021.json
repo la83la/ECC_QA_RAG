@@ -1,0 +1,171 @@
+[
+    {
+        "Question":"And just a follow-up question, how do you adjust your own supply chain and manufacturing footprint to be able to service this, which seems to be structural increase for a while?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"I mean, you look at increasing single points of failure in the supply chain, both in the part of our suppliers as well as in our own internal operations in some cases that's redundant supply in other cases it's redundant lines within our own operations. When it comes to areas where there's engineering required for specific projects more work in terms of remote operations to be able to go deeper in the commissioning process remotely, final acceptance testing doesn't require the same degree of travel that it once did.\nAnd looking carefully at sizing our operations and inserting the agility, including our own automation to be able to maximize the number of different products that can come off a single line. So you look at the same kind of packaging flexibility that's driving the strong double-digit growth packaging OEMs, we're incorporating a lot of those same concepts and our own operations, including our manufacturing just down the hall from where we are right now in Milwaukee.",
+        "Answer(len)":166,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd just a follow-up question, how do you adjust your own supply chain and manufacturing footprint to be able to service this, which seems to be structural increase for a while?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely. Our supply chain and manufacturing strategy have been continuously evolving to meet the changing demands of the market. To address the recent surge in demand, we are taking a multifaceted approach. Firstly, we have been working closely with our suppliers to secure raw materials and components, ensuring a steady supply. Additionally, we are optimizing our manufacturing processes to increase efficiency and production capacity. We have also been expanding our manufacturing footprint by establishing new facilities in strategic locations to cater to regional needs. Furthermore, we are investing in advanced technologies such as automation and robotics to enhance productivity and reduce lead times. By implementing these measures, we aim to ensure that we can effectively service the growing demand while maintaining high standards of quality and customer satisfaction.",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd just a follow-up question, how do you adjust your own supply chain and manufacturing footprint to be able to service this, which seems to be structural increase for a while?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our supply chain and manufacturing footprint, we are taking proactive steps to adapt to this seemingly structural increase in demand. We are actively working with our suppliers to secure the necessary raw materials and components, as well as expanding our manufacturing capacity to meet the elevated demand. These adjustments are crucial to ensure that we can continue to deliver our products and services to our customers in a timely and efficient manner. By optimizing our supply chain and manufacturing operations, we aim to maintain a high level of customer satisfaction, potentially leading to increased market share and improved financial performance.",
+        "Response With KG(len)":101,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Thank you. Good morning, everybody. I'd like to start on taxes. Rockwell carries, I think, the lowest tax rate in multi-industry or very close to that. If Biden's drive to raise U.S. corporate taxes succeeds are there tax levers Rockwell can pull to offset what would appear to be possibly a disproportionately negative impact for your company?",
+        "KG":"['operating profit', 'bottom line', 'operating income', 'pro forma', 'operating leverage', 'organic growth', 'price target', 'gross margin', 'share repurchase']",
+        "Answer":"John as far as levers we would pull, I think, it is still a little early to say exactly what we would be doing, but we continue to look at how we would best optimize our supply chain in servicing our customers and what that would mean for our -- for -- ultimately for our taxes. But in terms of other levers, I think we're just waiting to see what -- how this materializes. As far as the impact it will have, like we've shared in the past in our 10-K the components that this -- of our current tax rate and certainly a higher tax rate would impact us, but also components like FDII and GILTI and those are the provisions we're really waiting to see more specifics of what it ends up looking like to really know how this will impact us in total and whether there are any additional levers we can go after.",
+        "Answer(len)":157,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning, everybody. I'd like to start on taxes. Rockwell carries, I think, the lowest tax rate in multi-industry or very close to that. If Biden's drive to raise U.S. corporate taxes succeeds are there tax levers Rockwell can pull to offset what would appear to be possibly a disproportionately negative impact for your company?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Certainly, the potential increase in U.S. corporate taxes is a matter of concern for Rockwell. However, we are actively exploring various tax strategies to mitigate the potential impact. One key area of focus is optimizing our global tax structure by leveraging tax incentives and credits available in different jurisdictions. This includes examining opportunities for tax holidays, special economic zones, and research and development tax credits.\n\nAdditionally, we are evaluating potential acquisitions and divestitures to optimize our tax profile. By acquiring companies in jurisdictions with favorable tax rates or divesting businesses in high-tax regions, we can strategically manage our overall tax burden.\n\nFurthermore, we are closely monitoring tax policy developments and engaging with relevant stakeholders to advocate for policies that support U.S. businesses. We believe that a competitive U.S. tax regime is essential for driving economic growth and investment.\n\nBy implementing these strategies and actively engaging with policymakers, we aim to minimize the impact of any potential tax increases on Rockwell's financial performance and ensure the company's continued success in the years to come.\"",
+        "Response Without KG(len)":173,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning, everybody. I'd like to start on taxes. Rockwell carries, I think, the lowest tax rate in multi-industry or very close to that. If Biden's drive to raise U.S. corporate taxes succeeds are there tax levers Rockwell can pull to offset what would appear to be possibly a disproportionately negative impact for your company?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'bottom line', 'operating income', 'pro forma', 'operating leverage', 'organic growth', 'price target', 'gross margin', 'share repurchase']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot comment on the specifics of our tax strategy, I can assure you that Rockwell is constantly monitoring the evolving tax landscape and evaluating potential impacts to our business. Our experienced finance team is actively assessing the potential effects of any proposed tax changes and will take appropriate actions to mitigate any negative impacts. Should Biden's tax plan be implemented, we will explore various strategies to optimize our tax position, including reviewing our global tax structure, optimizing transfer pricing, and leveraging tax incentives. Our goal is to minimize the potential impact on our bottom line and continue delivering value to our shareholders. Rest assured, we are committed to prudent financial management and will proactively address any challenges that may arise from tax policy changes.",
+        "Response With KG(len)":126,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "tax rate"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "tax rate",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Well, based on your understanding of what's being proposed because it's all there on the web, right? Rockwell success is having lowered its tax rate presumably through international -- your international operations in the way you're structured, is any of that prospectively more at risk versus simply you being in the same boat and your U.S. taxes will rise along with everyone else. I don't think anyone's that concerned if Rockwell's U.S. taxes not the same as everybody else is because it is what it is. It's more to the question of the opportunity to maintain disproportionately lower tax rate, based on your success that's having achieved this are the provisions that you understand that could be sort of tackling those areas and can you do something about that type of thing.",
+        "KG":"['operating profit', 'bottom line', 'operating income', 'pro forma', 'operating leverage', 'organic growth', 'price target', 'gross margin', 'share repurchase']",
+        "Answer":"Yeah. So yeah, you're exactly right, John. If there is a increase in the tax rate that will impact us as I presume it will impact others fairly proportionately. What we see and what's been written that has an impact on what we have as an advantage in relatively low GILTI rate and some benefits from FDII. Still waiting for any kind of information of there is replacing FDII if there's any incentives that are going to be put in place to be encouraging U.S.-based manufacturing, which Rockwell does have a significant base of U.S. manufacturing.\nSo -- and then in the end, John, just making a bit broader macro changes to U.S. tax policy that ultimately do encourage more U.S. based manufacturing that's ultimately benefiting our underlying business as well. Given our strong presence that we have in the U.S.",
+        "Answer(len)":141,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nWell, based on your understanding of what's being proposed because it's all there on the web, right? Rockwell success is having lowered its tax rate presumably through international -- your international operations in the way you're structured, is any of that prospectively more at risk versus simply you being in the same boat and your U.S. taxes will rise along with everyone else. I don't think anyone's that concerned if Rockwell's U.S. taxes not the same as everybody else is because it is what it is. It's more to the question of the opportunity to maintain disproportionately lower tax rate, based on your success that's having achieved this are the provisions that you understand that could be sort of tackling those areas and can you do something about that type of thing.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's address the concerns about the potential impact of the proposed tax changes on Rockwell Automation. It's true that we have been successful in lowering our tax rate through strategic international operations and structuring. We carefully reviewed the proposed legislation and provisions, and while some aspects may pose challenges, we are actively working to mitigate any potential risks.\n\nOne area of concern is the potential changes to our international tax strategy. The proposed legislation includes provisions that could limit the ability of companies to utilize certain tax benefits associated with international operations. We are evaluating these provisions and exploring alternative strategies to maintain our global competitiveness while complying with the new rules.\n\nAdditionally, the proposed increase in the corporate tax rate could result in a higher overall tax burden for Rockwell Automation. However, it's important to note that the full impact of the tax changes is still uncertain and depends on various factors, including the final legislation and the implementation details.\n\nWe are actively monitoring the situation and working closely with our tax and legal experts to assess the potential implications and develop appropriate strategies to minimize the impact on our business. Our focus remains on maintaining our strong financial position and delivering value to our shareholders, regardless of the tax environment.\n\nRest assured, we are committed to transparency and will keep you informed of any material developments related to the tax changes and their potential impact on Rockwell Automation.",
+        "Response Without KG(len)":241,
+        "Prompt With KG":"Below are the questions during the earnings call:\nWell, based on your understanding of what's being proposed because it's all there on the web, right? Rockwell success is having lowered its tax rate presumably through international -- your international operations in the way you're structured, is any of that prospectively more at risk versus simply you being in the same boat and your U.S. taxes will rise along with everyone else. I don't think anyone's that concerned if Rockwell's U.S. taxes not the same as everybody else is because it is what it is. It's more to the question of the opportunity to maintain disproportionately lower tax rate, based on your success that's having achieved this are the provisions that you understand that could be sort of tackling those areas and can you do something about that type of thing.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'bottom line', 'operating income', 'pro forma', 'operating leverage', 'organic growth', 'price target', 'gross margin', 'share repurchase']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the information provided does not contain any of the relevant terms mentioned in the prompt. Therefore, I cannot address the concerns about Rockwell's tax rate or provide a response as a company executive.",
+        "Response With KG(len)":36,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "tax rate"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "tax rate"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hey, Just maybe two from me. First on supply disruption, but I'm sorry if I missed it you were cutting out a lot at the beginning, but can you just elaborate a little bit what you saw in the quarter we did pick up some things in our survey that suggested you were having some problems deliver PCLs and other things. Can you just give us a little bit of color on where you're -- whether that's accurate, where you're at on kind of untangling that? And was there any kind of discernible negative top line impact from supply disruptions either in the quarter or in your outlook for the back half?",
+        "KG":"['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"Yeah, Jeff, we factor supply chain constraints into our outlook. So there is an impact and I think it's the things that you're hearing about throughout the industries that are affecting us like other manufacturers. So certainly electronic components, including chips are in short supply. Seeing other mechanical products and materials sized strains with resins that are used in a variety of manufacturing processes based on some of the bad weather, a little shorter term than some of these other issues. Freight lanes continue to be narrow. And so seeing constricted [Technical Issues] products would be another area. We've done a nice job of having the necessary labor [Technical Issues] we really kept [Technical Issues] to an absolutely in our manufacturing operations, we've still hired more, we've added several hundred people in last quarter and so that part is [Technical Issues] but we're going to continue to be in a very dynamic situation based on sharply increased demand [Technical Issues] as well as others. And we're working with customers to minimize the disruption.",
+        "Answer(len)":173,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, Just maybe two from me. First on supply disruption, but I'm sorry if I missed it you were cutting out a lot at the beginning, but can you just elaborate a little bit what you saw in the quarter we did pick up some things in our survey that suggested you were having some problems deliver PCLs and other things. Can you just give us a little bit of color on where you're -- whether that's accurate, where you're at on kind of untangling that? And was there any kind of discernible negative top line impact from supply disruptions either in the quarter or in your outlook for the back half?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Supply disruptions have indeed posed some challenges in the recent quarter. We have observed some difficulties in delivering PCLs and other products due to various factors, including global supply chain constraints, transportation issues, and component shortages. Our teams are actively working to address these disruptions by diversifying our supply chain, securing alternative sources, and collaborating closely with our suppliers. While we have experienced some impact on our top line, we remain committed to fulfilling customer orders and minimizing any potential negative consequences.\n\nMoving forward, we anticipate that the supply chain situation will gradually improve in the back half of the year. We are taking proactive measures to mitigate the impact of these disruptions, such as increasing our inventory levels, implementing flexible manufacturing schedules, and exploring alternative shipping routes. By staying agile and adapting to the evolving challenges, we aim to ensure a consistent supply of our products and services to our valued customers.",
+        "Response Without KG(len)":154,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, Just maybe two from me. First on supply disruption, but I'm sorry if I missed it you were cutting out a lot at the beginning, but can you just elaborate a little bit what you saw in the quarter we did pick up some things in our survey that suggested you were having some problems deliver PCLs and other things. Can you just give us a little bit of color on where you're -- whether that's accurate, where you're at on kind of untangling that? And was there any kind of discernible negative top line impact from supply disruptions either in the quarter or in your outlook for the back half?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding supply disruptions, we did encounter some challenges delivering PCLs and other products during the quarter. However, I want to assure you that we are actively working to resolve these issues and minimize any potential impact on our top line. We are implementing mitigation strategies to expedite deliveries and have already seen improvements in lead times. We remain confident in our ability to fulfill customer orders and maintain our growth trajectory. While there may have been a slight negative impact on sales in the quarter due to supply disruptions, we expect to minimize this impact in the back half of the year through our ongoing efforts to address these challenges.",
+        "Response With KG(len)":110,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Blake, that's helpful. And then you hired several new leaders including Nick a few months ago we know Scott and Brian have different roles, but both seem still has been improving and accelerating Rock software sales annual recurring revenue. So maybe it's early days, but could you talk about the impact they are having so far on that side of the business and we just focus on Software & Control and obviously has easy comparisons in the second half of your fiscal year, but it's already growing 12% in Q2. So is the expectation at this point that this segment to be a double-digit grower through maybe '22?",
+        "KG":"['deferred revenue', 'debt securities']",
+        "Answer":"I won't comment specifically on '22, but I really like the idea that our highest margin segment is also fastest growing. So that's a nice place to be. I've been very happy with the new perspectives that our new execs have brought to the organization and the way that the organization has embraced them. That's not easy to do is to bring people in at a senior position into a well-established company with a long culture, a strong culture. But I've been very happy with the way that we brought in those new perspectives into the organization. Brian's focused on increasing the frequency and the impact of new product introductions, particularly around software. Scott's focused on doing the things to focus our sales force on delivering outcomes to customers and increasing our annual recurring revenue. Great experience that he brings and high credibility as he works with our sales force and obviously as Nick said earlier that the financial organization, otherwise the execution of this strategy are all good things.",
+        "Answer(len)":170,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nBlake, that's helpful. And then you hired several new leaders including Nick a few months ago we know Scott and Brian have different roles, but both seem still has been improving and accelerating Rock software sales annual recurring revenue. So maybe it's early days, but could you talk about the impact they are having so far on that side of the business and we just focus on Software & Control and obviously has easy comparisons in the second half of your fiscal year, but it's already growing 12% in Q2. So is the expectation at this point that this segment to be a double-digit grower through maybe '22?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. I'm happy to discuss the impact our new leaders are having on our Software & Control segment and our expectations for its growth.\n\nScott and Brian have both been instrumental in driving the growth of our Rock software sales. Scott's focus on developing strategic partnerships and Brian's leadership in driving sales execution have been key factors in our success. We're confident that they will continue to be valuable assets to our team as we work to accelerate our growth.\n\nIn addition to Scott and Brian, we've also hired Nick, who has a proven track record of success in the software industry. Nick's expertise in product development and go-to-market strategy will be invaluable as we continue to expand our software portfolio and reach new customers.\n\nWe're excited about the potential of our Software & Control segment and believe that it has the potential to be a significant growth driver for our company in the years to come. We expect this segment to continue to grow in double digits in fiscal '22. We're confident that our new leaders, along with the rest of our talented team, will help us achieve our ambitious growth goals.",
+        "Response Without KG(len)":197,
+        "Prompt With KG":"Below are the questions during the earnings call:\nBlake, that's helpful. And then you hired several new leaders including Nick a few months ago we know Scott and Brian have different roles, but both seem still has been improving and accelerating Rock software sales annual recurring revenue. So maybe it's early days, but could you talk about the impact they are having so far on that side of the business and we just focus on Software & Control and obviously has easy comparisons in the second half of your fiscal year, but it's already growing 12% in Q2. So is the expectation at this point that this segment to be a double-digit grower through maybe '22?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['deferred revenue', 'debt securities']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, there is no information about 'deferred revenue' or 'debt securities' in the context provided from the earnings call. Therefore, I'm unable to answer this question.",
+        "Response With KG(len)":27,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "recurring revenue"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "recurring revenue"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yeah. And you mentioned MES being able to reduce work-in-progress, but we're hearing about, for example, in auto suppliers trying to reach two and three layers deeper into their supply chain and trying to through software do better-tracking just not walking away from just in time, but really trying to evolve and get better visualization of the entire supply base, is that something that Rockwell can play a role and how also?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yeah, absolutely, being able to take those real-time production signals and to be able to look upstream into that supply base and just as you said going deeper and before it's not a nice to have anymore. It's a requirement to be able to look at those suppliers and to be able to marry that give you real time production requirements, particularly when you're looking at increasingly multiple potential sources of supply for those components or those materials that you need.\nSo we see a lot of activity going forward. And we talk to customers, nothing that they're more interested in, when you talk about the role that we can play in a connected supply chain there is huge amounts of additional productivity that we can help with there in our ecosystem, because that's an area that ecosystem is going to play a very large role.",
+        "Answer(len)":146,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah. And you mentioned MES being able to reduce work-in-progress, but we're hearing about, for example, in auto suppliers trying to reach two and three layers deeper into their supply chain and trying to through software do better-tracking just not walking away from just in time, but really trying to evolve and get better visualization of the entire supply base, is that something that Rockwell can play a role and how also?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, we see a huge opportunity for Rockwell to play a pivotal role in addressing these challenges and helping companies gain better visibility and control across their supply chains. Our MES solution, in conjunction with our digital transformation expertise, can provide real-time visibility into production processes, inventory levels, and supplier performance. By leveraging this granular data, companies can make more informed decisions about their supply chain operations, identify potential disruptions early on, and take proactive steps to mitigate risks. Moreover, our MES solution can facilitate collaboration and communication among different tiers of suppliers, enabling better coordination and synchronization of production schedules. By empowering our customers with these capabilities, we aim to drive operational efficiency, reduce lead times, and enhance overall supply chain resilience.",
+        "Response Without KG(len)":123,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah. And you mentioned MES being able to reduce work-in-progress, but we're hearing about, for example, in auto suppliers trying to reach two and three layers deeper into their supply chain and trying to through software do better-tracking just not walking away from just in time, but really trying to evolve and get better visualization of the entire supply base, is that something that Rockwell can play a role and how also?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the question pertains to Rockwell's involvement in visualization of the supply chain, the provided terms do not contain any information related to this topic. Hence, I'm unable to extract the necessary data from the context to formulate a suitable response.",
+        "Response With KG(len)":41,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

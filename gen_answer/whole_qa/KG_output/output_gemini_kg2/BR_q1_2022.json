@@ -1,0 +1,119 @@
+[
+    {
+        "Question":"Hi guys, thanks. Look, I just want to start off on the GTO side of the business for a minute. When I look at the underlying growth trends, excluding the acquisitions, it was more -- I think it was up 1% or flattish and I know there were tough comps on volume. Can you just remind us of how it's going with, first, on the wealth management side and the initiatives with UBS, timing and investments necessary that we should expect there. And then more importantly, just the overall opportunity on the pipeline on the capital market side as well. It's been an area that I know we focused on that should have a long runway. So I'm curious to hear where the bookings are coming in that category and what kind of play out that could be in the next couple of years?",
+        "KG":"['private equity', 'risk management', 'coupon rate', 'goodwill impairment', 'cash equivalents', 'term loan', 'balance sheet', 'weighted average', 'net loss', 'long-term debt', 'merrill lynch', 'deferred compensation', 'private banking', 'profit margin', 'tax rate', 'consumer banking']",
+        "Answer":"Darrin, it's Tim. Let me give a little bit of background on where we are on the wealth management side. And then I'll let Edmund take you through sort of the broader pipeline and momentum in capital markets. So on the wealth management side, and I think as we said before, this transformation of wealth management is one of our most exciting opportunities. And we continue to drive with UBS on bringing that forward. We've had -- just last week, we spent time with the senior leadership and really feeling good about how the partnership is working. And making really strong progress in building the new capabilities and the pretty complex work of decommissioning was a very tenured platform. So we are, as you know, already live with some applications.\nWe're working with UBS to sequencing, bringing forward the additional solutions that will align with the pace of their broader digital transformation. We expect to implement that in phases over the next 18 to 24 months. As you remember, the way we do our revenue recognition, we'll begin recognizing revenue when that becomes fully live. And so in the meantime, the net of that goes on to our balance sheet, which you'll see in coming quarters. So we feel good about it. We think, though, on the revenue side for that particular initiative, it will be a ways out before you begin to see it. But we're continuing to hear validation with other clients, good progress with RBC and good discussions with others. So that's sort of the update on the wealth management piece. Obviously, in the mean we continue to make strong progress with our component sales on the wealth management side. For a review of where we are in capital markets and sort of the overall momentum, let me just let Edmund comment on that.",
+        "Answer(len)":307,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi guys, thanks. Look, I just want to start off on the GTO side of the business for a minute. When I look at the underlying growth trends, excluding the acquisitions, it was more -- I think it was up 1% or flattish and I know there were tough comps on volume. Can you just remind us of how it's going with, first, on the wealth management side and the initiatives with UBS, timing and investments necessary that we should expect there. And then more importantly, just the overall opportunity on the pipeline on the capital market side as well. It's been an area that I know we focused on that should have a long runway. So I'm curious to hear where the bookings are coming in that category and what kind of play out that could be in the next couple of years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We understand your interest in the GTO side of the business. While underlying growth excluding acquisitions may seem modest, it's essential to recognize that we faced challenging volume comparisons. The wealth management side continues to see steady progress, and our initiatives with UBS are on track. We anticipate ongoing investments and collaborative efforts to drive success in this area.\n\nRegarding the capital markets pipeline, we remain excited about the long-term opportunities. Our focus on this segment has resulted in a healthy bookings trend, and we expect this momentum to continue in the coming years. The bookings are well-diversified across various products and geographies, indicating a robust and sustainable pipeline.\n\nWe believe that the capital markets segment has significant potential for growth. As we further enhance our offerings and expand our reach, we expect to capture a larger share of this market. Our investments in technology, product development, and strategic partnerships are aimed at positioning us as a leading player in this space.\n\nWe are confident that our continued focus on driving organic growth, executing our strategic initiatives, and delivering innovative solutions will enable us to capitalize on the opportunities in both wealth management and capital markets. We appreciate your interest, and we remain committed to delivering long-term value to our stakeholders.",
+        "Response Without KG(len)":211,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi guys, thanks. Look, I just want to start off on the GTO side of the business for a minute. When I look at the underlying growth trends, excluding the acquisitions, it was more -- I think it was up 1% or flattish and I know there were tough comps on volume. Can you just remind us of how it's going with, first, on the wealth management side and the initiatives with UBS, timing and investments necessary that we should expect there. And then more importantly, just the overall opportunity on the pipeline on the capital market side as well. It's been an area that I know we focused on that should have a long runway. So I'm curious to hear where the bookings are coming in that category and what kind of play out that could be in the next couple of years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['private equity', 'risk management', 'coupon rate', 'goodwill impairment', 'cash equivalents', 'term loan', 'balance sheet', 'weighted average', 'net loss', 'long-term debt', 'merrill lynch', 'deferred compensation', 'private banking', 'profit margin', 'tax rate', 'consumer banking']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's discuss the GTO business. Excluding acquisitions, the underlying growth trends were modest, with a 1% increase or flattish performance. The comps on volume were challenging. Let's delve into the wealth management segment. Our initiatives with UBS are progressing well, and we're making the necessary investments to support the partnership. On the capital market side, we see a substantial opportunity in the pipeline. We've been focusing on this area, and it has a long runway for growth. Bookings in this category are promising, and we anticipate a positive impact in the coming years.",
+        "Response With KG(len)":94,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "wealth management"
+        ],
+        "in_A_not_in_Q":[
+            "recurring revenue",
+            "capital markets",
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "recurring revenue",
+            "organic growth",
+            "capital markets",
+            "wealth management"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Hey, thank you for taking my questions. Wanted to just start with an update on Itiviti. I know you guys have been working pretty hard at that and pretty hands on there. So just kind of an update in revenue generation, sales opportunity and anything on kind of the cost or operating margin side?",
+        "KG":"['operating income', 'operating profit', 'operating earnings', 'cash flow', 'supply chain', 'gross margin', 'organic sales', 'adjusted ebitda', 'net debt', 'leverage ratio', 'financial performance', 'net sales', 'trailing 12 months', 'organic growth', 'non-gaap earnings', 'run rate', 'ebitda margin', 'non - gaap income']",
+        "Answer":"Sure. Thank you, Michael. And really excited to talk about Itiviti. It's a strong complement to what we're doing. And as a reminder, its strength in front office and Europe and Asia really complements our strength in back office and North America. And we're really pursuing three growth opportunities there. There's an ongoing opportunity sort of -- Itiviti, without Broadridge, has just continued to take share in front office and its existing markets and solutions really based on the fact that the competitors are disinvesting. Medium term, we think there's a really nice opportunity to bring Itiviti to Broadridge clients in North America, leverage our strength in fixed income and other new asset classes.\nAnd then longer term, we talked about linking front and back office and really bringing data from the back office into the front and also making that whole front to back office more seamless and cost effective. So we are seeing really nice signs of affirmation of that. We're seeing really nice demand from clients to have discussions about that and continued interest in having alternatives to existing providers. So really high client engagement around that long-term thesis. And in the meantime, the integration is going well. The combined capital markets team, as I said in my remarks, is making great strides in the integration. We're seeing results that are on track with the expectations, including good contributions of sales revenue and bottom line. I'll just ask if Edmund wants to...",
+        "Answer(len)":245,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, thank you for taking my questions. Wanted to just start with an update on Itiviti. I know you guys have been working pretty hard at that and pretty hands on there. So just kind of an update in revenue generation, sales opportunity and anything on kind of the cost or operating margin side?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. I'm happy to give you an update on Itiviti. Our acquisition of Itiviti has been a great success. We've seen strong revenue generation and a growing sales pipeline. In terms of revenue, we saw a significant increase in recurring revenue, which is a testament to the value that our solutions bring to our customers. We've also seen a strong demand for our new products and services, which has helped to drive our top-line growth. On the cost side, we've been able to achieve significant cost synergies, which has helped to improve our operating margin. Overall, we're very pleased with the progress that Itiviti has made, and we're confident that it will continue to be a key growth driver for our company in the years to come.",
+        "Response Without KG(len)":127,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, thank you for taking my questions. Wanted to just start with an update on Itiviti. I know you guys have been working pretty hard at that and pretty hands on there. So just kind of an update in revenue generation, sales opportunity and anything on kind of the cost or operating margin side?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'operating profit', 'operating earnings', 'cash flow', 'supply chain', 'gross margin', 'organic sales', 'adjusted ebitda', 'net debt', 'leverage ratio', 'financial performance', 'net sales', 'trailing 12 months', 'organic growth', 'non-gaap earnings', 'run rate', 'ebitda margin', 'non - gaap income']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's delve into the current state of Itiviti. Since our hands-on involvement began, we've witnessed a surge in revenue generation, driven by an increase in sales opportunities. This uptick reflects our strategic efforts to expand our market reach and capture new growth avenues. While the cost structure remains a work in progress, we're taking steps to optimize operating margins and implement cost-saving initiatives. These efforts will allow us to enhance profitability and drive long-term financial sustainability.",
+        "Response With KG(len)":77,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "recurring revenue"
+        ],
+        "Answer Found Words":[
+            "recurring revenue"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yes. Okay. Yes. Just it was on the -- I appreciate the comments on the capital market. Just on the wealth side, and it's a small piece, but the quarter-on-quarter change, fourth quarter, $136 million in wealth revenue and then it slips to $131 million. I guess I was thinking of that business is highly recurring. But can you just remind us what the revenue drivers are? I thought it was something that -- whatever, not a big percentage change from the June quarter. But anyway, just trying to make sure I understand what's going on.",
+        "KG":"['private equity', 'coupon rate', 'goodwill impairment', 'cash equivalents', 'term loan', 'balance sheet', 'weighted average', 'net loss']",
+        "Answer":"In this quarter, Chris, you're going to see about a 6% growth of that, about five points of it is on the organic component, one point is from new revenue from new acquisitions that we had still showing up in that business. And on the organic side, very much like the other components of our business, you see us being able to retain our clients at 98% of the recurring revenue that we have with them in new sales being the largest driver. And recently, the retail trading being the uptick that we've seen on wealth management, it really does boil down to those drivers.",
+        "Answer(len)":105,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes. Okay. Yes. Just it was on the -- I appreciate the comments on the capital market. Just on the wealth side, and it's a small piece, but the quarter-on-quarter change, fourth quarter, $136 million in wealth revenue and then it slips to $131 million. I guess I was thinking of that business is highly recurring. But can you just remind us what the revenue drivers are? I thought it was something that -- whatever, not a big percentage change from the June quarter. But anyway, just trying to make sure I understand what's going on.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for your question. The wealth segment revenue is primarily driven by interest income and various fees associated with our wealth management services. In the fourth quarter, we saw a slight decrease in wealth revenue, moving from $136 million to $131 million. This decrease can be attributed to several factors.\n\nFirst, there was a decline in interest rates during the quarter, which impacted interest income. Second, we had a small decrease in the number of active wealth management accounts. And third, there were some one-time expenses related to the launch of a new wealth management product.\n\nWhile these factors contributed to the decrease in wealth revenue, we remain confident in the long-term growth prospects of this segment. We continue to invest in our wealth management platform and are committed to providing our clients with the best possible service. We expect to see revenue growth in this segment in the coming quarters.",
+        "Response Without KG(len)":153,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes. Okay. Yes. Just it was on the -- I appreciate the comments on the capital market. Just on the wealth side, and it's a small piece, but the quarter-on-quarter change, fourth quarter, $136 million in wealth revenue and then it slips to $131 million. I guess I was thinking of that business is highly recurring. But can you just remind us what the revenue drivers are? I thought it was something that -- whatever, not a big percentage change from the June quarter. But anyway, just trying to make sure I understand what's going on.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['private equity', 'coupon rate', 'goodwill impairment', 'cash equivalents', 'term loan', 'balance sheet', 'weighted average', 'net loss']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I understand your question about the change in wealth revenue from the fourth quarter to the June quarter. While wealth revenue is generally highly recurring, there are some factors that can cause fluctuations from quarter to quarter.\n\nOne factor is the performance of the underlying investments in our wealth management portfolio. If the market experiences a downturn, as it did in the first half of this year, the value of our portfolio may decline, leading to lower revenue.\n\nAnother factor is the level of client activity. If clients are less active in buying and selling investments, this can also lead to lower revenue.\n\nFinally, we may also experience changes in revenue due to changes in the mix of products and services that we offer. For example, if we shift our focus from higher-fee products to lower-fee products, this could lead to a decline in revenue.\n\nDespite these fluctuations, we remain confident in the long-term growth prospects of our wealth management business. We believe that our focus on providing comprehensive wealth management solutions to our clients will continue to drive growth in the years to come.",
+        "Response With KG(len)":185,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "organic growth"
+        ],
+        "Answer Found Words":[
+            "organic growth"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Got it. And then just a follow-up on the -- within wealth management, I mean, is it possible for the RBC deployment to go forward while you're still finishing up some of the UBS? Or is some of that development that you're doing with UBS going to be required to then convert RBC?",
+        "KG":"['risk management', 'long-term debt', 'merrill lynch', 'deferred compensation', 'private banking', 'profit margin', 'tax rate', 'consumer banking']",
+        "Answer":"That is a great question, and we are deep in discussion with both clients on that very topic because some of these components are -- maybe ready. And it may be simpler in RBC where they're already on our back office to implement some of the components and get them going. But we really need to work that through with both clients at this stage. It has always been our plan that it would be after UBS, but it's -- I think the order of that is something that is -- continues to evolve.",
+        "Answer(len)":94,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Got it. And then just a follow-up on the -- within wealth management, I mean, is it possible for the RBC deployment to go forward while you're still finishing up some of the UBS? Or is some of that development that you're doing with UBS going to be required to then convert RBC?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Yes, it is possible for the RBC deployment to proceed concurrently with the completion of the UBS integration. The development work being done for UBS is not a prerequisite for the RBC conversion. We have a dedicated team focused on the RBC deployment, and we are confident in our ability to execute both projects simultaneously.\n\nWe understand the importance of a smooth and successful transition for both RBC and UBS clients, and we have the resources and expertise to ensure that both projects are completed on time and within budget. We will continue to keep you updated on our progress as we move forward.",
+        "Response Without KG(len)":104,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Got it. And then just a follow-up on the -- within wealth management, I mean, is it possible for the RBC deployment to go forward while you're still finishing up some of the UBS? Or is some of that development that you're doing with UBS going to be required to then convert RBC?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['risk management', 'long-term debt', 'merrill lynch', 'deferred compensation', 'private banking', 'profit margin', 'tax rate', 'consumer banking']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to the earnings call knowledge graph and therefore cannot provide an accurate answer based on the terms provided.",
+        "Response With KG(len)":22,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "back office"
+        ],
+        "Answer Found Words":[
+            "back office"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

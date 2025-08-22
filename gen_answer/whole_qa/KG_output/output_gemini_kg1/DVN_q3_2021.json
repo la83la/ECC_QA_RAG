@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Good morning, team, and nice quarter here. I want to start off on the NGL side of the equation because it doesn't get enough attention in your portfolio but it's been a hidden driver for a lot of this cash flow generation. Can you just remind us how that business is set up here as you think about fourth quarter into 2022? Obviously, Anadarko is a little bit more liquids rich and how that changes where that asset in particular competes within the portfolio.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"Yeah. No, Neil, it's a great question. We appreciate you making the point for us because again it's been a real high point for us throughout this year, obviously, with the tailwind that we've seen on NGL prices. Just to remind folks, in 2021, we're producing over 130,000 barrels a day of NGLs and I would expect moving into 2022, you'll see that grow a bit moving forward.\nSo it's been a really nice tailwind for us. And as you point out, it's not an insignificant portion of the cash flow that we're delivering and the free cash flow that we're delivering this year, and expect that to grow you know moving into '22.",
+        "Answer(len)":114,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, team, and nice quarter here. I want to start off on the NGL side of the equation because it doesn't get enough attention in your portfolio but it's been a hidden driver for a lot of this cash flow generation. Can you just remind us how that business is set up here as you think about fourth quarter into 2022? Obviously, Anadarko is a little bit more liquids rich and how that changes where that asset in particular competes within the portfolio.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll be happy to discuss our NGL business. Our NGL business has been a consistent driver of cash flow generation and we are excited about its potential going forward. The business is set up in a way that we are able to capture the value of natural gas liquids produced from our upstream operations, as well as from third-party producers. We have a network of NGL pipelines and fractionation facilities that allow us to process and transport these liquids to market. In terms of Anadarko, the acquisition has added a significant amount of liquids-rich acreage to our portfolio, which will provide us with additional opportunities for NGL production and cash flow generation. We believe that our NGL business is well-positioned to continue to be a key driver of our growth in the future.",
+        "Response Without KG(len)":134,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, team, and nice quarter here. I want to start off on the NGL side of the equation because it doesn't get enough attention in your portfolio but it's been a hidden driver for a lot of this cash flow generation. Can you just remind us how that business is set up here as you think about fourth quarter into 2022? Obviously, Anadarko is a little bit more liquids rich and how that changes where that asset in particular competes within the portfolio.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to discuss our NGL business and its impact on our cash flow generation.\n\nOur NGL business is a key part of our portfolio and has been a hidden driver of our strong cash flow generation. In the fourth quarter, we saw continued strength in the NGL market, with prices remaining high. This helped to offset some of the weakness we saw in our other businesses.\n\nLooking ahead to 2022, we expect the NGL market to remain strong. We have a number of projects in development that will help us to increase our NGL production. We are also working to improve our cost structure, which will help us to further increase our profitability.\n\nThe acquisition of Anadarko has given us a stronger position in the NGL market. Anadarko has a number of high-quality NGL assets, which will help us to grow our production and improve our margins.\n\nOverall, we are very excited about the future of our NGL business. We believe that this business will continue to be a key driver of our cash flow generation.",
+        "Response With KG(len)":179,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

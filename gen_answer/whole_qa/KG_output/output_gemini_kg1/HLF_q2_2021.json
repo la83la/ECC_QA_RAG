@@ -1,0 +1,33 @@
+[
+    {
+        "Question":"Okay. And then Alex, just as a follow-up and connected to China, just help us think through the balance of margins, SG&A and gross margin. So I need to make sure that we recognize the China being down that there's probably going to still be some gross margin headwind, but you've had some nice SG&A offsets. So how should we think about the balance in the back half?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Yes. I mean, you nailed it right. So when China changes disproportionately as a percentage of net sales, either on year-over-year comps or sequentially, you're going to see a gross profit headwind. That gets made up in other parts of the P&L. So net-net from an OI perspective, it'll net out, but yes, as a percentage you'll see some headwind and that's effectively what we saw in Q2.\nSo you saw, if you look at the year-over-year gross profit coming down from where we were in 2020, that's largely because of mix, currency and pricing sort of offset each other. And that percentage came down because of the China mix. Overall from a profitability standpoint, if you look at our OI, you see OI increasing by about 40 to 50 basis points year-over-year. So overall, the profitability doesn't change from the net sales mix, but from an OI perspective, but from a gross margin perspective, it is. So I think you kind of nailed it, but that is an important distinction to make.",
+        "Answer(len)":173,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then Alex, just as a follow-up and connected to China, just help us think through the balance of margins, SG&A and gross margin. So I need to make sure that we recognize the China being down that there's probably going to still be some gross margin headwind, but you've had some nice SG&A offsets. So how should we think about the balance in the back half?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"\"Sure. So, as we look at the balance of margins, SG&A and gross margin, we recognize that the decline in China will likely continue to impact our gross margin in the back half of the year. However, we expect to offset some of this headwind through continued SG&A efficiencies. Our focus remains on driving operational excellence and cost discipline across the board. We believe that by leveraging our scale and optimizing our operations, we can mitigate the impact of the China slowdown on our overall profitability.\n\nIn terms of specific actions, we are implementing a number of initiatives to improve SG&A efficiency, including:\n\n* Streamlining our procurement processes\n* Renegotiating contracts with suppliers\n* Improving our inventory management\n* Automating certain administrative functions\n\nWe are confident that these measures will help us to maintain a healthy gross margin, even in the face of the current challenges in China. Additionally, we are exploring opportunities to grow our business in other markets, which could further mitigate the impact of the China slowdown on our overall financial performance.\"",
+        "Response Without KG(len)":175,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then Alex, just as a follow-up and connected to China, just help us think through the balance of margins, SG&A and gross margin. So I need to make sure that we recognize the China being down that there's probably going to still be some gross margin headwind, but you've had some nice SG&A offsets. So how should we think about the balance in the back half?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. As for the balance of margins, SG&A and gross margin, we expect gross margin headwinds to persist due to the ongoing challenges in China. However, we anticipate continued SG&A offsets to help mitigate these headwinds. Looking at the back half, we remain focused on driving operational efficiencies and cost discipline to protect our profitability. Our goal is to maintain a healthy balance between margins and investments, ensuring both short-term profitability and long-term growth.",
+        "Response With KG(len)":74,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "net sales",
+            "gross profit"
+        ],
+        "Answer Found Words":[
+            "net sales",
+            "gross profit",
+            "gross margin"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

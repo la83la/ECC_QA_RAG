@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"That's great. Thanks. And then I guess maybe one for Lloyd. Just on the free cash flow guidance change.\nAnd I know you mentioned kind of the lower top line, but I think the EBITDA kind of dollars guidance is not that different. Is it more just a collection timing kind of thing? Or any more kind of detail you could give there?",
+        "KG":"['price target', 'organic sales', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"Yes. Matt, cash definitely was lighter due to some of the headwinds we talked about in revenue. But specifically around cash. We had lower collections, some of that was just due to revenue being a little bit lower funding delays, the New Year celebration following Q3.\nAt the same time, we had higher disbursements and payroll expense. So the incremental impact is about $35 million of collection slipped, increase in payroll expense. That being said, we're still focused on 100% cash flow conversion for the year. And I'd also sort of offer the following context.\nThis year, we had the Liberty acquisition as well as added interest from the June bond issuance, and that's kind of offset some of the operational improvements that we've made. And that being said, as you heard in my prepared remarks, we're laser-focused on this. We expect it to improve going forward. as we sort of work through these near-term headwinds, if you will.",
+        "Answer(len)":159,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's great. Thanks. And then I guess maybe one for Lloyd. Just on the free cash flow guidance change.\nAnd I know you mentioned kind of the lower top line, but I think the EBITDA kind of dollars guidance is not that different. Is it more just a collection timing kind of thing? Or any more kind of detail you could give there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. Regarding the change in free cash flow guidance, while the lower top line certainly played a role, it's not the sole factor. We do project a similar level of EBITDA in dollar terms, but the timing of collections is a significant contributor to the revised guidance. We anticipate a slower pace of collections in the coming quarters, which impacts our cash flow. This is primarily driven by customer payment patterns and industry trends. We're working actively to mitigate this impact through various initiatives, including optimizing our billing and collection processes and engaging with customers to ensure timely payments. Additionally, we are exploring opportunities to improve our working capital management further. While the near-term cash flow outlook may be affected, we remain confident in our long-term cash generation potential and our ability to deliver value to our shareholders.",
+        "Response Without KG(len)":142,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's great. Thanks. And then I guess maybe one for Lloyd. Just on the free cash flow guidance change.\nAnd I know you mentioned kind of the lower top line, but I think the EBITDA kind of dollars guidance is not that different. Is it more just a collection timing kind of thing? Or any more kind of detail you could give there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'organic sales', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The adjustment in our free cash flow guidance primarily stems from timing differences in collections. While our EBITDA guidance in dollar terms remains relatively stable, we anticipate a shift in the timing of cash receipts. This timing impact is the primary driver behind the change in our free cash flow guidance.\n\nDespite the lower top line, our EBITDA guidance in dollars is not significantly different. This is because we expect to mitigate the impact of lower revenue through cost discipline and operational efficiency initiatives. We are actively working to optimize our cost structure and improve our margins. These efforts, along with our focus on cash collection, will help us navigate the current challenges and maintain our financial strength.\n\nWe remain confident in our long-term growth prospects and are committed to delivering sustainable value for our shareholders. We will continue to execute our strategic initiatives, drive operational excellence, and focus on profitable growth. We believe that these actions will position us well to capitalize on future opportunities and create long-term shareholder value.",
+        "Response With KG(len)":171,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"I appreciate that. I had a follow-up question about the profitability. If next year is sort of 200 basis points higher than the 17% to 18% EBITDA margin range, is it fair to assume that that's not sort of a terminal end state point, but the business if revenue continues to grow from there would generate some operating leverage? How should we think about that?",
+        "KG":"['gross margin', 'operating margin', 'operating income', 'expense ratio', 'adjusted ebitda', 'administrative expenses', 'common stock', 'gross profit', 'ebitda margin', 'gross profit margin', 'profit margin', 'ebit margin', 'contribution margin', 'operating profit']",
+        "Answer":"Yes. We tried to, the way we thought about it was basically to say we're continuing to make investments. Obviously, we've been doing it now since the pandemic -- year, it's been a year now, we had a playbook. And so the way we thought about was OK, the company is $2 billion or so, what would we want to target as an ongoing EBITDA margin and that's where we're kind of guiding to 17% to 18%. We feel pretty comfortable with that now. Yes, there absolutely could be upside to that and that upside could come from a few different pathways. One could come from the Digital business, but that may not be in this next fiscal year, that may be the year after actually. The other place that could come from is the Executive Search and Professional Search businesses. For example, outside the United States. That's a very clear pathway as well. So yes it's possible, but we're obviously trying to balance between our clients, our colleagues and shareholders. And so that's what we're targeting for the EBITDA margin for the next few quarters.",
+        "Answer(len)":186,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI appreciate that. I had a follow-up question about the profitability. If next year is sort of 200 basis points higher than the 17% to 18% EBITDA margin range, is it fair to assume that that's not sort of a terminal end state point, but the business if revenue continues to grow from there would generate some operating leverage? How should we think about that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. Yes, you can expect that the 200 basis point increase in our EBITDA margin is not the end state for profitability. If revenue continues to grow, we expect to generate some operating leverage. This is because as revenue increases, we can spread our fixed costs over a larger revenue base, leading to improved margins. Additionally, we are continuously looking for ways to optimize our operations and improve efficiency, which can further contribute to margin expansion. Therefore, it is reasonable to assume that our profitability can further improve as our revenue continues to grow.",
+        "Response Without KG(len)":98,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI appreciate that. I had a follow-up question about the profitability. If next year is sort of 200 basis points higher than the 17% to 18% EBITDA margin range, is it fair to assume that that's not sort of a terminal end state point, but the business if revenue continues to grow from there would generate some operating leverage? How should we think about that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'operating margin', 'operating income', 'expense ratio', 'adjusted ebitda', 'administrative expenses', 'common stock', 'gross profit', 'ebitda margin', 'gross profit margin', 'profit margin', 'ebit margin', 'contribution margin', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Next year, we expect to attain an EBITDA margin range of 200 basis points higher than the 17% to 18%. This points to an optimistic trajectory but not a terminal end state.\n\nAs our revenue continues to expand, the business will reap the benefits of operating leverage. This means that our fixed costs will be spread across a larger revenue base, resulting in improved profit margins and a stronger bottom line.",
+        "Response With KG(len)":71,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

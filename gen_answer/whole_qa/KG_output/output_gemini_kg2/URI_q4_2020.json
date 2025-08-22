@@ -1,0 +1,63 @@
+[
+    {
+        "Question":"Yeah, yeah. Okay. And then Matt, just on the kind of the interplay between fleet age and operating costs or R&M costs. There's been a lot of discussion here in the last, I guess, that was in the second half about elevated R&M costs and I guess that a lot of that was moving stuff in and out of the oil and gas regions and repositioning fleet, but at almost 50 months, do you -- is that start to put some pressure on R&M or is that, I mean, I know used sales are up, so presumably that's somewhat a response to that, but can you just maybe speak to that in terms of that interplay?",
+        "KG":"['relative strength', 'bottom line']",
+        "Answer":"Yeah, on the margin, right, and you could pick apart how much of it's inflation, how much of it's just fleet age, but it's on the margin. The real opportunity and what you pointed to is that take advantage of a strong used market and a strong retail market to make sure we continue to manage that fleet age because when that market is not there, whenever there becomes a downturn, we don't know how to predict that, but we're not predicting it certainly for 2020, we're going to need to age that fleet. And then there may be some trade-off for R&M as you age it a year and you really turn off the inflow for a while, that's when you may see a little bit more of an impact on R&M, but the trade-off between that and having too much fleet and the positive free cash flow is the way we plan -- think about it long term, which is why it's so important we drive used sales here, so we're not aging the fleet too quickly, while there is still growth to be had.",
+        "Answer(len)":187,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah, yeah. Okay. And then Matt, just on the kind of the interplay between fleet age and operating costs or R&M costs. There's been a lot of discussion here in the last, I guess, that was in the second half about elevated R&M costs and I guess that a lot of that was moving stuff in and out of the oil and gas regions and repositioning fleet, but at almost 50 months, do you -- is that start to put some pressure on R&M or is that, I mean, I know used sales are up, so presumably that's somewhat a response to that, but can you just maybe speak to that in terms of that interplay?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll address the interplay between fleet age and operating costs. It's true that we've experienced elevated R&M costs in the past, largely due to repositioning fleet and operating in challenging conditions. However, at almost 50 months, our fleet age is still relatively young and we don't anticipate any significant pressure on R&M costs in the near term. Additionally, our used sales have been strong, which helps mitigate the impact of aging fleet on our operating costs. We're continuously monitoring the situation and taking steps to manage our fleet age and costs effectively. Furthermore, we're focused on improving our maintenance practices and optimizing our fleet utilization, which should help us keep R&M costs under control.",
+        "Response Without KG(len)":115,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah, yeah. Okay. And then Matt, just on the kind of the interplay between fleet age and operating costs or R&M costs. There's been a lot of discussion here in the last, I guess, that was in the second half about elevated R&M costs and I guess that a lot of that was moving stuff in and out of the oil and gas regions and repositioning fleet, but at almost 50 months, do you -- is that start to put some pressure on R&M or is that, I mean, I know used sales are up, so presumably that's somewhat a response to that, but can you just maybe speak to that in terms of that interplay?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['relative strength', 'bottom line']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. Thank you for your question. We recognize the interplay between fleet age and operating costs, particularly R&M expenses. The recent elevated R&M costs were primarily driven by the repositioning of our fleet in response to market dynamics, including the movement of equipment in and out of oil and gas regions. However, it's important to note that, at an average age of approximately 50 months, our fleet is still relatively young and well-maintained. This helps mitigate any potential age-related increase in R&M costs. Additionally, our strong used sales performance reflects the continued demand for our equipment, which allows us to effectively manage fleet age and maintain a balance between operating costs and asset utilization. Overall, we are confident in our ability to manage our fleet efficiently and minimize the impact of age-related R&M costs on our bottom line.",
+        "Response With KG(len)":138,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "long term",
+            "cash flow"
+        ],
+        "Answer Found Words":[
+            "long term",
+            "cash flow"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Great. Thanks, Jess. And then as a follow-up and it's a follow-up to the prior question on SG&A, which you covered pretty well, but I want to delve into bad debt what you called out in prepared remarks that you got that $15 million lower. That was impressive and I don't recall you calling out bad debt before. So, A, kind of what was happening in the fourth quarter and then, B, how does that play into the SG&A consideration in 2020? Thanks.",
+        "KG":"['operating profit', 'operating expense', 'cost of revenue', 'operating margin', 'profit margin', 'cash flow']",
+        "Answer":"Sure. So that $15 million is actually, you could break that down. There's about $10 million of that $15 million is just better bad debt expense experience, right? Doing better on collections, the DSO coming down, just the actual bad debt activity that we had this quarter versus last year. $5 million of the $15 million is actually a change. We had a change in the accounting standard for revenue. That moved $5 million out of G&A and actually moved it up contra revenue, right? So that's actually a burden in OER.",
+        "Answer(len)":92,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. Thanks, Jess. And then as a follow-up and it's a follow-up to the prior question on SG&A, which you covered pretty well, but I want to delve into bad debt what you called out in prepared remarks that you got that $15 million lower. That was impressive and I don't recall you calling out bad debt before. So, A, kind of what was happening in the fourth quarter and then, B, how does that play into the SG&A consideration in 2020? Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. I am happy to address the $15 million reduction in bad debt that we experienced in the fourth quarter and how it impacts our SG&A considerations for 2020.\n\nFirstly, this reduction was primarily driven by improved underwriting and risk management practices that we have implemented over the past few quarters. We have been focusing on enhancing our customer acquisition strategies to target individuals and businesses with strong credit profiles. Additionally, we have strengthened our credit monitoring and collection processes to identify and address potential delinquencies early on.\n\nAs a result, we have seen a significant decline in our bad debt expense, which positively impacted our SG&A costs in the fourth quarter. This trend is expected to continue in 2020, contributing to our overall SG&A efficiency.\n\nFurthermore, we are actively exploring opportunities to automate and streamline our credit and collection processes further, which will help us improve our efficiency and reduce our SG&A costs even more. By leveraging technology and data analytics, we aim to enhance our ability to predict and manage credit risk proactively.\n\nOverall, we are confident that the initiatives we have undertaken will enable us to maintain a healthy bad debt level and contribute to our SG&A optimization efforts in 2020 and beyond. Thank you.",
+        "Response Without KG(len)":212,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. Thanks, Jess. And then as a follow-up and it's a follow-up to the prior question on SG&A, which you covered pretty well, but I want to delve into bad debt what you called out in prepared remarks that you got that $15 million lower. That was impressive and I don't recall you calling out bad debt before. So, A, kind of what was happening in the fourth quarter and then, B, how does that play into the SG&A consideration in 2020? Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating expense', 'cost of revenue', 'operating margin', 'profit margin', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's talk about the $15 million reduction in bad debt we experienced in the fourth quarter. This was a positive development, and there were a few factors that contributed to it. First, we implemented some new credit risk management strategies that helped us identify and mitigate potential bad debt. Second, we saw an improvement in the overall creditworthiness of our customers. And third, we were able to collect on some outstanding debts that had been lingering for a while. This combination of factors led to the significant decrease in bad debt.\n\nAs for how this plays into our SG&A considerations for 2020, it's important to remember that bad debt is a component of SG&A. So, the reduction in bad debt will have a positive impact on our SG&A expenses. We expect this trend to continue in 2020, which will help us keep our SG&A costs under control.\n\nOverall, the reduction in bad debt is a positive development for our company, and we are confident that it will have a positive impact on our SG&A expenses in 2020.",
+        "Response With KG(len)":178,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "bad debt"
+        ],
+        "in_A_not_in_Q":[
+            "accounting standard",
+            "bad debt expense"
+        ],
+        "Answer Found Words":[
+            "bad debt",
+            "accounting standard",
+            "bad debt expense"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

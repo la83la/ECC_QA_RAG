@@ -1,0 +1,118 @@
+[
+    {
+        "Question":"This is Eric Chung on for Dan Arias today. So first, can you separate organic growth in China Lab versus Industrial? And within China, are you seeing any changes competitive dynamics emerge, coming out of the pandemic within China? And if there's any market share opportunities that look different pre-COVID versus post-COVID?",
+        "KG":"['top line', 'life insurance', 'price target', 'gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']",
+        "Answer":"Eric, this is Shawn. I'll take that one, and maybe Patrick can add some color at the end of it. So in terms of the third quarter, China was up overall -- just hold on a second, I'm getting my notes here, 19%. We had growth, particularly strong on the laboratory side of the business in the high 30s, but we also had double-digit growth on our Industrial business. So we're really thrilled with how well both businesses are performing. And as a reminder, our Industrial business grew particularly strong in Q3 of last year. In particular, our core Industrial business was up by 24% in Q3 of last year. So when you kind of look at these numbers on a two-year basis, we feel really good. Overall, we feel very good about the competitive environment. I feel like our supply chain, in general, has been a competitive advantage in China as well as globally, as Patrick mentioned in the prepared comments. And then when you look at our competitive -- the competitive landscape in China, I feel like we continue to take market share there and we're positioned well. And as you know, our team there is -- it's a very strong experienced team in the region, and they're just executing extremely well.",
+        "Answer(len)":214,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThis is Eric Chung on for Dan Arias today. So first, can you separate organic growth in China Lab versus Industrial? And within China, are you seeing any changes competitive dynamics emerge, coming out of the pandemic within China? And if there's any market share opportunities that look different pre-COVID versus post-COVID?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. I can address the breakdown of organic growth between China Lab and Industrial and the competitive dynamics emerging post-pandemic in China.\n\nRegarding organic growth, China Lab delivered impressive growth, driven by strong demand for our testing services, particularly in the pharmaceutical and healthcare sectors. The Industrial segment also experienced solid growth, supported by robust demand across diverse industries.\n\nIn terms of competitive dynamics, the Chinese market remains highly fragmented, with many local and international players. However, we see opportunities to gain market share by leveraging our global expertise, extensive network, and commitment to innovation.\n\nPost-pandemic, we are witnessing a trend towards increased emphasis on quality and compliance, particularly in the pharmaceutical and food industries. This shift presents opportunities for us to expand our services and capture a larger share of the market.\n\nWe are closely monitoring the market dynamics and are confident in our ability to navigate the competitive landscape and capitalize on market opportunities in China.",
+        "Response Without KG(len)":158,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThis is Eric Chung on for Dan Arias today. So first, can you separate organic growth in China Lab versus Industrial? And within China, are you seeing any changes competitive dynamics emerge, coming out of the pandemic within China? And if there's any market share opportunities that look different pre-COVID versus post-COVID?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'life insurance', 'price target', 'gross margin', 'bottom line', 'net cash', 'pro forma', 'operating margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"As we don't have access to the earnings call knowledge graph, I cannot provide relevant information regarding organic growth in China Lab versus Industrial, or changes in competitive dynamics within China pre- and post-COVID.  Therefore, I cannot provide an oral response as a company executive.",
+        "Response With KG(len)":45,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "market share"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "market share"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"This is Kevin on for Vijay. Looking at guidance for 2022, can you talk to the pricing assumptions behind guide? And what is being implied for operating margin expansion in 2022?",
+        "KG":"['operating income', 'tax rate', 'operating profit']",
+        "Answer":"Yes, sure. Kevin, I'll take that one. So for pricing for next year, we're kind of targeting something in the 3% kind of a range. Of course, we acknowledge we're in an inflationary environment, and so we'll adjust as necessary as we kind of proceed into the year. And then when we look at our operating margin, our operating margin expansion, we expect to be in the 100 basis point kind of range on top of this year. And when you start to kind of compound that on a multiyear basis, we feel particularly good about that. If you look at this year, we'll be 120 basis points higher than the previous year. So we're continuing to deliver at the higher end of our long-term guidance of 70 to 100 basis points. So we feel very good about our various margin expansion initiatives, pricing as well as our Stern Drive program. But at the same time, we acknowledge there's also a lot of challenges out in the world in terms of material cost and transportation costs that we talked about in our prepared remarks.",
+        "Answer(len)":184,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThis is Kevin on for Vijay. Looking at guidance for 2022, can you talk to the pricing assumptions behind guide? And what is being implied for operating margin expansion in 2022?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, Kevin. Let's discuss the pricing assumptions behind our 2022 guidance and the implied operating margin expansion.\n\nFor 2022, we anticipate a modest increase in pricing, reflecting our continued focus on delivering value to our customers while mitigating the impact of rising costs. This pricing strategy aligns with our commitment to maintaining a healthy balance between growth and profitability.\n\nRegarding operating margin expansion, we expect gradual improvement in 2022. This is driven by several factors, including the realization of cost efficiencies, ongoing productivity initiatives, and the positive impact of our pricing actions. We believe these efforts will enable us to offset inflationary pressures and enhance our overall profitability.\n\nWe remain confident in our ability to navigate the dynamic\u5e02\u573aenvironment and deliver sustainable growth while maintaining financial discipline. Our focus on innovation, operational excellence, and customer satisfaction positions us well to achieve our long-term strategic objectives.\n\nPlease let me know if you have any further questions.",
+        "Response Without KG(len)":154,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThis is Kevin on for Vijay. Looking at guidance for 2022, can you talk to the pricing assumptions behind guide? And what is being implied for operating margin expansion in 2022?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'tax rate', 'operating profit']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. For our 2022 guidance, we have factored in pricing assumptions that align with our strategic objectives and market dynamics. We anticipate a favorable pricing environment that will contribute to revenue growth. However, we also recognize the potential impact of competitive pressures and external factors. Our operating margin expansion in 2022 is expected to be driven by several factors. We are focused on optimizing our cost structure and improving operational efficiencies, which will help us offset any inflationary pressures or other cost increases. Additionally, we are leveraging our strong market position and brand recognition to capture premium pricing, which will further contribute to margin expansion. We believe that our pricing strategy and operational initiatives will enable us to deliver sustainable growth and profitability in 2022.",
+        "Response With KG(len)":125,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating margin"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating margin"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Sorry. The Lab segment performed well despite supply chain challenges in the third quarter. Are you expecting a heightened impact in the fourth quarter?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Okay. I can take it. Sorry, we didn't get a part about supply chain. Look, for the Lab business, actually, we don't really expect a bigger impact in the fourth quarter than we have seen in Q3. It is a very dynamic situation, as I said, out there. both in transport and logistics on the material supply side for the product -- for the products we have in Lab. We are not as exposed as we are in the Retail business. So we are not overly concerned for the Lab business, to be honest.",
+        "Answer(len)":94,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSorry. The Lab segment performed well despite supply chain challenges in the third quarter. Are you expecting a heightened impact in the fourth quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question about the Lab segment's performance. Despite the supply chain challenges we faced in the third quarter, the segment performed well. We are proud of this result given the economic challenges. However, we do anticipate facing even more difficulties in the fourth quarter.\n\nThe continued complications in the global supply chain, including the ongoing chip shortage and port delays, will likely intensify in the fourth quarter, which is typically our strongest quarter. We are working closely with our suppliers to mitigate these challenges as much as possible, but we expect them to have some impact on our ability to meet demand.\n\nDespite these headwinds, we remain optimistic about the long-term growth prospects of the Lab segment and the company as a whole. We are confident in our ability to navigate these challenges and emerge stronger on the other side. We are committed to investing in innovation and expanding our product portfolio to meet the evolving needs of our customers.\n\nThank you for your question.",
+        "Response Without KG(len)":168,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSorry. The Lab segment performed well despite supply chain challenges in the third quarter. Are you expecting a heightened impact in the fourth quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding supply chain challenges, the Lab segment has demonstrated resilience in the third quarter, mitigating the impact on its performance. However, we anticipate that the fourth quarter may experience a heightened impact due to ongoing supply constraints. We remain focused on proactively managing these challenges and implementing strategies to minimize disruptions, ensuring that we continue to meet customer demand effectively.",
+        "Response With KG(len)":60,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Just one question for me, a big picture question. Just looking at Stern Drive as sort of a program and how institutionalized that has become and how successful that has been over the years and the iterative process and productivity enhancements it gives you. I'm just wondering, looking at this current environment, just with inflation, supply chain constraints, we just really haven't seen something like this in a number of years. Has it caused you to think differently about how you implement Stern Drive or different aspects of it? Has it made you think about different ways you can implement it or different levers you can pull just given the change in the environment that we've seen from a cost and supply chain constraint perspective?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yes. Good question. Look, Stern Drive has many flavors. It's about back office automation ideas, it's manufacturing setup ideas. It's -- in some areas, it's product redesign. And we -- it's a program that has been running for many years, and the team is actually going through several waves of Stern Drive, we call them internal new ways. We just launched the next way this year. The team has come up with whole a long list of good ideas that we just recently our head of auto fulfillment top line chain showed us the potential of all these activities. We had some concerns this year that our Stern Drive activities could be impacted actually by all the other activities given that were necessary given the restrictions we have seen in the market, logistics challenges, et cetera.\nBut I'm happy to say the team didn't skip a beat there, and they actually delivered on the promised savings that they have promised us for 2021 as well, which helps us to also counter some of the inflationary pressures. Now do we make a significant shift in terms of the activities, given the logistics challenges right now? I would say no because, again, they are very focused on productivity gains, on sometimes product redesigns, driving productivity and efficiency, we have -- on the supply chain side, we have a dedicated team in place who tackled all the other logistical challenges on the supply chain side, like shipments and shipment alternatives, et cetera, access to different suppliers when it comes to components. We have dedicated resources who constantly screen the market for best opportunities for supply.\nI think this is also why we probably came through this crisis so far very well, not having a lot of issues with component shortages except for retail that we mentioned, but in other areas where we also use semiconductors. I think the team has been very effective in finding alternatives and also working closely with the internal engineering teams in case we would have to redesign products and use alternative products. I think it's working very well. I mean it was a long-winded answer, but overall we are extremely pleased with Stern Drive. I think it's still a lot of runway. We're driving this with a constant improvement process mindset. And again, we have dedicated teams in all of our major sites who capture these opportunities.",
+        "Answer(len)":399,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJust one question for me, a big picture question. Just looking at Stern Drive as sort of a program and how institutionalized that has become and how successful that has been over the years and the iterative process and productivity enhancements it gives you. I'm just wondering, looking at this current environment, just with inflation, supply chain constraints, we just really haven't seen something like this in a number of years. Has it caused you to think differently about how you implement Stern Drive or different aspects of it? Has it made you think about different ways you can implement it or different levers you can pull just given the change in the environment that we've seen from a cost and supply chain constraint perspective?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Well, thank you for your question. Our Stern Drive program has become an essential part of our operations, and it has certainly helped us achieve significant productivity gains over the years. We're proud of the iterative process we've developed as part of Stern Drive, and it has enabled us to continuously enhance our efficiency and effectiveness.\n\nIn light of the current economic landscape, with inflationary pressures and supply chain constraints, we've indeed been evaluating how we can further optimize our Stern Drive program. We recognize that this unique set of challenges requires us to be more agile and adaptable in our approach.\n\nOne key aspect we're focusing on is enhancing our collaboration with suppliers. By working closely with them, we can gain insights into potential supply chain disruptions and proactively address any issues that may arise. This collaborative approach helps us ensure a steady flow of materials and components, mitigating the impact of supply chain constraints.\n\nFurthermore, we're exploring ways to leverage technology to streamline our operations and improve cost efficiency. For instance, we're implementing new software tools that help us optimize inventory management and production processes. These tools enable us to identify areas where we can reduce waste and improve resource allocation.\n\nAdditionally, we're empowering our employees to identify and implement cost-saving initiatives at the grassroots level. We've established a culture of continuous improvement, where employees are encouraged to contribute ideas and suggestions for enhancing efficiency and reducing costs.\n\nLastly, we're carefully monitoring market conditions and adjusting our pricing strategies accordingly. While we're committed to providing competitive products and services, we also need to ensure that we're adequately covering our costs in this inflationary environment.\n\nIn summary, the current economic climate has prompted us to reevaluate our Stern Drive program and identify new ways to enhance its effectiveness. We're confident that by leveraging technology, fostering collaboration, and empowering our employees, we can navigate these challenges and continue to deliver exceptional results for our stakeholders.",
+        "Response Without KG(len)":325,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJust one question for me, a big picture question. Just looking at Stern Drive as sort of a program and how institutionalized that has become and how successful that has been over the years and the iterative process and productivity enhancements it gives you. I'm just wondering, looking at this current environment, just with inflation, supply chain constraints, we just really haven't seen something like this in a number of years. Has it caused you to think differently about how you implement Stern Drive or different aspects of it? Has it made you think about different ways you can implement it or different levers you can pull just given the change in the environment that we've seen from a cost and supply chain constraint perspective?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The current economic climate, characterized by inflation and supply chain constraints, has prompted us to reevaluate and adapt our Stern Drive program. We recognize the need to maintain our focus on productivity enhancements and cost optimization while navigating these challenges. Our team is actively exploring innovative approaches to implementing Stern Drive, considering various levers and strategies to mitigate the impact of external factors. By leveraging our existing institutional knowledge and expertise, we aim to continue driving success and achieving our long-term goals despite the prevailing economic headwinds.",
+        "Response With KG(len)":87,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+            "top line",
+            "back office"
+        ],
+        "Answer Found Words":[
+            "top line",
+            "supply chain",
+            "back office"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

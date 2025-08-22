@@ -1,0 +1,31 @@
+[
+    {
+        "Question":"Understood, and good to hear from you Rich. Just as a follow-up, maybe one for Marshall. If you could just talk about the financing of the transaction and different options that you've kicked around. One might say you're just 2.7 times net debt post close. You've got $200 million of synergies on the comp, why not use more debt in the deal?\nAnd then secondly, your debt pay down implies about $1 billion of cash generation over the next 12 months or so. Are there one timers in there like a high change or anything like that, or is that an accurate reflection of the combined entities normalized cash flow? Thank you.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'balance sheet', 'credit rating']",
+        "Answer":"Yeah, Adam. So from a pro forma basis, we do feel pretty confident about cash flow generation. One-time cost, we think will be around, we'll call it 1 times to 1.25 times just in terms of the synergies gained. And then, yeah, we did look at the optionality of how best to structure from a capital perspective and felt like the term loan combination with the unsecured bonds and then having the dry powder made the most sense for us. We expect to have 4.5 of liquidity ready and available to us and felt comfortable that the 2.7 times leverage at close being well below 3 times was a good place to start with confidence to get below or at 2 times within 12 months.",
+        "Answer(len)":125,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nUnderstood, and good to hear from you Rich. Just as a follow-up, maybe one for Marshall. If you could just talk about the financing of the transaction and different options that you've kicked around. One might say you're just 2.7 times net debt post close. You've got $200 million of synergies on the comp, why not use more debt in the deal?\nAnd then secondly, your debt pay down implies about $1 billion of cash generation over the next 12 months or so. Are there one timers in there like a high change or anything like that, or is that an accurate reflection of the combined entities normalized cash flow? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your questions, Rich. Let me first address the transaction's financials. We have considered various options for funding the transaction, including utilizing more debt. However, we believe that the current capital structure strikes a balance between maximizing shareholder returns while preserving financial stability. The 2.7 times net debt ratio post-closing is in line with our target leverage ratio.\n\nSecondly, the cash generation of approximately $1 billion over the next 12 months includes synergies from the transaction. While there might be some one-time items, such as transaction costs or restructuring charges, these are expected to be relatively small and should not materially impact the normalized cash flow of the combined entity.\n\nOur focus remains on integrating the businesses successfully, realizing the expected synergies, and optimizing our cost structure. This disciplined approach will enable us to enhance profitability and cash flow generation, allowing us to deleverage the balance sheet over time. Thank you for your questions.",
+        "Response Without KG(len)":156,
+        "Prompt With KG":"Below are the questions during the earnings call:\nUnderstood, and good to hear from you Rich. Just as a follow-up, maybe one for Marshall. If you could just talk about the financing of the transaction and different options that you've kicked around. One might say you're just 2.7 times net debt post close. You've got $200 million of synergies on the comp, why not use more debt in the deal?\nAnd then secondly, your debt pay down implies about $1 billion of cash generation over the next 12 months or so. Are there one timers in there like a high change or anything like that, or is that an accurate reflection of the combined entities normalized cash flow? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder', 'balance sheet', 'credit rating']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. For the financing of the transaction, we evaluated various options. While our net debt post-close is at a manageable 2.7 times, and we anticipate $200 million in cost synergies, we opted to minimize additional debt to preserve financial flexibility. This approach allows us to pursue strategic opportunities and navigate potential economic headwinds.\n\nRegarding our debt paydown plan, the implied $1 billion cash generation is a reflection of the combined entities' normalized cash flow. There are no significant one-time items, such as a high charge, impacting this projection. We are confident in our ability to generate robust cash flow and maintain a healthy financial position.",
+        "Response With KG(len)":105,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+            "pro forma"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "pro forma"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

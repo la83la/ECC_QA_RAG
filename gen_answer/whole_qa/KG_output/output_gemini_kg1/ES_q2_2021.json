@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Hey, good morning everyone. I mean I'll start by following up on that last question about the ratings agencies. I don't expect specific numbers, but I know there, the agency's concern is a regulatory risk, not exactly the balance sheet, but if they were to downgrade, how would that affect your plans for the mix of debt versus equity in the coming years?",
+        "KG":"['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']",
+        "Answer":"Well, so a lot of hypotheticals there, I mean it's, if that happen. I'd have to see what -- was there something in a regulatory decision, what the impact of that would be. So I'd say we don't have any plans at this stage to make any really adjustments in our approach to our capital structure and what we're looking to do in terms of our debt financings. As you know, we identified that we had $700 million of additional equity. Financing that, we had identified a couple of years ago. That is still out there that we plan to do over some longer-term period on a periodic ATM [Phonetic] or something basis and then we are issuing about $500 million -- about $100 million a year is a better way of saying it out of our dividend reinvestment plan. So we are continuing to do some dribbling out of equity. And then we're doing long-term financings, but don't have any specific changes that I would highlight at this stage of the capital structure.",
+        "Answer(len)":174,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good morning everyone. I mean I'll start by following up on that last question about the ratings agencies. I don't expect specific numbers, but I know there, the agency's concern is a regulatory risk, not exactly the balance sheet, but if they were to downgrade, how would that affect your plans for the mix of debt versus equity in the coming years?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that. While we cannot predict specific actions from rating agencies, we take their concerns seriously. We are committed to maintaining a strong balance sheet and managing regulatory risks effectively. In the event of a downgrade, we would carefully assess our capital structure and make adjustments to our debt and equity mix as needed. Our goal would be to maintain a healthy financial profile that supports our long-term growth and investment plans. We believe in maintaining a diversified funding strategy that includes both debt and equity, and we will continue to evaluate the optimal mix based on market conditions and our overall financial objectives.",
+        "Response Without KG(len)":107,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good morning everyone. I mean I'll start by following up on that last question about the ratings agencies. I don't expect specific numbers, but I know there, the agency's concern is a regulatory risk, not exactly the balance sheet, but if they were to downgrade, how would that affect your plans for the mix of debt versus equity in the coming years?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net interest income', 'price target', 'cash dividend', 'money market', 'wealth management', 'after-hours trading', 'investment grade', 'net debt', 'deferred revenue', 'dividend yield']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm not able to answer this question, as the provided knowledge graph does not contain any relevant information regarding the impact of potential credit rating agency downgrades on our plans for the mix of debt versus equity in the coming years.",
+        "Response With KG(len)":41,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "capital structure"
+        ],
+        "Answer Found Words":[
+            "capital structure"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,23 @@
+{
+  "VMW_q4_2021.txt": {
+    "0": {
+      "question": "Hi. This is Stewart [Phonetic] calling on behalf of Kirk. And thanks for taking the questions. I wanted to ask about VMware Cloud. So there's clearly great traction, given the prepared remarks on doubling revenue and workloads year-over-year on VMware Cloud and AWS, the strong established partnerships with all the hyperscale cloud vendors. When you think about your growth here, are VMware cloud customers actively expanding their presence on the platform or is the ARR growth more of a function of bringing on net new customers? And are you able to give any color on what portion you see as longer-term customers or partners versus how many of them you believe would potentially look to lift and shift or refactor workloads for the public cloud in the long run? Thank you.",
+      "answer": [
+        "Yeah. Let me start. The answer to the first part of your question is the workloads growth in -- on the VMware Cloud and AWS platform is coming from both the axis that you talked about. One is existing customers expanding and, in fact, expanding at a considerable rate after -- once they get used to the platform. And then, we are also acquiring new customers. Our partnership with AWS, both on the product side and on the go-to-market side is helping us greatly in this and the resell relationship is working very well.\nIn terms of the workloads themselves, we see both categories where workloads are being brought as is, as well as workloads that are being brought in for modernization. One of the great benefits and unique benefits of the VMware Cloud architecture is you can bring a workload in and you can refactor and run it on top of the Tanzu stack or even the OpenShift stack on top of VMware Cloud and have it connect to all the native cloud services. For example, if this was VMware Cloud and AWS, the workload running on VMware Cloud and AWS could use Aurora or Redshift or any of the other AWS services.\nSo this provides a great environment where customers can take their entire enterprise portfolio and bring it on to one platform. And none of this transformation happens overnight. So, for a significant period of time, they will always have a lot of workloads on-premise, a lot of workloads in the cloud. And now we can tie it all together with a common management and security layer. That really is the value proposition. And by the way, I use VMware Cloud and AWS, as an example, and that's our preferred partnership and our preferred platform. Of course, we can do the same thing with the other hyperscalers as well. And with the other hyperscalers, that business is in its infancy, but we are seeing very robust pipelines and a lot of excitement and a great working relationship there as well."
+      ],
+      "KG_terms": [
+        "long term"
+      ],
+      "question_terms": [
+        "long run"
+      ],
+      "answer_terms": [
+        "value proposition"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "value proposition"
+      ]
+    }
+  }
+}

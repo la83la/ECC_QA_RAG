@@ -1,0 +1,43 @@
+{
+  "MTN_q2_2022.txt": {
+    "0": {
+      "question": "OK, very helpful. And then as a follow-up, I mean, you put through a nice dividend increase this quarter, and you've talked -- you've given us your capital plan, which is, like you said, above your historical average. But we think you're still going to have to generate a lot of cash and have cash on the balance sheet. Any thoughts toward share repurchase, given where the stock has been?",
+      "answer": [
+        "Yeah. I mean, I think, as you noted, yeah, we feel very good about our balance sheet and our liquidity position. Very pleased that our board supported a significant increase in our dividend to $1.91, which, of course, was ahead of our pre-COVID levels. And with the success that we're having this year financially and in terms of the projections that we provided the cash flow, that we are going to generate the business that's just over two times net debt at this point.\nSo feeling quite good about that. I think we'll continue to really focus our capital allocation priorities where we have, right, in the past, which is reinvesting in the business, which of course we're taking a big step forward on today and both the operating side and capital side, continuing to pursue acquisitions that we think are -- we're going to do so on a targeted and selective basis, but certainly finding opportunities to continue to expand the network. And then yes, use the quarterly dividend, certainly, as our primary means of returning capital, but always looking at share repurchases as another vehicle. And we'll continue to assess that every quarter with the board and where market conditions set."
+      ],
+      "KG_terms": [
+        "price target",
+        "net interest income",
+        "operating profit",
+        "cash dividend",
+        "money market",
+        "wealth management",
+        "after-hours trading",
+        "investment grade",
+        "net debt",
+        "deferred revenue",
+        "dividend yield",
+        "equity market",
+        "gross margin",
+        "cash flow",
+        "forward contract"
+      ],
+      "question_terms": [
+        "balance sheet",
+        "share repurchase"
+      ],
+      "answer_terms": [
+        "cash flow",
+        "balance sheet",
+        "net debt"
+      ],
+      "in_A_in_Q": [
+        "balance sheet"
+      ],
+      "in_A_not_in_Q": [
+        "cash flow",
+        "net debt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"That's great summary. And then maybe for you William on a follow-up, the $300 million of free cash flow target for 2020 I was wondering if you give us some insights as to what kind of net -- what kind of working capital contribution you expect to help drive -- drive that free cash flow?",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"So, so I did say at least, right, I didn't say it $300 million, but, yeah, the working capital is helping us, but it's helping us just to stay in place in the sense that we expect to reduce our DSO by about five days during this coming year, which will offset most of the increase in revenue that we expect to see in 2020.\nSo from the working capital, you're not seeing, what you're seeing -- the biggest increases really are from the reduction in capex, which is quite significant, and the second one is the $45 million or so. So we expect to have higher EBITDA in 2020 than in 2019. And of that, higher EBITDA, $45 million reduction in amortizing revenue, so that just goes straight down to the -- to the free cash flow.\nSo those two numbers are pretty significant, if you add them up.",
+        "Answer(len)":150,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThat's great summary. And then maybe for you William on a follow-up, the $300 million of free cash flow target for 2020 I was wondering if you give us some insights as to what kind of net -- what kind of working capital contribution you expect to help drive -- drive that free cash flow?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. For 2020, we project a working capital contribution in the region of $100 million, driven predominantly by enhanced inventory management and optimized supply chain processes. This strategic focus, combined with our ongoing commitment to operational efficiency, will play a pivotal role in achieving our target of $300 million in free cash flow for the year.",
+        "Response Without KG(len)":56,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThat's great summary. And then maybe for you William on a follow-up, the $300 million of free cash flow target for 2020 I was wondering if you give us some insights as to what kind of net -- what kind of working capital contribution you expect to help drive -- drive that free cash flow?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for the question. In terms of the working capital contribution to our $300 million free cash flow target for 2020, we expect to see a positive impact from several factors. Firstly, we anticipate an improvement in our inventory management, resulting in a reduction in working capital tied up in inventory. Secondly, we are implementing initiatives to optimize our accounts receivable collection process, which should lead to a decrease in days sales outstanding and a corresponding increase in cash flow. Additionally, we are working to improve our accounts payable terms, which should result in a longer payment cycle and further contribute to our free cash flow. Overall, we are confident that these initiatives will help us achieve our target and drive long-term financial success.",
+        "Response With KG(len)":125,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cash flow"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "cash flow"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

@@ -1,0 +1,146 @@
+[
+    {
+        "Question":"I was hoping you could frame run rate demand versus pre-pandemic levels a bit more. Total 4Q sales were up a little over 6% versus fiscal '19, although, I suspect supply chain constraints may be masking some underlying strength beyond that level. Can you offer a little more color on backlog, order rates or any other metrics we should keep in mind versus pre-pandemic rate?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Yeah. This is Tod. So if you take a look at our backlog, our backlog is obviously very high, higher than, frankly, we would like to see it. And it really reflects the difficulties across the supply chain, primarily a US-based story. It's very difficult right now to get steel and European-based products. And so given the guide that we have, we have baked that consideration in.\nAdditionally, we are really under pressure now to get employees hired in the United States in order to be able to build off the backlog. That said, other parts of the world are really uneven as a result of COVID. And so what we have tried to do is recognize and embrace those difficulties and we have put that into our guidance.",
+        "Answer(len)":129,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI was hoping you could frame run rate demand versus pre-pandemic levels a bit more. Total 4Q sales were up a little over 6% versus fiscal '19, although, I suspect supply chain constraints may be masking some underlying strength beyond that level. Can you offer a little more color on backlog, order rates or any other metrics we should keep in mind versus pre-pandemic rate?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let me shed some light on the demand dynamics we're witnessing in the context of pre-pandemic levels:\n\nFirstly, our total sales for Q4 did indeed show a commendable growth of over 6% compared to fiscal 2019. However, it's important to acknowledge that supply chain constraints might have influenced this outcome to some extent. These constraints have certainly impacted our ability to fully meet the underlying demand.\n\nNow, let's delve into some auxiliary metrics to provide a more comprehensive picture:\n\n1. Backlog: Our backlog has been consistently growing over the last several quarters, reflecting a solid order book. In fact, it currently stands at a record high. This indicates that demand continues to outpace supply, and customers are willing to wait for our products.\n\n2. Order Rates: Our order rates have remained robust, demonstrating sustained customer demand. Even as we navigate supply chain challenges, we're encouraged by the steady flow of orders across our product lines.\n\n3. Market Share: Our market share has also witnessed a commendable increase, indicating that we're gaining traction and resonating with customers despite the competitive landscape.\n\nThese metrics collectively paint a picture of underlying demand that extends beyond the pre-pandemic levels. We're confident that once we overcome the supply chain hurdles, our sales performance will further reflect this latent demand.\n\nMoving forward, we're actively working on mitigating supply chain disruptions and ramping up production to meet this pent-up demand. We're optimistic that as these constraints gradually ease, our revenue growth will accelerate, propelling us towards even greater success.",
+        "Response Without KG(len)":253,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI was hoping you could frame run rate demand versus pre-pandemic levels a bit more. Total 4Q sales were up a little over 6% versus fiscal '19, although, I suspect supply chain constraints may be masking some underlying strength beyond that level. Can you offer a little more color on backlog, order rates or any other metrics we should keep in mind versus pre-pandemic rate?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I do not have access to real-time information or specific company data, therefore, I am unable to address your query regarding run rate demand and pre-pandemic levels based on the earnings call questions provided. I lack the context and financial insights necessary to provide an oral response.",
+        "Response With KG(len)":47,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Helpful color. And in terms of your guide, top line dynamics certainly makes sense, particularly first versus second half in Engine and we'll see how the next couple of quarters shake out overall. Is there any more detail you can offer on segment margin outlook and how understood price cost, headwinds and some potentially unique mix impacts are likely to flow through from here [Phonetic]?",
+        "KG":"['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']",
+        "Answer":"Yeah. Hey, Bryan. Good morning. It's Scott here. So -- I mean, we were obviously pleased with the margin performance of both segments this year. We had good volume growth and good pricing and good leverage. And next year, we see headwinds for both segments. As Tod mentioned, supply chain is pretty stressed and obviously raw material pricing is way up. And so we said in my script that we have an 8% to 10% increase in typical commodity cost representing 300 basis points of operating margin headwind that we need to offset.\nAnd so we're focused on driving pricing in both segments to counter that. We've done some already and we have some to go. We said our gross margins would be flat to just slightly down. So we're expecting to pull both -- pull that 300 basis points back through our own actions that we're focused on, which again is really price-driven and then volume leverage. So I think both segments are equally challenged in terms of commodities and raw material pricing. And the guide overall is expecting another year of operating margin growth that comes from relatively flat gross margin and then leverage on the operating expenses to allow us to drive on an operating margin improvement from 10 basis points to 70 basis points, 80 basis points.",
+        "Answer(len)":221,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHelpful color. And in terms of your guide, top line dynamics certainly makes sense, particularly first versus second half in Engine and we'll see how the next couple of quarters shake out overall. Is there any more detail you can offer on segment margin outlook and how understood price cost, headwinds and some potentially unique mix impacts are likely to flow through from here [Phonetic]?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our segment margin outlook is impacted by several factors, including price-cost dynamics, unique mix impacts, and market conditions. We anticipate our price mix initiatives to help offset some of the increasing costs we're facing. We expect these factors to vary across segments, with Engine likely experiencing different dynamics compared to other segments.\n\nIn Engine, the transition to the next-generation platform could impact overall mix and potentially lead to some margin pressure. We'll continue to closely monitor these trends and take necessary actions to mitigate any potential impact.\n\nIn other segments, we're also focused on driving operational efficiencies to help manage costs and support margins. We'll continue to evaluate the competitive landscape and adjust our strategies as needed to maintain our leadership position and deliver value to our customers.",
+        "Response Without KG(len)":128,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHelpful color. And in terms of your guide, top line dynamics certainly makes sense, particularly first versus second half in Engine and we'll see how the next couple of quarters shake out overall. Is there any more detail you can offer on segment margin outlook and how understood price cost, headwinds and some potentially unique mix impacts are likely to flow through from here [Phonetic]?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'price target', 'net sales', 'tax benefit', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd like to provide more details on our segment margin outlook and how understood price cost headwinds and some potentially unique mix impacts are likely to flow through from here.\n\nFirst, let's look at the Engine segment. As you know, we had a strong first half, driven by organic sales growth and improved margins. However, we expect the second half to be more challenging due to rising input costs and a challenging mix. We're taking actions to mitigate these headwinds, including raising prices and implementing cost-saving measures. We believe that these actions will help us maintain our margins in the Engine segment over the long term.\n\nNext, let's discuss the Other segment. We continue to see strong growth in this segment, driven by increased demand for our services. However, we also expect to see some margin pressure in the second half due to higher operating expenses. We're investing in new capabilities and expanding our team to support our growth, which will weigh on margins in the near term.\n\nOverall, we expect our segment margins to be pressured in the second half of the year. However, we're confident that the actions we're taking will help us maintain our margins over the long term.",
+        "Response With KG(len)":203,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin",
+            "operating margin",
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "operating margin",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Good morning, everyone. I wanted to start off digging a bit further into gross margin, overall roughly flat, but there is a lot of moving pieces in there. You guys have added some capacity to remove some bottlenecks a couple of years ago, leveraging the ERP system was supposed to be lifting up gross margins and you're offset here obviously by significant cost inflation and whether the pricing is making up for that or not.\nSo I was hoping maybe -- you could maybe give us a little bit more color on the puts and takes there. What is the headwind from price cost to gross margins, just anymore color you can give us around the puts and takes in the gross margin line?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"Yeah. So certainly there is a fair amount going on in there, Nathan, as you noted. Again we -- the biggest impact is obviously the commodity cost increases, I'll say, 8% to 10%, which gives us a 300 basis point headwind that we have to offset, OK. And we're offsetting that with pricing and higher volume, which allows us to leverage our facilities. And so the way we see that year rolling out is what we have termed a bit of a bathtub curve. And so your first quarter will be down the most significant and that will be offset by improvements in the fourth quarter. Your second quarter will be down a bit and that will be offset by improvements in the third quarter.\nSo as we -- we layer in pricing and hopefully commodities begin to stabilize a bit, we're going to work our way out of this cycle and hopefully gross margins for the year will be flat to just slightly down. And so you can imagine, the first quarter being the toughest quarter and then things slowly start to improve whereby when you land in the fourth quarter, you're essentially offsetting the gross profit negativity from the first quarter to allow flat or slightly down margins for the whole year.\nSo, number one, commodity pricing that drives our raw material input costs up. There is also certainly some interest that we have in increasing our salaries, because demand is high for people and that's a headwind. We have our cost reduction improvements that our operations team is consistently operating on. We've had the capacity expansion that we talked about previously which allows us to operate more efficiently. We had increased volume which gives us better leverage and ability to leverage the overall fixed cost in the plants. So that's kind of all in the soup. And we expect this year to be flat to just slightly down in terms of gross margin with improving operating margin based on expense leverage.",
+        "Answer(len)":334,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, everyone. I wanted to start off digging a bit further into gross margin, overall roughly flat, but there is a lot of moving pieces in there. You guys have added some capacity to remove some bottlenecks a couple of years ago, leveraging the ERP system was supposed to be lifting up gross margins and you're offset here obviously by significant cost inflation and whether the pricing is making up for that or not.\nSo I was hoping maybe -- you could maybe give us a little bit more color on the puts and takes there. What is the headwind from price cost to gross margins, just anymore color you can give us around the puts and takes in the gross margin line?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's talk about gross margin. Overall, it was relatively flat, but there were several factors at play.\n\nFirstly, we added capacity to address bottlenecks a few years back, which has had a positive effect. Additionally, the ERP system implementation has been instrumental in enhancing efficiency, leading to improved gross margins as well.\n\nOn the flip side, we faced significant cost inflation, which has been partly offset by pricing adjustments, though not entirely. The headwind from price cost to gross margin was notable, pressuring our bottom line.\n\nWe are closely monitoring these dynamics and taking necessary steps to mitigate cost pressures while maintaining a competitive pricing strategy. Our focus remains on driving operational efficiency and delivering long-term value to our customers.",
+        "Response Without KG(len)":121,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, everyone. I wanted to start off digging a bit further into gross margin, overall roughly flat, but there is a lot of moving pieces in there. You guys have added some capacity to remove some bottlenecks a couple of years ago, leveraging the ERP system was supposed to be lifting up gross margins and you're offset here obviously by significant cost inflation and whether the pricing is making up for that or not.\nSo I was hoping maybe -- you could maybe give us a little bit more color on the puts and takes there. What is the headwind from price cost to gross margins, just anymore color you can give us around the puts and takes in the gross margin line?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. A couple of moving pieces indeed in gross margin this quarter. Let me break that down for you. We expanded our capacity a couple of years ago to eliminate bottlenecks, and we expected gross margins to increase from leveraging our new ERP system. However, there's been significant cost inflation that offset those gains. Pricing has helped make up for some of the difference but not completely. Overall, the headwind from price-cost to gross margins is still a challenge we're working to overcome.",
+        "Response With KG(len)":83,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Yeah. So I just want to make sure, first of all, that I understand what we're seeing about the 300 basis points, is that -- what's the time period that we're talking about there because we just finished the year at 34% gross margin? Is that to say that first quarter '22 is going to be around 31% and then we build from there?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"No, I don't -- I think we already had some things that are building. So clearly our first quarter would be less than 300 basis points. That's the total dollar impact of the raw materials cost. But we've been layering in price increases and we will have good volume growth in the first half because of the softer comps. So it will be less than 300 basis points and it'll be -- the highest in the first quarter and then a little bit less in the second quarter, but less than 300 basis points because we have some things that are already in place and we'll also be working on that in the first quarter.",
+        "Answer(len)":115,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYeah. So I just want to make sure, first of all, that I understand what we're seeing about the 300 basis points, is that -- what's the time period that we're talking about there because we just finished the year at 34% gross margin? Is that to say that first quarter '22 is going to be around 31% and then we build from there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. So, the 300-basis-point impact on gross margin that we're referring to is an annualized impact. It's not something that we expect to see in the first quarter of '22. We expect the impact to be more gradual throughout the year. The main driver of this impact is the rising costs of raw materials, particularly lumber. We're also seeing some inflationary pressures on labor and transportation. We're taking steps to mitigate these cost increases, but we believe that they will continue to be a headwind for us in the coming year.\n\nWe're confident that we can offset these cost increases with price increases and productivity improvements. We're also exploring new ways to reduce our costs, such as using more recycled materials and working with suppliers to find more cost-effective solutions. We believe that these efforts will help us maintain our strong gross margin profile over the long term.",
+        "Response Without KG(len)":148,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYeah. So I just want to make sure, first of all, that I understand what we're seeing about the 300 basis points, is that -- what's the time period that we're talking about there because we just finished the year at 34% gross margin? Is that to say that first quarter '22 is going to be around 31% and then we build from there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I am unable to answer your question as the provided context does not contain information on the 300 basis points gross margin. Hence, I cannot provide any inferences based on the terms you mentioned.",
+        "Response With KG(len)":35,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "raw materials"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"I see. So the 300 basis points is just the impact related to raw materials and you're already dealing with some significant -- I mean, what's the magnitude of -- how would you quantify what the headwind from raw materials was in the second half of '21-- say in your fiscal '21?",
+        "KG":"['gross margin']",
+        "Answer":"Yeah. Well, we had -- right, good question. So we had -- actually that's an interesting dynamic of last fiscal year is that we actually have raw materials favorability in the first half because things were -- really hadn't started to take off yet and so the impact that we've seen from a negative perspective are primarily related to the second half of the fiscal year and now those are layering into next year. So I think you had kind of analyzed properly.",
+        "Answer(len)":83,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nI see. So the 300 basis points is just the impact related to raw materials and you're already dealing with some significant -- I mean, what's the magnitude of -- how would you quantify what the headwind from raw materials was in the second half of '21-- say in your fiscal '21?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can address that.\n\nThe 300 basis points of margin pressure we experienced was indeed primarily driven by raw material cost increases. In the second half of fiscal 2021, the headwind from raw materials was significant, representing approximately 200 basis points of margin erosion. This increase in costs was largely due to global supply chain disruptions, rising commodity prices, and increased demand for certain materials.\n\nWe took various measures to mitigate the impact, such as optimizing our procurement strategies, implementing cost-saving initiatives, and passing on some of the cost increases to our customers through price adjustments. However, the magnitude of the raw material headwind was substantial and weighed on our margins in the second half of the year.\n\nLooking ahead, we expect raw material costs to remain elevated in the near term, but we are actively working to mitigate their impact through strategic sourcing, operational efficiencies, and ongoing price adjustments. We are confident that our efforts will help us navigate this challenging environment and maintain our long-term profitability.",
+        "Response Without KG(len)":169,
+        "Prompt With KG":"Below are the questions during the earnings call:\nI see. So the 300 basis points is just the impact related to raw materials and you're already dealing with some significant -- I mean, what's the magnitude of -- how would you quantify what the headwind from raw materials was in the second half of '21-- say in your fiscal '21?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"In the second half of 2021, our raw material costs had a significant impact on our business, resulting in a 300 basis point reduction in our overall profitability. This headwinds was largely due to the sharp increases seen in the prices of various commodities such as cotton, polyester, and dyes. In order to maintain our margins, we had to implement price increases while also finding ways to reduce costs. Fortunately, we were able to achieve some cost reductions through our procurement efforts and by working closely with our suppliers. As a result, we were able to mitigate the impact of higher raw material costs to some extent and maintain profitability.",
+        "Response With KG(len)":110,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw materials"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "raw materials"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

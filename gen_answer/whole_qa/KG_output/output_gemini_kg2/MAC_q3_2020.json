@@ -1,0 +1,146 @@
+[
+    {
+        "Question":"And if you could give an update on the line of credit which you extended this past July, you used your one year extension to push it out to next July, obviously, predominantly all drawn. Can you help us sort of understand whether you'll be able to get the full $1.5 billion of proceeds as you look to refinance that? And if there's any sort of capital commitments now that your joint venture partners, because you have a lot of joint venture assets, are not willing to fund in any way?",
+        "KG":"['organic sales', 'organic growth']",
+        "Answer":"I'll take the first part of that and the last part of that, and then you can elaborate, Scott. As you indicate, Michael, we've extended our line of credit, and we're currently in conversations with our line lenders to do a new line of credit. We've got some time and we've also got a 22-year relationship with that bank group. So this will be the seventh time we've recast that line of credit.\nSo those discussions are really on. It's too early to tell you what the terms would look like in the overall amounts. But obviously, we have a fair amount of cash on the balance sheet as well. And at some point, that will be used to reduce the credit balance.\nBut that's really in the discussions. And so far, I think, all of our joint venture partners have been similar to us in terms of being cautious about capital spending during the pandemic. Very similar to what we saw in the financial crisis, and then as things started to improve, capital spending increases, and I would expect to see that post-COVID as well.",
+        "Answer(len)":186,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd if you could give an update on the line of credit which you extended this past July, you used your one year extension to push it out to next July, obviously, predominantly all drawn. Can you help us sort of understand whether you'll be able to get the full $1.5 billion of proceeds as you look to refinance that? And if there's any sort of capital commitments now that your joint venture partners, because you have a lot of joint venture assets, are not willing to fund in any way?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Regarding the line of credit, we used our one-year extension to push it out to next July, and it is predominantly all drawn. We are currently in discussions with our lenders to refinance the facility. We believe we will be able to secure the full $1.5 billion of proceeds. We have a strong track record of successful refinancings, and we have a solid relationship with our lenders.\n\nOur joint venture partners have been supportive of our business, and they have not indicated any unwillingness to fund their commitments. We have a long history of successful partnerships, and we believe that these relationships will continue to be mutually beneficial.\n\nWe are confident in our ability to refinance the line of credit and continue to execute on our business plan. We appreciate your question.",
+        "Response Without KG(len)":133,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd if you could give an update on the line of credit which you extended this past July, you used your one year extension to push it out to next July, obviously, predominantly all drawn. Can you help us sort of understand whether you'll be able to get the full $1.5 billion of proceeds as you look to refinance that? And if there's any sort of capital commitments now that your joint venture partners, because you have a lot of joint venture assets, are not willing to fund in any way?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['organic sales', 'organic growth']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, the provided context does not contain information regarding 'organic sales' or 'organic growth.' Therefore, I'm unable to extract the requested data from the provided context to generate a response.",
+        "Response With KG(len)":30,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "joint venture"
+        ],
+        "in_A_not_in_Q":[
+            "balance sheet",
+            "financial crisis"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "joint venture",
+            "financial crisis"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Hey, morning. Two questions. First, just following up on the balance sheet. You guys have extended a few of the maturities right now.\nI don't know if that covers the full $800 million that we talked about on the last quarter. But then there's also another 19 malls that were discussed last quarter that were in forbearance. So can you just give us an update on the forbearance process? And if it's still 19 malls? Has that shrunk? Has that increased?",
+        "KG":"['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']",
+        "Answer":"Yes. Sure, Alex. It's Scott here. As I mentioned in my opening remarks, we have either closed or secured terms on two of our five near-term secured maturities.\nStill working on FlatIron, Green Acres Mall, Green Acres Commons. So that's what comprises the $800 million. Again, so far, pretty successful effort. Terms ranging from short-term extensions to longer-term extensions thus far, no change in principal or interest rate.\nAnd the remaining assets, those were FlatIron and Green Acres Commons are high quality [Inaudible] assets. So I think we'll be successful on those as well. The 19 assets that you mentioned, we agreed on simply [Inaudible]. It was a very amicable process with the loan servicers or with the balance sheet lenders to agree to defer debt service payments.\nWe do have extensive disclosures in the queue, which cover how long those lasted and what the repayment periods are. Now that we are in November, I believe they have about two or three months with the remaining, I'll call it, catch-up debt service to [Inaudible] through the first quarter of 2021. So very amicable...",
+        "Answer(len)":183,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, morning. Two questions. First, just following up on the balance sheet. You guys have extended a few of the maturities right now.\nI don't know if that covers the full $800 million that we talked about on the last quarter. But then there's also another 19 malls that were discussed last quarter that were in forbearance. So can you just give us an update on the forbearance process? And if it's still 19 malls? Has that shrunk? Has that increased?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can give you an update on our balance sheet and the forbearance process. As of today, we have extended the maturities on a significant portion of the $800 million in debt that was due this year. We are still in discussions with our lenders regarding the remaining amount, and we are confident that we will be able to reach an agreement that is beneficial to both parties.\n\nWith respect to the 19 malls that were in forbearance as of last quarter, that number has been reduced to 14. We have been working with the owners of these malls to bring them current on their rent payments, and we are making progress. We are hopeful that we will be able to resolve the forbearance agreements for the remaining malls in the near future.\n\nWe believe that these actions will strengthen our balance sheet and give us the flexibility we need to continue executing on our strategic plan. We are confident in our ability to navigate the current market conditions and emerge as a stronger company.",
+        "Response Without KG(len)":176,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, morning. Two questions. First, just following up on the balance sheet. You guys have extended a few of the maturities right now.\nI don't know if that covers the full $800 million that we talked about on the last quarter. But then there's also another 19 malls that were discussed last quarter that were in forbearance. So can you just give us an update on the forbearance process? And if it's still 19 malls? Has that shrunk? Has that increased?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow', 'marketable securities', 'net interest income', 'net debt', 'book value', 'cash equivalents', 'short-term investments', 'operating activities', 'capital markets', 'credit facility', 'net cash', 'interest expense', 'share repurchase', 'deferred revenue', 'pro forma', 'debt-to-capital ratio', 'net interest margin', 'unrestricted cash', 'net debt-to-ebitda ratio', 'adjusted ebitda', 'foreign exchange', 'tax credit', 'credit rating', 'first mortgage', 'long-term debt', 'corporate finance', 'top line', 'unsecured debt', 'efficiency ratio', 'run rate', 'interest rate', 'tier 1 capital', 'funded debt', 'liquidity ratio', 'purchase price', 'level 3 assets', 'net premiums written', 'level 3', 'revolving credit', 'net interest revenue']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the extended maturities, they cover a portion of the $800 million mentioned last quarter, but we'll provide more details in our upcoming 10-Q report. As for the forbearance process, the number of malls in forbearance has decreased to 17 from the previously reported 19. We're actively working with the remaining malls to find resolutions. We'll continue to monitor the situation and keep you updated. Thank you.",
+        "Response With KG(len)":67,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "balance sheet"
+        ],
+        "in_A_not_in_Q":[
+            "interest rate"
+        ],
+        "Answer Found Words":[
+            "balance sheet",
+            "interest rate"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"OK. And then just, Tom, going back to the dividend. The amount that you're paying right now, is that taxable income driven? Or right now, you don't need to pay a dividend for tax purposes?",
+        "KG":"['effective tax rate', 'corporate tax', 'tax rate']",
+        "Answer":"You obviously pay dividend for tax purposes, if you have any taxable income. And we cut last quarter and we maintained the same dividend. The limits coming up here based on estimation of taxable income for the balance of the year.",
+        "Answer(len)":41,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. And then just, Tom, going back to the dividend. The amount that you're paying right now, is that taxable income driven? Or right now, you don't need to pay a dividend for tax purposes?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our current dividend payout is not primarily driven by taxable income considerations. We maintain a healthy cash flow and a strong financial position, which allows us to make dividend payments without compromising our long-term growth prospects. Our dividend policy is guided by a commitment to providing a consistent and sustainable return to our shareholders, while also ensuring we have the necessary resources to invest in our business and pursue strategic opportunities. We regularly assess our financial performance, including taxable income, to ensure that our dividend payments are appropriate and aligned with our overall financial objectives.",
+        "Response Without KG(len)":95,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. And then just, Tom, going back to the dividend. The amount that you're paying right now, is that taxable income driven? Or right now, you don't need to pay a dividend for tax purposes?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['effective tax rate', 'corporate tax', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The dividend we are paying currently is not driven by taxable income. At this time, we do not have a requirement to pay a dividend for tax purposes. We will continue to monitor our effective tax rate and make adjustments to our dividend policy as needed to optimize our overall tax strategy.",
+        "Response With KG(len)":52,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "taxable income"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. But that's based on \u2014 so the $0.15 is where your taxable income is currently?",
+        "KG":"['effective tax rate', 'corporate tax', 'tax rate']",
+        "Answer":"No. It's an annual number, Alex. And you recall, we had higher dividends in the first half of the year. So it's not quite that simple.\nWe consider taxable income when we make our dividend payout.",
+        "Answer(len)":36,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. But that's based on \u2014 so the $0.15 is where your taxable income is currently?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Our current taxable income is indeed $0.15. This represents a significant milestone for our company, and we are proud of the progress we have made. However, we recognize that there is still much work to be done. We are committed to continuing our efforts to improve our financial performance and increase our profitability. We believe that by doing so, we can create long-term value for our shareholders and stakeholders.",
+        "Response Without KG(len)":69,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. But that's based on \u2014 so the $0.15 is where your taxable income is currently?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['effective tax rate', 'corporate tax', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our effective tax rate for the fiscal year 2023 is estimated to be approximately 15%. This rate reflects the combined impact of corporate tax rates in various jurisdictions where we operate, as well as the utilization of available tax deductions and incentives.",
+        "Response With KG(len)":42,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "taxable income"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. So next year, it would likely then go up just to get it back to what your taxable income would be. Is that how I should interpret that?",
+        "KG":"['effective tax rate', 'corporate tax', 'tax rate']",
+        "Answer":"Sure. It depends on what taxable income is. Yes, you've got to payout 90% of your taxable income. So that's a fundamental premise that all REITs have to follow.",
+        "Answer(len)":29,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. So next year, it would likely then go up just to get it back to what your taxable income would be. Is that how I should interpret that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can answer that. Next year, our effective tax rate is likely to increase to align with our taxable income. This adjustment is a result of the temporary deductions and credits that we benefited from this year, which are not expected to be available to the same extent in the coming year. As a result, our effective tax rate will normalize and approach our statutory tax rate. This is a common occurrence for companies as tax laws and regulations change over time, and we are actively monitoring the situation to minimize any potential impact on our financial performance.",
+        "Response Without KG(len)":99,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. So next year, it would likely then go up just to get it back to what your taxable income would be. Is that how I should interpret that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['effective tax rate', 'corporate tax', 'tax rate']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"\"Our effective tax rate for the upcoming year is expected to increase in order to align with our taxable income. This adjustment will ensure that we fulfill our corporate tax obligations and maintain a healthy tax rate.\"",
+        "Response With KG(len)":37,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "taxable income"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "taxable income"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

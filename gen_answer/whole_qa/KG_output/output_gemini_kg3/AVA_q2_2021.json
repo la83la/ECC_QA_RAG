@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Okay. And as I recall, in the past with the discussions coming out increasing capex and dealing with just system issues, my recollection is that the $400 million level approximately kind of triangulated with what you felt was an appropriate level of increase in cost to customers that balance things out.\nNow I'm wondering with increased capex here, whether to the extent that there might be -- that there's pressure there because that's a little counter to what I recall previous discussions over the last, say, 18, 24 months?",
+        "KG":"['credit facility', 'interest expense']",
+        "Answer":"Well, we've been at the $405 million level for many years. I don't know if it's eight or nine years. I don't remember the exact year we went up, but we've been at that level for a long time. So given that, we looked at it and said, \"We have more -- we just came out, as Dennis mentioned, with our new wildfire resiliency plan. That added some capital we need to spend over the next 10 years in that plan, and we have our -- we had our plan consistently for a long time.\nSo we decided -- and growth capital has gone up as we continue to add customers and we're joining the energy imbalance market as well. So there's a number of different needs outside of our regular capital need that we felt now was the time to continue to manage that and increase it slightly. Again, it's about a 10% increase that we felt was prudent, while still understanding that we do have to manage and work through the cost pressures and affordability to our customers.\nSo we didn't -- we've identified that if you look at our regulatory filings, over $500 million of projects we could spend money on every year. And as we have these new things added to that, we still try to maintain our capital at a prudent level, but felt now is the time to move up to the $445 million in the next few years.",
+        "Answer(len)":245,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And as I recall, in the past with the discussions coming out increasing capex and dealing with just system issues, my recollection is that the $400 million level approximately kind of triangulated with what you felt was an appropriate level of increase in cost to customers that balance things out.\nNow I'm wondering with increased capex here, whether to the extent that there might be -- that there's pressure there because that's a little counter to what I recall previous discussions over the last, say, 18, 24 months?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. It is true that in the past, we have aimed to keep customer cost increases in line with our capex increases, targeting a $400 million level. However, the current situation is somewhat different. The increased capex we are planning is largely driven by system upgrades and improvements, which are necessary to address growing demand and ensure the reliability of our services. While these investments may lead to some cost increases for customers, we believe they are essential to maintain the high quality of service that our customers expect. We are committed to balancing the need for these investments with the impact on customer costs and will work to minimize any increases as much as possible.",
+        "Response Without KG(len)":120,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And as I recall, in the past with the discussions coming out increasing capex and dealing with just system issues, my recollection is that the $400 million level approximately kind of triangulated with what you felt was an appropriate level of increase in cost to customers that balance things out.\nNow I'm wondering with increased capex here, whether to the extent that there might be -- that there's pressure there because that's a little counter to what I recall previous discussions over the last, say, 18, 24 months?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I acknowledge your recollection of past discussions regarding capex and customer costs, it's important to note that the $400 million level was an approximate figure. As we assess our current situation with increased capex, we are carefully considering the potential impact on customer costs. Our goal is to strike a balance that allows us to address system issues while minimizing the effect on customers. We'll take a measured approach, evaluating various factors and ensuring any necessary cost adjustments are reasonable and communicated transparently. Rest assured that we prioritize delivering reliable service while maintaining responsible financial management.",
+        "Response With KG(len)":97,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

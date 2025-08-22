@@ -1,0 +1,50 @@
+{
+  "FCN_q3_2020.txt": {
+    "0": {
+      "question": "Good morning. Do you have the appetite for more aggressive share repurchase? I don't know whether you're at a point to see the stock market open, but stock is down sharply. And I also want to know, could you do that and also have the capacity to take advantage of dislocation at competitors, either by hiring individuals and small groups and/or potentially acquisitions?",
+      "answer": [
+        "Let me say this. I -- we have the capacity to -- we always -- the No. 1 priority in our company is to make sure we treat great talent well. First, the great talent we have in our company but then secondly, to always leave ourselves the opportunity -- the financial opportunity to jump on great talent whether or not it happens to be accretive to the P&L near-term or not.\nSo absolutely, we have the ability to do that. And I think it's quite independent of our ability to repurchase shares because the reality, attracting talent tends to hit EBITDA. It doesn't tend to be a big cash outflow, and the share repurchase is really a cash issue. I don't know whether Ajay wants us to comment on specific intentions with respect to share buybacks.\nSo let me defer -- I would say we don't typically comment on that. We have -- I would say this, we have a terrific balance sheet and over my tenure here and Ajay's tenure, we have shown an ability to buy back shares when we think it's appropriate, but I don't think we ever comment on specific intentions. Am I right, Ajay?"
+      ],
+      "KG_terms": [
+        "weighted average",
+        "fully diluted shares",
+        "common stock",
+        "cash flow",
+        "tax rate",
+        "effective tax rate",
+        "payout ratio",
+        "capital investment",
+        "balance sheet",
+        "net proceeds",
+        "credit facility",
+        "purchase price",
+        "marketable securities",
+        "revolving credit",
+        "cash dividend",
+        "operating income",
+        "net debt",
+        "restricted stock",
+        "open market",
+        "holding company",
+        "top line",
+        "economic cycle",
+        "interest expense",
+        "excess cash flow",
+        "preferred equity"
+      ],
+      "question_terms": [
+        "share repurchase"
+      ],
+      "answer_terms": [
+        "balance sheet",
+        "share repurchase"
+      ],
+      "in_A_in_Q": [
+        "share repurchase"
+      ],
+      "in_A_not_in_Q": [
+        "balance sheet"
+      ]
+    }
+  }
+}

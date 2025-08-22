@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Good morning. Thanks for taking my question and congrats on the results. Wanted to ask about the dividend, how you arrive to the $0.20, which is what you were distributing pre-pandemic. Is it related to kind of a free cash flow generation, free cash flow estimate? I know before, I think it was around a 30% payback ratio.\nJust a little bit more color in terms of how you were able to announce that positive result. Thanks.",
+        "KG":"['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']",
+        "Answer":"We are firm believers of simplicity of the communication. So historically, the company has delivered $0.20 per share per quarter. And that was kind of a number that was baked into the expectations of the capital market. If you look at the stock price today, that represents something north of 2% of yield on an annualized basis, 2.5% today.\nHopefully, the yield is going to go down as the stock price potentially may increase down the road. But having said that, I think this is kind of more or less in line with similar cohort companies in our peer group. When you look at the S&P 500 dividend payout statistics as well as across the different sub industries in our pleasure and entertainment, a large cohort. In any case, Chad, we will provide more insights into our capital allocation plan next week at the investor day.",
+        "Answer(len)":146,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Thanks for taking my question and congrats on the results. Wanted to ask about the dividend, how you arrive to the $0.20, which is what you were distributing pre-pandemic. Is it related to kind of a free cash flow generation, free cash flow estimate? I know before, I think it was around a 30% payback ratio.\nJust a little bit more color in terms of how you were able to announce that positive result. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"We reviewed our free cash flow generation and made a prudent decision to return to our pre-pandemic dividend level of $0.20 per share. This decision aligns with our commitment to maintaining a balanced approach to capital allocation, prioritizing investments in our business while also returning cash to our shareholders.\n\nThe dividend announcement reflects our confidence in the strength of our financial position and our ability to sustain a consistent payout while continuing to invest in growth opportunities. We believe this dividend level is sustainable and will allow us to continue delivering value to our shareholders over the long term.\n\nWe are mindful of the challenges the pandemic posed, but we believe that we have emerged from it with a strong foundation. Our business is performing well, and we are optimistic about the future. We are grateful for the continued support of our shareholders and remain committed to delivering superior returns.",
+        "Response Without KG(len)":150,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Thanks for taking my question and congrats on the results. Wanted to ask about the dividend, how you arrive to the $0.20, which is what you were distributing pre-pandemic. Is it related to kind of a free cash flow generation, free cash flow estimate? I know before, I think it was around a 30% payback ratio.\nJust a little bit more color in terms of how you were able to announce that positive result. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'unit cost', 'inflection point', 'equity market', 'gross margin', 'net debt', 'market value', 'payout ratio', 'pro forma', 'deficit spending', 'dry powder']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our dividend announcement, the decision to return to our pre-pandemic dividend of $0.20 was not solely driven by free cash flow generation or a specific payback ratio target. We took a comprehensive approach, considering various factors to ensure a sustainable and balanced capital allocation strategy.\n\nFirstly, we assessed our current financial position and projected free cash flow generation. Our strong cash flow generation provides us with the necessary resources to support the dividend while maintaining a healthy balance sheet.\n\nSecondly, we evaluated our long-term growth prospects and investment needs. We believe that our investments in technology and innovation will continue to drive future growth and enhance shareholder value. The dividend payout allows us to strike a balance between returning cash to shareholders and fueling our growth initiatives.\n\nThirdly, we considered the feedback and expectations of our shareholders. We recognize the importance of providing a consistent and reliable dividend stream, especially in uncertain economic times. The reinstatement of the $0.20 dividend demonstrates our commitment to rewarding our shareholders for their continued support.\n\nOverall, the decision to declare a dividend was a well-thought-out process that took into account multiple factors, including cash flow generation, growth prospects, and shareholder expectations. We believe this dividend announcement reflects our confidence in the long-term health and prospects of our company.",
+        "Response With KG(len)":215,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "peer group"
+        ],
+        "Answer Found Words":[
+            "peer group"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

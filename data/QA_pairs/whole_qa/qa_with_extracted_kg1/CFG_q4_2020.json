@@ -1,0 +1,29 @@
+{
+  "CFG_q4_2020.txt": {
+    "0": {
+      "question": "Very good. And then circling back, Bruce, on capital or capital return, I should say. Obviously, you guys had a nice increase in the dividend today. It looks like it's about a $1.56 annualized now, which is about, I guess, between 35% and 40% of 2020 earnings estimates. Is that the long term kind of dividend payout ratio we should think about 35% to 40%? Or would you consider similar to some of your peers that are now talking about 40% to 50% dividend payout ratios over the longer term?",
+      "answer": [
+        "Look, I think it's important to have a good yield on the bank stock and so have a good dividend payout ratio. So we've always aspired to do that when we took the Company public and I think we're getting it up to around 40% and for now I think that's a good level to be at. We still have significant organic growth opportunities, and I want to make sure we're balanced in terms of how much we pay out and how much we retain to support growth. So that's where I'd see it for now."
+      ],
+      "KG_terms": [
+        "price target",
+        "organic growth",
+        "net interest income"
+      ],
+      "question_terms": [
+        "long term",
+        "payout ratio"
+      ],
+      "answer_terms": [
+        "organic growth",
+        "payout ratio"
+      ],
+      "in_A_in_Q": [
+        "payout ratio"
+      ],
+      "in_A_not_in_Q": [
+        "organic growth"
+      ]
+    }
+  }
+}

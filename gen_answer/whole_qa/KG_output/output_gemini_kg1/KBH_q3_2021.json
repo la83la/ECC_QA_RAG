@@ -1,0 +1,121 @@
+[
+    {
+        "Question":"Yes, thanks guys, I appreciate all the color. One of the interesting things that we saw in your results today was the share repurchase. And you actually increased your leverage to do it, which is something we haven't seen a lot of the builders doing. So, I was curious as to if you could give us a sense for where your targeted leverage is going to be over the course of the cycle and then how do you think that that may trend in the near term?",
+        "KG":"['price target', 'operating profit', 'net debt', 'equity market', 'gross margin', 'cash flow', 'forward contract']",
+        "Answer":"Sure, Steve, I can take that. When you look at -- actually if you look at pro forma, our leverage at the end of the quarter, we're actually down 50 basis points from the end of the second quarter. So, we paid off the remaining notes that were not tendered subsequent to quarter end and it wasn't reflected in the actual results. So, we're actually down as I've said. We feel pretty comfortable with our current leverage ratio. We've been down below 40% for some time now and we'll continue to operate the company I think in a range that's appropriate and we saw the tremendous opportunity I think in the quarter to repurchase some shares and out the future and really just utilizing the excess cash over and above what we needed to grow the business and also at the same time de-levered a little bit this year by -- through that transaction of the refinancing took about $60 million out as a result of the new issuance and a tender and then finally the redemption in September. So that's kind of where it stands right now for us.",
+        "Answer(len)":190,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, thanks guys, I appreciate all the color. One of the interesting things that we saw in your results today was the share repurchase. And you actually increased your leverage to do it, which is something we haven't seen a lot of the builders doing. So, I was curious as to if you could give us a sense for where your targeted leverage is going to be over the course of the cycle and then how do you think that that may trend in the near term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, thanks for the question. Our share repurchase program reflects our confidence in the company's long-term prospects and our commitment to returning value to our shareholders. We believe our current leverage ratio is appropriate given our strong cash flow generation and our expectations for continued margin improvement.\n\nAs we progress through the cycle, we expect to maintain a disciplined approach to capital allocation, balancing our investment in the business with opportunities to return capital to shareholders. Our target leverage ratio will fluctuate depending on market conditions and our specific investment opportunities, but we generally aim to maintain a leverage ratio in the range of 1.0x to 1.5x. In the near term, we may see some modest increases in our leverage ratio as we execute on our share repurchase program. However, we remain committed to maintaining a strong balance sheet and expect our leverage ratio to trend down over time as we generate strong cash flow from operations.",
+        "Response Without KG(len)":157,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, thanks guys, I appreciate all the color. One of the interesting things that we saw in your results today was the share repurchase. And you actually increased your leverage to do it, which is something we haven't seen a lot of the builders doing. So, I was curious as to if you could give us a sense for where your targeted leverage is going to be over the course of the cycle and then how do you think that that may trend in the near term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'operating profit', 'net debt', 'equity market', 'gross margin', 'cash flow', 'forward contract']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to address your questions about our share repurchase and leverage strategy.\n\nOur decision to increase leverage in order to execute a share repurchase reflects our confidence in the long-term strength of our business and our commitment to delivering value to our shareholders. We believe that our current leverage profile is appropriate given our strong cash flow generation and our long-term debt maturity schedule.\n\nAs for our targeted leverage over the course of the cycle, we expect it to fluctuate within a range that allows us to maintain a strong balance sheet and financial flexibility. We will continue to monitor market conditions and our own financial performance to determine the optimal level of leverage for the company.\n\nIn the near term, we may see some upward pressure on our leverage as we continue to invest in our business and execute our share repurchase program. However, we remain committed to maintaining a prudent financial profile and expect to bring our leverage down over time.\n\nWe believe that our share repurchase program is a responsible use of capital that will ultimately benefit all of our stakeholders. By returning cash to shareholders, we are providing them with the opportunity to participate in the long-term growth of our business. We are also demonstrating our confidence in the future of our company and our ability to generate strong returns on invested capital.",
+        "Response With KG(len)":230,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "leverage ratio",
+            "pro forma"
+        ],
+        "Answer Found Words":[
+            "leverage ratio",
+            "pro forma"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. And then in the press release, you all mentioned continued expansion of margins in '22. I didn't hear it in the prepared remarks, was that alluding to gross margin or op margin or both?",
+        "KG":"['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']",
+        "Answer":"It's actually both. And just coming back I guess to a little bit of Steve's question on cadence and trajectory, we do see the fourth quarter as having a peak lumber impact and inclusive in that, we did lose a little bit in the fourth quarter of our previous expectation due to leverage loss with lower volume and also some mix shifts, but we're certainly and clearly seeing improving margins, both in our selling gross margins. So on a weekly basis, what we're seeing in selling GMs, as well as in our backlog and at the moment, we're really looking at a nice gross margin trajectory into next year.\nAnd while we're not providing specific guidance on it, we did reference in the prepared remarks that we see our margins next year, clearly, in excess of our fourth quarter guide. And I think we'll see a very strong margin performance basically cascading down in the operating margin and then impacting return on equity in a very favorable way in 2022.",
+        "Answer(len)":170,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then in the press release, you all mentioned continued expansion of margins in '22. I didn't hear it in the prepared remarks, was that alluding to gross margin or op margin or both?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let me address the question about our margin expansion in 2022. In the press release, we mentioned that we expect continued margin expansion, and this refers to both gross margin and operating margin. We anticipate improvements in both areas. For our gross margin, we are focused on driving efficiencies in our supply chain, optimizing our product mix, and implementing targeted pricing strategies. By doing so, we aim to increase the spread between our cost of goods sold and our revenue. As for our operating margin, we are committed to controlling costs, leveraging economies of scale, and increasing operational efficiency. This includes optimizing our sales and marketing efforts, reducing administrative expenses, and making strategic investments in technology and automation. By executing these initiatives, we believe we can drive meaningful margin expansion in 2022 and beyond.",
+        "Response Without KG(len)":135,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then in the press release, you all mentioned continued expansion of margins in '22. I didn't hear it in the prepared remarks, was that alluding to gross margin or op margin or both?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'operating margin', 'operating income', 'top line', 'net sales', 'organic sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. The continued expansion of margins in 2022 refers to both gross margin and operating margin. We anticipate an improvement in gross margin driven by ongoing cost optimization initiatives and favorable product mix. Additionally, we expect operating margin to increase due to leverage on top-line growth and continued focus on expense discipline.",
+        "Response With KG(len)":52,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "operating margin"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "operating margin"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Got it. Thank you. And maybe asking kind of an earlier question in a little bit different of a way. You talked about the share repurchase this quarter and you talked about where you're comfortable going forward from a leverage perspective. But can you elaborate a little on the potential for share repurchase to become a more regular tool that's used?",
+        "KG":"['price target', 'operating profit', 'equity market', 'gross margin', 'cash flow', 'forward contract']",
+        "Answer":"If you go back to Jeff's comments to a previous question, what we did in the quarter was take some excess cash that we had and apply to share repurchases, we spent over $700 million on land and development. So that would reinforce the first and foremost for all of our growth and as we look ahead, our top priority will continue to be -- to support profitable growth trajectory and improve our returns and we also know our leverage ratio will continue to get better as we grow profits and that will lower your ratio on its own. So, first and foremost, we'll be working to growing the company. If at some point, we again determine we have excess cash, we'll evaluate what to do with it at that time.",
+        "Answer(len)":131,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thank you. And maybe asking kind of an earlier question in a little bit different of a way. You talked about the share repurchase this quarter and you talked about where you're comfortable going forward from a leverage perspective. But can you elaborate a little on the potential for share repurchase to become a more regular tool that's used?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Share repurchases have been a part of our capital allocation strategy for many years, and we view them as an important tool to return capital to our shareholders. The amount and timing of our share repurchases are opportunistic and depend on a number of factors, including our financial performance, the valuation of our stock, and our overall capital allocation priorities.\n\nIn recent years, we have been increasing our share repurchases, and we expect this trend to continue. We believe that our strong financial position and cash flow generation give us the flexibility to repurchase shares while still investing in our business and maintaining a strong balance sheet. We are committed to returning capital to our shareholders through share repurchases and dividends, and we believe that this is the best way to maximize long-term shareholder value.",
+        "Response Without KG(len)":136,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thank you. And maybe asking kind of an earlier question in a little bit different of a way. You talked about the share repurchase this quarter and you talked about where you're comfortable going forward from a leverage perspective. But can you elaborate a little on the potential for share repurchase to become a more regular tool that's used?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'operating profit', 'equity market', 'gross margin', 'cash flow', 'forward contract']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we recognize the potential benefits of utilizing share repurchases as a value-enhancing strategy, we must consider several factors that could influence our decision to make it a more regular practice. Share repurchases can be an effective way to return capital to shareholders and potentially boost earnings per share. However, it's crucial to strike a balance between this strategy and other capital allocation options, ensuring alignment with our long-term growth objectives and financial flexibility.\n\nAs we evaluate the possibility of increasing the frequency of share repurchases, we will carefully assess the market conditions, our cash flow generation, and our overall capital structure. We believe maintaining a strong balance sheet and preserving ample liquidity are paramount to navigating unforeseen challenges and pursuing strategic investments. Our primary focus remains on driving sustainable growth and profitability, and share repurchase decisions will be made with these goals in mind.",
+        "Response With KG(len)":145,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "leverage ratio"
+        ],
+        "Answer Found Words":[
+            "leverage ratio"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, thanks for taking my questions and the color so far. First, I just wanted to circle back to the, sorry to beat the horse a little on the fourth quarter margin. But just maybe asking again on the impact of lumber and I guess taking kind of a sequential approach if you look at your guide for ASP, you're up about 5% Q-on-Q and probably most of that is pretty similar on a square foot basis, at least up that much Q-on-Q. So with revenue per square foot up the way it is. Can you just help us understand again and then sequentially, I don't know if the fixed cost is really as much of a sequential driver, but just the exact impact of lumber that's impacting you guys and offsetting that improvement in revenues?",
+        "KG":"['gross margin', 'operating margin', 'operating expense']",
+        "Answer":"So Mike, to give you an exact number is little bit difficult. I mean there has been a lot of mix shift between the quarters and we're not showing the same guidance in the fourth quarter as we did in the third. The margins are in the range quarter-over-quarter, there's not a huge change between the two quarters and what we wanted to point out was really we do believe we know actually that the lumber price increases and what we saw related to those homes that we expect to complete and deliver in the fourth quarter.\nWhen we started those homes, we were at peak lumbar prices and as much an indication that we feel that we wanted to give us a lot about where things are heading beyond the fourth quarter as much as it is about specifically for that fourth quarter guide. When we guide the quarters, particularly in a short period, we guided delivery by delivery and we roll out from the bottom up. We lost a lot of delivery due to the construction delays and supply chain challenges and there was a bit of mix impact in there as well. And anything that we lost in the fourth quarter is coming back to us early part of next year.\nSo, we're very optimistic about margin expansion on a go-forward basis and not only gross margin expansion, but operating margin as well with a higher revenue guidance for next year. So beyond that, I don't really want to get into quarter-by-quarter sequentially in '22 or any details out into that type range. We'll bubble back up in January when we're reporting out on our fourth quarter, given there's a lot of detail in 2022, but we normally don't touch on margins for example the during this call and it's kind of limited to community count and revenues, but we wanted to give an indication what we're seeing. The numbers are so strong within our backlog and within our selling gross margins that we wanted to indicate that.",
+        "Answer(len)":341,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thanks for taking my questions and the color so far. First, I just wanted to circle back to the, sorry to beat the horse a little on the fourth quarter margin. But just maybe asking again on the impact of lumber and I guess taking kind of a sequential approach if you look at your guide for ASP, you're up about 5% Q-on-Q and probably most of that is pretty similar on a square foot basis, at least up that much Q-on-Q. So with revenue per square foot up the way it is. Can you just help us understand again and then sequentially, I don't know if the fixed cost is really as much of a sequential driver, but just the exact impact of lumber that's impacting you guys and offsetting that improvement in revenues?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I understand your interest in understanding the impact of lumber on our fourth-quarter margin. Let me try to provide some additional color on that. The increase in lumber prices was indeed a significant factor affecting our margins in the fourth quarter. As you mentioned, our average selling price per square foot increased sequentially, but the impact of lumber costs more than offset that improvement. Lumber costs have been rising steadily throughout the year, and this trend continued into the fourth quarter. The increase in lumber prices has squeezed our margins, as we have not been able to pass on the full cost increase to our customers. Additionally, there were some fixed costs that also contributed to the margin pressure in the fourth quarter, but the impact of lumber was the primary driver. We are actively working to mitigate the impact of rising lumber prices by exploring alternative materials and suppliers and implementing efficiency initiatives. We are also working with our customers to find ways to share the burden of these cost increases. We believe that these efforts will help us to improve our margins in the coming quarters.",
+        "Response Without KG(len)":189,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thanks for taking my questions and the color so far. First, I just wanted to circle back to the, sorry to beat the horse a little on the fourth quarter margin. But just maybe asking again on the impact of lumber and I guess taking kind of a sequential approach if you look at your guide for ASP, you're up about 5% Q-on-Q and probably most of that is pretty similar on a square foot basis, at least up that much Q-on-Q. So with revenue per square foot up the way it is. Can you just help us understand again and then sequentially, I don't know if the fixed cost is really as much of a sequential driver, but just the exact impact of lumber that's impacting you guys and offsetting that improvement in revenues?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'operating margin', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I can address that. The sequential decline in our fourth-quarter margin was primarily driven by the continued impact of lumber costs, which have been rising steadily since the beginning of the year. Despite our ongoing efforts to mitigate these cost increases through pricing adjustments and cost-saving initiatives, the pace of lumber inflation has outpaced our ability to fully offset it.\n\nLooking at the sequential change in our ASP and margin, it's important to consider that the revenue per square foot increase was largely driven by price increases implemented to address the rising lumber costs. While this helped to partially offset the impact of lumber inflation, it was not enough to fully protect our margins.\n\nAdditionally, certain fixed costs, such as labor and overhead, also contributed to the sequential margin decline. These costs are typically less flexible and cannot be easily adjusted in the short term.\n\nDespite these challenges, we remain committed to taking the necessary actions to improve our margins and maintain our profitability. We are actively exploring additional cost-saving opportunities and implementing strategies to mitigate the impact of lumber inflation. We believe that these efforts will help us to restore our margins to more normalized levels in the coming quarters.",
+        "Response With KG(len)":202,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin",
+            "operating margin",
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "operating margin",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

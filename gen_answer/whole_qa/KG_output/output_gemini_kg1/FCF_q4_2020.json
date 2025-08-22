@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Got it. Okay, great. Thank you, Jim. And then switching gears a little bit, I appreciate the color on the expense outlook, I was just trying to tie together a lot of the conversation we've had and it seems to me like the answer would be yes, but are you able to commit in generating positive operating leverage for 2021?",
+        "KG":"['ebitda margin', 'cash flow', 'operating expense']",
+        "Answer":"We're going to -- like all of -- like a lot of banks, I think, we're going to have to scramble to get there, that's the goal and we've scrambled last year with some cost takeout and some other things. As you know, if the revenue line moves, it can get really -- it could get a lot tougher, but that is the goal, is to have positive operating leverage.",
+        "Answer(len)":70,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Okay, great. Thank you, Jim. And then switching gears a little bit, I appreciate the color on the expense outlook, I was just trying to tie together a lot of the conversation we've had and it seems to me like the answer would be yes, but are you able to commit in generating positive operating leverage for 2021?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Absolutely, we're committed to generating positive operating leverage for 2021. We have a clear plan in place to drive revenue growth while managing costs effectively. By investing in our sales and marketing efforts, we're confident that we can expand our customer base and increase our market share. At the same time, we're implementing a number of cost-cutting initiatives, including streamlining our operations and renegotiating contracts with our suppliers. We're confident that these measures will lead to improved profitability and positive operating leverage for the year.",
+        "Response Without KG(len)":85,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Okay, great. Thank you, Jim. And then switching gears a little bit, I appreciate the color on the expense outlook, I was just trying to tie together a lot of the conversation we've had and it seems to me like the answer would be yes, but are you able to commit in generating positive operating leverage for 2021?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['ebitda margin', 'cash flow', 'operating expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we're not providing specific guidance due to the current uncertainty, we anticipate making significant progress toward our long-term goals in 2021. We're focused on improving our operating efficiency, including controlling costs and expenses. We're also committed to investing in our business to drive future growth.",
+        "Response With KG(len)":46,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "operating leverage"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "operating leverage"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

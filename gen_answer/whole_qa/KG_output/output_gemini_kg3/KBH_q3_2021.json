@@ -1,0 +1,240 @@
+[
+    {
+        "Question":"Yes, thanks guys, I appreciate all the color. One of the interesting things that we saw in your results today was the share repurchase. And you actually increased your leverage to do it, which is something we haven't seen a lot of the builders doing. So, I was curious as to if you could give us a sense for where your targeted leverage is going to be over the course of the cycle and then how do you think that that may trend in the near term?",
+        "KG":"['common stock', 'open market', 'purchase price', 'expiration date', 'weighted average', 'net cash', 'rule 10b-18', 'par value', 'restricted stock', \"stockholders' equity\", 'transaction costs', 'rule 10b5-1', 'net proceeds', 'credit facility', 'retained earnings', 'interest expense', 'audit committee', 'cash equivalents', 'book value', 'fair value', 'revolving credit', 'additional paid-in capital', 'stock option', 'paid-in capital', 'capital stock', 'balance sheet', 'market value', 'short-term investments', 'forward contract', 'long-term investments', 'tax expense', 'income tax', 'stock dividend', 'cash flow', 'holding company', 'preferred stock', 'total return', 'transaction fees', 'common share', 'intangible asset', 'federal funds rate', 'federal funds', 'operating activities', 'life insurance', 'financial statements', 'debt service', 'operating margin', 'board of trustees', 'net debt', 'long-term debt', 'market price', 'marketable securities', 'non-cash charge', 'investment banking']",
+        "Answer":"Sure, Steve, I can take that. When you look at -- actually if you look at pro forma, our leverage at the end of the quarter, we're actually down 50 basis points from the end of the second quarter. So, we paid off the remaining notes that were not tendered subsequent to quarter end and it wasn't reflected in the actual results. So, we're actually down as I've said. We feel pretty comfortable with our current leverage ratio. We've been down below 40% for some time now and we'll continue to operate the company I think in a range that's appropriate and we saw the tremendous opportunity I think in the quarter to repurchase some shares and out the future and really just utilizing the excess cash over and above what we needed to grow the business and also at the same time de-levered a little bit this year by -- through that transaction of the refinancing took about $60 million out as a result of the new issuance and a tender and then finally the redemption in September. So that's kind of where it stands right now for us.",
+        "Answer(len)":190,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nYes, thanks guys, I appreciate all the color. One of the interesting things that we saw in your results today was the share repurchase. And you actually increased your leverage to do it, which is something we haven't seen a lot of the builders doing. So, I was curious as to if you could give us a sense for where your targeted leverage is going to be over the course of the cycle and then how do you think that that may trend in the near term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, let's talk about share repurchase and leverage. We increased our leverage to repurchase shares because we believe it's a prudent use of capital. Our targeted leverage ratio over the course of the cycle will be in the range of 0.5x to 0.7x net debt-to-EBITDA. In the near term, we may see our leverage ratio trend slightly higher as we continue to invest in our business and execute on our share repurchase program. However, we are committed to maintaining a strong balance sheet and expect our leverage ratio to remain within our targeted range over the long term.",
+        "Response Without KG(len)":98,
+        "Prompt With KG":"Below are the questions during the earnings call:\nYes, thanks guys, I appreciate all the color. One of the interesting things that we saw in your results today was the share repurchase. And you actually increased your leverage to do it, which is something we haven't seen a lot of the builders doing. So, I was curious as to if you could give us a sense for where your targeted leverage is going to be over the course of the cycle and then how do you think that that may trend in the near term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'open market', 'purchase price', 'expiration date', 'weighted average', 'net cash', 'rule 10b-18', 'par value', 'restricted stock', \"stockholders' equity\", 'transaction costs', 'rule 10b5-1', 'net proceeds', 'credit facility', 'retained earnings', 'interest expense', 'audit committee', 'cash equivalents', 'book value', 'fair value', 'revolving credit', 'additional paid-in capital', 'stock option', 'paid-in capital', 'capital stock', 'balance sheet', 'market value', 'short-term investments', 'forward contract', 'long-term investments', 'tax expense', 'income tax', 'stock dividend', 'cash flow', 'holding company', 'preferred stock', 'total return', 'transaction fees', 'common share', 'intangible asset', 'federal funds rate', 'federal funds', 'operating activities', 'life insurance', 'financial statements', 'debt service', 'operating margin', 'board of trustees', 'net debt', 'long-term debt', 'market price', 'marketable securities', 'non-cash charge', 'investment banking']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our recent share repurchase, we increased our leverage to seize the opportunity presented by the current share price. While we don't have a specific target for our leverage ratio over the course of the cycle, we'll closely monitor it and consider factors such as market conditions and our financial performance. In the near term, we expect our leverage to remain relatively stable as we focus on deleveraging and strengthening our balance sheet.",
+        "Response With KG(len)":73,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "pro forma",
+            "leverage ratio"
+        ],
+        "Answer Found Words":[
+            "pro forma",
+            "leverage ratio"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay. And then in the press release, you all mentioned continued expansion of margins in '22. I didn't hear it in the prepared remarks, was that alluding to gross margin or op margin or both?",
+        "KG":"['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']",
+        "Answer":"It's actually both. And just coming back I guess to a little bit of Steve's question on cadence and trajectory, we do see the fourth quarter as having a peak lumber impact and inclusive in that, we did lose a little bit in the fourth quarter of our previous expectation due to leverage loss with lower volume and also some mix shifts, but we're certainly and clearly seeing improving margins, both in our selling gross margins. So on a weekly basis, what we're seeing in selling GMs, as well as in our backlog and at the moment, we're really looking at a nice gross margin trajectory into next year.\nAnd while we're not providing specific guidance on it, we did reference in the prepared remarks that we see our margins next year, clearly, in excess of our fourth quarter guide. And I think we'll see a very strong margin performance basically cascading down in the operating margin and then impacting return on equity in a very favorable way in 2022.",
+        "Answer(len)":170,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then in the press release, you all mentioned continued expansion of margins in '22. I didn't hear it in the prepared remarks, was that alluding to gross margin or op margin or both?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Yes, we did mention continued expansion of margins in 2022 in the press release. We are expecting improvements in both gross margin and operating margin. The expansion in gross margin will be driven by a number of factors, including our ongoing focus on cost control and our efforts to improve our product mix. We are also expecting to see improvements in operating margin as we continue to leverage our scale and improve our operational efficiency. We are confident that these efforts will help us to continue to deliver strong financial results and reward our shareholders.",
+        "Response Without KG(len)":100,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then in the press release, you all mentioned continued expansion of margins in '22. I didn't hear it in the prepared remarks, was that alluding to gross margin or op margin or both?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'operating income', 'operating margin', 'profit margin', 'net sales', 'operating profit', 'adjusted ebitda', 'gross profit margin', 'operating earnings', 'ebitda margin', 'unearned income', 'pro forma', 'accelerated depreciation', 'income tax', 'cost of revenue', 'adjusted ebitda margin', 'income margin', 'our net', 'operating profit margin', 'our lifo', 'real estate', 'operating activities', 'financial statements', 'discontinued operations', 'tax expense', 'net cash', 'annual report', 'foreign exchange', 'goodwill impairment']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Operating margin and EBITDA margin.",
+        "Response With KG(len)":5,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross margin"
+        ],
+        "in_A_not_in_Q":[
+            "operating margin",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "operating margin",
+            "as well"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Hey, good afternoon, everyone. Thanks for taking the questions. Can I pick back up on a prior comment, Jeff, you just made about the challenges with the second half of the production cycle. I want to ask about the other side of that to start pace in the first half, I guess. So, relative to the challenges in closing and I don't know, presumably getting communities open across the country. Is your ability to put starts in the ground and given your business model, therefore driving sales? Is that less impacted relative to the other challenges that are simply driving cycle times longer or should we assume that your start pace could slow further as well related to the same challenges? Thank you.",
+        "KG":"['operating margin', 'gross margin', 'net sales', 'distribution channel']",
+        "Answer":"Yes, Matt, I think we've done a pretty good job navigating the environment to get and start some -- first getting the permits pulled and getting the starts. And if you look back over the last 12 months on a rolling 12 basis, we've started about 17,000 homes, which is within a couple of hundred of what we sold. So, we're pacing our sales and our starts are pretty well aligned right now and as we're working through, we think we've addressed the foundation issue. Back in January, February, March, it was framer issues.\nWe've addressed those and we're continuing to push it along. So, we don't expect any increased issues relative to starts and I also think we did very well in the quarter on the community openings. We hit right on top of the number we projected at the beginning of the third quarter. So over 40 openings we had was, with a great result and as part of the confidence we have in our community count guide going forward.",
+        "Answer(len)":172,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey, good afternoon, everyone. Thanks for taking the questions. Can I pick back up on a prior comment, Jeff, you just made about the challenges with the second half of the production cycle. I want to ask about the other side of that to start pace in the first half, I guess. So, relative to the challenges in closing and I don't know, presumably getting communities open across the country. Is your ability to put starts in the ground and given your business model, therefore driving sales? Is that less impacted relative to the other challenges that are simply driving cycle times longer or should we assume that your start pace could slow further as well related to the same challenges? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. The issue of start pace in the first half of the production cycle is indeed a factor we're closely monitoring. While we may face some challenges in closing communities and achieving occupancy as planned, our ability to put starts in the ground and drive sales has not been significantly impacted thus far. Our business model allows us to navigate these challenges by adjusting our construction schedules and maintaining a steady flow of new home construction. It's important to note that our start pace could be affected if the challenges persist or intensify. However, at this stage, we remain focused on mitigating these challenges and maintaining a consistent pace of construction to meet the demand for our homes.",
+        "Response Without KG(len)":118,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey, good afternoon, everyone. Thanks for taking the questions. Can I pick back up on a prior comment, Jeff, you just made about the challenges with the second half of the production cycle. I want to ask about the other side of that to start pace in the first half, I guess. So, relative to the challenges in closing and I don't know, presumably getting communities open across the country. Is your ability to put starts in the ground and given your business model, therefore driving sales? Is that less impacted relative to the other challenges that are simply driving cycle times longer or should we assume that your start pace could slow further as well related to the same challenges? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating margin', 'gross margin', 'net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our ability to initiate new projects is less affected by the challenges we see in the latter half of the production cycle, compared to the factors that are causing cycle times to be longer. Our business model is driven by sales, and putting starts in the ground is a critical component of that. While we may face some delays in completing and opening communities across the country, our capacity to commence new projects remains relatively unaffected. This means that our start pace is less likely to slow down due to the same difficulties that are causing delays in the later stages of the construction process.",
+        "Response With KG(len)":105,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is",
+            "sales and"
+        ],
+        "Answer Found Words":[
+            "which is",
+            "sales and"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hey guys, good afternoon. Thanks for taking my questions. And Rob congratulations on the promotion. Nice to hear you on the call. Jeff, maybe the first question, just to clarify on the margin comments, I think the -- it's helpful to remind everybody just the accounting nuance for you guys with some of those fixed expenses that flow through your COGS because I think that does explain maybe some of the shift in guidance for 4Q? Can you just remind us what is that rough dollar amount that flows through your cost of goods sold line every quarter? And would you expect that that increase in '22 based on your expected community count growth?",
+        "KG":"['credit facility', 'interest expense', 'operating cost']",
+        "Answer":"Right, it has increased a bit in '21 as we've put more resources toward some of the functions within that that fixed cost. I think the third quarter is right around $38 million and to your point, yes, with lower revenues, as I mentioned earlier, you take a leverage hit on the lower revenues as you move a bit a leverage on that fixed costs that containing cost of goods sold.",
+        "Answer(len)":71,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey guys, good afternoon. Thanks for taking my questions. And Rob congratulations on the promotion. Nice to hear you on the call. Jeff, maybe the first question, just to clarify on the margin comments, I think the -- it's helpful to remind everybody just the accounting nuance for you guys with some of those fixed expenses that flow through your COGS because I think that does explain maybe some of the shift in guidance for 4Q? Can you just remind us what is that rough dollar amount that flows through your cost of goods sold line every quarter? And would you expect that that increase in '22 based on your expected community count growth?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thanks for the question. So, as a reminder, we have certain fixed expenses that flow through our cost of goods sold line. These expenses include things like depreciation, stock-based compensation, and certain rent and utility costs. In 2021, these fixed expenses were approximately $22 million per quarter. We expect these expenses to increase in 2022 as we continue to grow our community count. Based on our current estimates, we expect these fixed expenses to be approximately $24 million per quarter in 2022, assuming we have a community count of roughly 450,000 at the end of the year.",
+        "Response Without KG(len)":98,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey guys, good afternoon. Thanks for taking my questions. And Rob congratulations on the promotion. Nice to hear you on the call. Jeff, maybe the first question, just to clarify on the margin comments, I think the -- it's helpful to remind everybody just the accounting nuance for you guys with some of those fixed expenses that flow through your COGS because I think that does explain maybe some of the shift in guidance for 4Q? Can you just remind us what is that rough dollar amount that flows through your cost of goods sold line every quarter? And would you expect that that increase in '22 based on your expected community count growth?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['credit facility', 'interest expense', 'operating cost']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I lack the context and knowledge to provide an oral response to the question. The provided knowledge graph does not contain information about margin comments or specific dollar amounts related to costs and expenses. Therefore, I cannot answer the question.",
+        "Response With KG(len)":40,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cost of"
+        ],
+        "in_A_not_in_Q":[
+            "fixed cost"
+        ],
+        "Answer Found Words":[
+            "fixed cost",
+            "cost of"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Okay, that's helpful. And then my follow-up question is around pricing. You guided to about 450,000 for the fourth quarter, which is up, I think about 9% or so versus last year. I know you mentioned in your comments that you're seeing a buyer with a higher FICO score, it sounds like overall they're in better financial position. Can you just talk to how you're thinking about pricing? The ability to continue to get that in your various markets and anything that's kind of changing on the ground around the buyers receptivity to pricing?",
+        "KG":"['interest expense']",
+        "Answer":"Yes. Susan, every community and every city will have a little bit different story relative to inventory on the ground and there really isn't any in job growth and population growth and whatnot. If you think of our buyer profile, the first time buyer predominantly. And yes, they're putting 60,000 down on their home and they have a FICO score of 737, that's a strongest buyer profile I've ever seen in our first time buyer business, very strong buying power out there, if you will.\nAnd the first thing that we would see if we push price too far and we haven't seen anything like that yet, would be keep in mind were built-to-order, so the buyer would shift to a little bit smaller home. They still want a four-bedroom, they still want in that neighborhood and they may say that size home is too high now and I'll come down here or if I don't want to come down here, I won't buy it all. We're not seen anything like that at all today.\nAnd if you think about the discussion we're having on the supply chain blockage, it's really making the inventory situation worse for the consumer, not better. Our industry is way behind in the number of homes, we've built versus what demographics and demand with support and you have this restriction now on homes being built because of the supply chain blockage. So, we don't think you're going to -- there's so much demand for the limited supply. We don't think you're going to see for a while a customer that says we can't afford that. We're seeing no signs today. So, a very strong environment offer.",
+        "Answer(len)":281,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, that's helpful. And then my follow-up question is around pricing. You guided to about 450,000 for the fourth quarter, which is up, I think about 9% or so versus last year. I know you mentioned in your comments that you're seeing a buyer with a higher FICO score, it sounds like overall they're in better financial position. Can you just talk to how you're thinking about pricing? The ability to continue to get that in your various markets and anything that's kind of changing on the ground around the buyers receptivity to pricing?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. In terms of pricing, we are confident in our ability to maintain our target of approximately 450,000 units in the fourth quarter, representing a 9% increase year-over-year. The higher FICO scores and overall improved financial positions of our buyers indicate that they are more receptive to our pricing. Our strategy of offering attractive financing options and competitive pricing has been well-received in various markets. We believe that our continued focus on customer satisfaction and delivering high-quality products will allow us to sustain our pricing strategy. As we navigate the dynamic market conditions, we will closely monitor buyer behavior and adjust our approach as necessary to ensure alignment with market trends and customer preferences.",
+        "Response Without KG(len)":114,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, that's helpful. And then my follow-up question is around pricing. You guided to about 450,000 for the fourth quarter, which is up, I think about 9% or so versus last year. I know you mentioned in your comments that you're seeing a buyer with a higher FICO score, it sounds like overall they're in better financial position. Can you just talk to how you're thinking about pricing? The ability to continue to get that in your various markets and anything that's kind of changing on the ground around the buyers receptivity to pricing?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While the question touches on pricing and the financial health of buyers, it does not mention interest expense. Therefore, I cannot answer this question.",
+        "Response With KG(len)":24,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Got it. Thank you. And maybe asking kind of an earlier question in a little bit different of a way. You talked about the share repurchase this quarter and you talked about where you're comfortable going forward from a leverage perspective. But can you elaborate a little on the potential for share repurchase to become a more regular tool that's used?",
+        "KG":"['common stock', 'open market', 'purchase price', 'expiration date', 'weighted average', 'net cash', 'rule 10b-18', 'par value', 'restricted stock', \"stockholders' equity\", 'transaction costs', 'rule 10b5-1', 'net proceeds', 'retained earnings', 'credit facility', 'audit committee', 'cash equivalents', 'book value', 'additional paid-in capital', 'stock option', 'paid-in capital', 'capital stock', 'balance sheet', 'market value', 'short-term investments', 'interest expense', 'forward contract', 'long-term investments', 'stock dividend', 'cash flow', 'holding company', 'preferred stock', 'revolving credit', 'total return', 'transaction fees', 'common share', 'operating activities', 'life insurance', 'financial statements', 'debt service', 'operating margin', 'board of trustees', 'net debt', 'long-term debt', 'market price', 'marketable securities', 'non-cash charge', 'investment banking']",
+        "Answer":"If you go back to Jeff's comments to a previous question, what we did in the quarter was take some excess cash that we had and apply to share repurchases, we spent over $700 million on land and development. So that would reinforce the first and foremost for all of our growth and as we look ahead, our top priority will continue to be -- to support profitable growth trajectory and improve our returns and we also know our leverage ratio will continue to get better as we grow profits and that will lower your ratio on its own. So, first and foremost, we'll be working to growing the company. If at some point, we again determine we have excess cash, we'll evaluate what to do with it at that time.",
+        "Answer(len)":131,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot it. Thank you. And maybe asking kind of an earlier question in a little bit different of a way. You talked about the share repurchase this quarter and you talked about where you're comfortable going forward from a leverage perspective. But can you elaborate a little on the potential for share repurchase to become a more regular tool that's used?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can elaborate on the potential for share repurchases. Share repurchases have been a part of our capital allocation strategy for many years, and we view them as an important tool for returning capital to shareholders and enhancing our overall returns. We believe that share repurchases can be a more tax-efficient way to return capital to shareholders compared to dividends, and they also provide us with the flexibility to adjust our capital structure as needed.\n\nGoing forward, we intend to continue to use share repurchases as a regular tool for returning capital to shareholders. The amount of shares we repurchase will depend on a number of factors, including our financial performance, our leverage ratio, and our overall capital allocation priorities. We believe that our current leverage ratio provides us with ample flexibility to continue to repurchase shares, and we are committed to maintaining a strong balance sheet.\n\nWe believe that share repurchases can be a valuable tool for creating long-term value for our shareholders, and we expect to continue to use them as a regular part of our capital allocation strategy.",
+        "Response Without KG(len)":182,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot it. Thank you. And maybe asking kind of an earlier question in a little bit different of a way. You talked about the share repurchase this quarter and you talked about where you're comfortable going forward from a leverage perspective. But can you elaborate a little on the potential for share repurchase to become a more regular tool that's used?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['common stock', 'open market', 'purchase price', 'expiration date', 'weighted average', 'net cash', 'rule 10b-18', 'par value', 'restricted stock', \"stockholders' equity\", 'transaction costs', 'rule 10b5-1', 'net proceeds', 'retained earnings', 'credit facility', 'audit committee', 'cash equivalents', 'book value', 'additional paid-in capital', 'stock option', 'paid-in capital', 'capital stock', 'balance sheet', 'market value', 'short-term investments', 'interest expense', 'forward contract', 'long-term investments', 'stock dividend', 'cash flow', 'holding company', 'preferred stock', 'revolving credit', 'total return', 'transaction fees', 'common share', 'operating activities', 'life insurance', 'financial statements', 'debt service', 'operating margin', 'board of trustees', 'net debt', 'long-term debt', 'market price', 'marketable securities', 'non-cash charge', 'investment banking']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the share repurchase program, our company's ultimate goal is to maximize shareholder value. Share repurchases have been and will continue to be an integral part of our capital allocation strategy. The Board of Directors regularly evaluates the capital structure, taking into account factors such as market conditions, financial performance, and leverage ratios. The company will consider share repurchases as a tool to enhance shareholder returns when appropriate. We are committed to maintaining a balanced approach, considering both debt reduction and share repurchases to optimize our capital structure and create long-term value for our shareholders. The frequency and magnitude of share repurchases will depend on these considerations and may vary from quarter to quarter.",
+        "Response With KG(len)":114,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "leverage ratio"
+        ],
+        "Answer Found Words":[
+            "leverage ratio"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi, thanks for taking my questions and the color so far. First, I just wanted to circle back to the, sorry to beat the horse a little on the fourth quarter margin. But just maybe asking again on the impact of lumber and I guess taking kind of a sequential approach if you look at your guide for ASP, you're up about 5% Q-on-Q and probably most of that is pretty similar on a square foot basis, at least up that much Q-on-Q. So with revenue per square foot up the way it is. Can you just help us understand again and then sequentially, I don't know if the fixed cost is really as much of a sequential driver, but just the exact impact of lumber that's impacting you guys and offsetting that improvement in revenues?",
+        "KG":"['net sales', 'operating profit', 'gross margin', 'operating income', 'gross profit', 'adjusted ebitda', 'ebitda margin', 'operating margin', 'net loss', 'expense ratio']",
+        "Answer":"So Mike, to give you an exact number is little bit difficult. I mean there has been a lot of mix shift between the quarters and we're not showing the same guidance in the fourth quarter as we did in the third. The margins are in the range quarter-over-quarter, there's not a huge change between the two quarters and what we wanted to point out was really we do believe we know actually that the lumber price increases and what we saw related to those homes that we expect to complete and deliver in the fourth quarter.\nWhen we started those homes, we were at peak lumbar prices and as much an indication that we feel that we wanted to give us a lot about where things are heading beyond the fourth quarter as much as it is about specifically for that fourth quarter guide. When we guide the quarters, particularly in a short period, we guided delivery by delivery and we roll out from the bottom up. We lost a lot of delivery due to the construction delays and supply chain challenges and there was a bit of mix impact in there as well. And anything that we lost in the fourth quarter is coming back to us early part of next year.\nSo, we're very optimistic about margin expansion on a go-forward basis and not only gross margin expansion, but operating margin as well with a higher revenue guidance for next year. So beyond that, I don't really want to get into quarter-by-quarter sequentially in '22 or any details out into that type range. We'll bubble back up in January when we're reporting out on our fourth quarter, given there's a lot of detail in 2022, but we normally don't touch on margins for example the during this call and it's kind of limited to community count and revenues, but we wanted to give an indication what we're seeing. The numbers are so strong within our backlog and within our selling gross margins that we wanted to indicate that.",
+        "Answer(len)":341,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thanks for taking my questions and the color so far. First, I just wanted to circle back to the, sorry to beat the horse a little on the fourth quarter margin. But just maybe asking again on the impact of lumber and I guess taking kind of a sequential approach if you look at your guide for ASP, you're up about 5% Q-on-Q and probably most of that is pretty similar on a square foot basis, at least up that much Q-on-Q. So with revenue per square foot up the way it is. Can you just help us understand again and then sequentially, I don't know if the fixed cost is really as much of a sequential driver, but just the exact impact of lumber that's impacting you guys and offsetting that improvement in revenues?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I can help you with that. The main factor affecting our fourth-quarter margin was the significant increase in lumber prices. We experienced a sequential increase in lumber costs, which led to a higher cost of goods sold, offsetting the improvement in revenue per square foot. Although fixed costs remained relatively stable sequentially, the impact of lumber costs was substantial enough to weigh down our overall margin. We are actively working on mitigating the impact of lumber costs through various strategies, including exploring alternative materials and optimizing our supply chain. We remain committed to maintaining our profitability and delivering value to our customers in the long term.",
+        "Response Without KG(len)":107,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thanks for taking my questions and the color so far. First, I just wanted to circle back to the, sorry to beat the horse a little on the fourth quarter margin. But just maybe asking again on the impact of lumber and I guess taking kind of a sequential approach if you look at your guide for ASP, you're up about 5% Q-on-Q and probably most of that is pretty similar on a square foot basis, at least up that much Q-on-Q. So with revenue per square foot up the way it is. Can you just help us understand again and then sequentially, I don't know if the fixed cost is really as much of a sequential driver, but just the exact impact of lumber that's impacting you guys and offsetting that improvement in revenues?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'operating profit', 'gross margin', 'operating income', 'gross profit', 'adjusted ebitda', 'ebitda margin', 'operating margin', 'net loss', 'expense ratio']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Certainly! Lumber costs have indeed impacted our fourth-quarter margins. Beginning with our average selling price (ASP) per square foot, we've observed a sequential increase of roughly 5%. However, this rise in revenue is offset by lumber costs. Sequentially, fixed costs might not be as influential, but lumber costs significantly impact our margins.\n\nWe are implementing various strategies to address this challenge. We're exploring alternative materials, optimizing our supply chain, and enhancing our operational efficiency. These initiatives are geared towards mitigating the impact of rising lumber costs and maintaining our profitability.\n\nOur focus remains on driving long-term growth and profitability. We'll continue to monitor market conditions and adjust our strategies accordingly to ensure we deliver value to our shareholders.",
+        "Response With KG(len)":118,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "gross margin",
+            "supply chain",
+            "operating margin",
+            "as well"
+        ],
+        "Answer Found Words":[
+            "gross margin",
+            "supply chain",
+            "operating margin",
+            "as well"
+        ],
+        "Answer Found Words(len)":4
+    },
+    {
+        "Question":"Hey. Thanks for taking my questions. The first one pretty impressive decline in the cancellation rate. Just wondering with the cancels that you are getting, what's the reasoning behind that?",
+        "KG":"['operating activities', 'adjusted ebitda', 'net cash', 'net sales']",
+        "Answer":"Yes, Jay, it's a mixed bag. If somebody got transferred, somebody gets divorced occasionally by a remorse. We're not seeing too much of that. We do a pretty good job of screening the buyer before we report the sale. We get up a pre-qual, so we're having very little loan issues as well. So, let's say, a mixed bag. That's a small number at the end of the day.",
+        "Answer(len)":69,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHey. Thanks for taking my questions. The first one pretty impressive decline in the cancellation rate. Just wondering with the cancels that you are getting, what's the reasoning behind that?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We're pleased with the decline in our cancellation rate. It's a testament to the hard work of our team and the value of our product.\n\nRegarding the reasons behind the cancels that we are getting, there are a few key factors.\n\n* **Seasonal trends:** We typically see an uptick in cancellations during the summer months, as people are more likely to be traveling or engaged in other activities.\n* **New product launches:** When we launch new products or features, we sometimes see a small number of customers cancel their subscriptions because they're not interested in the new offerings.\n* **Customer churn:** Unfortunately, some customers simply churn out of our service for various reasons. This is a natural part of doing business, and we're always working to minimize churn.\n\nWe're constantly monitoring our cancellation data and looking for ways to improve our retention. We believe that by continuing to focus on providing a great product and excellent customer service, we can further reduce our cancellation rate.",
+        "Response Without KG(len)":170,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHey. Thanks for taking my questions. The first one pretty impressive decline in the cancellation rate. Just wondering with the cancels that you are getting, what's the reasoning behind that?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating activities', 'adjusted ebitda', 'net cash', 'net sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have access to the earnings call knowledge graph, therefore I cannot generate the oral response using the context provided.",
+        "Response With KG(len)":21,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "as well"
+        ],
+        "Answer Found Words":[
+            "as well"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

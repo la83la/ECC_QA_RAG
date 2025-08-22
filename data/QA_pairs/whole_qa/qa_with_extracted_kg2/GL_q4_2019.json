@@ -1,0 +1,50 @@
+{
+  "GL_q4_2019.txt": {
+    "0": {
+      "question": "Great. And then just to clarify on the excess investment income. I think you guys said it was going to grow 2% to 3%. Just wanted to clarify what your expectations are for excess investment income growth next year?",
+      "answer": [
+        "Well, for 2020, we're taking it in dollars. Excess investment income will be down 1% to 3%. On a per share basis, it will be flat to 1%. What the issue is, the investment income will be a decline of 1% to 2%."
+      ],
+      "KG_terms": [
+        "net investment",
+        "operating income",
+        "operating earnings",
+        "non-operating income",
+        "interest expense",
+        "business insurance",
+        "after-tax income",
+        "underwriting income",
+        "net expense"
+      ],
+      "question_terms": [
+        "investment income"
+      ],
+      "answer_terms": [
+        "investment income"
+      ],
+      "in_A_in_Q": [
+        "investment income"
+      ],
+      "in_A_not_in_Q": []
+    },
+    "1": {
+      "question": "Got it. OK. And then just in terms of the $375 million to $395 million excess cash flow you mentioned. Can you talk about just priorities there? I know you said share buybacks would probably continue to be the primary method.\nI know you guys have looked at acquisitions in the past. I mean, is that something you guys are still entertaining?",
+      "answer": [
+        "Yes. Yeah, absolutely. So we spread those buybacks out, intend to spread it out ratably over the course of the year. So it gives us the flexibility to redirect those later in the year, throughout the year, if we find other alternatives that provide a greater return to the shareholders.\nOne of those is clearly M&A. We are interested in M&A. We're very focused on wanting to target an organization that would be strategically accretive to us, and it helps us to right protection-oriented products to the middle market and to have a controlled distribution. And so we continue to look for opportunities, and we'll continue to do so.\nAnd if we come across good opportunity during the year, then clearly, we would clearly look at redirecting some of that free cash flow into that type of an opportunity."
+      ],
+      "KG_terms": [
+        "net debt"
+      ],
+      "question_terms": [
+        "excess cash flow"
+      ],
+      "answer_terms": [
+        "cash flow"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "cash flow"
+      ]
+    }
+  }
+}

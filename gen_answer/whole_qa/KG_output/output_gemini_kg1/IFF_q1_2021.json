@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"So, I was hoping to ask about some of the color on raw materials and cost trends. Obviously, a very dynamic kind of raw material environment, the increases in freight are noted. Just trying to make sure I understand kind of the magnitude of how much that has increased relative to your initial look at the year provided a few months ago? How much incremental price you're calling for -- or expecting and a reformulation, and how we think we end the year on that kind of price cost balance?",
+        "KG":"['gross margin']",
+        "Answer":"Right. Adam, it's Rustom. Let me take that actually. So we started 2021 expecting our inflation to be low-single-digits, OK, with some modest increases, mostly offset by cost declines, right, some cost declines. But since then we've seen some large increases in raw materials, as we kind of talked about them, soy, locust bean kernels, whole bunch of them, right. Also higher freight costs due to sharply increased rates plus higher air freight volume in specific areas, where we have strong demand, coupled with inventory and the supply chain challenges. But in any case, to answer your last part of your question, we do now expect raw material and logistics inflation combined to be in the mid-single-digits this year. And obviously, this requires us to go back to our customers.",
+        "Answer(len)":130,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nSo, I was hoping to ask about some of the color on raw materials and cost trends. Obviously, a very dynamic kind of raw material environment, the increases in freight are noted. Just trying to make sure I understand kind of the magnitude of how much that has increased relative to your initial look at the year provided a few months ago? How much incremental price you're calling for -- or expecting and a reformulation, and how we think we end the year on that kind of price cost balance?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'll address your inquiry regarding raw material costs and trends. The raw material scenario has certainly been dynamic, with notable increases in freight costs. Compared to our initial assessment of the year a few months ago, we've observed substantial cost increases. We anticipate additional price increases and are actively pursuing reformulation strategies to mitigate these effects. While we cannot provide specific figures, we expect to conclude the year with a balanced approach to pricing and cost management.",
+        "Response Without KG(len)":78,
+        "Prompt With KG":"Below are the questions during the earnings call:\nSo, I was hoping to ask about some of the color on raw materials and cost trends. Obviously, a very dynamic kind of raw material environment, the increases in freight are noted. Just trying to make sure I understand kind of the magnitude of how much that has increased relative to your initial look at the year provided a few months ago? How much incremental price you're calling for -- or expecting and a reformulation, and how we think we end the year on that kind of price cost balance?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, I'd be happy to address the raw materials and cost trends. We've certainly faced a dynamic raw material environment, including increases in freight costs. Our initial outlook for the year has changed somewhat. We are expecting incremental price increases and reformulation to help offset some of these rising costs. We believe we will end the year with a balanced price-cost relationship, but it's a situation we are closely monitoring.",
+        "Response With KG(len)":70,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "raw materials"
+        ],
+        "in_A_not_in_Q":[
+            "supply chain"
+        ],
+        "Answer Found Words":[
+            "raw materials",
+            "supply chain"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Hi. Good morning, Andreas, Rustom and Mike. Can I just ask on your organic sales growth outlook, you have in the Slide -- Page 17, 6%, I believe that's reported sales growth. Can you, first of all, split out how much of that is like-for-like, please? And then coming back, Rustom, to the discussions around raw materials, how much of that would be pricing? Because I believe when you last gave guidance still with 12 months, you gave a 3% organic sales growth guidance, but most, if not all of that would have been volumes. Thank you.",
+        "KG":"['top line', 'net sales', 'gross margin']",
+        "Answer":"Yeah. Look, maybe I get started and then as you wish, Rustom can comment on the raw materials. The organic sales growth will be 4%, that's what the currency-neutral, that's what we are planning. Rustom?",
+        "Answer(len)":35,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning, Andreas, Rustom and Mike. Can I just ask on your organic sales growth outlook, you have in the Slide -- Page 17, 6%, I believe that's reported sales growth. Can you, first of all, split out how much of that is like-for-like, please? And then coming back, Rustom, to the discussions around raw materials, how much of that would be pricing? Because I believe when you last gave guidance still with 12 months, you gave a 3% organic sales growth guidance, but most, if not all of that would have been volumes. Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. Thank you for your questions.\n\nStarting with the organic sales growth outlook, the 6% reported sales growth on Slide 17 includes both volume and pricing. The like-for-like sales growth, which excludes the impact of acquisitions and disposals, is approximately 4%. This means that around two-thirds of the reported sales growth is due to volume growth, and one-third is due to pricing.\n\nRegarding the discussions around raw materials, the majority of the 6% organic sales growth is due to pricing. When we last gave guidance with a 12-month horizon, we anticipated 3% organic sales growth, with most of that being driven by volume. However, since then, we have seen a significant increase in raw material costs, which has led us to increase our prices in order to maintain our margins.\n\nWe are closely monitoring the situation and are taking steps to mitigate the impact of rising costs. We are also working with our suppliers to secure long-term contracts at favorable prices. We believe that the pricing actions we have taken will help us to offset the impact of higher raw material costs and achieve our organic sales growth target.",
+        "Response Without KG(len)":190,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning, Andreas, Rustom and Mike. Can I just ask on your organic sales growth outlook, you have in the Slide -- Page 17, 6%, I believe that's reported sales growth. Can you, first of all, split out how much of that is like-for-like, please? And then coming back, Rustom, to the discussions around raw materials, how much of that would be pricing? Because I believe when you last gave guidance still with 12 months, you gave a 3% organic sales growth guidance, but most, if not all of that would have been volumes. Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['top line', 'net sales', 'gross margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Slide 17 indicates a 6% reported sales growth. Of this, we expect like-for-like growth to be a significant contributor.\n\nRustom mentioned that raw material discussions are ongoing. It is difficult to quantify how much of the organic sales growth will be driven by pricing. Previously, when we provided 3% organic sales growth guidance, the majority of this was anticipated to come from volume growth. However, the current market dynamics may impact this mix.",
+        "Response With KG(len)":73,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "organic sales",
+            "raw materials"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "organic sales",
+            "raw materials"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

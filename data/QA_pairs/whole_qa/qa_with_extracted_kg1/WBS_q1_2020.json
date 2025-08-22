@@ -1,0 +1,23 @@
+{
+  "WBS_q1_2020.txt": {
+    "0": {
+      "question": "I appreciate that. Thank you. Just on the PPP, wanted to -- just a point of clarification, how are you treating the fees, are those going to roll through NII or non-interest income, and then what is your average life of loan there?",
+      "answer": [
+        "So, we're assuming about 24 months on the average life of loan, and yes, it will roll through NII. To the extent there's any pull forward, obviously that would pop NIM, right, and net interest income."
+      ],
+      "KG_terms": [
+        "share repurchase"
+      ],
+      "question_terms": [
+        "interest income"
+      ],
+      "answer_terms": [
+        "net interest income"
+      ],
+      "in_A_in_Q": [],
+      "in_A_not_in_Q": [
+        "net interest income"
+      ]
+    }
+  }
+}

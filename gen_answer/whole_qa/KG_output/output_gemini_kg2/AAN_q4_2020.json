@@ -1,0 +1,86 @@
+[
+    {
+        "Question":"Good morning, guys. Thanks for taking my questions. Just starting with macro-level one. Can you discuss the impact that a minimum wage increase would have on your business from both an expense standpoint, as well as how it may change your customer profiles?",
+        "KG":"['operating income', 'non - interest expense']",
+        "Answer":"It's a great question, Alex. So, the $15 minimum wage. I'd first want to kind of point out a few things, right? It's kind of working its way through the system in DC. But there seems to be some consensus around how that may look, although there doesn't seem to be consensus yet that it's going to pass. But in terms of how it's going to look, it will be phased out over a five-year period. And with that, what we can say is that in 2021, so this year, there would be no impact to our personnel expense, if it goes through as contemplated. And as you roll into 2022, the impact on our business would be less than $1 million in terms of the increase to personnel expense. Beyond that, it just becomes much more difficult for us to kind of forecast, because there's a few moving parts, right? We are continuing to consolidate our stores. We're also continuing to invest in technology, which not only improves the customer experience, but it's also improving our efficiencies. So, again, while no impact this year, modest impact in 2021 and beyond that, difficult for us to forecast as our operations continue to evolve.",
+        "Answer(len)":203,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning, guys. Thanks for taking my questions. Just starting with macro-level one. Can you discuss the impact that a minimum wage increase would have on your business from both an expense standpoint, as well as how it may change your customer profiles?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to address the potential impact of a minimum wage increase on our business. Considering the expense aspect, there might be a direct impact on our labor costs, potentially leading to higher expenses associated with wages and salaries. We would need to assess the extent of this impact based on the magnitude of the wage increase and the number of employees affected. Additionally, we may need to review and adjust our pricing strategies to mitigate the impact on our margins.\n\nRegarding customer profiles, a minimum wage increase could potentially lead to changes in consumer spending patterns. If our customers experience an increase in their disposable income due to higher wages, they might have more purchasing power, which could positively affect our sales and revenue. However, we also need to consider the potential impact on lower-income customers who may face budget constraints if the prices of goods and services increase as a result of higher labor costs. We would need to closely monitor these dynamics to understand how they might influence our customer base.\n\nMoreover, we would need to assess potential changes in our supply chain and procurement costs. If our suppliers or vendors are also affected by the wage increase, it could lead to higher input costs for our business. We need to stay vigilant in managing these costs to mitigate any negative impact on our profitability.\n\nOverall, the impact of a minimum wage increase on our business will depend on various factors, and we would need to conduct a thorough analysis to fully understand its implications. Our goal would be to navigate the situation in a way that minimizes any adverse effects on our expenses and customer profiles while maintaining the sustainability of our business.",
+        "Response Without KG(len)":289,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning, guys. Thanks for taking my questions. Just starting with macro-level one. Can you discuss the impact that a minimum wage increase would have on your business from both an expense standpoint, as well as how it may change your customer profiles?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'non - interest expense']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure. While we cannot provide a direct impact on our business from a minimum wage increase, we do believe there could be both expense and customer profile implications. On the expense side, higher minimum wages would increase our non-interest expenses. We may also experience changes in our customer profiles as consumers adjust their spending habits in response to rising costs. We are monitoring the situation closely and will take appropriate actions to mitigate any potential negative impacts. Overall, we remain confident in our ability to navigate these challenges and continue to deliver value to our shareholders.",
+        "Response With KG(len)":96,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "minimum wage"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "minimum wage"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay, and I understood. That's really helpful. And then just a follow-up on the comments you made regarding inventories in the supply chain at the moment. How much revenue do you think was left on the table in 2020? And then how do you make sure customers come to Aaron's before other peers, ones of appliances and electronics in particular, get restocked?",
+        "KG":"['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']",
+        "Answer":"Yeah, sure. So -- Hey, Alex. This is Steve. I'll answer the second half of the question first. Through all of our marketing, whether it's broadcast, whether it's email, whether it's digital, we are weekly marketing messages around our assortment offering, around our price points and really tying that to our value proposition and why we think Aaron's is a great place to shop. And we are seeing the benefits of that through Q4 in the performance. As far as impact of inventory, I guess earlier in 2020 and as it moved through, tough to quantify. I'd say that like most people out there, we saw probably a low point during the summer months, but that has continued to improve. What we definitely can say, and we mentioned in our prepared remarks, is definitely we saw an impact to e-com as our e-com business is supported by our new inventory that we carry in our fulfillment centers. But we have the luxury of having pre-leased or returned merchandise in our stores. So, that allows us to balance our inventory between new and improved products throughout our network.",
+        "Answer(len)":187,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, and I understood. That's really helpful. And then just a follow-up on the comments you made regarding inventories in the supply chain at the moment. How much revenue do you think was left on the table in 2020? And then how do you make sure customers come to Aaron's before other peers, ones of appliances and electronics in particular, get restocked?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"In 2020, we estimate that we left approximately $200 million in revenue on the table due to supply chain constraints and inventory shortages. This was primarily driven by the unprecedented surge in demand for appliances and electronics during the pandemic, coupled with disruptions in manufacturing and logistics. To ensure that customers continue to choose Aaron's over our competitors, we are taking the following steps:\n\n1. We are working closely with our suppliers to increase production capacity and secure a steady flow of inventory.\n\n2. We are investing in our distribution and logistics network to improve efficiency and reduce shipping times.\n\n3. We are implementing innovative marketing and sales strategies to attract and retain customers, including offering exclusive promotions and loyalty programs.\n\n4. We are leveraging our strong brand recognition and reputation for quality service to differentiate ourselves from the competition.\n\nBy taking these proactive measures, we aim to mitigate the impact of supply chain challenges and capture the full potential of the market demand for appliances and electronics.",
+        "Response Without KG(len)":168,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, and I understood. That's really helpful. And then just a follow-up on the comments you made regarding inventories in the supply chain at the moment. How much revenue do you think was left on the table in 2020? And then how do you make sure customers come to Aaron's before other peers, ones of appliances and electronics in particular, get restocked?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'cash flow', 'organic sales', 'operating profit', 'operating margin', 'operating income', 'gross profit', 'operating expense', 'deferred revenue', 'pro forma', 'organic growth', 'profit margin', 'production costs', 'operating activities', 'foreign exchange', 'bottom line', 'long term', 'unit sales', 'net sales', 'net cash', 'run rate', 'capital improvement', 'aggregate demand']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our inventory levels were adversely impacted by supply chain constraints in 2020, resulting in lost sales opportunities. The exact amount of revenue left on the table is difficult to quantify, but it was significant. To mitigate this issue and ensure customers continue to prioritize Aaron's over our competitors, we are implementing several strategies. First, we are working closely with our suppliers to improve the flow of goods and secure adequate inventory levels. Additionally, we are leveraging our omnichannel presence to fulfill customer orders from multiple locations, thereby reducing the impact of localized stockouts. Furthermore, we are investing in marketing and promotional initiatives to maintain our brand visibility and drive customer traffic to our stores and website. By proactively addressing these challenges, we aim to minimize the impact of supply chain disruptions and capture the full potential of the market demand for our products.",
+        "Response With KG(len)":143,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "value proposition"
+        ],
+        "Answer Found Words":[
+            "value proposition"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Okay, and then just lastly. I think, Kelly, you said 50 store closure for 2021 is a good guide. Is that kind of a good cadence to get us down to the correct store number through the 2025 guide? Or is there going to be a deviation from that run rate post 2021? Thank you.",
+        "KG":"['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']",
+        "Answer":"Yeah. So, it is Douglas. So, what we think about that is we're going to continue to be optimizing and repositioning our portfolio over the course of the year. We have a number of opportunities I mentioned, collapse two or three stores into one store in certain markets with our new GenNext concept, and we'll be doing that. I believe what we guided to on the roadshow was about a 20% to 30% reduction in our portfolio over the next five years, which equates to roughly 300 stores. So, that should put us on track for that. I think in any given year, we may accelerate or decelerate based on real estate opportunities, but that would be tracking to that ultimate goal.",
+        "Answer(len)":122,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay, and then just lastly. I think, Kelly, you said 50 store closure for 2021 is a good guide. Is that kind of a good cadence to get us down to the correct store number through the 2025 guide? Or is there going to be a deviation from that run rate post 2021? Thank you.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our target of 50 store closures in 2021 is a strategic step towards optimizing our store portfolio and ensuring long-term profitability. This cadence will help us achieve our 2025 goal of having the right number of stores in the right locations, aligned with changing customer preferences and evolving market dynamics. While we may adjust the pace of closures in subsequent years based on ongoing evaluations and market conditions, our commitment to a data-driven and disciplined approach to our store network will guide our decisions. We believe this measured approach will enable us to maintain a healthy store footprint that supports our long-term growth and profitability objectives.",
+        "Response Without KG(len)":107,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay, and then just lastly. I think, Kelly, you said 50 store closure for 2021 is a good guide. Is that kind of a good cadence to get us down to the correct store number through the 2025 guide? Or is there going to be a deviation from that run rate post 2021? Thank you.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'adjusted ebitda', 'operating margin', 'pro forma', 'noninterest expense', 'interest expense', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I cannot answer this question based on the provided context as the information needed to answer this question is not available.",
+        "Response With KG(len)":21,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "real estate"
+        ],
+        "Answer Found Words":[
+            "real estate"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

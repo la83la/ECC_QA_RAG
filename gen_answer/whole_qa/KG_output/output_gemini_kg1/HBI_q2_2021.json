@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Hi. Good morning. Really nice job on the quarter. I was wondering if maybe you could talk about the supply chain and the higher costs you had in the second quarter. I'm curious, is this also shipping from Central America? Or is this product coming from Asia? And then also, how should we think about the increased freight cost in the half versus the first half, it maybe looks like from just the puts and takes on the gross margin being lower versus the first half, the freight could be a little bit higher?",
+        "KG":"['gross margin', 'operating margin', 'operating profit', 'operating income', 'top line', 'net sales', 'organic sales', 'price target', 'market share', 'public sector']",
+        "Answer":"Hi Susan, this is Michael. Yes, I think if you think about the first half of the year, I think the team has done a nice job within supply chain to try to manage cost given all of these external factors. And I think, once again, owning our supply chain provides a competitive advantage. Some of these costs do come through immediately through the P&L. So some of the expedite costs, etc. Some of the inflationary costs, as you can probably appreciate, as we make product, we buy product, and we're seeing the cost increase as we sell the products, say, over the next six months, you'll start to see the pressure. So that's probably what I think you're kind of pointing to, which is the profit margins do have some pressure in the back half, and that was really that 40 basis points that we called out in the back half of pressure. And I would point out that is a net number, right?\nBecause I think our supply chain team is doing a nice job with -- if you think about SKU rationalization that's helping them to get even that much more efficient but there are some of these transportation costs and commodity costs and wage pressures. And it's not restricted to any particular part of the world. It's a global challenge, I think, in terms of these inflationary pressures and transportation challenges.",
+        "Answer(len)":235,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. Good morning. Really nice job on the quarter. I was wondering if maybe you could talk about the supply chain and the higher costs you had in the second quarter. I'm curious, is this also shipping from Central America? Or is this product coming from Asia? And then also, how should we think about the increased freight cost in the half versus the first half, it maybe looks like from just the puts and takes on the gross margin being lower versus the first half, the freight could be a little bit higher?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for the question. The higher costs we experienced in the second quarter were primarily due to supply chain disruptions and increased freight costs. The disruptions were caused by a combination of factors, including the ongoing COVID-19 pandemic, the war in Ukraine, and labor shortages. These disruptions have led to delays and increased costs for shipping products from both Central America and Asia.\n\nThe increased freight costs have also been a significant factor in our higher costs. We have seen a sharp increase in the cost of shipping containers, as well as surcharges for fuel and other services. These costs have been passed on to us by our suppliers, and we have had to pass them on to our customers in the form of higher prices.\n\nWe expect the supply chain disruptions and increased freight costs to continue to be a challenge in the coming months. However, we are working closely with our suppliers to mitigate the impact of these disruptions and to reduce our costs. We are also exploring new shipping routes and methods to help us save money on freight.\n\nIn the second half of the year, we expect the increased freight costs to moderate somewhat. However, we still expect our gross margin to be lower than it was in the first half of the year. This is because we are still experiencing some supply chain disruptions and we are still having to pay higher prices for freight.\n\nDespite these challenges, we remain confident in our ability to grow our business and to deliver value to our shareholders. We believe that the investments we are making in our business will position us for long-term success.",
+        "Response Without KG(len)":278,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. Good morning. Really nice job on the quarter. I was wondering if maybe you could talk about the supply chain and the higher costs you had in the second quarter. I'm curious, is this also shipping from Central America? Or is this product coming from Asia? And then also, how should we think about the increased freight cost in the half versus the first half, it maybe looks like from just the puts and takes on the gross margin being lower versus the first half, the freight could be a little bit higher?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'operating margin', 'operating profit', 'operating income', 'top line', 'net sales', 'organic sales', 'price target', 'market share', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding the supply chain and costs, we experienced higher costs in Q2 due to global supply chain disruptions and increased freight costs. Our products are primarily sourced from Central America and Asia. The impact of freight costs on gross margin in the first half was partially offset by strong net sales growth. However, the increased freight costs in the second half are likely to impact gross margin more significantly. We are actively working to mitigate these challenges and minimize their impact on our profitability.",
+        "Response With KG(len)":84,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Hi. I had a question on your -- the inventory levels and your comfort level with your own inventory as well as inventory in the channel. And if -- how stocked are you for back-to-school versus holiday? And do you expect any -- is there any risk of getting products given the supply chain issues in shipping?",
+        "KG":"['gross margin', 'price target', 'market share', 'operating margin', 'public sector']",
+        "Answer":"Hi Carla, this is Michael. I think when you think about inventory levels, right now, our inventory levels were down about 14% to a year ago at the end of the second quarter. Now keep in mind, there are -- there's a number of things that are embedded in there last year. We would have had PPE inventory in that number. So I think when we think about the back half, we feel like we have the current kind of challenges in supply chain factored in as far as getting goods into the U.S. factored in. So that was factored into our sales and profit guidance. It is a more challenging environment than it would have been 2-plus years ago, right, pre-pandemic. But we think our team has been working through all of the challenges and difficulties. And so that was factored in. And let's hope that keep our fingers crossed in the next six months, things will start to get better. But I think we do have all that factored into our back half.",
+        "Answer(len)":175,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi. I had a question on your -- the inventory levels and your comfort level with your own inventory as well as inventory in the channel. And if -- how stocked are you for back-to-school versus holiday? And do you expect any -- is there any risk of getting products given the supply chain issues in shipping?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our inventory levels are a key concern, and we're closely monitoring both our own inventory and the inventory in the channel. For back-to-school, we're reasonably well-stocked, and we expect to meet customer demand. However, for the holiday season, we're still working to secure sufficient inventory, given the ongoing supply chain challenges. We're doing everything we can to mitigate these risks, including working with our suppliers to secure additional inventory and exploring alternative shipping routes. While there is some risk of not getting all the products we need, we're confident that we can take the necessary steps to minimize the impact on our customers.",
+        "Response Without KG(len)":104,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi. I had a question on your -- the inventory levels and your comfort level with your own inventory as well as inventory in the channel. And if -- how stocked are you for back-to-school versus holiday? And do you expect any -- is there any risk of getting products given the supply chain issues in shipping?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'price target', 'market share', 'operating margin', 'public sector']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but the information you're looking for cannot be found within the provided context. Therefore, I'm unable to answer your questions regarding our comfort level with our own EBITDA, EBITDA in the channel, back-to-college holiday preparedness, and potential supply chain-related product procurement challenges.",
+        "Response With KG(len)":44,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

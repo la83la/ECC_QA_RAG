@@ -1,0 +1,61 @@
+[
+    {
+        "Question":"Okay. Got it. And then sticking with Infrastructure Solutions but shifting to profitability. Profitability in the quarter really exceeded my expectations. And particularly given that turnaround work has been -- that the industrial side, the turnaround work has still been slow. Could you speak to kind of how you're thinking about margins there moving forward? If this, as you said, the turnaround, that will remain somewhat muted as you look forward? I mean, I know the cost structure for that business is pretty flexible. So, do you have it to a point where now where it's not as big of a drag as you were kind of looking at over the past few quarters?",
+        "KG":"['long term']",
+        "Answer":"Yes. You touched on a good point there, Noelle. We had taken pretty significant cost actions early, well back in the spring when we saw that the spring had been wiped out. So, we took out some of that -- hate to call it back office, but the SG&A in Infrastructure Solutions -- and adjusted capacity in some of the operations, so that as we came into the third quarter with just moderate activity or even muted activity, we were able to get to pretty good margins on the work that we did have because of our lower cost structure. And as you know though, that also then limits us on the upside when we have big opportunities. And as we had originally were anticipating in the spring. So, we do hope that it stretches out.\nI think the margin profile for Infrastructure Solutions, we continue to look at getting to that 10% to 12% operating margin, 15% EBITDA. And we think that's doable with the structure we have and with the actions we have taken on the international side to try to improve our ability to serve the international markets with a lower cost structure.",
+        "Answer(len)":196,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. Got it. And then sticking with Infrastructure Solutions but shifting to profitability. Profitability in the quarter really exceeded my expectations. And particularly given that turnaround work has been -- that the industrial side, the turnaround work has still been slow. Could you speak to kind of how you're thinking about margins there moving forward? If this, as you said, the turnaround, that will remain somewhat muted as you look forward? I mean, I know the cost structure for that business is pretty flexible. So, do you have it to a point where now where it's not as big of a drag as you were kind of looking at over the past few quarters?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We are glad to address your concerns about Infrastructure Solutions' profitability. Despite the ongoing muted industrial turnaround work, we are excited about the progress we've made in improving margins. Our cost structure is flexible, and we've implemented measures to mitigate the impact of the slowdown. We believe we're not as big of a drag as we were in previous quarters. Looking forward, we remain focused on driving operational efficiency and delivering value to our customers. We are optimistic about maintaining and potentially improving our margins despite the challenging market conditions.",
+        "Response Without KG(len)":95,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. Got it. And then sticking with Infrastructure Solutions but shifting to profitability. Profitability in the quarter really exceeded my expectations. And particularly given that turnaround work has been -- that the industrial side, the turnaround work has still been slow. Could you speak to kind of how you're thinking about margins there moving forward? If this, as you said, the turnaround, that will remain somewhat muted as you look forward? I mean, I know the cost structure for that business is pretty flexible. So, do you have it to a point where now where it's not as big of a drag as you were kind of looking at over the past few quarters?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['long term']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our margins in the Infrastructure Solutions segment have indeed exceeded expectations in the last quarter. While turnaround work on the industrial side has remained slow, we are optimistic about maintaining profitability moving forward. Our cost structure in this segment is flexible, allowing us to adjust to market conditions effectively. Our focus on operational efficiency measures has helped mitigate the impact of muted turnaround work. We believe we have reached a point where Infrastructure Solutions is less of a drag on our overall profitability, setting a positive trajectory for the long term.",
+        "Response With KG(len)":91,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "cost structure"
+        ],
+        "in_A_not_in_Q":[
+            "operating margin",
+            "back office"
+        ],
+        "Answer Found Words":[
+            "operating margin",
+            "back office",
+            "cost structure"
+        ],
+        "Answer Found Words(len)":3
+    },
+    {
+        "Question":"Okay. And is that -- any type of EBITDA color there, or is it kind of more an asset type purchase price number there that we're seeing?",
+        "KG":"['net debt', 'gross margin', 'debt financing', 'interest expense', 'intangible asset', 'common stock', 'u.s. treasury', 'private placement', 'cash flow']",
+        "Answer":"That's more the asset purchase price. And as Thomas mentioned in the past here, we get in pretty quickly and we were able to integrate those facilities within the first three months. So, we've already had a team up there on day one, integrating them into our Oracle Business System and moving them into the AZZ way of doing things.",
+        "Answer(len)":60,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And is that -- any type of EBITDA color there, or is it kind of more an asset type purchase price number there that we're seeing?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, in terms of EBITDA color, we anticipate achieving a mid-teens EBITDA margin on this acquisition within the next 24 months. We believe this is achievable due to the strong synergies between our existing operations and the acquired business. Additionally, we see opportunities to optimize the asset and improve its efficiency over time, which will further contribute to margin expansion. Overall, we are excited about this acquisition and the value it will bring to our shareholders.",
+        "Response Without KG(len)":76,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And is that -- any type of EBITDA color there, or is it kind of more an asset type purchase price number there that we're seeing?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt', 'gross margin', 'debt financing', 'interest expense', 'intangible asset', 'common stock', 'u.s. treasury', 'private placement', 'cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Unfortunately, I cannot infer the EBITDA color or provide any other financial details as these are not mentioned in the context. The terms provided in the knowledge graph are not relevant to this query.",
+        "Response With KG(len)":34,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "purchase price"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "purchase price"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

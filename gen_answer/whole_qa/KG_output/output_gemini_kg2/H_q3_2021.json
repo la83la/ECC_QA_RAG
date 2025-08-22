@@ -1,0 +1,34 @@
+[
+    {
+        "Question":"Great. And unrelated follow-up, this time on room growth. Core business looks like it's on track for that 6% plus. You mentioned ALG, I think it was up 35% this year. And curious for the combined organization, I know previously you talked about a long-term goal of getting back to 6.5%, 7% type clip. When you layer in ALG, which appears to be growing faster, do you think the whole thing can grow faster than that? Or how are you thinking about units long term?",
+        "KG":"['operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'cash flow', 'dividend yield', 'deferred balance']",
+        "Answer":"Yes. So pipeline composition is shifting, and we are going through the combined pipeline and the opening schedule as we speak. And so we won't be able to really comment on specific levels until we talk on the next earnings call. But I guess what I would tell you is the current existing pipeline that ALG has is significant, and they have a lot of very far advanced projects. So they have 24 hotels that are technically in pipeline. They have the same rigorous screen that we do, which is it has to be fully financed. Signed and financed in order to make it into a pipeline counting as a pipeline hotel. But they have 40 others that are in various stages, some of which I think we would count as pipeline, even though they're very conservative about it. So we're still working through that, and we'll be able to talk a little bit more in detail on the next call. In the short term, a bit challenging to say whether '22 will be an accretive growth rate year, but over the medium term, the next several years, we do think it's going to be accretive. We think it will be additive to our own growth rate.",
+        "Answer(len)":207,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGreat. And unrelated follow-up, this time on room growth. Core business looks like it's on track for that 6% plus. You mentioned ALG, I think it was up 35% this year. And curious for the combined organization, I know previously you talked about a long-term goal of getting back to 6.5%, 7% type clip. When you layer in ALG, which appears to be growing faster, do you think the whole thing can grow faster than that? Or how are you thinking about units long term?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thanks for the question. We're excited about the growth potential of our combined organization. As you mentioned, our core business is on track to deliver 6% plus growth, and ALG is experiencing impressive growth at 35% this year. When we layer in ALG, we believe we can accelerate our overall unit growth rate.\n\nOur long-term goal is to achieve a sustained growth rate of 6.5% to 7%. With the addition of ALG, we believe we can reach this goal sooner and potentially even exceed it. ALG's strong growth trajectory and unique offerings complement our core business very well.\n\nWe are confident that our combined organization has the right strategies and execution capabilities to deliver consistent and profitable growth over the long term. We look forward to updating you on our progress in future earnings calls.",
+        "Response Without KG(len)":135,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGreat. And unrelated follow-up, this time on room growth. Core business looks like it's on track for that 6% plus. You mentioned ALG, I think it was up 35% this year. And curious for the combined organization, I know previously you talked about a long-term goal of getting back to 6.5%, 7% type clip. When you layer in ALG, which appears to be growing faster, do you think the whole thing can grow faster than that? Or how are you thinking about units long term?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating profit', 'short-term investments', 'adjusted ebitda', 'capital expenditure', 'operating income', 'capital investment', 'pro forma', 'net interest income', 'non-interest income', 'organic growth', 'interest expense', 'cash flow', 'dividend yield', 'deferred balance']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While I cannot access real-time information or specific company data, I can address the question from a general perspective. Assessing the combined growth potential of the core business and ALG requires a comprehensive analysis of various factors, including market dynamics, competitive landscapes, and operational efficiencies. The long-term goal of achieving a growth rate of 6.5% to 7% is a commendable target, but the integration of ALG may necessitate a reevaluation of this target. It's crucial to evaluate the potential synergies and challenges that may arise from the merger, as well as the impact on overall profitability and market positioning. A thorough assessment of these factors will help determine whether the combined organization can sustain a higher growth rate over the long term.",
+        "Response With KG(len)":122,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "short term",
+            "growth rate",
+            "earnings call"
+        ],
+        "Answer Found Words":[
+            "short term",
+            "growth rate",
+            "earnings call"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

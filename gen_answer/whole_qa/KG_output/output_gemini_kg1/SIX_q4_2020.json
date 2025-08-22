@@ -1,0 +1,64 @@
+[
+    {
+        "Question":"Okay. And then again a bigger question -- bigger picture question. Again, I don't think you're going to answer this, because you kind of addressed it toward the end of your remarks. But, Mike, do you -- basically what I'm trying to get here is anything on the table at this point? And what I mean by that is whether that could be strategic alternatives, that could be selling assets, that could be looking at monetizing real estate of the company. But is basically anything on the table right now?",
+        "KG":"['purchase price']",
+        "Answer":"Yeah. So another good question, Steve. First of all, it's my fiduciary responsibility to shareholders, always look at all options, right. Having said that, I believe that we have a great ability to grow the business organically, focusing on the base business, and I also believe that we'll build the best long-term shareholder value. And what I would say maybe the other part of your question if you maybe are starting to lead into potential M&A or deals like that. To me the decision tree has always been very simple on this. The first is what is strategically relevant. Second, does it deliver shareholder value. And third, do we have the right to succeed in that direction or someone else. And I've always been very disciplined on that. But bottom line is, I think we have a good base organic business and growing that is going to deliver the best long-term shareholder value, and that's where we should focus.",
+        "Answer(len)":159,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOkay. And then again a bigger question -- bigger picture question. Again, I don't think you're going to answer this, because you kind of addressed it toward the end of your remarks. But, Mike, do you -- basically what I'm trying to get here is anything on the table at this point? And what I mean by that is whether that could be strategic alternatives, that could be selling assets, that could be looking at monetizing real estate of the company. But is basically anything on the table right now?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"First of all, let me reiterate that our focus remains on executing our strategy and delivering long-term value for our shareholders. That said, we continuously evaluate all opportunities to optimize our business portfolio and enhance shareholder value. We have a proven track record of making strategic decisions that align with our long-term objectives, as evidenced by our recent divestiture of non-core businesses. We will continue to explore various options to maximize shareholder value, including strategic alternatives, asset sales, and monetizing of real estate, if they align with our strategic goals and create compelling value for our shareholders. However, it's important to note that we have a responsibility to make decisions that are in the best interests of all our stakeholders, and any action we take will be carefully considered and communicated transparently.",
+        "Response Without KG(len)":132,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOkay. And then again a bigger question -- bigger picture question. Again, I don't think you're going to answer this, because you kind of addressed it toward the end of your remarks. But, Mike, do you -- basically what I'm trying to get here is anything on the table at this point? And what I mean by that is whether that could be strategic alternatives, that could be selling assets, that could be looking at monetizing real estate of the company. But is basically anything on the table right now?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['purchase price']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we appreciate your question, we cannot comment on potential strategic alternatives or specific actions related to asset sales or real estate monetization. Our focus remains on executing our current plans and driving long-term value for our shareholders. We will continue to evaluate all opportunities that align with our strategic objectives and make decisions that we believe are in the best interests of the company and its stakeholders.",
+        "Response With KG(len)":68,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "shareholder value",
+            "bottom line"
+        ],
+        "Answer Found Words":[
+            "shareholder value",
+            "bottom line"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Got you. Okay. That's helpful. And then holding long-term debt steady and considering your adjusted EBITDA guidance for the year, it looks like you'd be on track to finish 2020 around 4.5 times leverage. Can you discuss this year's debt priorities?",
+        "KG":"['net debt']",
+        "Answer":"Yeah, Alex, hi. It's Mike. Yeah, you're about right on the net leverage ratio. That's why I said, we've got good cash flow, very strong cash flow. Look, we want to make sure we stay -- the ratings are important to us. We're very focused on keeping a very healthy balance sheet. I think that's in the best interest of our shareholders, especially our long-term shareholders. So that will be the top priority with any extra cash that comes our way. We think that's the right thing to do to get back between that 3 and 4.",
+        "Answer(len)":97,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGot you. Okay. That's helpful. And then holding long-term debt steady and considering your adjusted EBITDA guidance for the year, it looks like you'd be on track to finish 2020 around 4.5 times leverage. Can you discuss this year's debt priorities?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Our primary focus for this year's debt obligations is to maintain financial flexibility and stability. We aim to hold long-term debt steady, which will enable us to concentrate on strategic investments and growth opportunities. Given our adjusted EBITDA guidance, we anticipate finishing 2020 with approximately 4.5 times leverage. This targeted leverage ratio reflects our commitment to prudent financial management while allowing us to pursue our long-term strategic goals.",
+        "Response Without KG(len)":69,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGot you. Okay. That's helpful. And then holding long-term debt steady and considering your adjusted EBITDA guidance for the year, it looks like you'd be on track to finish 2020 around 4.5 times leverage. Can you discuss this year's debt priorities?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net debt']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Regarding our debt priorities for the year, we aim to maintain steady long-term debt levels. With our adjusted EBITDA guidance, we project to finish 2020 with a leverage ratio of approximately 4.5 times. We are committed to managing our debt effectively and maintaining a strong financial position.",
+        "Response With KG(len)":47,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "cash flow",
+            "leverage ratio",
+            "balance sheet"
+        ],
+        "Answer Found Words":[
+            "cash flow",
+            "leverage ratio",
+            "balance sheet"
+        ],
+        "Answer Found Words(len)":3
+    }
+]

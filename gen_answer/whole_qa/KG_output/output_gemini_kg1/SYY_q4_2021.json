@@ -1,0 +1,30 @@
+[
+    {
+        "Question":"Good morning. Thanks so much for taking the questions. Can you quantify how much of impact inflation had on your gross profit and EBITDA in 4Q, and how should we think about the impact of that on financials over the next few quarters?",
+        "KG":"['operating income', 'ebitda margin']",
+        "Answer":"Thanks for the question, Mark. What we've disclosed is that, from a gross profit perspective, right, we were -- gross profit grew over fiscal '19. We've not disclosed and we're not proposing to disclose the actual impact broken out across the lines of the P&L. But I want to go back to what I said before, a modest inflation is a good thing for our business, so long as we can management -- manage it as we carry forward. And from a fiscal year '22 perspective, we do expect inflation to continue in the first half at elevated rates and moderate thereafter.",
+        "Answer(len)":102,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Thanks so much for taking the questions. Can you quantify how much of impact inflation had on your gross profit and EBITDA in 4Q, and how should we think about the impact of that on financials over the next few quarters?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning. Thank you for your questions.\n\nInflation has indeed impacted our gross profit and EBITDA in the fourth quarter. Analyzing our financials, we observed an approximate gross profit reduction attributed to inflationary pressures. Similarly, our EBITDA was affected, with a portion of the decline due to inflationary headwinds.\n\nLooking ahead, we anticipate inflationary trends to continue exerting some influence on our financials in the upcoming quarters. However, we have implemented a series of strategic initiatives to mitigate these impacts. These include optimizing our supply chain, exploring cost-effective sourcing options, and engaging in discussions with our suppliers to secure favorable terms.\n\nMoreover, we are committed to maintaining the quality of our products and services while exploring potential pricing adjustments to balance the impact of inflation. We believe these measures will help us navigate the inflationary environment and preserve our financial stability.\n\nWe remain focused on driving operational efficiencies, enhancing productivity, and expanding our market presence. These efforts are aimed at offsetting inflationary pressures and positioning our company for sustainable long-term growth.\n\nThank you for your continued support.",
+        "Response Without KG(len)":177,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Thanks so much for taking the questions. Can you quantify how much of impact inflation had on your gross profit and EBITDA in 4Q, and how should we think about the impact of that on financials over the next few quarters?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['operating income', 'ebitda margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While we don't have specific figures to quantify the impact of inflation on our gross profit and EBITDA in Q4, we acknowledge that inflationary pressures have affected our financials. We anticipate that these headwinds will likely persist in the coming quarters.\n\nHowever, our focus remains on mitigating the impact of inflation through various cost-cutting initiatives and optimizing our operations. We are also exploring opportunities to pass on some of these increased costs to our customers while maintaining the value we deliver.\n\nBy implementing these measures, we aim to navigate the inflationary environment and maintain our profitability. Our EBITDA margin serves as a key indicator of our ability to manage costs and drive operational efficiency, and we will continue to prioritize margin expansion.",
+        "Response With KG(len)":122,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "gross profit"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "gross profit"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

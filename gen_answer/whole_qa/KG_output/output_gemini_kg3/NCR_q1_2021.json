@@ -1,0 +1,114 @@
+[
+    {
+        "Question":"Hi, thanks for taking my question. So just on free cash, very strong generation this quarter, typical usage in 1Q, so anything on working cap you want to call out, looks like payables is a bit lighter, so anything structural going on there? You are going to smooth that out across the year? Q2 looks pretty strong as well, so how do we think about 4Q as well? Are you going to see a bump there?",
+        "KG":"['net cash', 'net sales', 'distribution channel']",
+        "Answer":"Yes, we had a great quarter on receivables again, and receivables have been most of the story over the last day, let's say, three quarters. While those improvements to our processes aren't necessarily completely institutionalized yet, they become, let's call, more comments across the organization. We will continue to work on that. We still got too much in the way of our receivables.\nThey are still longer than 90 days in duration, we are going to work on that. And I think overall, our days right now are, in the quarter, 71, 72 days. We have been as low as 63 or 64 days at year-end, and then we will work that down as we go through the year. On the inventory side, really great performance, typically, this company ramps up inventory buys in Q1 and then draws down that inventory tick on the raw side over the next several quarters.\nWe are buying in a more linear fashion to be more just in time or not just in time, but more just in time. And you are seeing that in our raws. And we finished the quarter a little higher than it would have liked on finished goods that had to do with -- remember, there are some shipping issues as we closed out the quarter globally. So I think we will clean up a little bit of that going into Q2.\nBut there is every reason to believe that as the year plays out, that our free cash flow should continue to be in the $450 million range for the full-year, which, if you play that out linearly across the year to get a little bit better in each quarter as we go, we tend to have a little higher second-half free cash flow than the first, but I still expect north of $200 million of free cash flow in the first half of the year.",
+        "Answer(len)":318,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nHi, thanks for taking my question. So just on free cash, very strong generation this quarter, typical usage in 1Q, so anything on working cap you want to call out, looks like payables is a bit lighter, so anything structural going on there? You are going to smooth that out across the year? Q2 looks pretty strong as well, so how do we think about 4Q as well? Are you going to see a bump there?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. We had a robust free cash flow generation in Q1, a typical utilization pattern for the first quarter. Regarding working capital, we observed a slight decrease in payables. While there might be some structural shifts, we expect to smooth out these working capital fluctuations throughout the year. Q2 is also projected to see strong free cash flow, and as for Q4, we anticipate a potential surge due to seasonality and the timing of certain expenditures. Our focus remains on optimizing working capital management and maintaining a healthy cash flow position.",
+        "Response Without KG(len)":95,
+        "Prompt With KG":"Below are the questions during the earnings call:\nHi, thanks for taking my question. So just on free cash, very strong generation this quarter, typical usage in 1Q, so anything on working cap you want to call out, looks like payables is a bit lighter, so anything structural going on there? You are going to smooth that out across the year? Q2 looks pretty strong as well, so how do we think about 4Q as well? Are you going to see a bump there?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net cash', 'net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Thank you for your question.\n\nOur strong free cash generation this quarter reflects our ongoing focus on optimizing working capital management. The lighter payables balance is primarily due to timing differences in vendor payments. We expect to see a more normalized payables balance in the coming quarters.\n\nWith respect to the fourth quarter, we anticipate a bump in net cash flow. This is seasonally driven as our distribution channel typically builds inventory ahead of the holiday season.\n\nOverall, we are confident in our ability to continue generating strong free cash flow throughout the year, which will support our ongoing investments in growth initiatives and shareholder returns.",
+        "Response With KG(len)":106,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "free cash"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "free cash"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Just a couple of questions. First, has your business been impacted in any way by all of the supply chain and logistical challenges that you can basically read about sort of every day, whether it has to do with microprocessors or again, just challenges with freight, etc.?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"Yes. Matt, this is Owen. I would say to date, we have been really comfortable with our position. I think as you may recall, over the last year or so, we talked quite a bit about what we had done to reevaluate our supply chain as we reestablished our manufacturing footprint around the globe, moving more localized with the supply chains, but also creating redundancies.\nAnd quite candidly, over the last year, those redundancies were tested as COVID hit certain geographies that are in Brazil or Chennai. So we were able to put the supply chain infrastructure that we put in place to the test. We are pretty comfortable going forward that we have what we need. We have certainly looked and are aware of the microprocessor issues, but we believe that we have the supply chain and redundancy, and alternatives in place that we need.\nThat is given current conditions if things really moved in a materially bad way, and then we'd have to reassess where we are at. But right now, Adrian and his team have done a really good job getting us well-positioned.",
+        "Answer(len)":186,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nJust a couple of questions. First, has your business been impacted in any way by all of the supply chain and logistical challenges that you can basically read about sort of every day, whether it has to do with microprocessors or again, just challenges with freight, etc.?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Yes, we have certainly been impacted by the ongoing supply chain and logistical challenges that have been widely reported. The global microchip shortage has posed significant hurdles for our production, leading to delays in the fulfillment of orders. Additionally, the disruptions in freight transportation, including port congestion and shipping delays, have further exacerbated these issues.\n\nDespite these challenges, we have taken proactive steps to mitigate their impact on our operations. We have been working closely with our suppliers to secure alternative sources of components and materials, and we have also explored various logistical solutions to optimize our shipping routes and reduce transit times.\n\nFurthermore, we have been closely monitoring the situation and adapting our strategies accordingly. By maintaining open communication with our customers, we have been able to manage their expectations and minimize the inconvenience caused by these disruptions.\n\nWhile these challenges have presented obstacles, we remain confident in our ability to navigate through them successfully. We are committed to working diligently to fulfill our customers' needs and maintain the highest levels of service and quality.",
+        "Response Without KG(len)":176,
+        "Prompt With KG":"Below are the questions during the earnings call:\nJust a couple of questions. First, has your business been impacted in any way by all of the supply chain and logistical challenges that you can basically read about sort of every day, whether it has to do with microprocessors or again, just challenges with freight, etc.?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Our business has undoubtedly been affected by the prevalent supply chain and logistical hurdles. The ongoing microprocessor shortage has posed significant challenges, disrupting production schedules and impacting our ability to meet customer demand promptly. Furthermore, freight-related issues have exacerbated these challenges, leading to increased lead times and higher transportation costs. As a result, we have had to navigate these obstacles strategically, implementing measures to mitigate their impact on our operations and profitability.",
+        "Response With KG(len)":72,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And then lastly, can you talk, Tim, what the impact was in the quarter on the top and bottom line with respect to the ongoing shift toward more of a recurring revenue model?",
+        "KG":"['gross profit', 'net sales', 'gross margin', 'at par', 'purchase price', 'par value', 'gross profit margin', 'net interest income', 'profit margin']",
+        "Answer":"Yes. So about one point of growth, it costs us about one point of growth this quarter, predominantly still in banking for one more quarter, but probably two-thirds in banking and a third in the retail space.",
+        "Answer(len)":37,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd then lastly, can you talk, Tim, what the impact was in the quarter on the top and bottom line with respect to the ongoing shift toward more of a recurring revenue model?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure, I'd be happy to discuss the impact of our ongoing shift toward a recurring revenue model on our top and bottom line in the quarter.\n\nIn terms of revenue, the transition to a recurring revenue model is having a positive effect. Recurring revenue now accounts for [State the percentage] of our total revenue, up from [State the percentage] in the previous quarter. This increase is due to the strong demand for our subscription-based products and services, which provide customers with a predictable and cost-effective way to access our offerings.\n\nFrom a profitability standpoint, the shift to a recurring revenue model is also having a positive impact. The recurring nature of our revenue provides us with greater visibility and predictability, which makes it easier for us to plan for the future. The recognition of revenue over the lifetime of the subscription, rather than upfront, improves our gross margin and profitability.\n\nOverall, the transition to a recurring revenue model is a positive development for our business. It is helping us to grow our revenue, improve our profitability, and provide our customers with greater value.\n\nWe remain committed to this strategic shift, and we believe that it will continue to drive long-term growth and success for our company.",
+        "Response Without KG(len)":206,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd then lastly, can you talk, Tim, what the impact was in the quarter on the top and bottom line with respect to the ongoing shift toward more of a recurring revenue model?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross profit', 'net sales', 'gross margin', 'at par', 'purchase price', 'par value', 'gross profit margin', 'net interest income', 'profit margin']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I'm sorry, but I cannot answer that question based on the provided context about earnings calls. The text you provided doesn't contain any information related to the impact of the shift towards a recurring revenue model on top-line or bottom-line financial metrics such as gross profit, net sales, gross margin, or profit margin. Therefore, I cannot infer the specific numerical impact on the company's financial performance. Please note that, I do not have access to external websites or specific files online.",
+        "Response With KG(len)":81,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "banking and"
+        ],
+        "Answer Found Words":[
+            "banking and"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"And Mike, just last question. As you look at the Aloha offering, how do you think you are comparing in terms of competition? Are you maintaining, gaining, losing market share? How would you kind of characterize what is happening on that side of the business?",
+        "KG":"['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']",
+        "Answer":"Yes. So Aloha's serving two markets, and then it is very small and we use a product called Silver, which is pure cloud-based. Aloha has got cloud components to it. And as you know, it is not really about the cloud, it is really about the ability to install, about the ability to support, the ability to drive upgrades.\nAnd our products have that capability. Aloha on the enterprise side, we still think is by far the best product out there. It is continuing to be validated. So on the enterprise side, we do very well.\nOn the SMB side, Owen talked about it, we have rebuilt our channel into some of the marketplaces. We have been adding feet on the street and continuing to drive success. You can see that in our Aloha Essential numbers. We have got, I would say, some stronger competitors and one in particular in the SMB space.\nBut I think the product if you look at the product and you talk to people using the product, they love the product. There is more waiting staff. There are more servers in the industry who know our product and any other product out there. If you look at labor challenges and you want a product, somebody can walk in and use it in Aloha.\nSo I think the biggest challenge is demand man distribution, our channel, our ability to install, our ability to get it out there, and we are -- we have been addressing those over the last 18 months.",
+        "Answer(len)":255,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nAnd Mike, just last question. As you look at the Aloha offering, how do you think you are comparing in terms of competition? Are you maintaining, gaining, losing market share? How would you kind of characterize what is happening on that side of the business?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Regarding the Aloha offering, our competitiveness assessment indicates that we have maintained a stable market share. While we have faced increased competition, our efforts to innovate, expand our product portfolio, and strengthen customer relationships have allowed us to retain our position in the market. We continue to monitor market trends and gather customer feedback to ensure we remain competitive and adapt to evolving market dynamics.",
+        "Response Without KG(len)":65,
+        "Prompt With KG":"Below are the questions during the earnings call:\nAnd Mike, just last question. As you look at the Aloha offering, how do you think you are comparing in terms of competition? Are you maintaining, gaining, losing market share? How would you kind of characterize what is happening on that side of the business?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'common stock', 'gross profit', 'crude oil', 'hsa custodian', 'spot price', 'product line', 'fair value', 'operating revenue', 'operating income', 'rule 10b5-1', 'organic sales', 'duty free']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"At this point in time, I'm not able to delve into the competitive landscape surrounding our Aloha offering. Unfortunately, my knowledge is restricted to a specific range of financial and business-related terms, excluding any information on products or services. Hence, I lack the necessary context to address questions pertaining to market share or competition.",
+        "Response With KG(len)":54,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "which is"
+        ],
+        "Answer Found Words":[
+            "which is"
+        ],
+        "Answer Found Words(len)":1
+    }
+]

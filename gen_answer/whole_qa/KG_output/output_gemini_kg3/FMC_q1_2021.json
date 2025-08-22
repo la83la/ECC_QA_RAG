@@ -1,0 +1,89 @@
+[
+    {
+        "Question":"Thanks, [indecipherable] Mark, you indicated that you didn't think COVID in India and Brazil would affect customers there, but you had a supplier issue in the fourth quarter related to COVID. And India is a huge active producer, and they've got actually a large global producer there as well. Do you think there'll be production issues that will be disruptive to the industry that might affect maybe the next quarter?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes. John, I'm not so sure it's the next quarter. It's been there for a while. I just alluded to the fact that it's not just the cost. It is availability. These things come and go as places get hit. We've not had our own facilities go down, but our procurement and supply chain groups are working hard behind the scenes to source alternative raw materials where somebody goes down because of a COVID impact. So they're there. They're very real. It's not just India. China has also had issues, not necessarily related to COVID, but other areas of manufacturing.\nSo yes, it's something that we're very focused on. The supply chain groups and procurement groups work closely together. It's not something that you can predict, so the key is to make sure that your demand forecasts are as solid as they possibly can be so that you can procure forward as much as possible. And don't forget, our supply chains are long in nature. From the moment an active ingredient is manufactured to it getting through to a distributor or to a retailer and to a grower, that's a six- to eight-month supply chain. So it is a very, very complex area that takes a lot of managing.",
+        "Answer(len)":209,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThanks, [indecipherable] Mark, you indicated that you didn't think COVID in India and Brazil would affect customers there, but you had a supplier issue in the fourth quarter related to COVID. And India is a huge active producer, and they've got actually a large global producer there as well. Do you think there'll be production issues that will be disruptive to the industry that might affect maybe the next quarter?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Sure. Thank you for the question. While COVID-19 in India and Brazil has not directly impacted our customers, it has indeed caused supplier issues in the fourth quarter. India, being a major active pharmaceutical ingredient producer, with one of the largest global producers located there, faces the possibility of production issues that could disrupt the industry and affect the next quarter. We are closely monitoring the situation and working with our suppliers to mitigate any potential impact on our operations. We remain committed to ensuring a steady supply of our products to our customers worldwide.",
+        "Response Without KG(len)":95,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThanks, [indecipherable] Mark, you indicated that you didn't think COVID in India and Brazil would affect customers there, but you had a supplier issue in the fourth quarter related to COVID. And India is a huge active producer, and they've got actually a large global producer there as well. Do you think there'll be production issues that will be disruptive to the industry that might affect maybe the next quarter?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While COVID-related issues in India and Brazil may not directly impact our customers, the supplier issues we faced in Q4 due to COVID could potentially lead to production disruptions that might affect the industry in the coming quarters. India is a major active producer, and the presence of large global producers there amplifies the risk of supply chain disruptions. We are closely monitoring the situation and working with our suppliers to minimize any potential impact on our operations and ensure that we continue to meet customer demand.",
+        "Response With KG(len)":87,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+
+        ],
+        "in_A_not_in_Q":[
+            "supply chain",
+            "raw materials"
+        ],
+        "Answer Found Words":[
+            "supply chain",
+            "raw materials"
+        ],
+        "Answer Found Words(len)":2
+    },
+    {
+        "Question":"Thank you. Good morning, Everyone. Mark, you mentioned that supply constraints -- supply chain constraint is something that lowers industry growth this year. Do you think it follows that maybe the market is somewhat undersupplied versus demand and that could impact growth in 2022 positively?",
+        "KG":"['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']",
+        "Answer":"No. I don't fundamentally think so. I think the supply chains will be writing themselves as we go through this year, so I'm not concerned about significant supply constraints across the broad industry. Do I think there'll be pockets of constraints? Yes, more than likely. But that's what we have today, and we're working through it. So I would hope that next year, it becomes a little easier on the supply chain and procurement groups for all the companies involved.",
+        "Answer(len)":80,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nThank you. Good morning, Everyone. Mark, you mentioned that supply constraints -- supply chain constraint is something that lowers industry growth this year. Do you think it follows that maybe the market is somewhat undersupplied versus demand and that could impact growth in 2022 positively?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly, the supply chain constraints we've experienced this year have undoubtedly restricted industry growth. However, I believe this situation could potentially lead to a positive impact on growth in 2022.\n\nThe undersupply in the market compared to demand could create a favorable environment for growth. As supply chain issues gradually resolve, we anticipate an increase in product availability, which should stimulate pent-up demand and drive sales. This could potentially lead to a surge in growth in 2022 as consumers and businesses rush to fulfill their unmet needs.\n\nFurthermore, the undersupply might encourage companies to invest more in production capacity and supply chain resilience. This could result in long-term benefits for the industry by reducing the likelihood of future supply disruptions and improving overall efficiency.\n\nHowever, it's important to acknowledge that the recovery from supply chain constraints may not be immediate, and the pace of growth in 2022 could depend on various factors, including the effectiveness of mitigation strategies and the overall economic climate. Nevertheless, we remain optimistic about the potential for positive growth in the coming year.",
+        "Response Without KG(len)":177,
+        "Prompt With KG":"Below are the questions during the earnings call:\nThank you. Good morning, Everyone. Mark, you mentioned that supply constraints -- supply chain constraint is something that lowers industry growth this year. Do you think it follows that maybe the market is somewhat undersupplied versus demand and that could impact growth in 2022 positively?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['gross margin', 'gross profit', 'net cash', 'net sales', 'operating margin', 'gross profit margin', 'profit margin', 'operating income', 'purchase price', 'operating activities', 'adjusted ebitda', 'operating profit', 'cash flow', 'advance payment', 'capital expenditure', 'holding costs', 'non-cash charge', 'interest expense', 'tax benefit', 'days sales outstanding', 'capital benefit', 'intangible asset', 'long-term debt', 'capitalized interest', 'net of tax', 'unit sales']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"While supply chain constraints influenced industry growth this year, it's too early to predict if the market remains undersupplied compared to demand. We anticipate potential growth in 2022, but the situation remains fluid. Our focus is on meeting customer needs and addressing challenges as they arise.",
+        "Response With KG(len)":46,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "supply chain"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "supply chain"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"Good morning. Mark, I was wondering if you could comment on inventory levels in Brazil as well as the expected price inflection that you anticipate for the back half of the year and your degree of confidence in moving prices higher in that market. And then secondly, in Brazil, how much more volume might you anticipate with soybeans in the teens versus single digits? If you look at history, is there any sort of rule of thumb or experience on that cross-price elasticity?",
+        "KG":"['net sales', 'distribution channel']",
+        "Answer":"Yes. Thanks, Kevin. Listen, on the inventory side, I can certainly tell you from FMC's perspective, we're in very good shape with all the activities that we've put in place. So I think the industry is generally getting better as well. We'll see as we exit Q2 and think about Q3 and Q4 as we enter the '21, '22 season. But yes, from FMC, we're in very good shape. Very happy with what the team's done. I know it's been painful for everybody involved, but it was the right thing to do. From a growth -- from our perspective, our market share on soy is reasonably low in Brazil.\nSo when I talk about the second half of the year, and I said expectations in the U.S. and Brazil not only from a weak Q4 that we had, but generally speaking, from good crop fundamentals, soy is somewhere where we're growing. We're growing on insecticides for stink bug control and that's not with diamide. That's with other insecticides in our portfolio. A couple other brands that I mentioned here on Talisman, they are major growth products for us. So I do believe, and fundamentally, I think most people would agree, that with higher crop prices, many growers are willing to invest in the best technologies to protect those crops. And that's one of the premises we're taking forward as we think about soy in the next season coming up in '21, '22.\nI also think that there is an opportunity on fungicides. We're gaining access to a new fungicide in Brazil that will be used on soybeans. That will help us as we gain a more broader footprint there. And then the third piece around Brazil is sheer market access. We're inking some deals as we speak, getting ready for the next season going forward with major distributors where we're increasing our market access to those distributors to sell the product. So a backdrop to your question is, do we think we can do more with higher crop prices in soy in Brazil? The answer is yes, and it is one of those drivers for our strong second half.",
+        "Answer(len)":359,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nGood morning. Mark, I was wondering if you could comment on inventory levels in Brazil as well as the expected price inflection that you anticipate for the back half of the year and your degree of confidence in moving prices higher in that market. And then secondly, in Brazil, how much more volume might you anticipate with soybeans in the teens versus single digits? If you look at history, is there any sort of rule of thumb or experience on that cross-price elasticity?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Good morning, Mark. Thank you for your questions. \n\nRegarding the inventory levels in Brazil, we have seen a gradual increase in recent months, reflecting the seasonal accumulation of soybeans ahead of the harvest. However, we anticipate that these levels will start to decline as the harvest progresses and farmers begin to sell their crops. This should create a more favorable supply-demand balance and support our efforts to raise prices in the back half of the year.\n\nWe are confident in our ability to move prices higher in the Brazilian market for several reasons. First, the demand for soybeans remains strong, both domestically and internationally. China, the world's largest importer of soybeans, is expected to continue increasing its purchases in the coming years. Additionally, the Brazilian real has been depreciating against the U.S. dollar, making Brazilian soybeans more competitive in global markets. This should help to boost demand and support higher prices.\n\nHistorically, we have seen a positive correlation between the price of soybeans and the volume of soybeans purchased by Brazilian farmers. When soybean prices are high, farmers are more likely to plant soybeans, and vice versa. Based on this historical relationship, we anticipate that a rise in soybean prices to the teens could lead to a significant increase in volume. \n\nWhile the exact magnitude of the increase is difficult to predict, we believe that it could be substantial and would provide a significant boost to our business in Brazil.",
+        "Response Without KG(len)":240,
+        "Prompt With KG":"Below are the questions during the earnings call:\nGood morning. Mark, I was wondering if you could comment on inventory levels in Brazil as well as the expected price inflection that you anticipate for the back half of the year and your degree of confidence in moving prices higher in that market. And then secondly, in Brazil, how much more volume might you anticipate with soybeans in the teens versus single digits? If you look at history, is there any sort of rule of thumb or experience on that cross-price elasticity?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['net sales', 'distribution channel']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"I don't have the information required for answering this question. As such, I cannot provide an accurate response.",
+        "Response With KG(len)":18,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "as well"
+        ],
+        "in_A_not_in_Q":[
+            "our market"
+        ],
+        "Answer Found Words":[
+            "our market",
+            "as well"
+        ],
+        "Answer Found Words(len)":2
+    }
+]

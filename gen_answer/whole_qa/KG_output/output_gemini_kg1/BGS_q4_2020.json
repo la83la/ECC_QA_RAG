@@ -1,0 +1,58 @@
+[
+    {
+        "Question":"Fair enough. And then just quickly on the dividend, you stated upfront, there are three issues that probably pressured the stock. One of them you called out was the dividend. So I'm just curious, you said in the prepared remarks not trimming the dividend because that's kind of how the company was built, which I understand to an extent.\nBut then I also have to ask, why not allocate more capital to acquisitions? And kind of just trying to understand a little bit better just the process behind the capital allocation strategy given your dividend yield is materially higher than the highest next to you within this space. That's all. Thanks.",
+        "KG":"['price target', 'total return', 'long term']",
+        "Answer":"Sure. And I think the board and the management team, Ken and I included, have had a consistent view on this, and we went public on the idea of returning excess cash to shareholders. We view the dividend policy based on our cash generation and the cash generation that's here with the company. We do think the yield doesn't make a lot of sense, but we never set the dividend policy based on yield.\nIt's been more a function of the cash flows, and our view is just the dividend yield doesn't make sense because the stock price doesn't make sense.",
+        "Answer(len)":101,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nFair enough. And then just quickly on the dividend, you stated upfront, there are three issues that probably pressured the stock. One of them you called out was the dividend. So I'm just curious, you said in the prepared remarks not trimming the dividend because that's kind of how the company was built, which I understand to an extent.\nBut then I also have to ask, why not allocate more capital to acquisitions? And kind of just trying to understand a little bit better just the process behind the capital allocation strategy given your dividend yield is materially higher than the highest next to you within this space. That's all. Thanks.\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Thank you for your question. Let me address the dividend and capital allocation strategy.\n\nFirstly, we recognize that our dividend yield is higher than many of our peers in the industry. However, we believe that maintaining a solid dividend is a crucial part of our company's identity and has been instrumental in building trust with our shareholders. We have a long history of paying dividends, and we are committed to continuing this practice.\n\nRegarding capital allocation, we carefully consider various factors when making investment decisions. While acquisitions can be a valuable growth strategy, we also focus on organic growth initiatives that align with our long-term objectives. We evaluate potential acquisitions based on their strategic fit, financial viability, and potential to enhance shareholder value. We believe that balancing dividend payments with strategic investments allows us to maintain a sustainable and balanced approach to capital allocation.\n\nIt is important to note that our dividend policy is not static, and we continually assess and adjust it based on market conditions, financial performance, and opportunities for growth. We are committed to striking a balance between rewarding shareholders through dividends and investing in the company's future.",
+        "Response Without KG(len)":191,
+        "Prompt With KG":"Below are the questions during the earnings call:\nFair enough. And then just quickly on the dividend, you stated upfront, there are three issues that probably pressured the stock. One of them you called out was the dividend. So I'm just curious, you said in the prepared remarks not trimming the dividend because that's kind of how the company was built, which I understand to an extent.\nBut then I also have to ask, why not allocate more capital to acquisitions? And kind of just trying to understand a little bit better just the process behind the capital allocation strategy given your dividend yield is materially higher than the highest next to you within this space. That's all. Thanks.\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['price target', 'total return', 'long term']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"The company's capital allocation strategy is guided by several factors including a commitment to maintaining a dividend. While the dividend results in a higher yield compared to competitors, it also reflects the company's history and commitment to shareholders. The company believes that this dividend policy is in the best long-term interests of shareholders. \n\nAllocating more capital to acquisitions is also an important consideration, but the company's approach is balanced and takes into account various factors such as the availability of attractive investment opportunities and the impact on the company's financial position.\n\nThe company continually evaluates its capital allocation strategy and will make adjustments as necessary to maximize long-term value for shareholders.",
+        "Response With KG(len)":111,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "dividend yield"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "dividend yield"
+        ],
+        "Answer Found Words(len)":1
+    },
+    {
+        "Question":"OK. And then my last question is, as you think about your new product innovation, the investment that goes alongside that, how much incremental investment is required year over year for the new product launches investment? And is this going to be a new level of investment on a per-year basis? Is this something that you're going to -- as a base case where you're going to build onto, or is this a onetime infusion? Can you talk about how you think about the capital investment for the new product launches and how you think about this?",
+        "KG":"['cash flow']",
+        "Answer":"No. I mean, we're not proposing a significant increase in marketing investment. We are spending a little bit more on slotting next year, but that's baked in our sales assumptions, and slotting is a gross-to-net reduction. And in terms of capital, we're not spending a lot of capital with a lot of these quick commercial -- R&D and commercialization of these items are with partners and outside manufacturers.\nSo none of what we outlined in innovation for 2020 -- correct me if I'm wrong, none of the Green Giant's going to be internally produced. And cauliflower taco shells and pizzas will be internally produced, but that wasn't a significant capital investment. So really more about R&D expertise and consumer insights than anything else.",
+        "Answer(len)":123,
+        "Prompt Without KG":"Below are the questions during the earnings call:\nOK. And then my last question is, as you think about your new product innovation, the investment that goes alongside that, how much incremental investment is required year over year for the new product launches investment? And is this going to be a new level of investment on a per-year basis? Is this something that you're going to -- as a base case where you're going to build onto, or is this a onetime infusion? Can you talk about how you think about the capital investment for the new product launches and how you think about this?\n\nAssume the role of a company executive, and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response Without KG":"Certainly. Regarding our new product innovation and the accompanying investments, we expect a significant increase in our annual capital investment. This elevated level of investment is not a one-time occurrence but rather a sustained commitment to our new product launches. We recognize the need to continuously innovate and bring cutting-edge products to the market to stay competitive and drive growth.\n\nThis incremental investment will primarily be directed toward research and development, as well as manufacturing and marketing initiatives. We will allocate resources to bolster our R&D capabilities, enabling us to explore new technologies and develop game-changing products. Additionally, we will invest in modernizing our manufacturing facilities to ensure efficient and high-quality production of our new offerings. Marketing and promotional activities will also receive a boost to create awareness and generate demand for our innovative products.\n\nWe believe that this strategic investment is a necessary step to accelerate our growth trajectory and maintain our leadership position in the market. By consistently investing in product innovation, we will continue to deliver value to our customers and drive long-term profitability for our company.",
+        "Response Without KG(len)":180,
+        "Prompt With KG":"Below are the questions during the earnings call:\nOK. And then my last question is, as you think about your new product innovation, the investment that goes alongside that, how much incremental investment is required year over year for the new product launches investment? And is this going to be a new level of investment on a per-year basis? Is this something that you're going to -- as a base case where you're going to build onto, or is this a onetime infusion? Can you talk about how you think about the capital investment for the new product launches and how you think about this?\n\nPlease infer based on the relevant terms obtained from the earnings call knowledge graph:\n['cash flow']\n\nAssume the role of a company executive and provide an oral response in English narrative format, without paragraphs:\n",
+        "Response With KG":"Sure, let's talk about our capital investments for new product launches. These investments are crucial for us to stay competitive and drive growth. While we can't provide specific figures, I can assure you that we are committed to making necessary investments in our products. We carefully evaluate and prioritize these investments based on market trends, customer feedback, and our long-term strategic goals. We conduct thorough research and analysis to ensure that our investments align with our mission of delivering innovative products that meet the evolving needs of our customers. Our goal is not just to make one-time infusions but to establish a sustainable investment framework that supports ongoing product innovation. By doing so, we aim to build a solid foundation for future success, drive revenue growth, and enhance our overall financial performance. Our investments in new product launches are not merely expenses; they are strategic investments that we believe will generate significant returns in the long run.",
+        "Response With KG(len)":157,
+        "Common Words 1":[
+
+        ],
+        "Common Words 2":[
+
+        ],
+        "in_A_in_Q":[
+            "capital investment"
+        ],
+        "in_A_not_in_Q":[
+
+        ],
+        "Answer Found Words":[
+            "capital investment"
+        ],
+        "Answer Found Words(len)":1
+    }
+]
