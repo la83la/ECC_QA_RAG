@@ -23,8 +23,8 @@ This repository contains resources and experiments for Retrieval-Augmented Gener
         - Naming convention:
             - "com" = company-specific QA set.
             - "whole" = full QA set.
-        - Dataset fields include: filename | question | answer | aapl_question | aapl_answer
-        
+        - Dataset fields include: filename | question | answer | question | answer
+
 - gen_answer/ : Generated answers with RAG assistance, using multiple LLMs (Gemini, GPT, LLaMA).
     - aapl_qa/ : Experiments on the Apple QA subset.
         - pure: Direct model-generated answers without RAG.
